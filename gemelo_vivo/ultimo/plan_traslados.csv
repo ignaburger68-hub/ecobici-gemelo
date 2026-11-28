@@ -7,10 +7,10 @@ Regla umbral 80/20,1,048,Independencia - Azueta,010,Reforma - Ramírez,1,10,10,0
 Regla umbral 80/20,2,107-108,Tolsa-Balderas,008,Reforma - General Prim,2,56,57,0,5,,24.304840817458974,34.53097438202069
 Regla umbral 75/25,1,048,Independencia - Azueta,010,Reforma - Ramírez,1,10,10,0,3,,5.0,14.624981443743394
 Regla umbral 75/25,2,107-108,Tolsa-Balderas,008,Reforma - General Prim,2,56,57,0,5,,24.304840817458974,34.53097438202069
-Regla umbral 75/25,3,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,3,28,35,0,7,,44.31704664467097,51.52988617215578
+Regla umbral 75/25,3,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,28,35,0,15,,44.31704664467097,54.402883659515375
 Regla umbral 70/30,1,048,Independencia - Azueta,010,Reforma - Ramírez,1,10,10,0,3,,5.0,14.624981443743394
 Regla umbral 70/30,2,107-108,Tolsa-Balderas,008,Reforma - General Prim,2,56,57,0,5,,24.304840817458974,34.53097438202069
-Regla umbral 70/30,3,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,3,28,35,0,7,,44.31704664467097,51.52988617215578
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,20,56,57,2,31,4.346999883651733,5.0,14.711637610630966
-Gemelo (voraz),2,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,0,13,3.1449997425079346,21.936204158170924,35.539292122404596
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,11,27,30,1,21,2.317000061273575,48.39184130497469,55.64553591354883
+Regla umbral 70/30,3,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,28,35,0,15,,44.31704664467097,54.402883659515375
+Gemelo (voraz),1,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,9,56,57,0,15,4.213000059127808,5.0,16.072361181145713
+Gemelo (voraz),2,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,10,10,0,22,3.4839999079704285,27.967341605655246,39.64587258423514
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,8,27,30,0,13,2.899999886751175,51.28059235135939,64.13314153392949
