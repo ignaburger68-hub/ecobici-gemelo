@@ -308,9 +308,9 @@ def mostrar(r):
                + (" Si la hora ya pasó, se agregan las bicis reales y si cayeron dentro del IC90." if "B_t60_real" in tabla
                   else ""))
     ic = tabla_intervalos(tabla, R_)
-    st.dataframe(ic.style.format({c: "{:.3f}" for c in ic.columns if c.startswith("P(")}, na_rep="—")
-                 .format({c: "{:.0f}" for c in ic.columns if c.startswith(("Bicis", "IC", "Capacidad"))}, na_rep="—"),
-                 hide_index=True)
+    formatos = {c: "{:.3f}" for c in ic.columns if c.startswith("P(")}
+    formatos |= {c: "{:.0f}" for c in ic.columns if c.startswith(("Bicis", "IC", "Capacidad"))}
+    st.dataframe(ic.style.format(formatos, na_rep="—"), hide_index=True)
     if "¿Dentro del IC90?" in ic:
         v = ic["¿Dentro del IC90?"]
         n = int((v != "").sum())
