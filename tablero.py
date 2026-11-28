@@ -148,10 +148,46 @@ def pestana_tasas():
                            "tasas_mapa_calor.csv", "text/csv")
 
 
+def _rango(serie):
+    """'3-9' -> (3, 9); vacío -> (nan, nan)."""
+    partes = serie.astype(str).str.extract(r"^\s*(-?\d+)\s*-\s*(-?\d+)\s*$").astype(float)
+    return partes[0], partes[1]
+
+
+def _wilson(p, R, z=1.96):
+    """IC95 de Wilson para una probabilidad estimada con R simulaciones (error de Monte Carlo)."""
+    p = np.asarray(p, float)
+    centro = (p + z ** 2 / (2 * R)) / (1 + z ** 2 / R)
+    medio = z * np.sqrt(p * (1 - p) / R + z ** 2 / (4 * R ** 2)) / (1 + z ** 2 / R)
+    return np.clip(centro - medio, 0, 1), np.clip(centro + medio, 0, 1)
+
+
+def tabla_intervalos(tabla, R):
+    """Una fila por estación: bicis en 1 h (mediana, IC80, IC90) y P(vacía)/P(llena) con su IC95."""
+    i80, s80 = _rango(tabla["B_t60_ic80"])
+    i90, s90 = _rango(tabla["B_t60_ic90"])
+    vi, vs = _wilson(tabla["p_vacia"], R)
+    li, ls = _wilson(tabla["p_llena"], R)
+    t = pd.DataFrame({
+        "Estación": tabla["code"], "Nombre": tabla["nombre"].astype(str).str[:30],
+        "Bicis ahora": tabla["B_t0"], "Capacidad": tabla["C"],
+        "Bicis en 1 h (mediana)": tabla["B_t60_mediana"],
+        "IC80 inf": i80, "IC80 sup": s80, "IC90 inf": i90, "IC90 sup": s90,
+        "P(vacía)": tabla["p_vacia"], "P(vacía) IC95 inf": vi, "P(vacía) IC95 sup": vs,
+        "P(llena)": tabla["p_llena"], "P(llena) IC95 inf": li, "P(llena) IC95 sup": ls})
+    if "B_t60_real" in tabla:
+        t["Bicis reales en 1 h"] = tabla["B_t60_real"]
+        dentro = (tabla["B_t60_real"] >= i90) & (tabla["B_t60_real"] <= s90)
+        t["¿Dentro del IC90?"] = np.where(tabla["B_t60_real"].notna() & i90.notna(),
+                                          np.where(dentro, "sí", "no"), "")
+    return t.sort_values("P(vacía)", ascending=False)
+
+
 def empaquetar(res):
     return {k: res[k] for k in ("t0", "tabla", "brier", "texto", "clima")} | {
         "traslados": res["plan"]["traslados"], "comparacion": res["plan"]["comparacion"],
-        "fig_mapa": res["fig_mapa"], "fig_abanico": res["fig_abanico"], "info": res["pron"]["info"]}
+        "fig_mapa": res["fig_mapa"], "fig_abanico": res["fig_abanico"], "info": res["pron"]["info"],
+        "R": res["pron"].get("R", cfg.R)}
 
 
 @st.cache_resource(show_spinner="Simulando la próxima hora...", max_entries=20)
@@ -261,6 +297,28 @@ def mostrar(r):
             "B_t60_mediana", "B_t60_ic80", "cambio_plan_gemelo"]
     cols += [c for c in ("vacia_real", "llena_real", "B_t60_real", "camion_operador") if c in tabla]
     st.dataframe(tabla[cols].sort_values("p_vacia", ascending=False), hide_index=True)
+
+    st.markdown("**Intervalos de confianza por estación**")
+    R_ = int(r.get("R", cfg.R))
+    st.caption(f"**Bicis en 1 h:** la mediana y los rangos donde, según las {R_} simulaciones, quedan las bicis de la "
+               "estación al terminar la hora con 80 % y 90 % de probabilidad (intervalos de predicción: incluyen la "
+               "variabilidad de la demanda). **P(vacía) / P(llena):** la probabilidad de que la estación quede vacía o "
+               f"llena en algún momento de la hora, con su IC95 de Wilson por el número finito de simulaciones (R = {R_}): "
+               "mide la precisión de la simulación, no la incertidumbre del modelo."
+               + (" Si la hora ya pasó, se agregan las bicis reales y si cayeron dentro del IC90." if "B_t60_real" in tabla
+                  else ""))
+    ic = tabla_intervalos(tabla, R_)
+    st.dataframe(ic.style.format({c: "{:.3f}" for c in ic.columns if c.startswith("P(")}, na_rep="—")
+                 .format({c: "{:.0f}" for c in ic.columns if c.startswith(("Bicis", "IC", "Capacidad"))}, na_rep="—"),
+                 hide_index=True)
+    if "¿Dentro del IC90?" in ic:
+        v = ic["¿Dentro del IC90?"]
+        n = int((v != "").sum())
+        if n:
+            st.caption(f"Cobertura en esta hora: {int((v == 'sí').sum())} de {n} estaciones cayeron dentro del IC90 "
+                       f"({100 * (v == 'sí').sum() / n:.0f} %; lo esperado es ~90 % a lo largo de muchas horas).")
+    st.download_button("Descargar esta tabla (CSV)", ic.round(4).to_csv(index=False).encode("utf-8"),
+                       f"intervalos_{r['t0']:%Y-%m-%d_%H%M}.csv", "text/csv", key=f"dl_ic_{r['t0']:%Y%m%d%H%M}")
     with st.expander("Resumen en texto"):
         st.text(r["texto"])
 
