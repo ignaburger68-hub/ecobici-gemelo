@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 15:04 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 15:18 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 15:04 a 16:04
+## Último pronóstico: 28/11 15:18 a 16:18
 
 ![Mapa](ultimo/mapa.png)
 
@@ -27,22 +27,22 @@ El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
+| 031 Hamburgo - Insurgentes | 0 / 1 | 0.86 | 1.00 | 1-1 |
+| 112 Av. Morelos-Abraham González | 0 / 21 | 0.99 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 0 / 13 | 0.99 | 0.00 | 0-3 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 28 | 0.99 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 0 / 15 | 0.99 | 0.00 | 0-5 |
 | 256 Gómez Farías-Sadi Carnot | 0 / 22 | 0.99 | 0.00 | 0-4 |
-| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.99 | 0.00 | 0-4 |
-| 031 Hamburgo - Insurgentes | 0 / 2 | 0.86 | 0.99 | 2-2 |
-| 086 Sullivan-Insurgentes | 0 / 15 | 0.98 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 10 / 10 | 0.01 | 0.97 | 4-10 |
-| 270 De la República-Ponciano Arr | 0 / 8 | 0.88 | 0.58 | 4-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 107-108 (56/57) a 086 (0/15)
-2. Llevar **5 bicis** de 048 (10/10) a 256 (0/22)
-3. Llevar **8 bicis** de 098 (27/30) a 085 (0/13)
+1. Llevar **14 bicis** de 107-108 (56/56) a 112 (0/21)
+2. Llevar **9 bicis** de 029 (30/35) a 086 (0/15)
+3. Llevar **8 bicis** de 119 (20/27) a 012 (0/13)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-832 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+833 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
