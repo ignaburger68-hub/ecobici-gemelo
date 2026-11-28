@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 12:41 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 12:55 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 12:41 a 13:41
+## Último pronóstico: 28/11 12:55 a 13:55
 
 ![Mapa](ultimo/mapa.png)
 
@@ -27,22 +27,22 @@ El clima multiplica los **retiros por 0.63** y las **devoluciones por 0.67** (1,
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 031 Hamburgo - Insurgentes | 0 / 2 | 0.92 | 0.97 | 2-2 |
-| 041 Reforma - Av. de la Repúblic | 1 / 31 | 0.90 | 0.00 | 0-9 |
-| 270 De la República-Ponciano Arr | 0 / 10 | 0.88 | 0.35 | 4-10 |
-| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.78 | 12-19 |
-| 085 Rosas Moreno - Sullivan | 1 / 14 | 0.74 | 0.00 | 0-3 |
-| 107-108 Tolsa-Balderas | 55 / 57 | 0.00 | 0.48 | 50-57 |
+| 031 Hamburgo - Insurgentes | 0 / 1 | 0.90 | 0.99 | 1-1 |
+| 085 Rosas Moreno - Sullivan | 0 / 14 | 0.99 | 0.00 | 0-3 |
+| 107-108 Tolsa-Balderas | 57 / 57 | 0.00 | 0.97 | 50-57 |
+| 270 De la República-Ponciano Arr | 0 / 10 | 0.87 | 0.32 | 4-10 |
+| 041 Reforma - Av. de la Repúblic | 2 / 31 | 0.77 | 0.00 | 0-9 |
+| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.71 | 11-19 |
 
 ### Plan recomendado del camión
 
-1. Llevar **11 bicis** de 260 (18/19) a 041 (1/31)
-2. Llevar **7 bicis** de 107-108 (55/57) a 085 (1/14)
-3. Llevar **5 bicis** de 086 (14/16) a 112 (2/21)
+1. Llevar **14 bicis** de 107-108 (57/57) a 041 (2/31)
+2. Llevar **7 bicis** de 260 (18/19) a 085 (0/14)
+3. Llevar **4 bicis** de 048 (9/10) a 112 (1/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-822 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+823 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
