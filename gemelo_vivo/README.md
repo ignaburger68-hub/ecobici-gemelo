@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 14:21 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 14:35 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 14:21 a 15:21
+## Último pronóstico: 28/11 14:35 a 15:35
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 28/11/2026 14:21 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**10.1 °C** · lluvia 1.8 mm/h · viento 1 km/h · día fin de semana
+**10.0 °C** · lluvia 2.2 mm/h · viento 2 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,00 = sin efecto).
 
@@ -27,22 +27,22 @@ El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 031 Hamburgo - Insurgentes | 0 / 1 | 0.85 | 1.00 | 1-1 |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-4 |
-| 112 Av. Morelos-Abraham González | 0 / 20 | 0.97 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 10 / 10 | 0.01 | 0.97 | 4-10 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 0.99 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 0 / 31 | 0.99 | 0.00 | 0-4 |
+| 031 Hamburgo - Insurgentes | 0 / 2 | 0.88 | 0.99 | 2-2 |
+| 112 Av. Morelos-Abraham González | 0 / 20 | 0.98 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.98 | 0.00 | 0-4 |
 | 107-108 Tolsa-Balderas | 57 / 57 | 0.00 | 0.96 | 50-57 |
-| 270 De la República-Ponciano Arr | 0 / 7 | 0.87 | 0.69 | 4-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **17 bicis** de 107-108 (57/57) a 041 (1/31)
-2. Llevar **5 bicis** de 048 (10/10) a 118 (0/19)
-3. Llevar **7 bicis** de 260 (17/19) a 112 (0/20)
+1. Llevar **20 bicis** de 107-108 (57/57) a 041 (0/31)
+2. Llevar **12 bicis** de 098 (28/31) a 256 (0/22)
+3. Llevar **6 bicis** de 113 (12/14) a 112 (0/20)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-829 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+830 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
