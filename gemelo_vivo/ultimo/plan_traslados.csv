@@ -1,18 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,43,43,0,3,,5.0,14.67985937371558
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,19,0,5,,23.835820829759225,34.95591611809998
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,43,43,0,3,,5.0,14.67985937371558
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,19,0,5,,23.835820829759225,34.95591611809998
-Regla umbral 85/15,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,9,10,0,8,,46.37809682605643,55.68405834034818
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,43,43,0,3,,5.0,14.67985937371558
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,19,0,5,,23.835820829759225,34.95591611809998
-Regla umbral 80/20,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,9,10,0,8,,46.37809682605643,55.68405834034818
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,43,43,0,3,,5.0,14.67985937371558
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,19,0,5,,23.835820829759225,34.95591611809998
-Regla umbral 75/25,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,9,10,0,8,,46.37809682605643,55.68405834034818
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,43,43,0,3,,5.0,14.67985937371558
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,19,0,5,,23.835820829759225,34.95591611809998
-Regla umbral 70/30,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,9,10,0,8,,46.37809682605643,55.68405834034818
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,14,43,43,1,31,4.041999936103821,5.0,14.711637610630966
-Gemelo (voraz),2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,9,18,19,0,22,3.5320000648498535,21.093350403322955,31.955680505913996
-Gemelo (voraz),3,086,Sullivan-Insurgentes,118,Liverpool-Dinamarca,7,14,15,1,19,3.2170000076293945,39.70137055952365,47.81668048031304
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,57,57,0,3,,5.0,14.67985937371558
+Regla umbral 90/10,2,048,Independencia - Azueta,008,Reforma - General Prim,2,10,10,0,5,,24.304840817458974,35.727021525415424
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,57,57,0,3,,5.0,14.67985937371558
+Regla umbral 85/15,2,048,Independencia - Azueta,008,Reforma - General Prim,2,10,10,0,5,,24.304840817458974,35.727021525415424
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,57,57,0,3,,5.0,14.67985937371558
+Regla umbral 80/20,2,048,Independencia - Azueta,008,Reforma - General Prim,2,10,10,0,5,,24.304840817458974,35.727021525415424
+Regla umbral 80/20,3,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,3,28,33,0,7,,45.5130937880657,52.72593331555051
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,57,57,0,3,,5.0,14.67985937371558
+Regla umbral 75/25,2,048,Independencia - Azueta,008,Reforma - General Prim,2,10,10,0,5,,24.304840817458974,35.727021525415424
+Regla umbral 75/25,3,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,3,28,33,0,7,,45.5130937880657,52.72593331555051
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,57,57,0,3,,5.0,14.67985937371558
+Regla umbral 70/30,2,048,Independencia - Azueta,008,Reforma - General Prim,2,10,10,0,5,,24.304840817458974,35.727021525415424
+Regla umbral 70/30,3,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,3,28,33,0,7,,45.5130937880657,52.72593331555051
+Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,19,57,57,0,31,5.697999954223633,5.0,14.711637610630966
+Gemelo (voraz),2,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,10,10,1,22,3.5070000886917114,21.936204158170924,33.614735136750824
+Gemelo (voraz),3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,8,17,19,1,19,2.6299999952316284,44.47706523934187,56.814357751771496
