@@ -13,6 +13,6 @@ Regla umbral 75/25,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,
 Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,30,30,0,3,,5.0,14.004126268265464
 Regla umbral 70/30,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,19,19,0,5,,23.16008772430911,34.28018301264987
 Regla umbral 70/30,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,4,9,10,0,28,,45.70236372060632,57.28450449714881
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,12,30,30,0,21,5.516000032424927,5.0,16.634719767124245
-Gemelo (voraz),2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,8,19,19,0,13,4.323000073432922,27.497049869715287,40.284057818693995
-Gemelo (voraz),3,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,11,34,35,0,28,2.5740000009536743,51.691412037811524,61.1906237582876
+Gemelo (voraz),1,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,10,19,19,1,21,4.5060001611709595,5.0,15.862330102591041
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,8,30,30,0,13,4.26800012588501,27.49704986971529,39.7162652279649
+Gemelo (voraz),3,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,16,32,34,0,28,2.7339999675750732,51.123619447082426,60.6228311675585

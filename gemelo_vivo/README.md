@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 17:12 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 17:26 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 17:12 a 18:12
+## Último pronóstico: 28/11 17:26 a 18:26
 
 ![Mapa](ultimo/mapa.png)
 
@@ -27,22 +27,22 @@ El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 256 Gómez Farías-Sadi Carnot | 0 / 21 | 0.99 | 0.00 | 0-3 |
-| 012 Río Lerma - Villalongín | 0 / 13 | 0.99 | 0.00 | 0-4 |
-| 031 Hamburgo - Insurgentes | 0 / 4 | 0.81 | 0.98 | 4-4 |
-| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.98 | 24-30 |
-| 263 Sadi Carnot - Gómez Farias | 0 / 28 | 0.98 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 19 / 19 | 0.00 | 0.98 | 13-19 |
+| 031 Hamburgo - Insurgentes | 0 / 4 | 0.80 | 0.99 | 4-4 |
+| 260 Av. Juárez-Balderas | 19 / 19 | 0.00 | 0.98 | 14-19 |
+| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.97 | 24-30 |
+| 012 Río Lerma - Villalongín | 0 / 13 | 0.97 | 0.00 | 0-4 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 28 | 0.97 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 9 / 10 | 0.01 | 0.81 | 5-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 098 (30/30) a 256 (0/21)
-2. Llevar **8 bicis** de 260 (19/19) a 012 (0/13)
-3. Llevar **11 bicis** de 029 (34/35) a 263 (0/28)
+1. Llevar **10 bicis** de 260 (19/19) a 256 (1/21)
+2. Llevar **8 bicis** de 098 (30/30) a 012 (0/13)
+3. Llevar **16 bicis** de 029 (32/34) a 263 (0/28)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-841 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+842 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
