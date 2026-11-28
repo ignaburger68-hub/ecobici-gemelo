@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 10:47 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 11:01 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 10:47 a 11:47
+## Último pronóstico: 28/11 11:01 a 12:01
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **8.1 °C** · lluvia 1.0 mm/h · viento 4 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.58** y las **devoluciones por 0.68** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -27,21 +27,21 @@ El clima multiplica los **retiros por 0.58** y las **devoluciones por 0.68** (1,
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 031 Hamburgo - Insurgentes | 0 / 1 | 0.92 | 0.98 | 1-1 |
-| 270 De la República-Ponciano Arr | 0 / 12 | 0.87 | 0.20 | 4-12 |
-| 041 Reforma - Av. de la Repúblic | 3 / 32 | 0.51 | 0.00 | 1-11 |
-| 255 José Rosas Moreno-Guillermo  | 2 / 33 | 0.49 | 0.00 | 0-3 |
-| 260 Av. Juárez-Balderas | 16 / 21 | 0.00 | 0.37 | 13-21 |
-| 113 General Prim-Versalles | 12 / 15 | 0.00 | 0.16 | 8-14 |
+| 031 Hamburgo - Insurgentes | 0 / 1 | 0.91 | 0.98 | 1-1 |
+| 270 De la República-Ponciano Arr | 0 / 12 | 0.87 | 0.23 | 4-12 |
+| 260 Av. Juárez-Balderas | 15 / 21 | 0.00 | 0.41 | 13-21 |
+| 029 Reforma - Bucareli | 27 / 35 | 0.00 | 0.29 | 26-35 |
+| 041 Reforma - Av. de la Repúblic | 4 / 32 | 0.22 | 0.00 | 2-16 |
+| 255 José Rosas Moreno-Guillermo  | 3 / 33 | 0.21 | 0.00 | 0-4 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 260 (16/21) a 041 (3/32)
-2. Llevar **7 bicis** de 107-108 (53/57) a 255 (2/33)
+1. Llevar **8 bicis** de 260 (15/21) a 041 (4/32)
+2. Llevar **13 bicis** de 029 (27/35) a 255 (3/33)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-814 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+815 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
