@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 15:18 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 15:32 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 15:18 a 16:18
+## Último pronóstico: 28/11 15:32 a 16:32
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 28/11/2026 15:18 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**10.0 °C** · lluvia 2.2 mm/h · viento 2 km/h · día fin de semana
+**9.8 °C** · lluvia 2.8 mm/h · viento 3 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,00 = sin efecto).
 
@@ -27,22 +27,22 @@ El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 031 Hamburgo - Insurgentes | 0 / 1 | 0.86 | 1.00 | 1-1 |
-| 112 Av. Morelos-Abraham González | 0 / 21 | 0.99 | 0.00 | 0-3 |
-| 012 Río Lerma - Villalongín | 0 / 13 | 0.99 | 0.00 | 0-3 |
+| 031 Hamburgo - Insurgentes | 0 / 2 | 0.83 | 1.00 | 2-2 |
+| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.99 | 0.00 | 0-4 |
 | 263 Sadi Carnot - Gómez Farias | 0 / 28 | 0.99 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 0 / 15 | 0.99 | 0.00 | 0-5 |
-| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 0.99 | 0.00 | 0-4 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 0.98 | 0.00 | 0-4 |
+| 107-108 Tolsa-Balderas | 55 / 55 | 0.00 | 0.97 | 48-55 |
+| 048 Independencia - Azueta | 10 / 10 | 0.04 | 0.97 | 3-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 107-108 (56/56) a 112 (0/21)
-2. Llevar **9 bicis** de 029 (30/35) a 086 (0/15)
-3. Llevar **8 bicis** de 119 (20/27) a 012 (0/13)
+1. Llevar **8 bicis** de 107-108 (55/55) a 085 (0/13)
+2. Llevar **13 bicis** de 029 (34/35) a 256 (0/22)
+3. Llevar **5 bicis** de 048 (10/10) a 086 (1/14)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-833 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+834 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
