@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 20:32 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 20:46 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 20:32 a 21:32
+## Último pronóstico: 28/11 20:46 a 21:46
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **8.7 °C** · lluvia 1.7 mm/h · viento 9 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.57** y las **devoluciones por 0.69** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -27,21 +27,20 @@ El clima multiplica los **retiros por 0.57** y las **devoluciones por 0.69** (1,
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 270 De la República-Ponciano Arr | 0 / 4 | 0.89 | 0.70 | 2-4 |
-| 260 Av. Juárez-Balderas | 19 / 20 | 0.00 | 0.78 | 15-20 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.55 | 27-30 |
-| 012 Río Lerma - Villalongín | 2 / 13 | 0.35 | 0.00 | 0-5 |
-| 118 Liverpool-Dinamarca | 2 / 19 | 0.25 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 19 / 23 | 0.00 | 0.19 | 14-22 |
+| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.98 | 17-21 |
+| 270 De la República-Ponciano Arr | 0 / 3 | 0.89 | 0.80 | 1-3 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.53 | 27-30 |
+| 115 Roma-Dinamarca | 18 / 22 | 0.00 | 0.18 | 14-21 |
+| 113 General Prim-Versalles | 12 / 15 | 0.00 | 0.12 | 10-14 |
+| 048 Independencia - Azueta | 6 / 11 | 0.01 | 0.04 | 3-9 |
 
 ### Plan recomendado del camión
 
-1. Llevar **6 bicis** de 260 (19/20) a 012 (2/13)
-2. Llevar **6 bicis** de 098 (29/30) a 041 (9/30)
+1. Llevar **11 bicis** de 260 (21/21) a 263 (3/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-855 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+856 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
