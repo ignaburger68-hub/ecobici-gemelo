@@ -1,17 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,32,0,10,,5.0,15.008040901284595
-Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,32,0,10,,5.0,15.008040901284595
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,27,30,1,30,,27.227256259534197,35.34879177254393
-Regla umbral 85/15,3,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,20,23,1,23,,46.34913356576259,51.983941308053325
-Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,32,0,10,,5.0,15.008040901284595
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,27,30,1,30,,27.227256259534197,35.34879177254393
-Regla umbral 80/20,3,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,20,23,1,23,,46.34913356576259,51.983941308053325
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,32,0,10,,5.0,15.008040901284595
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,27,30,1,30,,27.227256259534197,35.34879177254393
-Regla umbral 75/25,3,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,20,23,1,23,,46.34913356576259,51.983941308053325
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,32,0,10,,5.0,15.008040901284595
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,27,30,1,30,,27.227256259534197,35.34879177254393
-Regla umbral 70/30,3,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,20,23,1,23,,46.34913356576259,51.983941308053325
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,12,29,32,1,30,2.2510000467300415,5.0,12.084841949680968
-Gemelo (voraz),2,113,General Prim-Versalles,085,Rosas Moreno - Sullivan,5,12,15,1,13,0.7430000007152557,20.76350193668597,30.62902291142192
-Gemelo (voraz),3,115,Roma-Dinamarca,029,Reforma - Bucareli,9,20,23,4,34,0.5359999984502792,38.46161264176281,49.33129481027853
+Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,13,29,32,0,30,,5.0,12.084841949680968
+Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,13,29,32,0,30,,5.0,12.084841949680968
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,5,27,30,0,10,,20.206377462690703,32.42559282094031
+Regla umbral 85/15,3,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,20,23,1,23,,39.156542844322736,44.79135058661347
+Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,13,29,32,0,30,,5.0,12.084841949680968
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,5,27,30,0,10,,20.206377462690703,32.42559282094031
+Regla umbral 80/20,3,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,20,23,1,23,,39.156542844322736,44.79135058661347
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,13,29,32,0,30,,5.0,12.084841949680968
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,5,27,30,0,10,,20.206377462690703,32.42559282094031
+Regla umbral 75/25,3,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,20,23,1,23,,39.156542844322736,44.79135058661347
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,13,29,32,0,30,,5.0,12.084841949680968
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,5,27,30,0,10,,20.206377462690703,32.42559282094031
+Regla umbral 70/30,3,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,20,23,1,23,,39.156542844322736,44.79135058661347
+Gemelo (voraz),1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,12,29,32,0,30,3.625,5.0,12.084841949680968
+Gemelo (voraz),2,113,General Prim-Versalles,029,Reforma - Bucareli,8,12,15,2,34,2.0580000579357147,20.76350193668597,29.2354559676728
+Gemelo (voraz),3,115,Roma-Dinamarca,020,Reforma- Río Támesis,9,20,23,1,23,1.542999967932701,40.105138136188515,45.73994587847925
