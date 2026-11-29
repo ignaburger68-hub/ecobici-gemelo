@@ -1,6 +1,6 @@
-Simulación de una hora — sábado 28/11/2026 18:37 a 19:37 (en vivo)
+Simulación de una hora — sábado 28/11/2026 18:51 a 19:51 (en vivo)
 Réplicas: 1000 · phi = 0.1 · ventana: 2026-11-19, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27
-Factor del día: retiros 1.09, devoluciones 0.93
+Factor del día: retiros 1.03, devoluciones 0.90
 Estaciones con dato: 29 de 30
 
 Clima pronosticado de 19:00 a 20:00 (día fin de semana): 9.3 °C (-6.8 °C respecto de lo normal a esa hora), lluvia 1.4 mm/h, viento 3 km/h
@@ -14,30 +14,31 @@ Estaciones con más riesgo:
        010 Reforma - Ramírez          B=0/3  p vacía 1.00  p llena 0.00  B(t+60) 0-0
        003 Reforma - Insurgentes      B=0/1  p vacía 1.00  p llena 0.00  B(t+60) 0-0
        008 Reforma - General Prim     B=0/5  p vacía 1.00  p llena 0.00  B(t+60) 0-0
-       031 Hamburgo - Insurgentes     B=0/1  p vacía 0.86  p llena 1.00  B(t+60) 1-1
        020 Reforma- Río Támesis       B=0/1  p vacía 1.00  p llena 0.00  B(t+60) 0-0
-       270 De la República-Ponciano A B=0/2  p vacía 0.85  p llena 0.98  B(t+60) 2-2
-       555 Ribera de San Cosme - Insu B=1/31  p vacía 0.84  p llena 0.00  B(t+60) 0-7
-       263 Sadi Carnot - Gómez Farias B=1/29  p vacía 0.81  p llena 0.00  B(t+60) 0-3
+       031 Hamburgo - Insurgentes     B=0/2  p vacía 0.86  p llena 1.00  B(t+60) 2-2
+       086 Sullivan-Insurgentes       B=0/13  p vacía 0.97  p llena 0.00  B(t+60) 0-5
+       270 De la República-Ponciano A B=0/2  p vacía 0.88  p llena 0.97  B(t+60) 2-2
+       555 Ribera de San Cosme - Insu B=1/31  p vacía 0.80  p llena 0.00  B(t+60) 0-7
 
-Plan Regla umbral 90/10 (la mejor de las 5 reglas umbral en esta hora):
-  1. llevar 1 bicis de 098 (28/30) a 010 (0/3)
-  2. llevar 2 bicis de 029 (32/35) a 008 (0/5)
+Plan Regla umbral 75/25 (la mejor de las 5 reglas umbral en esta hora):
+  1. llevar 1 bicis de 098 (29/30) a 010 (0/3)
+  2. llevar 2 bicis de 260 (19/20) a 008 (0/5)
+  3. llevar 6 bicis de 116 (16/20) a 086 (0/13)
 Plan Gemelo (voraz):
-  1. llevar 13 bicis de 029 (32/35) a 555 (1/31)
-  2. llevar 7 bicis de 260 (18/20) a 086 (1/14)
-  3. llevar 5 bicis de 048 (10/11) a 263 (1/29)
+  1. llevar 7 bicis de 260 (19/20) a 086 (0/13)
+  2. llevar 13 bicis de 029 (31/35) a 555 (1/31)
+  3. llevar 9 bicis de 098 (29/30) a 256 (2/22)
 
 Demanda no atendida esperada en la hora (30 estaciones, réplicas nuevas y comunes a los planes):
-  Sin acción                               94.1  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
-★ Regla umbral 90/10                       93.4  (atiende +0.7 vs sin acción, IC95 +0.6 a +0.8)
-  Regla umbral 85/15                       94.0  (atiende +0.1 vs sin acción, IC95 +0.0 a +0.2)
-  Regla umbral 80/20                       94.0  (atiende +0.1 vs sin acción, IC95 +0.0 a +0.2)
-  Regla umbral 75/25                       94.0  (atiende +0.1 vs sin acción, IC95 +0.0 a +0.2)
-  Regla umbral 70/30                       94.0  (atiende +0.1 vs sin acción, IC95 +0.0 a +0.2)
-  Gemelo (voraz)                           86.5  (atiende +7.6 vs sin acción, IC95 +7.3 a +7.9)
-  Gemelo (voraz) con tiempos de viaje      90.1  (atiende +4.0 vs sin acción, IC95 +3.8 a +4.2)
+  Sin acción                               95.8  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
+  Regla umbral 90/10                       94.5  (atiende +1.3 vs sin acción, IC95 +1.2 a +1.3)
+  Regla umbral 85/15                       94.5  (atiende +1.3 vs sin acción, IC95 +1.2 a +1.3)
+  Regla umbral 80/20                       94.5  (atiende +1.3 vs sin acción, IC95 +1.2 a +1.3)
+★ Regla umbral 75/25                       92.2  (atiende +3.6 vs sin acción, IC95 +3.5 a +3.7)
+  Regla umbral 70/30                       92.2  (atiende +3.6 vs sin acción, IC95 +3.5 a +3.7)
+  Gemelo (voraz)                           87.9  (atiende +7.9 vs sin acción, IC95 +7.6 a +8.2)
+  Gemelo (voraz) con tiempos de viaje      91.6  (atiende +4.1 vs sin acción, IC95 +3.9 a +4.3)
 
-Validación: |simulada − exacta| máx 0.024, media 0.003 (error de Monte Carlo ≈ 0.016)
+Validación: |simulada − exacta| máx 0.020, media 0.003 (error de Monte Carlo ≈ 0.016)
 
-Tiempo de cálculo: 1.2 s
+Tiempo de cálculo: 1.5 s

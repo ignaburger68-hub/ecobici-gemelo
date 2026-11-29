@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 18:37 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 18:51 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 18:37 a 19:37
+## Último pronóstico: 28/11 18:51 a 19:51
 
 ![Mapa](ultimo/mapa.png)
 
@@ -26,23 +26,23 @@ El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,
 | 010 Reforma - Ramírez | 0 / 3 | 1.00 | 0.00 | 0-0 |
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
-| 031 Hamburgo - Insurgentes | 0 / 1 | 0.86 | 1.00 | 1-1 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 270 De la República-Ponciano Arr | 0 / 2 | 0.85 | 0.98 | 2-2 |
-| 555 Ribera de San Cosme - Insurg | 1 / 31 | 0.84 | 0.00 | 0-7 |
-| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.81 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 1 / 14 | 0.78 | 0.00 | 0-5 |
-| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.72 | 0.00 | 0-3 |
+| 031 Hamburgo - Insurgentes | 0 / 2 | 0.86 | 1.00 | 2-2 |
+| 086 Sullivan-Insurgentes | 0 / 13 | 0.97 | 0.00 | 0-5 |
+| 270 De la República-Ponciano Arr | 0 / 2 | 0.88 | 0.97 | 2-2 |
+| 555 Ribera de San Cosme - Insurg | 1 / 31 | 0.80 | 0.00 | 0-7 |
+| 260 Av. Juárez-Balderas | 19 / 20 | 0.00 | 0.77 | 15-20 |
+| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.65 | 0.00 | 0-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 029 (32/35) a 555 (1/31)
-2. Llevar **7 bicis** de 260 (18/20) a 086 (1/14)
-3. Llevar **5 bicis** de 048 (10/11) a 263 (1/29)
+1. Llevar **7 bicis** de 260 (19/20) a 086 (0/13)
+2. Llevar **13 bicis** de 029 (31/35) a 555 (1/31)
+3. Llevar **9 bicis** de 098 (29/30) a 256 (2/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-847 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+848 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
