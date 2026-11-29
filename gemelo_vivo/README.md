@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 19:35 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 19:49 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 19:35 a 20:35
+## Último pronóstico: 28/11 19:49 a 20:49
 
 ![Mapa](ultimo/mapa.png)
 
@@ -28,21 +28,21 @@ El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.99 | 15-20 |
-| 270 De la República-Ponciano Arr | 0 / 1 | 0.91 | 0.99 | 1-1 |
-| 116 Londres-Roma | 20 / 20 | 0.00 | 0.96 | 15-20 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.69 | 27-30 |
-| 012 Río Lerma - Villalongín | 1 / 13 | 0.68 | 0.00 | 0-5 |
-| 086 Sullivan-Insurgentes | 2 / 14 | 0.60 | 0.00 | 0-6 |
+| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.99 | 0.00 | 0-4 |
+| 270 De la República-Ponciano Arr | 0 / 2 | 0.90 | 0.98 | 2-2 |
+| 116 Londres-Roma | 20 / 20 | 0.00 | 0.98 | 16-20 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.72 | 27-30 |
+| 012 Río Lerma - Villalongín | 1 / 13 | 0.66 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 260 (20/20) a 086 (2/14)
+1. Llevar **9 bicis** de 260 (20/20) a 085 (0/13)
 2. Llevar **7 bicis** de 116 (20/20) a 012 (1/13)
-3. Llevar **4 bicis** de 098 (29/30) a 048 (2/11)
+3. Llevar **16 bicis** de 029 (33/35) a 263 (2/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-851 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+852 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
