@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
-Regla umbral 90/10,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
-Regla umbral 85/15,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
-Regla umbral 85/15,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
-Regla umbral 80/20,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
-Regla umbral 80/20,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
-Regla umbral 75/25,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
-Regla umbral 75/25,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
-Regla umbral 70/30,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
-Regla umbral 70/30,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,27,27,0,14,4.251999855041504,5.0,15.932406424986821
-Gemelo (voraz),2,048,Independencia - Azueta,010,Reforma - Ramírez,6,10,10,2,24,3.46399986743927,27.827386849496357,37.45236829323975
-Gemelo (voraz),3,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,9,55,56,0,19,3.069000005722046,47.13222766695533,56.80875549548357
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,54,56,0,24,,5.0,14.67985937371558
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,17,18,1,20,,23.835820829759225,31.426583242446227
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,8,25,27,1,19,,38.680277851020364,49.16007412608079
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,54,56,0,24,,5.0,14.67985937371558
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,17,18,1,20,,23.835820829759225,31.426583242446227
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,8,25,27,1,19,,38.680277851020364,49.16007412608079
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,54,56,0,24,,5.0,14.67985937371558
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,17,18,1,20,,23.835820829759225,31.426583242446227
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,8,25,27,1,19,,38.680277851020364,49.16007412608079
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,54,56,0,24,,5.0,14.67985937371558
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,17,18,1,20,,23.835820829759225,31.426583242446227
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,8,25,27,1,19,,38.680277851020364,49.16007412608079
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,54,56,0,24,,5.0,14.67985937371558
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,17,18,1,20,,23.835820829759225,31.426583242446227
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,8,25,27,1,19,,38.680277851020364,49.16007412608079
+Gemelo (voraz),1,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,13,21,23,0,24,5.264000117778778,5.0,12.405872839800208
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,25,27,2,30,3.6700000166893005,21.409999108065673,33.43232018573242
+Gemelo (voraz),3,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,8,17,18,2,22,2.885999917984009,46.92492219493451,59.19674101005005

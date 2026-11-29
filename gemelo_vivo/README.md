@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 16:57 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 17:11 (hora de Ciudad de México).
 
-## Último pronóstico: 29/11 16:57 a 17:57
+## Último pronóstico: 29/11 17:11 a 18:11
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **16.0 °C** · sin lluvia · viento 6 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.93** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.93** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-3 |
-| 048 Independencia - Azueta | 10 / 10 | 0.02 | 0.99 | 4-10 |
-| 098 Emilio Dondé-Av. Balderas | 27 / 27 | 0.00 | 0.98 | 20-27 |
-| 086 Sullivan-Insurgentes | 0 / 14 | 0.98 | 0.01 | 0-7 |
-| 012 Río Lerma - Villalongín | 1 / 11 | 0.84 | 0.00 | 0-4 |
-| 112 Av. Morelos-Abraham González | 1 / 20 | 0.76 | 0.00 | 0-6 |
-| 010 Reforma - Ramírez | 2 / 24 | 0.74 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 17 / 18 | 0.00 | 0.72 | 10-18 |
-| 107-108 Tolsa-Balderas | 55 / 56 | 0.00 | 0.71 | 50-56 |
-| 115 Roma-Dinamarca | 2 / 19 | 0.64 | 0.00 | 0-6 |
+| 010 Reforma - Ramírez | 0 / 24 | 1.00 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 1 / 14 | 0.82 | 0.00 | 0-6 |
+| 112 Av. Morelos-Abraham González | 1 / 20 | 0.81 | 0.00 | 0-4 |
+| 031 Hamburgo - Insurgentes | 2 / 30 | 0.80 | 0.00 | 0-7 |
+| 020 Reforma- Río Támesis | 2 / 22 | 0.80 | 0.00 | 0-4 |
+| 008 Reforma - General Prim | 2 / 17 | 0.76 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 2 / 11 | 0.73 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 1 / 19 | 0.71 | 0.00 | 0-3 |
+| 115 Roma-Dinamarca | 2 / 19 | 0.70 | 0.00 | 0-6 |
+| 260 Av. Juárez-Balderas | 17 / 18 | 0.00 | 0.60 | 10-17 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 098 (27/27) a 086 (0/14)
-2. Llevar **6 bicis** de 048 (10/10) a 010 (2/24)
-3. Llevar **9 bicis** de 107-108 (55/56) a 118 (0/19)
+1. Llevar **13 bicis** de 259 (21/23) a 010 (0/24)
+2. Llevar **13 bicis** de 098 (25/27) a 031 (2/30)
+3. Llevar **8 bicis** de 260 (17/18) a 020 (2/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-912 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+913 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
