@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 08:51 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 09:05 (hora de Ciudad de México).
 
-## Último pronóstico: 29/11 08:51 a 09:51
+## Último pronóstico: 29/11 09:05 a 10:05
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **11.3 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.88** y las **devoluciones por 0.91** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.96** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.88** y las **devoluciones por 0.91** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 085 Rosas Moreno - Sullivan | 0 / 13 | 1.00 | 0.00 | 0-2 |
+| 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-2 |
 | 041 Reforma - Av. de la Repúblic | 0 / 30 | 0.99 | 0.00 | 0-5 |
-| 010 Reforma - Ramírez | 0 / 27 | 0.98 | 0.00 | 0-4 |
-| 029 Reforma - Bucareli | 1 / 34 | 0.88 | 0.00 | 0-5 |
+| 029 Reforma - Bucareli | 0 / 34 | 0.98 | 0.00 | 0-5 |
+| 010 Reforma - Ramírez | 0 / 26 | 0.98 | 0.00 | 0-5 |
+| 255 José Rosas Moreno-Guillermo  | 1 / 34 | 0.89 | 0.00 | 0-2 |
 | 020 Reforma- Río Támesis | 1 / 23 | 0.87 | 0.00 | 0-4 |
-| 008 Reforma - General Prim | 1 / 17 | 0.81 | 0.00 | 0-3 |
-| 255 José Rosas Moreno-Guillermo  | 2 / 34 | 0.78 | 0.00 | 0-2 |
-| 119 Turín-Abraham González | 27 / 28 | 0.00 | 0.46 | 20-27 |
-| 012 Río Lerma - Villalongín | 3 / 14 | 0.40 | 0.00 | 0-5 |
-| 112 Av. Morelos-Abraham González | 4 / 22 | 0.34 | 0.00 | 0-6 |
+| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.86 | 0.00 | 0-2 |
+| 012 Río Lerma - Villalongín | 1 / 14 | 0.81 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 1 / 15 | 0.75 | 0.00 | 0-4 |
+| 113 General Prim-Versalles | 14 / 15 | 0.00 | 0.52 | 10-15 |
 
 ### Plan recomendado del camión
 
-1. Llevar **18 bicis** de 555 (30/33) a 041 (0/30)
-2. Llevar **14 bicis** de 119 (27/28) a 020 (1/23)
-3. Llevar **9 bicis** de 115 (20/23) a 085 (0/13)
+1. Llevar **15 bicis** de 119 (27/28) a 041 (0/30)
+2. Llevar **9 bicis** de 113 (14/15) a 020 (1/23)
+3. Llevar **13 bicis** de 555 (28/33) a 029 (0/34)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-878 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+879 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
