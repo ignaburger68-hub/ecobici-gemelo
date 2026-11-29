@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 10:59 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 11:14 (hora de Ciudad de México).
 
-## Último pronóstico: 29/11 10:59 a 11:59
+## Último pronóstico: 29/11 11:14 a 12:14
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **15.5 °C** · sin lluvia · viento 5 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.87** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.79** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.87** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 0 / 34 | 0.99 | 0.00 | 0-8 |
-| 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-2 |
+| 026 Reforma - Versalles | 0 / 14 | 0.98 | 0.00 | 0-4 |
 | 041 Reforma - Av. de la Repúblic | 0 / 29 | 0.98 | 0.00 | 0-8 |
-| 020 Reforma- Río Támesis | 1 / 23 | 0.91 | 0.00 | 0-5 |
-| 255 José Rosas Moreno-Guillermo  | 1 / 34 | 0.88 | 0.00 | 0-2 |
+| 008 Reforma - General Prim | 0 / 17 | 0.98 | 0.00 | 0-4 |
+| 029 Reforma - Bucareli | 0 / 34 | 0.97 | 0.00 | 0-8 |
+| 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 0.96 | 25-33 |
+| 020 Reforma- Río Támesis | 1 / 23 | 0.92 | 0.00 | 0-5 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.90 | 0.00 | 0-5 |
 | 112 Av. Morelos-Abraham González | 1 / 22 | 0.88 | 0.00 | 0-3 |
-| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.87 | 0.00 | 0-3 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.82 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 2 / 13 | 0.78 | 0.00 | 0-5 |
-| 115 Roma-Dinamarca | 2 / 22 | 0.69 | 0.00 | 0-5 |
+| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.88 | 0.00 | 0-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **18 bicis** de 270 (30/32) a 041 (0/29)
-2. Llevar **17 bicis** de 555 (31/33) a 029 (0/34)
-3. Llevar **14 bicis** de 107-108 (50/53) a 020 (1/23)
+1. Llevar **19 bicis** de 555 (33/33) a 041 (0/29)
+2. Llevar **14 bicis** de 270 (29/31) a 020 (1/23)
+3. Llevar **14 bicis** de 119 (25/27) a 010 (1/26)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-887 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+888 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
