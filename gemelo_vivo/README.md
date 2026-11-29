@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 19:49 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 20:04 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 19:49 a 20:49
+## Último pronóstico: 28/11 20:03 a 21:03
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,16 +10,16 @@ Página actualizada automáticamente el 28/11/2026 19:49 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**9.1 °C** · lluvia 2.0 mm/h · viento 5 km/h · día fin de semana
+**9.2 °C** · lluvia 1.0 mm/h · viento 11 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.59** y las **devoluciones por 0.71** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | moderada (1-4 mm/h) | 0.797 | 0.897 |
 | lluvia previa | llovió en las 3 h previas | 0.743 | 0.789 |
 | temperatura | mucho más frío (< −3 °C) | 1.000 | 1.000 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+| viento | 10-15 km/h | 1.000 | 1.000 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
@@ -27,22 +27,22 @@ El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.99 | 15-20 |
-| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.99 | 0.00 | 0-4 |
-| 270 De la República-Ponciano Arr | 0 / 2 | 0.90 | 0.98 | 2-2 |
-| 116 Londres-Roma | 20 / 20 | 0.00 | 0.98 | 16-20 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.72 | 27-30 |
-| 012 Río Lerma - Villalongín | 1 / 13 | 0.66 | 0.00 | 0-5 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.99 | 16-20 |
+| 270 De la República-Ponciano Arr | 0 / 3 | 0.91 | 0.90 | 3-3 |
+| 116 Londres-Roma | 19 / 20 | 0.00 | 0.78 | 17-20 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.73 | 27-30 |
+| 012 Río Lerma - Villalongín | 1 / 13 | 0.61 | 0.00 | 0-5 |
+| 029 Reforma - Bucareli | 31 / 34 | 0.00 | 0.55 | 27-34 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 260 (20/20) a 085 (0/13)
-2. Llevar **7 bicis** de 116 (20/20) a 012 (1/13)
-3. Llevar **16 bicis** de 029 (33/35) a 263 (2/29)
+1. Llevar **8 bicis** de 260 (20/20) a 012 (1/13)
+2. Llevar **6 bicis** de 116 (19/20) a 085 (1/13)
+3. Llevar **11 bicis** de 029 (31/34) a 263 (2/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-852 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+853 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
