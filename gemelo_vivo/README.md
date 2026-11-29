@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 22:40 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 22:54 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 22:40 a 23:40
+## Último pronóstico: 28/11 22:54 a 23:54
 
 ![Mapa](ultimo/mapa.png)
 
@@ -29,20 +29,20 @@ El clima multiplica los **retiros por 0.55** y las **devoluciones por 0.68** (1,
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 113 General Prim-Versalles | 15 / 15 | 0.00 | 1.00 | 13-15 |
 | 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.99 | 19-21 |
-| 031 Hamburgo - Insurgentes | 34 / 34 | 0.00 | 0.98 | 31-34 |
-| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.98 | 0.00 | 0-3 |
-| 270 De la República-Ponciano Arr | 0 / 4 | 0.96 | 0.31 | 1-4 |
-| 259 Tómas Alva Edison-Ponciano A | 1 / 24 | 0.40 | 0.00 | 0-4 |
+| 031 Hamburgo - Insurgentes | 34 / 34 | 0.00 | 0.99 | 32-34 |
+| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.97 | 0.00 | 0-3 |
+| 270 De la República-Ponciano Arr | 0 / 4 | 0.95 | 0.27 | 0-4 |
+| 259 Tómas Alva Edison-Ponciano A | 1 / 24 | 0.32 | 0.00 | 0-4 |
 
 ### Plan recomendado del camión
 
 1. Llevar **7 bicis** de 031 (34/34) a 085 (0/13)
-2. Llevar **8 bicis** de 113 (15/15) a 259 (1/24)
-3. Llevar **7 bicis** de 260 (21/21) a 256 (3/23)
+2. Llevar **7 bicis** de 113 (15/15) a 259 (1/24)
+3. Llevar **6 bicis** de 260 (21/21) a 118 (2/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-864 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+865 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
