@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,15,15,0,26,,5.0,14.155961456043645
-Regla umbral 90/10,2,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,8,23,24,0,17,,21.561834295843852,30.67408257471904
-Regla umbral 90/10,3,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,14,46,50,0,29,,40.90021613928075,52.99976352963108
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,15,15,0,26,,5.0,14.155961456043645
-Regla umbral 85/15,2,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,8,23,24,0,17,,21.561834295843852,30.67408257471904
-Regla umbral 85/15,3,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,14,46,50,0,29,,40.90021613928075,52.99976352963108
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,15,15,0,26,,5.0,14.155961456043645
-Regla umbral 80/20,2,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,8,23,24,0,17,,21.561834295843852,30.67408257471904
-Regla umbral 80/20,3,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,14,46,50,0,29,,40.90021613928075,52.99976352963108
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,15,15,0,26,,5.0,14.155961456043645
-Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,8,23,24,0,17,,21.561834295843852,30.67408257471904
-Regla umbral 75/25,3,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,14,46,50,0,29,,40.90021613928075,52.99976352963108
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,15,15,0,26,,5.0,14.155961456043645
-Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,8,23,24,0,17,,21.561834295843852,30.67408257471904
-Regla umbral 70/30,3,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,14,46,50,0,29,,40.90021613928075,52.99976352963108
-Gemelo (voraz),1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,7,15,15,0,13,5.536999702453613,5.0,16.46087432814321
-Gemelo (voraz),2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,15,23,24,0,26,4.625000059604645,25.325623285345593,32.7314961251458
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,12,26,32,0,21,3.6330000460147858,39.78061467335139,49.83971710666147
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,026,Reforma - Versalles,5,11,11,0,15,,5.0,14.269245711933834
+Regla umbral 90/10,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,17,,23.856490902859125,35.27867161081558
+Regla umbral 90/10,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,7,15,15,0,31,,46.398766899156335,57.64081870383655
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,026,Reforma - Versalles,5,11,11,0,15,,5.0,14.269245711933834
+Regla umbral 85/15,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,17,,23.856490902859125,35.27867161081558
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,7,15,15,0,31,,46.398766899156335,57.64081870383655
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,026,Reforma - Versalles,5,11,11,0,15,,5.0,14.269245711933834
+Regla umbral 80/20,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,17,,23.856490902859125,35.27867161081558
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,7,15,15,0,31,,46.398766899156335,57.64081870383655
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,026,Reforma - Versalles,5,11,11,0,15,,5.0,14.269245711933834
+Regla umbral 75/25,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,17,,23.856490902859125,35.27867161081558
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,7,15,15,0,31,,46.398766899156335,57.64081870383655
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,026,Reforma - Versalles,5,11,11,0,15,,5.0,14.269245711933834
+Regla umbral 70/30,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,17,,23.856490902859125,35.27867161081558
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,7,15,15,0,31,,46.398766899156335,57.64081870383655
+Gemelo (voraz),1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,15,15,0,13,5.955999851226807,5.0,16.46087432814321
+Gemelo (voraz),2,259,Tómas Alva Edison-Ponciano Arriaga,003,Reforma - Insurgentes,14,23,24,0,31,4.708000063896179,25.325623285345593,34.35531556945132
+Gemelo (voraz),3,048,Independencia - Azueta,026,Reforma - Versalles,6,11,11,0,15,4.478000044822693,45.944422654145754,55.53166784507104
