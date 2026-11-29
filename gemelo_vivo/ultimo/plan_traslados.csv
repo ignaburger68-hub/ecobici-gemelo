@@ -1,13 +1,12 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,28,30,0,3,,5.0,14.004126268265464
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,28,30,0,3,,5.0,14.004126268265464
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,20,0,5,,23.16008772430911,34.28018301264987
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,28,30,0,3,,5.0,14.004126268265464
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,20,0,5,,23.16008772430911,34.28018301264987
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,28,30,0,3,,5.0,14.004126268265464
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,20,0,5,,23.16008772430911,34.28018301264987
-Regla umbral 75/25,3,107-108,Tolsa-Balderas,270,De la República-Ponciano Arriaga,1,43,56,0,3,,44.50631657721158,55.46393265521291
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,28,30,0,3,,5.0,14.004126268265464
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,20,0,5,,23.16008772430911,34.28018301264987
-Regla umbral 70/30,3,107-108,Tolsa-Balderas,270,De la República-Ponciano Arriaga,1,43,56,0,3,,44.50631657721158,55.46393265521291
-Gemelo (voraz),1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,5,18,20,2,14,1.1759999096393585,5.0,16.46087432814321
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,26,30,0,3,,5.0,14.004126268265464
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,21,0,5,,23.16008772430911,34.28018301264987
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,26,30,0,3,,5.0,14.004126268265464
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,21,0,5,,23.16008772430911,34.28018301264987
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,26,30,0,3,,5.0,14.004126268265464
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,21,0,5,,23.16008772430911,34.28018301264987
+Regla umbral 75/25,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,2,12,15,0,5,,41.379863290385806,50.08985804387853
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,1,26,30,0,3,,5.0,14.004126268265464
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,2,18,21,0,5,,23.16008772430911,34.28018301264987
+Regla umbral 70/30,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,2,12,15,0,5,,41.379863290385806,50.08985804387853
+Gemelo (voraz),1,260,Av. Juárez-Balderas,259,Tómas Alva Edison-Ponciano Arriaga,8,18,21,0,24,1.2409999668598175,5.0,13.979446359245095

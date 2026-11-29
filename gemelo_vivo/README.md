@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 21:00 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 21:15 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 21:00 a 22:00
+## Último pronóstico: 28/11 21:15 a 22:15
 
 ![Mapa](ultimo/mapa.png)
 
@@ -27,20 +27,20 @@ El clima multiplica los **retiros por 0.55** y las **devoluciones por 0.68** (1,
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 270 De la República-Ponciano Arr | 0 / 3 | 0.91 | 0.75 | 1-3 |
-| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.55 | 15-20 |
-| 086 Sullivan-Insurgentes | 2 / 14 | 0.28 | 0.00 | 1-6 |
-| 098 Emilio Dondé-Av. Balderas | 28 / 30 | 0.00 | 0.17 | 26-30 |
-| 115 Roma-Dinamarca | 19 / 23 | 0.00 | 0.14 | 16-22 |
-| 263 Sadi Carnot - Gómez Farias | 2 / 29 | 0.10 | 0.00 | 1-3 |
+| 259 Tómas Alva Edison-Ponciano A | 0 / 24 | 0.99 | 0.00 | 0-2 |
+| 270 De la República-Ponciano Arr | 0 / 5 | 0.94 | 0.30 | 1-5 |
+| 260 Av. Juárez-Balderas | 18 / 21 | 0.00 | 0.26 | 15-21 |
+| 086 Sullivan-Insurgentes | 3 / 14 | 0.16 | 0.00 | 1-7 |
+| 113 General Prim-Versalles | 12 / 15 | 0.00 | 0.13 | 10-14 |
+| 115 Roma-Dinamarca | 19 / 23 | 0.00 | 0.11 | 16-22 |
 
 ### Plan recomendado del camión
 
-1. Llevar **5 bicis** de 260 (18/20) a 086 (2/14)
+1. Llevar **8 bicis** de 260 (18/21) a 259 (0/24)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-857 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+858 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
