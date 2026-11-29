@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 06:00 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 06:14 (hora de Ciudad de México).
 
-## Último pronóstico: 29/11 06:00 a 07:00
+## Último pronóstico: 29/11 06:14 a 07:14
 
 ![Mapa](ultimo/mapa.png)
 
@@ -26,17 +26,17 @@ El clima multiplica los **retiros por 0.79** y las **devoluciones por 0.84** (1,
 | 008 Reforma - General Prim | 0 / 17 | 1.00 | 0.00 | 0-0 |
 | 020 Reforma- Río Támesis | 0 / 23 | 1.00 | 0.00 | 0-0 |
 | 012 Río Lerma - Villalongín | 0 / 10 | 1.00 | 0.00 | 0-1 |
-| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.99 | 18-21 |
+| 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.99 | 10-11 |
 | 270 De la República-Ponciano Arr | 0 / 1 | 0.93 | 0.99 | 1-1 |
-| 048 Independencia - Azueta | 10 / 11 | 0.00 | 0.35 | 9-11 |
-| 086 Sullivan-Insurgentes | 12 / 14 | 0.00 | 0.25 | 8-13 |
-| 085 Rosas Moreno - Sullivan | 2 / 13 | 0.12 | 0.00 | 1-5 |
-| 119 Turín-Abraham González | 26 / 29 | 0.00 | 0.08 | 25-28 |
-| 555 Ribera de San Cosme - Insurg | 22 / 33 | 0.00 | 0.08 | 22-31 |
+| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.47 | 18-21 |
+| 085 Rosas Moreno - Sullivan | 2 / 13 | 0.14 | 0.00 | 1-4 |
+| 555 Ribera de San Cosme - Insurg | 23 / 33 | 0.00 | 0.10 | 23-32 |
+| 086 Sullivan-Insurgentes | 11 / 14 | 0.00 | 0.09 | 7-13 |
+| 119 Turín-Abraham González | 26 / 29 | 0.00 | 0.09 | 25-28 |
 
 ### Plan recomendado del camión
 
-1. Llevar **5 bicis** de 260 (21/21) a 085 (2/13)
+1. Llevar **4 bicis** de 048 (11/11) a 085 (2/13)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
