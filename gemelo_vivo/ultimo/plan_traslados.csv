@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,026,Reforma - Versalles,5,10,10,0,13,,5.0,14.587245190925291
-Regla umbral 90/10,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,55,56,0,24,,23.856490902859125,33.53635027657471
-Regla umbral 90/10,3,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,9,21,22,1,21,,41.23586454814199,48.67710000790876
-Regla umbral 85/15,1,048,Independencia - Azueta,026,Reforma - Versalles,5,10,10,0,13,,5.0,14.587245190925291
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,55,56,0,24,,23.856490902859125,33.53635027657471
-Regla umbral 85/15,3,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,9,21,22,1,21,,41.23586454814199,48.67710000790876
-Regla umbral 80/20,1,048,Independencia - Azueta,026,Reforma - Versalles,5,10,10,0,13,,5.0,14.587245190925291
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,55,56,0,24,,23.856490902859125,33.53635027657471
-Regla umbral 80/20,3,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,9,21,22,1,21,,41.23586454814199,48.67710000790876
-Regla umbral 75/25,1,048,Independencia - Azueta,026,Reforma - Versalles,5,10,10,0,13,,5.0,14.587245190925291
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,55,56,0,24,,23.856490902859125,33.53635027657471
-Regla umbral 75/25,3,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,9,21,22,1,21,,41.23586454814199,48.67710000790876
-Regla umbral 70/30,1,048,Independencia - Azueta,026,Reforma - Versalles,5,10,10,0,13,,5.0,14.587245190925291
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,55,56,0,24,,23.856490902859125,33.53635027657471
-Regla umbral 70/30,3,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,9,21,22,1,21,,41.23586454814199,48.67710000790876
-Gemelo (voraz),1,114,Lucerna-Abraham González,010,Reforma - Ramírez,12,21,22,0,24,4.198999881744385,5.0,12.699514271567278
-Gemelo (voraz),2,107-108,Tolsa-Balderas,115,Roma-Dinamarca,10,55,56,1,19,3.5150002241134644,22.379373645282858,33.101185994021876
-Gemelo (voraz),3,048,Independencia - Azueta,026,Reforma - Versalles,5,10,10,0,13,3.463000178337097,45.51224057777465,55.099485768699935
+Regla umbral 90/10,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
+Regla umbral 90/10,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
+Regla umbral 85/15,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
+Regla umbral 85/15,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
+Regla umbral 80/20,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
+Regla umbral 80/20,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
+Regla umbral 75/25,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
+Regla umbral 75/25,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
+Regla umbral 70/30,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,9,27,27,0,19,,27.827386849496357,38.30718312455678
+Regla umbral 70/30,3,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,55,56,1,20,,47.983710953085016,56.39039110466122
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,27,27,0,14,4.251999855041504,5.0,15.932406424986821
+Gemelo (voraz),2,048,Independencia - Azueta,010,Reforma - Ramírez,6,10,10,2,24,3.46399986743927,27.827386849496357,37.45236829323975
+Gemelo (voraz),3,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,9,55,56,0,19,3.069000005722046,47.13222766695533,56.80875549548357
