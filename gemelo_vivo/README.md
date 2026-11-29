@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 06:14 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 06:28 (hora de Ciudad de México).
 
-## Último pronóstico: 29/11 06:14 a 07:14
+## Último pronóstico: 29/11 06:28 a 07:28
 
 ![Mapa](ultimo/mapa.png)
 
@@ -24,19 +24,20 @@ El clima multiplica los **retiros por 0.79** y las **devoluciones por 0.84** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 008 Reforma - General Prim | 0 / 17 | 1.00 | 0.00 | 0-0 |
+| 270 De la República-Ponciano Arr | 31 / 31 | 0.00 | 1.00 | 30-31 |
 | 020 Reforma- Río Támesis | 0 / 23 | 1.00 | 0.00 | 0-0 |
-| 012 Río Lerma - Villalongín | 0 / 10 | 1.00 | 0.00 | 0-1 |
-| 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.99 | 10-11 |
-| 270 De la República-Ponciano Arr | 0 / 1 | 0.93 | 0.99 | 1-1 |
-| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.47 | 18-21 |
-| 085 Rosas Moreno - Sullivan | 2 / 13 | 0.14 | 0.00 | 1-4 |
-| 555 Ribera de San Cosme - Insurg | 23 / 33 | 0.00 | 0.10 | 23-32 |
-| 086 Sullivan-Insurgentes | 11 / 14 | 0.00 | 0.09 | 7-13 |
-| 119 Turín-Abraham González | 26 / 29 | 0.00 | 0.09 | 25-28 |
+| 012 Río Lerma - Villalongín | 0 / 10 | 1.00 | 0.00 | 0-2 |
+| 048 Independencia - Azueta | 10 / 11 | 0.00 | 0.47 | 9-11 |
+| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.45 | 0.00 | 0-4 |
+| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.45 | 18-21 |
+| 041 Reforma - Av. de la Repúblic | 1 / 30 | 0.41 | 0.00 | 0-5 |
+| 555 Ribera de San Cosme - Insurg | 23 / 33 | 0.00 | 0.12 | 23-32 |
+| 119 Turín-Abraham González | 26 / 29 | 0.00 | 0.09 | 24-28 |
 
 ### Plan recomendado del camión
 
-1. Llevar **4 bicis** de 048 (11/11) a 085 (2/13)
+1. Llevar **18 bicis** de 270 (31/31) a 041 (1/30)
+2. Llevar **6 bicis** de 260 (20/21) a 085 (1/13)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
