@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 17:25 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 17:39 (hora de Ciudad de México).
 
-## Último pronóstico: 29/11 17:25 a 18:25
+## Último pronóstico: 29/11 17:39 a 18:39
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 29/11/2026 17:25 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**16.0 °C** · sin lluvia · viento 6 km/h · día fin de semana
+**14.3 °C** · sin lluvia · viento 6 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 020 Reforma- Río Támesis | 0 / 22 | 0.99 | 0.00 | 0-4 |
-| 008 Reforma - General Prim | 1 / 17 | 0.87 | 0.00 | 0-3 |
-| 010 Reforma - Ramírez | 2 / 24 | 0.80 | 0.00 | 0-3 |
-| 003 Reforma - Insurgentes | 2 / 31 | 0.76 | 0.00 | 0-5 |
-| 112 Av. Morelos-Abraham González | 2 / 20 | 0.72 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.69 | 0.00 | 0-3 |
-| 012 Río Lerma - Villalongín | 2 / 11 | 0.69 | 0.00 | 0-4 |
-| 115 Roma-Dinamarca | 2 / 19 | 0.69 | 0.00 | 0-6 |
-| 031 Hamburgo - Insurgentes | 3 / 30 | 0.68 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 9 / 10 | 0.04 | 0.62 | 3-10 |
+| 010 Reforma - Ramírez | 1 / 24 | 0.86 | 0.00 | 0-3 |
+| 031 Hamburgo - Insurgentes | 2 / 30 | 0.86 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 1 / 10 | 0.82 | 0.00 | 0-4 |
+| 112 Av. Morelos-Abraham González | 2 / 20 | 0.81 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 3 / 26 | 0.71 | 0.00 | 0-5 |
+| 117 Londres-Nápoles | 2 / 28 | 0.71 | 0.00 | 0-5 |
+| 008 Reforma - General Prim | 2 / 17 | 0.70 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 1 / 19 | 0.69 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 9 / 10 | 0.03 | 0.69 | 3-10 |
+| 255 José Rosas Moreno-Guillermo  | 2 / 32 | 0.56 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 260 (17/18) a 020 (0/22)
-2. Llevar **13 bicis** de 029 (29/32) a 031 (3/30)
-3. Llevar **10 bicis** de 098 (24/27) a 008 (1/17)
+1. Llevar **18 bicis** de 107-108 (56/59) a 031 (2/30)
+2. Llevar **14 bicis** de 029 (28/33) a 041 (3/26)
+3. Llevar **11 bicis** de 259 (19/23) a 112 (2/20)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-914 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+915 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
