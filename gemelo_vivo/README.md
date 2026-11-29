@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/11/2026 18:23 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/11/2026 18:37 (hora de Ciudad de México).
 
-## Último pronóstico: 28/11 18:23 a 19:23
+## Último pronóstico: 28/11 18:37 a 19:37
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 28/11/2026 18:23 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**9.5 °C** · lluvia 1.7 mm/h · viento 1 km/h · día fin de semana
+**9.3 °C** · lluvia 1.4 mm/h · viento 3 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,00 = sin efecto).
 
@@ -26,23 +26,23 @@ El clima multiplica los **retiros por 0.56** y las **devoluciones por 0.68** (1,
 | 010 Reforma - Ramírez | 0 / 3 | 1.00 | 0.00 | 0-0 |
 | 003 Reforma - Insurgentes | 0 / 1 | 1.00 | 0.00 | 0-0 |
 | 008 Reforma - General Prim | 0 / 5 | 1.00 | 0.00 | 0-0 |
+| 031 Hamburgo - Insurgentes | 0 / 1 | 0.86 | 1.00 | 1-1 |
 | 020 Reforma- Río Támesis | 0 / 1 | 1.00 | 0.00 | 0-0 |
-| 263 Sadi Carnot - Gómez Farias | 0 / 28 | 1.00 | 0.00 | 0-2 |
-| 270 De la República-Ponciano Arr | 0 / 2 | 0.85 | 0.99 | 2-2 |
-| 048 Independencia - Azueta | 10 / 10 | 0.01 | 0.99 | 5-10 |
-| 031 Hamburgo - Insurgentes | 0 / 3 | 0.88 | 0.98 | 3-3 |
-| 012 Río Lerma - Villalongín | 0 / 13 | 0.98 | 0.00 | 0-4 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 22 | 0.83 | 0.00 | 0-3 |
+| 270 De la República-Ponciano Arr | 0 / 2 | 0.85 | 0.98 | 2-2 |
+| 555 Ribera de San Cosme - Insurg | 1 / 31 | 0.84 | 0.00 | 0-7 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.81 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 1 / 14 | 0.78 | 0.00 | 0-5 |
+| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.72 | 0.00 | 0-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 029 (32/34) a 555 (2/31)
-2. Llevar **5 bicis** de 048 (10/10) a 263 (0/28)
-3. Llevar **8 bicis** de 260 (18/20) a 256 (1/22)
+1. Llevar **13 bicis** de 029 (32/35) a 555 (1/31)
+2. Llevar **7 bicis** de 260 (18/20) a 086 (1/14)
+3. Llevar **5 bicis** de 048 (10/11) a 263 (1/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-846 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+847 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
