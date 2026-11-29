@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,14,30,31,0,29,,5.0,12.502483542499014
-Regla umbral 90/10,2,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,9,51,55,0,19,,24.602030932849342,34.27855876137758
-Regla umbral 90/10,3,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,6,25,27,0,13,,40.64341982724078,51.22515024823739
-Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,14,30,31,0,29,,5.0,12.502483542499014
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,9,51,55,0,19,,24.602030932849342,34.27855876137758
-Regla umbral 85/15,3,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,6,25,27,0,13,,40.64341982724078,51.22515024823739
-Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,14,30,31,0,29,,5.0,12.502483542499014
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,9,51,55,0,19,,24.602030932849342,34.27855876137758
-Regla umbral 80/20,3,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,6,25,27,0,13,,40.64341982724078,51.22515024823739
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,14,30,31,0,29,,5.0,12.502483542499014
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,9,51,55,0,19,,24.602030932849342,34.27855876137758
-Regla umbral 75/25,3,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,6,25,27,0,13,,40.64341982724078,51.22515024823739
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,14,30,31,0,29,,5.0,12.502483542499014
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,9,51,55,0,19,,24.602030932849342,34.27855876137758
-Regla umbral 70/30,3,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,6,25,27,0,13,,40.64341982724078,51.22515024823739
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,14,30,31,3,26,6.0909998416900635,5.0,12.049118548205584
-Gemelo (voraz),2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,8,15,17,0,13,5.454999923706055,21.20508000424923,34.22739202949237
-Gemelo (voraz),3,048,Independencia - Azueta,008,Reforma - General Prim,6,10,11,1,17,4.083999872207642,47.830479993726044,59.252660701682494
+Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,31,32,0,17,,5.0,13.950917780187877
+Regla umbral 90/10,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,6,53,55,0,12,,24.177051344749586,35.249412525895295
+Regla umbral 90/10,3,119,Turín-Abraham González,263,Sadi Carnot - Gómez Farias,11,25,27,0,29,,44.039250967614414,54.69648321386338
+Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,31,32,0,17,,5.0,13.950917780187877
+Regla umbral 85/15,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,6,53,55,0,12,,24.177051344749586,35.249412525895295
+Regla umbral 85/15,3,119,Turín-Abraham González,263,Sadi Carnot - Gómez Farias,11,25,27,0,29,,44.039250967614414,54.69648321386338
+Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,31,32,0,17,,5.0,13.950917780187877
+Regla umbral 80/20,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,6,53,55,0,12,,24.177051344749586,35.249412525895295
+Regla umbral 80/20,3,119,Turín-Abraham González,263,Sadi Carnot - Gómez Farias,11,25,27,0,29,,44.039250967614414,54.69648321386338
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,31,32,0,17,,5.0,13.950917780187877
+Regla umbral 75/25,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,6,53,55,0,12,,24.177051344749586,35.249412525895295
+Regla umbral 75/25,3,119,Turín-Abraham González,263,Sadi Carnot - Gómez Farias,11,25,27,0,29,,44.039250967614414,54.69648321386338
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,31,32,0,17,,5.0,13.950917780187877
+Regla umbral 70/30,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,6,53,55,0,12,,24.177051344749586,35.249412525895295
+Regla umbral 70/30,3,119,Turín-Abraham González,263,Sadi Carnot - Gómez Farias,11,25,27,0,29,,44.039250967614414,54.69648321386338
+Gemelo (voraz),1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,10,31,32,0,17,5.5279998779296875,5.0,13.950917780187877
+Gemelo (voraz),2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,8,14,17,2,22,4.0959999561309814,25.071013068528632,37.342831883644166
+Gemelo (voraz),3,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,25,27,0,12,3.7780001163482666,45.77079885273116,54.56063729445028
