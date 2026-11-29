@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 15:45 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 15:59 (hora de Ciudad de México).
 
-## Último pronóstico: 29/11 15:45 a 16:45
+## Último pronóstico: 29/11 15:59 a 16:59
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.78** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 0 / 11 | 0.99 | 0.00 | 0-3 |
+| 112 Av. Morelos-Abraham González | 0 / 21 | 0.99 | 0.00 | 0-5 |
 | 118 Liverpool-Dinamarca | 0 / 19 | 0.98 | 0.00 | 0-3 |
-| 020 Reforma- Río Támesis | 0 / 22 | 0.98 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 1 / 25 | 0.87 | 0.00 | 0-5 |
-| 012 Río Lerma - Villalongín | 1 / 11 | 0.84 | 0.00 | 0-3 |
-| 259 Tómas Alva Edison-Ponciano A | 23 / 24 | 0.00 | 0.74 | 20-24 |
-| 119 Turín-Abraham González | 23 / 25 | 0.00 | 0.72 | 19-25 |
-| 115 Roma-Dinamarca | 2 / 20 | 0.70 | 0.00 | 0-5 |
-| 112 Av. Morelos-Abraham González | 2 / 21 | 0.68 | 0.00 | 0-6 |
-| 029 Reforma - Bucareli | 31 / 33 | 0.00 | 0.63 | 27-33 |
+| 008 Reforma - General Prim | 0 / 17 | 0.98 | 0.00 | 0-4 |
+| 259 Tómas Alva Edison-Ponciano A | 23 / 23 | 0.00 | 0.97 | 19-23 |
+| 020 Reforma- Río Támesis | 1 / 22 | 0.82 | 0.00 | 0-5 |
+| 029 Reforma - Bucareli | 32 / 33 | 0.00 | 0.81 | 28-33 |
+| 115 Roma-Dinamarca | 2 / 20 | 0.71 | 0.00 | 0-5 |
+| 113 General Prim-Versalles | 13 / 14 | 0.00 | 0.62 | 7-14 |
+| 119 Turín-Abraham González | 22 / 25 | 0.00 | 0.61 | 19-25 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 119 (23/25) a 020 (0/22)
-2. Llevar **13 bicis** de 029 (31/33) a 010 (1/25)
+1. Llevar **11 bicis** de 029 (32/33) a 112 (0/21)
+2. Llevar **7 bicis** de 259 (23/23) a 012 (0/11)
 3. Llevar **12 bicis** de 270 (28/31) a 118 (0/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-907 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+908 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
