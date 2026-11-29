@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,21,,5.0,17.411054583752772
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,29.591992411832962,40.41991429861952
-Regla umbral 85/15,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,21,,5.0,17.411054583752772
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,29.591992411832962,40.41991429861952
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,9,21,24,0,33,,47.594872882991936,56.519595275345466
-Regla umbral 80/20,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,21,,5.0,17.411054583752772
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,29.591992411832962,40.41991429861952
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,9,21,24,0,33,,47.594872882991936,56.519595275345466
-Regla umbral 75/25,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,21,,5.0,17.411054583752772
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,29.591992411832962,40.41991429861952
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,9,21,24,0,33,,47.594872882991936,56.519595275345466
-Regla umbral 70/30,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,21,,5.0,17.411054583752772
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,29.591992411832962,40.41991429861952
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,9,21,24,0,33,,47.594872882991936,56.519595275345466
-Gemelo (voraz),1,048,Independencia - Azueta,115,Roma-Dinamarca,6,11,11,0,21,4.828999996185303,5.0,17.411054583752772
-Gemelo (voraz),2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,7,14,15,0,33,4.17900013923645,29.591992411832962,42.33808611098367
-Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,9,21,24,0,29,2.465000033378601,51.262808503337205,58.437767087709624
+Regla umbral 90/10,1,029,Reforma - Bucareli,115,Roma-Dinamarca,10,33,33,0,21,,5.0,15.869682168515716
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,16,16,0,11,,28.050619996595906,40.83762794557462
+Regla umbral 90/10,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,11,11,0,33,,54.07288663310857,67.59103601802181
+Regla umbral 85/15,1,029,Reforma - Bucareli,115,Roma-Dinamarca,10,33,33,0,21,,5.0,15.869682168515716
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,16,16,0,11,,28.050619996595906,40.83762794557462
+Regla umbral 85/15,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,11,11,0,33,,54.07288663310857,67.59103601802181
+Regla umbral 80/20,1,029,Reforma - Bucareli,115,Roma-Dinamarca,10,33,33,0,21,,5.0,15.869682168515716
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,16,16,0,11,,28.050619996595906,40.83762794557462
+Regla umbral 80/20,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,11,11,0,33,,54.07288663310857,67.59103601802181
+Regla umbral 75/25,1,029,Reforma - Bucareli,115,Roma-Dinamarca,10,33,33,0,21,,5.0,15.869682168515716
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,16,16,0,11,,28.050619996595906,40.83762794557462
+Regla umbral 75/25,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,11,11,0,33,,54.07288663310857,67.59103601802181
+Regla umbral 70/30,1,029,Reforma - Bucareli,115,Roma-Dinamarca,10,33,33,0,21,,5.0,15.869682168515716
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,16,16,0,11,,28.050619996595906,40.83762794557462
+Regla umbral 70/30,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,11,11,0,33,,54.07288663310857,67.59103601802181
+Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,14,33,33,1,25,6.830999851226807,5.0,12.783949118376132
+Gemelo (voraz),2,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,9,16,16,1,30,5.694000244140625,21.939910574419777,33.18196237909999
+Gemelo (voraz),3,048,Independencia - Azueta,115,Roma-Dinamarca,6,11,11,0,21,4.934999942779541,44.77106946379443,57.182124047547205
