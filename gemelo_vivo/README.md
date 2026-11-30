@@ -1,6 +1,6 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 23:35 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 23:49 (hora de Ciudad de México).
 
 ## Último pronóstico: 29/11 22:53 a 23:53
 
@@ -42,7 +42,7 @@ El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.96** (1,
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-940 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+941 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
