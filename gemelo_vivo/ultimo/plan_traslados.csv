@@ -1,16 +1,13 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,10,22,23,0,25,,5.0,12.699514271567278
-Regla umbral 85/15,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,10,22,23,0,25,,5.0,12.699514271567278
-Regla umbral 85/15,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,13,15,0,31,,19.513365627142097,28.1920256141471
-Regla umbral 80/20,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,10,22,23,0,25,,5.0,12.699514271567278
-Regla umbral 80/20,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,13,15,0,31,,19.513365627142097,28.1920256141471
-Regla umbral 80/20,3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,16,48,57,0,32,,37.903663224778064,47.340137132311284
-Regla umbral 75/25,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,10,22,23,0,25,,5.0,12.699514271567278
-Regla umbral 75/25,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,13,15,0,31,,19.513365627142097,28.1920256141471
-Regla umbral 75/25,3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,16,48,57,0,32,,37.903663224778064,47.340137132311284
-Regla umbral 70/30,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,10,22,23,0,25,,5.0,12.699514271567278
-Regla umbral 70/30,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,13,15,0,31,,19.513365627142097,28.1920256141471
-Regla umbral 70/30,3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,16,48,57,0,32,,37.903663224778064,47.340137132311284
-Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,10,13,15,0,31,7.718999862670898,5.0,13.678659987005002
-Gemelo (voraz),2,114,Lucerna-Abraham González,260,Av. Juárez-Balderas,8,22,23,0,15,4.650000095367432,22.809885562202886,32.65532067388706
-Gemelo (voraz),3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,12,48,57,0,32,2.834000026807189,42.38176753554639,51.81824144307961
+Regla umbral 90/10,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,25,,5.0,12.699514271567278
+Regla umbral 85/15,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,25,,5.0,12.699514271567278
+Regla umbral 80/20,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,25,,5.0,12.699514271567278
+Regla umbral 75/25,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,25,,5.0,12.699514271567278
+Regla umbral 75/25,2,113,General Prim-Versalles,086,Sullivan-Insurgentes,4,11,14,0,16,,19.513365627142097,27.40493224386199
+Regla umbral 75/25,3,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,6,17,22,0,29,,34.860263036593096,44.185790531040794
+Regla umbral 70/30,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,25,,5.0,12.699514271567278
+Regla umbral 70/30,2,113,General Prim-Versalles,086,Sullivan-Insurgentes,4,11,14,0,16,,19.513365627142097,27.40493224386199
+Regla umbral 70/30,3,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,6,17,22,0,29,,34.860263036593096,44.185790531040794
+Gemelo (voraz),1,113,General Prim-Versalles,010,Reforma - Ramírez,8,11,14,0,25,6.382999897003174,5.0,11.813851355574819
+Gemelo (voraz),2,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,9,23,23,0,16,5.869000196456909,19.513365627142097,28.1749422212339
+Gemelo (voraz),3,116,Londres-Roma,012,Río Lerma - Villalongín,8,17,22,0,14,3.3660000562667847,35.63027301396501,43.95834177418797
