@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/11/2026 22:39 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/11/2026 22:53 (hora de Ciudad de México).
 
-## Último pronóstico: 29/11 22:39 a 23:39
+## Último pronóstico: 29/11 22:53 a 23:53
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **9.7 °C** · sin lluvia · viento 5 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.96** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 14 / 14 | 0.00 | 0.99 | 12-14 |
-| 270 De la República-Ponciano Arr | 0 / 31 | 0.98 | 0.00 | 0-3 |
-| 010 Reforma - Ramírez | 1 / 24 | 0.58 | 0.00 | 0-3 |
-| 008 Reforma - General Prim | 1 / 17 | 0.58 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 1 / 19 | 0.56 | 0.00 | 0-2 |
-| 086 Sullivan-Insurgentes | 2 / 14 | 0.31 | 0.00 | 0-5 |
-| 260 Av. Juárez-Balderas | 15 / 17 | 0.00 | 0.23 | 13-17 |
-| 041 Reforma - Av. de la Repúblic | 3 / 28 | 0.20 | 0.00 | 0-5 |
-| 259 Tómas Alva Edison-Ponciano A | 19 / 22 | 0.00 | 0.13 | 18-22 |
-| 256 Gómez Farías-Sadi Carnot | 3 / 19 | 0.12 | 0.00 | 1-4 |
+| 113 General Prim-Versalles | 14 / 14 | 0.00 | 1.00 | 12-14 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 18 | 0.99 | 0.00 | 0-2 |
+| 115 Roma-Dinamarca | 0 / 19 | 0.98 | 0.00 | 0-2 |
+| 270 De la República-Ponciano Arr | 1 / 31 | 0.58 | 0.00 | 0-4 |
+| 260 Av. Juárez-Balderas | 16 / 17 | 0.00 | 0.54 | 14-17 |
+| 086 Sullivan-Insurgentes | 1 / 14 | 0.53 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 1 / 24 | 0.50 | 0.00 | 0-3 |
+| 008 Reforma - General Prim | 2 / 17 | 0.17 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 3 / 28 | 0.15 | 0.00 | 0-5 |
+| 259 Tómas Alva Edison-Ponciano A | 19 / 22 | 0.00 | 0.15 | 18-22 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 113 (14/14) a 270 (0/31)
-2. Llevar **8 bicis** de 260 (15/17) a 010 (1/24)
-3. Llevar **6 bicis** de 259 (19/22) a 115 (1/19)
+1. Llevar **8 bicis** de 113 (14/14) a 256 (0/18)
+2. Llevar **7 bicis** de 260 (16/17) a 115 (0/19)
+3. Llevar **8 bicis** de 259 (19/22) a 270 (1/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-936 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+937 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
