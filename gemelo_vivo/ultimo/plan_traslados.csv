@@ -1,17 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,14,0,20,,5.0,12.037235495643506
-Regla umbral 85/15,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,14,0,20,,5.0,12.037235495643506
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,53,59,0,17,,20.443915647219704,30.670049211781414
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,8,19,22,0,18,,39.7822974906566,49.967420229416035
-Regla umbral 80/20,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,14,0,20,,5.0,12.037235495643506
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,53,59,0,17,,20.443915647219704,30.670049211781414
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,8,19,22,0,18,,39.7822974906566,49.967420229416035
-Regla umbral 75/25,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,14,0,20,,5.0,12.037235495643506
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,53,59,0,17,,20.443915647219704,30.670049211781414
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,8,19,22,0,18,,39.7822974906566,49.967420229416035
-Regla umbral 70/30,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,14,0,20,,5.0,12.037235495643506
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,53,59,0,17,,20.443915647219704,30.670049211781414
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,8,19,22,0,18,,39.7822974906566,49.967420229416035
-Gemelo (voraz),1,113,General Prim-Versalles,008,Reforma - General Prim,7,13,14,0,17,3.521999955177307,5.0,12.099680277735938
-Gemelo (voraz),2,029,Reforma - Bucareli,115,Roma-Dinamarca,6,28,33,0,18,2.0609999299049377,21.88575254038622,32.75543470890194
-Gemelo (voraz),3,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,4,9,17,1,14,1.4280000030994415,44.93637253698213,56.39724686512534
+Regla umbral 90/10,1,113,General Prim-Versalles,008,Reforma - General Prim,6,13,14,0,17,,5.0,12.099680277735938
+Regla umbral 90/10,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,13,54,59,0,27,,22.32581384229765,32.037451452928615
+Regla umbral 85/15,1,113,General Prim-Versalles,008,Reforma - General Prim,6,13,14,0,17,,5.0,12.099680277735938
+Regla umbral 85/15,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,13,54,59,0,27,,22.32581384229765,32.037451452928615
+Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,8,19,22,0,19,,39.7213924357024,49.90651517446183
+Regla umbral 80/20,1,113,General Prim-Versalles,008,Reforma - General Prim,6,13,14,0,17,,5.0,12.099680277735938
+Regla umbral 80/20,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,13,54,59,0,27,,22.32581384229765,32.037451452928615
+Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,8,19,22,0,19,,39.7213924357024,49.90651517446183
+Regla umbral 75/25,1,113,General Prim-Versalles,008,Reforma - General Prim,6,13,14,0,17,,5.0,12.099680277735938
+Regla umbral 75/25,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,13,54,59,0,27,,22.32581384229765,32.037451452928615
+Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,8,19,22,0,19,,39.7213924357024,49.90651517446183
+Regla umbral 70/30,1,113,General Prim-Versalles,008,Reforma - General Prim,6,13,14,0,17,,5.0,12.099680277735938
+Regla umbral 70/30,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,13,54,59,0,27,,22.32581384229765,32.037451452928615
+Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,8,19,22,0,19,,39.7213924357024,49.90651517446183
+Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,8,13,14,0,27,3.710999846458435,5.0,13.678659987005002
+Gemelo (voraz),2,029,Reforma - Bucareli,008,Reforma - General Prim,7,28,33,0,17,2.394999921321869,18.95415096441655,28.74022322706683
+Gemelo (voraz),3,260,Av. Juárez-Balderas,115,Roma-Dinamarca,5,10,17,0,19,1.8650000393390656,39.860318515407585,52.041256343487774
