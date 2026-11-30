@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/11/2026 15:28 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/11/2026 15:42 (hora de Ciudad de México).
 
-## Último pronóstico: 30/11 15:28 a 16:28
+## Último pronóstico: 30/11 15:42 a 16:42
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 30/11/2026 15:28 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**18.3 °C** · sin lluvia · viento 2 km/h · día hábil
+**18.1 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
+| 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-4 |
 | 020 Reforma- Río Támesis | 0 / 19 | 0.98 | 0.00 | 0-7 |
-| 098 Emilio Dondé-Av. Balderas | 0 / 31 | 0.95 | 0.00 | 0-6 |
-| 026 Reforma - Versalles | 1 / 11 | 0.93 | 0.00 | 0-4 |
-| 003 Reforma - Insurgentes | 1 / 29 | 0.83 | 0.00 | 0-6 |
-| 010 Reforma - Ramírez | 3 / 26 | 0.79 | 0.00 | 0-5 |
-| 114 Lucerna-Abraham González | 19 / 21 | 0.00 | 0.71 | 16-21 |
-| 260 Av. Juárez-Balderas | 3 / 18 | 0.59 | 0.01 | 2-11 |
-| 255 José Rosas Moreno-Guillermo  | 1 / 33 | 0.57 | 0.00 | 1-10 |
-| 113 General Prim-Versalles | 9 / 13 | 0.01 | 0.56 | 7-13 |
-| 112 Av. Morelos-Abraham González | 3 / 21 | 0.51 | 0.00 | 0-8 |
+| 255 José Rosas Moreno-Guillermo  | 0 / 33 | 0.97 | 0.00 | 1-9 |
+| 026 Reforma - Versalles | 1 / 11 | 0.93 | 0.01 | 0-5 |
+| 113 General Prim-Versalles | 12 / 13 | 0.00 | 0.90 | 8-13 |
+| 117 Londres-Nápoles | 3 / 29 | 0.80 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 2 / 19 | 0.79 | 0.00 | 0-4 |
+| 259 Tómas Alva Edison-Ponciano A | 1 / 25 | 0.73 | 0.00 | 0-7 |
+| 115 Roma-Dinamarca | 1 / 22 | 0.71 | 0.00 | 0-7 |
+| 114 Lucerna-Abraham González | 19 / 22 | 0.00 | 0.69 | 17-22 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 114 (19/21) a 026 (1/11)
-2. Llevar **6 bicis** de 113 (9/13) a 010 (3/26)
-3. Llevar **5 bicis** de 086 (9/17) a 020 (0/19)
+1. Llevar **14 bicis** de 114 (19/22) a 010 (0/25)
+2. Llevar **9 bicis** de 113 (12/13) a 117 (3/29)
+3. Llevar **6 bicis** de 086 (11/17) a 026 (1/11)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-977 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+978 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
