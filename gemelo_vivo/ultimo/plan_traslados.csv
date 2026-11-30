@@ -2,11 +2,13 @@ plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B
 Regla umbral 90/10,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
 Regla umbral 85/15,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
 Regla umbral 80/20,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
+Regla umbral 80/20,2,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,7,18,22,1,28,,23.050004993551465,30.73394597632525
 Regla umbral 75/25,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
-Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,6,17,22,1,28,,23.050004993551465,30.73394597632525
+Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,7,18,22,1,28,,23.050004993551465,30.73394597632525
+Regla umbral 75/25,3,116,Londres-Roma,010,Reforma - Ramírez,6,16,20,1,24,,40.80657663576635,48.5039645692128
 Regla umbral 70/30,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
-Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,6,17,22,1,28,,23.050004993551465,30.73394597632525
-Regla umbral 70/30,3,116,Londres-Roma,010,Reforma - Ramírez,5,15,20,1,24,,40.80657663576635,48.5039645692128
-Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,9,14,14,1,28,2.9609997868537903,5.0,13.678659987005002
-Gemelo (voraz),2,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,10,17,22,0,19,1.849999981932342,21.362600969778786,31.547723708538218
-Gemelo (voraz),3,116,Londres-Roma,008,Reforma - General Prim,8,15,20,1,17,1.3509999345988035,38.27757391125338,44.8283606324298
+Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,7,18,22,1,28,,23.050004993551465,30.73394597632525
+Regla umbral 70/30,3,116,Londres-Roma,010,Reforma - Ramírez,6,16,20,1,24,,40.80657663576635,48.5039645692128
+Gemelo (voraz),1,113,General Prim-Versalles,115,Roma-Dinamarca,8,14,14,0,19,2.6489999890327454,5.0,12.864882254792033
+Gemelo (voraz),2,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,10,18,22,1,28,1.3549999613314867,23.050004993551465,30.73394597632525
+Gemelo (voraz),3,116,Londres-Roma,008,Reforma - General Prim,7,16,20,1,17,1.063000020571053,40.80657663576635,47.35736335694277
