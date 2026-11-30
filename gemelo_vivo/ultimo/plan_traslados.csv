@@ -1,6 +1,4 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,119,Turín-Abraham González,010,Reforma - Ramírez,8,22,28,0,23,,5.0,13.81311801830052
-Regla umbral 70/30,1,119,Turín-Abraham González,010,Reforma - Ramírez,8,22,28,0,23,,5.0,13.81311801830052
-Gemelo (voraz),1,115,Roma-Dinamarca,010,Reforma - Ramírez,11,12,21,0,23,9.52999997138977,5.0,13.187026144191957
-Gemelo (voraz),2,119,Turín-Abraham González,263,Sadi Carnot - Gómez Farias,13,22,28,0,29,6.835000187158585,22.000144162492475,32.65737640874144
-Gemelo (voraz),3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,9,13,19,0,14,6.367000222206116,42.923692467514854,51.03900238830424
+Gemelo (voraz),1,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,12,13,21,0,29,9.767000198364258,5.0,13.731631008675715
+Gemelo (voraz),2,117,Londres-Nápoles,041,Reforma - Av. de la República,13,15,28,0,27,6.942999720573425,24.095062759277504,36.33060980166694
+Gemelo (voraz),3,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,12,37,58,0,32,5.032000184059143,46.042247412297904,59.83936130615409
