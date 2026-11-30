@@ -1,4 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Gemelo (voraz),1,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,12,13,21,0,29,9.767000198364258,5.0,13.731631008675715
-Gemelo (voraz),2,117,Londres-Nápoles,041,Reforma - Av. de la República,13,15,28,0,27,6.942999720573425,24.095062759277504,36.33060980166694
-Gemelo (voraz),3,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,12,37,58,0,32,5.032000184059143,46.042247412297904,59.83936130615409
+Regla umbral 80/20,1,115,Roma-Dinamarca,041,Reforma - Av. de la República,6,17,21,0,27,,5.0,16.000341793218663
+Regla umbral 75/25,1,115,Roma-Dinamarca,041,Reforma - Av. de la República,6,17,21,0,27,,5.0,16.000341793218663
+Regla umbral 70/30,1,115,Roma-Dinamarca,041,Reforma - Av. de la República,6,17,21,0,27,,5.0,16.000341793218663
+Gemelo (voraz),1,115,Roma-Dinamarca,555,Ribera de San Cosme - Insurgentes Centro,14,17,21,0,28,12.157999992370605,5.0,16.24636992440178
+Gemelo (voraz),2,107-108,Tolsa-Balderas,450,Ramos Arizpe- Av México Tenochtitlan,15,37,58,4,28,7.864999890327454,29.542085520988884,41.08287847985963
+Gemelo (voraz),3,117,Londres-Nápoles,086,Sullivan-Insurgentes,9,9,27,1,13,6.465999513864517,53.88773646067841,61.99710839513634
