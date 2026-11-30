@@ -1,18 +1,13 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,0,18,,25.045820082872222,35.90815018546326
-Regla umbral 85/15,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,0,18,,25.045820082872222,35.90815018546326
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,270,De la República-Ponciano Arriaga,8,19,22,1,31,,42.93246286467601,48.57599544639048
-Regla umbral 80/20,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,0,18,,25.045820082872222,35.90815018546326
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,270,De la República-Ponciano Arriaga,8,19,22,1,31,,42.93246286467601,48.57599544639048
-Regla umbral 75/25,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,0,18,,25.045820082872222,35.90815018546326
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,270,De la República-Ponciano Arriaga,8,19,22,1,31,,42.93246286467601,48.57599544639048
-Regla umbral 70/30,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,19,,5.0,12.864882254792033
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,0,18,,25.045820082872222,35.90815018546326
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,270,De la República-Ponciano Arriaga,8,19,22,1,31,,42.93246286467601,48.57599544639048
-Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,8,14,14,0,18,1.7769999504089355,5.0,14.460769394527489
-Gemelo (voraz),2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,7,16,17,0,19,1.0679999887943268,25.32309949711853,37.50403732519872
-Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,270,De la República-Ponciano Arriaga,8,19,22,1,31,0.6300000250339508,47.689160063958155,53.33269264567262
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,6,15,17,0,14,,5.0,16.46087432814321
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,6,15,17,0,14,,5.0,16.46087432814321
+Regla umbral 80/20,2,026,Reforma - Versalles,256,Gómez Farías-Sadi Carnot,4,11,13,0,16,,23.7770433711879,31.977425896890086
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,6,15,17,0,14,,5.0,16.46087432814321
+Regla umbral 75/25,2,026,Reforma - Versalles,256,Gómez Farías-Sadi Carnot,4,11,13,0,16,,23.7770433711879,31.977425896890086
+Regla umbral 75/25,3,119,Turín-Abraham González,020,Reforma- Río Támesis,6,19,25,1,22,,43.103294447385274,51.53126141647226
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,6,15,17,0,14,,5.0,16.46087432814321
+Regla umbral 70/30,2,026,Reforma - Versalles,256,Gómez Farías-Sadi Carnot,4,11,13,0,16,,23.7770433711879,31.977425896890086
+Regla umbral 70/30,3,119,Turín-Abraham González,020,Reforma- Río Támesis,6,19,25,1,22,,43.103294447385274,51.53126141647226
+Gemelo (voraz),1,026,Reforma - Versalles,086,Sullivan-Insurgentes,9,11,13,0,14,4.830000102519989,5.0,12.31616904304469
+Gemelo (voraz),2,107-108,Tolsa-Balderas,555,Ribera de San Cosme - Insurgentes Centro,14,38,59,7,28,2.569000005722046,23.388530224190404,36.684245820777505
+Gemelo (voraz),3,119,Turín-Abraham González,114,Lucerna-Abraham González,8,19,25,2,22,1.0840000172611326,49.41691352238357,56.068462460704126
