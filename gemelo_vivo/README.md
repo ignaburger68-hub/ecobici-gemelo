@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/11/2026 07:37 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/11/2026 07:51 (hora de Ciudad de México).
 
-## Último pronóstico: 30/11 07:36 a 08:36
+## Último pronóstico: 30/11 07:51 a 08:51
 
 ![Mapa](ultimo/mapa.png)
 
@@ -24,25 +24,25 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.86** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 263 Sadi Carnot - Gómez Farias | 0 / 29 | 1.00 | 0.00 | 0-1 |
-| 555 Ribera de San Cosme - Insurg | 0 / 28 | 1.00 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 0 / 22 | 1.00 | 0.00 | 0-6 |
-| 114 Lucerna-Abraham González | 0 / 22 | 0.99 | 0.00 | 0-5 |
-| 086 Sullivan-Insurgentes | 0 / 14 | 0.99 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 19 / 19 | 0.00 | 0.99 | 15-19 |
-| 256 Gómez Farías-Sadi Carnot | 0 / 17 | 0.92 | 0.00 | 3-11 |
+| 010 Reforma - Ramírez | 0 / 23 | 1.00 | 0.00 | 1-9 |
+| 086 Sullivan-Insurgentes | 0 / 14 | 1.00 | 0.00 | 0-3 |
+| 114 Lucerna-Abraham González | 0 / 22 | 0.99 | 0.00 | 0-7 |
 | 041 Reforma - Av. de la Repúblic | 2 / 27 | 0.87 | 0.00 | 0-4 |
-| 012 Río Lerma - Villalongín | 3 / 11 | 0.86 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 2 / 9 | 0.70 | 0.00 | 0-3 |
+| 555 Ribera de San Cosme - Insurg | 4 / 29 | 0.86 | 0.00 | 0-3 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 16 | 0.81 | 0.01 | 2-10 |
+| 048 Independencia - Azueta | 2 / 10 | 0.79 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 5 / 12 | 0.76 | 0.00 | 0-5 |
+| 255 José Rosas Moreno-Guillermo  | 5 / 32 | 0.70 | 0.00 | 0-4 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 118 (19/19) a 555 (0/28)
-2. Llevar **10 bicis** de 115 (10/21) a 010 (0/22)
-3. Llevar **11 bicis** de 119 (20/26) a 263 (0/29)
+1. Llevar **11 bicis** de 115 (12/21) a 010 (0/23)
+2. Llevar **13 bicis** de 119 (22/28) a 263 (0/29)
+3. Llevar **9 bicis** de 118 (13/19) a 086 (0/14)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-944 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+945 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
