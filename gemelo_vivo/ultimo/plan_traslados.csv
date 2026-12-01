@@ -1,6 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 70/30,1,116,Londres-Roma,112,Av. Morelos-Abraham González,5,15,20,0,22,,5.0,13.474323598357286
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,4,12,16,0,23,,22.572652977856198,29.051056265702975
-Gemelo (voraz),1,029,Reforma - Bucareli,555,Ribera de San Cosme - Insurgentes Centro,12,17,30,0,29,5.735000163316727,5.0,14.421121625451036
-Gemelo (voraz),2,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,9,13,20,1,13,5.004999727010727,26.059924497977022,33.72440066641978
-Gemelo (voraz),3,116,Londres-Roma,010,Reforma - Ramírez,9,15,20,1,25,4.750000029802322,40.04384206492247,47.74122999836892
+Regla umbral 75/25,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,6,16,20,0,25,,5.0,12.699514271567278
+Regla umbral 70/30,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,6,16,20,0,25,,5.0,12.699514271567278
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,112,Av. Morelos-Abraham González,4,12,16,0,22,,20.004631971983986,29.1029613514829
+Gemelo (voraz),1,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,10,16,20,1,13,6.28600013256073,5.0,12.664476168442764
+Gemelo (voraz),2,029,Reforma - Bucareli,115,Roma-Dinamarca,12,19,30,0,24,6.190000087022781,23.857217379784018,34.726899548299734
+Gemelo (voraz),3,119,Turín-Abraham González,010,Reforma - Ramírez,9,13,25,0,25,4.8449998795986176,42.55011627643683,51.36323429473735
