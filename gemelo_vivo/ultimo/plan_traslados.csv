@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,0,21,,5.0,16.638802872525986
-Regla umbral 90/10,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,26.30890847205513,38.7199630558079
-Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,14,29,30,0,29,,50.03962380879717,62.84448178961595
-Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,0,21,,5.0,16.638802872525986
-Regla umbral 85/15,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,26.30890847205513,38.7199630558079
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,14,29,30,0,29,,50.03962380879717,62.84448178961595
-Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,0,21,,5.0,16.638802872525986
-Regla umbral 80/20,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,26.30890847205513,38.7199630558079
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,14,29,30,0,29,,50.03962380879717,62.84448178961595
-Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,0,21,,5.0,16.638802872525986
-Regla umbral 75/25,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,26.30890847205513,38.7199630558079
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,14,29,30,0,29,,50.03962380879717,62.84448178961595
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,0,21,,5.0,16.638802872525986
-Regla umbral 70/30,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,26.30890847205513,38.7199630558079
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,14,29,30,0,29,,50.03962380879717,62.84448178961595
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,14,34,34,0,21,7.758999824523926,5.0,16.638802872525986
-Gemelo (voraz),2,048,Independencia - Azueta,117,Londres-Nápoles,8,10,10,0,29,6.007999897003174,26.30890847205513,39.64548843846459
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,11,29,30,0,22,4.367000102996826,52.45034641928337,63.770007172272635
+Regla umbral 90/10,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,5.0,17.411054583752772
+Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,28.730715336742037,40.931101387203114
+Regla umbral 90/10,3,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,7,55,56,0,14,,50.60762921573135,63.655683035505355
+Regla umbral 85/15,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,5.0,17.411054583752772
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,28.730715336742037,40.931101387203114
+Regla umbral 85/15,3,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,7,55,56,0,14,,50.60762921573135,63.655683035505355
+Regla umbral 80/20,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,5.0,17.411054583752772
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,28.730715336742037,40.931101387203114
+Regla umbral 80/20,3,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,7,55,56,0,14,,50.60762921573135,63.655683035505355
+Regla umbral 75/25,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,5.0,17.411054583752772
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,28.730715336742037,40.931101387203114
+Regla umbral 75/25,3,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,7,55,56,0,14,,50.60762921573135,63.655683035505355
+Regla umbral 70/30,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,0,22,,5.0,17.411054583752772
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,28.730715336742037,40.931101387203114
+Regla umbral 70/30,3,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,7,55,56,0,14,,50.60762921573135,63.655683035505355
+Gemelo (voraz),1,048,Independencia - Azueta,115,Roma-Dinamarca,8,10,10,0,22,5.985999822616577,5.0,17.411054583752772
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,16,30,30,1,29,5.239000082015991,28.730715336742037,41.53557331756082
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,11,33,34,0,18,4.684000134468079,54.408744367621026,67.02535426410373
