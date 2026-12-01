@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/11/2026 22:20 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/11/2026 22:35 (hora de Ciudad de México).
 
-## Último pronóstico: 30/11 22:20 a 23:20
+## Último pronóstico: 30/11 22:35 a 23:35
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 30/11/2026 22:20 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**11.7 °C** · sin lluvia · viento 2 km/h · día hábil
+**10.9 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
@@ -24,25 +24,25 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 026 Reforma - Versalles | 0 / 13 | 1.00 | 0.00 | 0-1 |
+| 116 Londres-Roma | 0 / 20 | 1.00 | 0.00 | 0-2 |
 | 117 Londres-Nápoles | 0 / 29 | 1.00 | 0.00 | 0-1 |
-| 118 Liverpool-Dinamarca | 0 / 18 | 0.99 | 0.00 | 0-2 |
+| 113 General Prim-Versalles | 0 / 15 | 1.00 | 0.00 | 0-1 |
 | 115 Roma-Dinamarca | 0 / 25 | 0.99 | 0.00 | 0-2 |
-| 116 Londres-Roma | 0 / 21 | 0.99 | 0.00 | 0-2 |
-| 107-108 Tolsa-Balderas | 57 / 57 | 0.00 | 0.99 | 52-57 |
 | 114 Lucerna-Abraham González | 0 / 22 | 0.99 | 0.00 | 0-2 |
-| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 0.99 | 28-30 |
-| 113 General Prim-Versalles | 0 / 15 | 0.98 | 0.00 | 0-2 |
-| 085 Rosas Moreno - Sullivan | 0 / 14 | 0.96 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 0 / 18 | 0.99 | 0.00 | 0-2 |
+| 107-108 Tolsa-Balderas | 57 / 57 | 0.00 | 0.99 | 52-57 |
+| 085 Rosas Moreno - Sullivan | 0 / 14 | 0.98 | 0.00 | 0-4 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.75 | 28-30 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 107-108 (57/57) a 116 (0/21)
-2. Llevar **11 bicis** de 450 (30/30) a 026 (0/13)
-3. Llevar **13 bicis** de 555 (29/32) a 117 (0/29)
+1. Llevar **11 bicis** de 107-108 (57/57) a 026 (0/13)
+2. Llevar **13 bicis** de 450 (29/30) a 116 (0/20)
+3. Llevar **13 bicis** de 259 (25/27) a 117 (0/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1006 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1007 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
