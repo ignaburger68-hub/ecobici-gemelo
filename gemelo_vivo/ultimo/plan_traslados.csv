@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,026,Reforma - Versalles,012,Río Lerma - Villalongín,7,15,15,0,14,,5.0,13.654773141053685
-Regla umbral 90/10,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,33,,22.759764696309176,33.38999332447966
-Regla umbral 85/15,1,026,Reforma - Versalles,012,Río Lerma - Villalongín,7,15,15,0,14,,5.0,13.654773141053685
-Regla umbral 85/15,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,33,,22.759764696309176,33.38999332447966
-Regla umbral 85/15,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,8,18,20,0,21,,44.89383267404616,55.264254319690096
-Regla umbral 80/20,1,026,Reforma - Versalles,012,Río Lerma - Villalongín,7,15,15,0,14,,5.0,13.654773141053685
-Regla umbral 80/20,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,33,,22.759764696309176,33.38999332447966
-Regla umbral 80/20,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,8,18,20,0,21,,44.89383267404616,55.264254319690096
-Regla umbral 75/25,1,026,Reforma - Versalles,012,Río Lerma - Villalongín,7,15,15,0,14,,5.0,13.654773141053685
-Regla umbral 75/25,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,33,,22.759764696309176,33.38999332447966
-Regla umbral 75/25,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,8,18,20,0,21,,44.89383267404616,55.264254319690096
-Regla umbral 70/30,1,026,Reforma - Versalles,012,Río Lerma - Villalongín,7,15,15,0,14,,5.0,13.654773141053685
-Regla umbral 70/30,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,33,,22.759764696309176,33.38999332447966
-Regla umbral 70/30,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,8,18,20,0,21,,44.89383267404616,55.264254319690096
-Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,9,15,15,0,21,6.266000032424927,5.0,14.460769394527489
-Gemelo (voraz),2,026,Reforma - Versalles,555,Ribera de San Cosme - Insurgentes Centro,9,15,15,2,33,5.736999988555908,22.661151920229674,32.11386006707841
-Gemelo (voraz),3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,12,18,20,1,32,5.050999879837036,43.7526629396044,52.88388851480228
+Regla umbral 90/10,1,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,10,20,20,0,22,,5.0,12.44123545976677
+Regla umbral 90/10,2,026,Reforma - Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,29,,19.224086353791385,26.71215874803809
+Regla umbral 90/10,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,35.422153501530815,44.47545210343379
+Regla umbral 85/15,1,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,10,20,20,0,22,,5.0,12.44123545976677
+Regla umbral 85/15,2,026,Reforma - Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,29,,19.224086353791385,26.71215874803809
+Regla umbral 85/15,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,35.422153501530815,44.47545210343379
+Regla umbral 80/20,1,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,10,20,20,0,22,,5.0,12.44123545976677
+Regla umbral 80/20,2,026,Reforma - Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,29,,19.224086353791385,26.71215874803809
+Regla umbral 80/20,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,35.422153501530815,44.47545210343379
+Regla umbral 75/25,1,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,10,20,20,0,22,,5.0,12.44123545976677
+Regla umbral 75/25,2,026,Reforma - Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,29,,19.224086353791385,26.71215874803809
+Regla umbral 75/25,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,35.422153501530815,44.47545210343379
+Regla umbral 70/30,1,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,10,20,20,0,22,,5.0,12.44123545976677
+Regla umbral 70/30,2,026,Reforma - Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,29,,19.224086353791385,26.71215874803809
+Regla umbral 70/30,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,29,,35.422153501530815,44.47545210343379
+Gemelo (voraz),1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,11,20,20,0,29,6.041999816894531,5.0,14.497627890232017
+Gemelo (voraz),2,113,General Prim-Versalles,041,Reforma - Av. de la República,9,14,15,2,32,4.360000133514404,23.20762264372474,31.886282630729742
+Gemelo (voraz),3,026,Reforma - Versalles,555,Ribera de San Cosme - Insurgentes Centro,8,14,15,1,33,4.060000061988831,39.91524543934613,49.36795358619487
