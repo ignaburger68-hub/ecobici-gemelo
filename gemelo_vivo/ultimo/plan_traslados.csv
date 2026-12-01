@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,0,23,,5.0,14.165569848492977
-Regla umbral 90/10,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,14,29,29,0,29,,25.9138293348926,36.27726108549439
-Regla umbral 85/15,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,0,23,,5.0,14.165569848492977
-Regla umbral 85/15,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,14,29,29,0,29,,25.9138293348926,36.27726108549439
-Regla umbral 85/15,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,6,15,17,0,31,,46.5435771442678,57.55355366342597
-Regla umbral 80/20,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,0,23,,5.0,14.165569848492977
-Regla umbral 80/20,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,14,29,29,0,29,,25.9138293348926,36.27726108549439
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,6,15,17,0,31,,46.5435771442678,57.55355366342597
-Regla umbral 75/25,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,0,23,,5.0,14.165569848492977
-Regla umbral 75/25,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,14,29,29,0,29,,25.9138293348926,36.27726108549439
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,6,15,17,0,31,,46.5435771442678,57.55355366342597
-Regla umbral 70/30,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,0,23,,5.0,14.165569848492977
-Regla umbral 70/30,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,14,29,29,0,29,,25.9138293348926,36.27726108549439
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,6,15,17,0,31,,46.5435771442678,57.55355366342597
-Gemelo (voraz),1,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,20,29,29,0,31,17.81399917602539,5.0,17.87317105006021
-Gemelo (voraz),2,113,General Prim-Versalles,086,Sullivan-Insurgentes,12,15,15,0,16,10.417999505996704,28.64612116714114,36.53768778386103
-Gemelo (voraz),3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,10,15,17,0,31,7.478000044822693,44.652997704650424,55.662974223808604
+Regla umbral 90/10,1,118,Liverpool-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,23,,5.0,16.296130495316067
+Regla umbral 90/10,2,008,Reforma - General Prim,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,25.408378774191256,33.313642887471886
+Regla umbral 90/10,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,31,,42.36694148937486,51.07693624286758
+Regla umbral 85/15,1,118,Liverpool-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,23,,5.0,16.296130495316067
+Regla umbral 85/15,2,008,Reforma - General Prim,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,25.408378774191256,33.313642887471886
+Regla umbral 85/15,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,31,,42.36694148937486,51.07693624286758
+Regla umbral 80/20,1,118,Liverpool-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,23,,5.0,16.296130495316067
+Regla umbral 80/20,2,008,Reforma - General Prim,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,25.408378774191256,33.313642887471886
+Regla umbral 80/20,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,31,,42.36694148937486,51.07693624286758
+Regla umbral 75/25,1,118,Liverpool-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,23,,5.0,16.296130495316067
+Regla umbral 75/25,2,008,Reforma - General Prim,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,25.408378774191256,33.313642887471886
+Regla umbral 75/25,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,31,,42.36694148937486,51.07693624286758
+Regla umbral 70/30,1,118,Liverpool-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,23,,5.0,16.296130495316067
+Regla umbral 70/30,2,008,Reforma - General Prim,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,25.408378774191256,33.313642887471886
+Regla umbral 70/30,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,14,15,0,31,,42.36694148937486,51.07693624286758
+Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,12,17,17,0,16,10.736999988555908,5.0,13.11530992078939
+Gemelo (voraz),2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,11,14,15,0,31,8.781999707221985,21.00687653750928,29.716871291002004
+Gemelo (voraz),3,031,Hamburgo - Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,19,30,33,4,30,8.305999994277954,41.2233631537143,53.852004850054925
