@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,30,30,0,25,,5.0,16.319660752989265
-Regla umbral 90/10,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,15,57,58,1,32,,27.041473101728286,36.75311071235925
-Regla umbral 90/10,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,12,26,27,1,28,,44.437051695133036,55.65512084501778
-Regla umbral 85/15,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,30,30,0,25,,5.0,16.319660752989265
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,15,57,58,1,32,,27.041473101728286,36.75311071235925
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,12,26,27,1,28,,44.437051695133036,55.65512084501778
-Regla umbral 80/20,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,30,30,0,25,,5.0,16.319660752989265
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,15,57,58,1,32,,27.041473101728286,36.75311071235925
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,12,26,27,1,28,,44.437051695133036,55.65512084501778
-Regla umbral 75/25,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,30,30,0,25,,5.0,16.319660752989265
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,15,57,58,1,32,,27.041473101728286,36.75311071235925
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,12,26,27,1,28,,44.437051695133036,55.65512084501778
-Regla umbral 70/30,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,30,30,0,25,,5.0,16.319660752989265
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,15,57,58,1,32,,27.041473101728286,36.75311071235925
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,12,26,27,1,28,,44.437051695133036,55.65512084501778
-Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,18,30,30,0,25,9.218999862670898,5.0,16.319660752989265
-Gemelo (voraz),2,259,Tómas Alva Edison-Ponciano Arriaga,085,Rosas Moreno - Sullivan,9,26,27,1,15,5.304999828338623,26.504783491748697,36.19661444979653
-Gemelo (voraz),3,107-108,Tolsa-Balderas,117,Londres-Nápoles,19,57,58,3,29,4.291000008583069,49.24466826957053,60.11151160028311
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,7,57,57,0,15,,5.0,13.199545280891883
+Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,11,30,30,0,22,,22.951474555673027,33.40230097434767
+Regla umbral 90/10,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,12,26,27,0,25,,43.3970559022015,53.58217864096093
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,7,57,57,0,15,,5.0,13.199545280891883
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,11,30,30,0,22,,22.951474555673027,33.40230097434767
+Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,12,26,27,0,25,,43.3970559022015,53.58217864096093
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,7,57,57,0,15,,5.0,13.199545280891883
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,11,30,30,0,22,,22.951474555673027,33.40230097434767
+Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,12,26,27,0,25,,43.3970559022015,53.58217864096093
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,7,57,57,0,15,,5.0,13.199545280891883
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,11,30,30,0,22,,22.951474555673027,33.40230097434767
+Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,12,26,27,0,25,,43.3970559022015,53.58217864096093
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,7,57,57,0,15,,5.0,13.199545280891883
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,11,30,30,0,22,,22.951474555673027,33.40230097434767
+Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,12,26,27,0,25,,43.3970559022015,53.58217864096093
+Gemelo (voraz),1,107-108,Tolsa-Balderas,115,Roma-Dinamarca,18,57,57,0,25,8.360000133514404,5.0,15.721812348739022
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,20,30,30,3,33,7.447999954223633,27.041473101728286,39.80753463453543
+Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,085,Rosas Moreno - Sullivan,9,26,27,0,15,4.732000112533569,51.435556724847956,61.12738768289579
