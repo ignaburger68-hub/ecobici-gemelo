@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/12/2026 05:55 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/12/2026 06:09 (hora de Ciudad de México).
 
-## Último pronóstico: 30/11 22:49 a 23:49
+## Último pronóstico: 01/12 06:09 a 07:09
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,35 @@ Página actualizada automáticamente el 01/12/2026 05:55 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**10.9 °C** · sin lluvia · viento 2 km/h · día hábil
+**5.6 °C** · sin lluvia · viento 2 km/h · día hábil
 
-El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | más frío (−3 a −1 °C) | 0.841 | 0.872 |
+| temperatura | normal (±1 °C) | 0.944 | 0.951 |
 | viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 026 Reforma - Versalles | 0 / 12 | 1.00 | 0.00 | 0-1 |
-| 118 Liverpool-Dinamarca | 0 / 18 | 1.00 | 0.00 | 0-2 |
-| 117 Londres-Nápoles | 0 / 29 | 1.00 | 0.00 | 0-2 |
-| 113 General Prim-Versalles | 0 / 15 | 0.99 | 0.00 | 0-2 |
-| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 0.99 | 28-30 |
-| 085 Rosas Moreno - Sullivan | 0 / 14 | 0.98 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.98 | 14-20 |
-| 115 Roma-Dinamarca | 1 / 25 | 0.80 | 0.00 | 0-2 |
-| 020 Reforma- Río Támesis | 5 / 15 | 0.74 | 0.00 | 0-3 |
-| 116 Londres-Roma | 2 / 20 | 0.71 | 0.00 | 0-3 |
+| 116 Londres-Roma | 0 / 20 | 0.99 | 0.00 | 0-3 |
+| 118 Liverpool-Dinamarca | 0 / 18 | 0.98 | 0.00 | 1-7 |
+| 107-108 Tolsa-Balderas | 57 / 57 | 0.00 | 0.98 | 45-55 |
+| 115 Roma-Dinamarca | 0 / 25 | 0.97 | 0.00 | 0-4 |
+| 114 Lucerna-Abraham González | 1 / 22 | 0.83 | 0.00 | 0-2 |
+| 270 De la República-Ponciano Arr | 32 / 33 | 0.00 | 0.80 | 31-33 |
+| 113 General Prim-Versalles | 1 / 15 | 0.60 | 0.00 | 0-3 |
+| 048 Independencia - Azueta | 8 / 9 | 0.00 | 0.47 | 4-9 |
+| 117 Londres-Nápoles | 1 / 28 | 0.44 | 0.00 | 0-5 |
+| 008 Reforma - General Prim | 1 / 17 | 0.39 | 0.00 | 0-4 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 450 (30/30) a 026 (0/12)
-2. Llevar **9 bicis** de 260 (20/20) a 020 (5/15)
-3. Llevar **13 bicis** de 259 (25/27) a 117 (0/29)
+1. Llevar **13 bicis** de 270 (32/33) a 114 (1/22)
+2. Llevar **8 bicis** de 107-108 (57/57) a 116 (0/20)
+3. Llevar **3 bicis** de 048 (8/9) a 113 (1/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
