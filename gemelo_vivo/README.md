@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/11/2026 21:52 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/11/2026 22:06 (hora de Ciudad de México).
 
-## Último pronóstico: 30/11 21:52 a 22:52
+## Último pronóstico: 30/11 22:06 a 23:06
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,31 +23,31 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 117 Londres-Nápoles | 0 / 29 | 1.00 | 0.00 | 0-2 |
-| 115 Roma-Dinamarca | 0 / 25 | 1.00 | 0.00 | 0-3 |
-| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 0.99 | 28-30 |
-| 113 General Prim-Versalles | 0 / 15 | 0.99 | 0.00 | 0-3 |
-| 118 Liverpool-Dinamarca | 0 / 18 | 0.99 | 0.00 | 0-2 |
-| 114 Lucerna-Abraham González | 0 / 22 | 0.98 | 0.00 | 0-3 |
-| 085 Rosas Moreno - Sullivan | 0 / 14 | 0.97 | 0.00 | 0-6 |
-| 259 Tómas Alva Edison-Ponciano A | 26 / 27 | 0.00 | 0.84 | 24-27 |
-| 031 Hamburgo - Insurgentes | 4 / 33 | 0.77 | 0.00 | 0-4 |
-| 107-108 Tolsa-Balderas | 54 / 57 | 0.00 | 0.69 | 53-57 |
+| 026 Reforma - Versalles | 0 / 13 | 1.00 | 0.00 | 0-1 |
+| 115 Roma-Dinamarca | 0 / 25 | 1.00 | 0.00 | 0-2 |
+| 117 Londres-Nápoles | 0 / 29 | 1.00 | 0.00 | 0-1 |
+| 118 Liverpool-Dinamarca | 0 / 18 | 1.00 | 0.00 | 0-1 |
+| 113 General Prim-Versalles | 0 / 15 | 0.99 | 0.00 | 0-2 |
+| 116 Londres-Roma | 0 / 21 | 0.99 | 0.00 | 0-2 |
+| 114 Lucerna-Abraham González | 0 / 22 | 0.99 | 0.00 | 0-2 |
+| 085 Rosas Moreno - Sullivan | 0 / 14 | 0.99 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.97 | 5-11 |
+| 107-108 Tolsa-Balderas | 56 / 57 | 0.00 | 0.85 | 53-57 |
 
 ### Plan recomendado del camión
 
-1. Llevar **18 bicis** de 450 (30/30) a 117 (0/29)
-2. Llevar **19 bicis** de 107-108 (54/57) a 031 (4/33)
-3. Llevar **16 bicis** de 259 (26/27) a 115 (0/25)
+1. Llevar **15 bicis** de 107-108 (56/57) a 117 (0/29)
+2. Llevar **14 bicis** de 450 (28/30) a 116 (0/21)
+3. Llevar **18 bicis** de 259 (26/27) a 031 (3/33)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1004 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1005 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
 | Gemelo | 0.110 | 0.036 |
-| Sin resincronizar | 0.237 | 0.083 |
+| Sin resincronizar | 0.236 | 0.083 |
 | Persistencia | 0.239 | 0.059 |
 | Persistencia 0/1 | 0.239 | 0.059 |
 
