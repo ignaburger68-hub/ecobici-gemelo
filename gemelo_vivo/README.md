@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/12/2026 14:29 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/12/2026 14:44 (hora de Ciudad de México).
 
-## Último pronóstico: 01/12 14:29 a 15:29
+## Último pronóstico: 01/12 14:43 a 15:43
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 01/12/2026 14:29 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**19.6 °C** · sin lluvia · viento 1 km/h · día hábil
+**19.6 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 263 Sadi Carnot - Gómez Farias | 0 / 29 | 0.99 | 0.00 | 0-3 |
-| 041 Reforma - Av. de la Repúblic | 0 / 31 | 0.99 | 0.00 | 0-5 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 21 | 0.97 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 15 / 15 | 0.00 | 0.97 | 7-15 |
-| 048 Independencia - Azueta | 1 / 10 | 0.91 | 0.01 | 0-4 |
-| 020 Reforma- Río Támesis | 1 / 22 | 0.87 | 0.00 | 0-3 |
-| 085 Rosas Moreno - Sullivan | 1 / 14 | 0.80 | 0.00 | 0-6 |
-| 086 Sullivan-Insurgentes | 2 / 16 | 0.75 | 0.00 | 0-7 |
-| 270 De la República-Ponciano Arr | 3 / 30 | 0.70 | 0.00 | 0-5 |
-| 003 Reforma - Insurgentes | 3 / 28 | 0.68 | 0.00 | 0-5 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 20 | 1.00 | 0.00 | 0-5 |
+| 041 Reforma - Av. de la Repúblic | 0 / 31 | 0.99 | 0.00 | 0-6 |
+| 112 Av. Morelos-Abraham González | 0 / 22 | 0.99 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 15 / 15 | 0.01 | 0.96 | 5-14 |
+| 020 Reforma- Río Támesis | 1 / 22 | 0.88 | 0.00 | 0-3 |
+| 003 Reforma - Insurgentes | 2 / 28 | 0.79 | 0.00 | 0-4 |
+| 085 Rosas Moreno - Sullivan | 1 / 14 | 0.76 | 0.00 | 0-5 |
+| 555 Ribera de San Cosme - Insurg | 2 / 31 | 0.76 | 0.00 | 0-9 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.63 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 3 / 10 | 0.56 | 0.03 | 0-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 026 (15/15) a 256 (1/21)
-2. Llevar **12 bicis** de 029 (20/29) a 041 (0/31)
-3. Llevar **6 bicis** de 114 (16/20) a 048 (1/10)
+1. Llevar **8 bicis** de 026 (15/15) a 256 (0/20)
+2. Llevar **12 bicis** de 119 (22/26) a 041 (0/31)
+3. Llevar **11 bicis** de 031 (24/30) a 112 (0/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1044 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1045 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
