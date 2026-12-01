@@ -1,11 +1,6 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,026,Reforma - Versalles,112,Av. Morelos-Abraham González,4,11,13,0,22,,5.0,11.782850894024618
-Regla umbral 75/25,1,026,Reforma - Versalles,112,Av. Morelos-Abraham González,4,11,13,0,22,,5.0,11.782850894024618
-Regla umbral 75/25,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,6,16,20,0,30,,20.257174492381903,30.00279307045959
-Regla umbral 75/25,3,031,Hamburgo - Insurgentes,263,Sadi Carnot - Gómez Farias,7,21,27,0,29,,41.50928493317189,51.57742409744688
-Regla umbral 70/30,1,026,Reforma - Versalles,112,Av. Morelos-Abraham González,4,11,13,0,22,,5.0,11.782850894024618
-Regla umbral 70/30,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,6,16,20,0,30,,20.257174492381903,30.00279307045959
-Regla umbral 70/30,3,031,Hamburgo - Insurgentes,263,Sadi Carnot - Gómez Farias,7,21,27,0,29,,41.50928493317189,51.57742409744688
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,11,21,27,0,30,5.0510000586509705,5.0,17.628641696340626
-Gemelo (voraz),2,029,Reforma - Bucareli,010,Reforma - Ramírez,13,19,31,3,25,4.836999975144863,27.049763321791662,34.833712440167794
-Gemelo (voraz),3,116,Londres-Roma,118,Liverpool-Dinamarca,8,16,20,2,14,3.9230000376701355,42.531100373614244,48.850541772116934
+Regla umbral 70/30,1,116,Londres-Roma,112,Av. Morelos-Abraham González,5,15,20,0,22,,5.0,13.474323598357286
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,4,12,16,0,23,,22.572652977856198,29.051056265702975
+Gemelo (voraz),1,029,Reforma - Bucareli,555,Ribera de San Cosme - Insurgentes Centro,12,17,30,0,29,5.735000163316727,5.0,14.421121625451036
+Gemelo (voraz),2,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,9,13,20,1,13,5.004999727010727,26.059924497977022,33.72440066641978
+Gemelo (voraz),3,116,Londres-Roma,010,Reforma - Ramírez,9,15,20,1,25,4.750000029802322,40.04384206492247,47.74122999836892
