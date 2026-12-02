@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 02/12/2026 05:58 (hora de Ciudad de México).
+Página actualizada automáticamente el 02/12/2026 06:13 (hora de Ciudad de México).
 
-## Último pronóstico: 01/12 22:54 a 23:54
+## Último pronóstico: 02/12 06:13 a 07:13
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 02/12/2026 05:58 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**11.3 °C** · sin lluvia · viento 3 km/h · día hábil
+**5.3 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 003 Reforma - Insurgentes | 0 / 29 | 1.00 | 0.00 | 0-1 |
-| 020 Reforma- Río Támesis | 0 / 19 | 1.00 | 0.00 | 0-0 |
-| 116 Londres-Roma | 0 / 19 | 1.00 | 0.00 | 0-2 |
-| 113 General Prim-Versalles | 0 / 14 | 1.00 | 0.00 | 0-2 |
-| 118 Liverpool-Dinamarca | 0 / 16 | 0.99 | 0.00 | 0-2 |
-| 263 Sadi Carnot - Gómez Farias | 27 / 27 | 0.00 | 0.99 | 21-26 |
-| 555 Ribera de San Cosme - Insurg | 30 / 30 | 0.00 | 0.93 | 22-30 |
-| 026 Reforma - Versalles | 2 / 12 | 0.78 | 0.00 | 0-2 |
-| 008 Reforma - General Prim | 1 / 15 | 0.75 | 0.00 | 0-2 |
-| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.72 | 25-28 |
+| 029 Reforma - Bucareli | 29 / 29 | 0.00 | 1.00 | 27-29 |
+| 086 Sullivan-Insurgentes | 0 / 15 | 1.00 | 0.00 | 0-5 |
+| 263 Sadi Carnot - Gómez Farias | 27 / 27 | 0.00 | 0.99 | 24-27 |
+| 118 Liverpool-Dinamarca | 0 / 16 | 0.98 | 0.00 | 1-8 |
+| 020 Reforma- Río Támesis | 1 / 19 | 0.57 | 0.00 | 0-4 |
+| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.57 | 0.00 | 0-5 |
+| 116 Londres-Roma | 1 / 19 | 0.51 | 0.00 | 0-5 |
+| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.47 | 23-28 |
+| 114 Lucerna-Abraham González | 3 / 19 | 0.42 | 0.00 | 0-3 |
+| 008 Reforma - General Prim | 1 / 15 | 0.37 | 0.00 | 0-4 |
 
 ### Plan recomendado del camión
 
-1. Llevar **17 bicis** de 555 (30/30) a 020 (0/19)
-2. Llevar **17 bicis** de 263 (27/27) a 003 (0/29)
-3. Llevar **13 bicis** de 450 (27/28) a 116 (0/19)
+1. Llevar **10 bicis** de 029 (29/29) a 086 (0/15)
+2. Llevar **7 bicis** de 263 (27/27) a 020 (1/19)
+3. Llevar **5 bicis** de 010 (6/23) a 114 (3/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
