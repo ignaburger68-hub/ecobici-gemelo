@@ -1,17 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
-Regla umbral 85/15,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,16,18,0,14,,22.457746870665446,31.247585312384565
-Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,8,20,23,0,26,,40.095443550933076,47.59792709343209
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
-Regla umbral 80/20,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,16,18,0,14,,22.457746870665446,31.247585312384565
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,8,20,23,0,26,,40.095443550933076,47.59792709343209
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
-Regla umbral 75/25,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,16,18,0,14,,22.457746870665446,31.247585312384565
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,8,20,23,0,26,,40.095443550933076,47.59792709343209
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
-Regla umbral 70/30,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,16,18,0,14,,22.457746870665446,31.247585312384565
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,8,20,23,0,26,,40.095443550933076,47.59792709343209
-Gemelo (voraz),1,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,11,16,18,2,18,8.073000192642212,5.0,16.125868550495188
-Gemelo (voraz),2,107-108,Tolsa-Balderas,115,Roma-Dinamarca,7,11,12,3,22,5.387999773025513,28.571822157496086,39.29363450623511
-Gemelo (voraz),3,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,11,14,0,18,4.021000146865845,47.158516761027144,54.19575225667065
+Regla umbral 90/10,1,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,5,10,10,0,26,,5.0,12.940798250524052
+Regla umbral 90/10,2,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,11,11,0,9,,25.040345640874378,34.057792781568
+Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,28,1,28,,43.10400976115112,50.0838631779178
+Regla umbral 85/15,1,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,5,10,10,0,26,,5.0,12.940798250524052
+Regla umbral 85/15,2,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,11,11,0,9,,25.040345640874378,34.057792781568
+Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,28,1,28,,43.10400976115112,50.0838631779178
+Regla umbral 80/20,1,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,5,10,10,0,26,,5.0,12.940798250524052
+Regla umbral 80/20,2,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,11,11,0,9,,25.040345640874378,34.057792781568
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,28,1,28,,43.10400976115112,50.0838631779178
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,5,10,10,0,26,,5.0,12.940798250524052
+Regla umbral 75/25,2,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,11,11,0,9,,25.040345640874378,34.057792781568
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,28,1,28,,43.10400976115112,50.0838631779178
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,5,10,10,0,26,,5.0,12.940798250524052
+Regla umbral 70/30,2,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,11,11,0,9,,25.040345640874378,34.057792781568
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,28,1,28,,43.10400976115112,50.0838631779178
+Gemelo (voraz),1,119,Turín-Abraham González,115,Roma-Dinamarca,11,17,18,2,22,9.005999565124512,5.0,12.823216728137101
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,12,28,28,1,28,5.650000333786011,24.142877481126366,31.122730897893042
+Gemelo (voraz),3,107-108,Tolsa-Balderas,026,Reforma - Versalles,5,11,11,1,11,4.51800000667572,40.83436850852401,50.10361422045784
