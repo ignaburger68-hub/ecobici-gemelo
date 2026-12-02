@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,14,,5.0,15.08583701484441
-Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,8,27,28,1,19,,25.195830613239906,35.64665703191454
-Regla umbral 90/10,3,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,25,27,2,22,,45.60787731435896,54.33950832303467
-Regla umbral 85/15,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,14,,5.0,15.08583701484441
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,8,27,28,1,19,,25.195830613239906,35.64665703191454
-Regla umbral 85/15,3,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,25,27,2,22,,45.60787731435896,54.33950832303467
-Regla umbral 80/20,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,14,,5.0,15.08583701484441
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,8,27,28,1,19,,25.195830613239906,35.64665703191454
-Regla umbral 80/20,3,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,25,27,2,22,,45.60787731435896,54.33950832303467
-Regla umbral 75/25,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,14,,5.0,15.08583701484441
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,8,27,28,1,19,,25.195830613239906,35.64665703191454
-Regla umbral 75/25,3,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,25,27,2,22,,45.60787731435896,54.33950832303467
-Regla umbral 70/30,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,14,,5.0,15.08583701484441
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,8,27,28,1,19,,25.195830613239906,35.64665703191454
-Regla umbral 70/30,3,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,25,27,2,22,,45.60787731435896,54.33950832303467
-Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,12,14,16,0,14,11.996999263763428,5.0,13.11530992078939
-Gemelo (voraz),2,029,Reforma - Bucareli,260,Av. Juárez-Balderas,8,29,29,7,16,7.2129998207092285,23.2011469356338,29.585831050591786
-Gemelo (voraz),3,010,Reforma - Ramírez,114,Lucerna-Abraham González,6,17,21,1,19,1.9430000185966492,38.741792506635434,46.441306778202716
+Regla umbral 90/10,1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,16,16,0,14,,5.0,13.11530992078939
+Regla umbral 90/10,2,259,Tómas Alva Edison-Ponciano Arriaga,012,Río Lerma - Villalongín,5,22,24,0,10,,21.980058877991773,31.894177806068882
+Regla umbral 85/15,1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,16,16,0,14,,5.0,13.11530992078939
+Regla umbral 85/15,2,259,Tómas Alva Edison-Ponciano Arriaga,012,Río Lerma - Villalongín,5,22,24,0,10,,21.980058877991773,31.894177806068882
+Regla umbral 85/15,3,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,7,24,27,2,19,,39.834976056592936,49.79619633903735
+Regla umbral 80/20,1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,16,16,0,14,,5.0,13.11530992078939
+Regla umbral 80/20,2,259,Tómas Alva Edison-Ponciano Arriaga,012,Río Lerma - Villalongín,5,22,24,0,10,,21.980058877991773,31.894177806068882
+Regla umbral 80/20,3,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,7,24,27,2,19,,39.834976056592936,49.79619633903735
+Regla umbral 75/25,1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,16,16,0,14,,5.0,13.11530992078939
+Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,012,Río Lerma - Villalongín,5,22,24,0,10,,21.980058877991773,31.894177806068882
+Regla umbral 75/25,3,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,7,24,27,2,19,,39.834976056592936,49.79619633903735
+Regla umbral 70/30,1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,16,16,0,14,,5.0,13.11530992078939
+Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,012,Río Lerma - Villalongín,5,22,24,0,10,,21.980058877991773,31.894177806068882
+Regla umbral 70/30,3,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,7,24,27,2,19,,39.834976056592936,49.79619633903735
+Gemelo (voraz),1,118,Liverpool-Dinamarca,260,Av. Juárez-Balderas,11,16,16,4,16,11.122000217437744,5.0,17.337292512429627
+Gemelo (voraz),2,113,General Prim-Versalles,086,Sullivan-Insurgentes,8,9,14,0,14,6.183000087738037,26.947026518451235,34.83859313517112
+Gemelo (voraz),3,117,Londres-Nápoles,012,Río Lerma - Villalongín,7,11,27,0,10,4.5329999923706055,42.94796506962905,50.96897351971242
