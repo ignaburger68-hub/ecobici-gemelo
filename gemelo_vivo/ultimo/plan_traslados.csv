@@ -1,8 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,12,14,0,27,,5.0,12.366062645032592
-Regla umbral 80/20,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,12,14,0,27,,5.0,12.366062645032592
-Regla umbral 75/25,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,12,14,0,27,,5.0,12.366062645032592
-Regla umbral 70/30,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,12,14,0,27,,5.0,12.366062645032592
-Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,10,12,14,0,14,8.204999804496765,5.0,12.891566616719892
-Gemelo (voraz),2,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,9,18,31,0,25,4.665999799966812,22.9774036315643,30.19024315904911
-Gemelo (voraz),3,115,Roma-Dinamarca,119,Turín-Abraham González,8,14,21,0,20,3.8740001022815704,40.24934559235919,48.07256232049629
+Regla umbral 90/10,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,14,14,0,27,,5.0,12.366062645032592
+Regla umbral 85/15,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,14,14,0,27,,5.0,12.366062645032592
+Regla umbral 80/20,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,14,14,0,27,,5.0,12.366062645032592
+Regla umbral 75/25,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,14,14,0,27,,5.0,12.366062645032592
+Regla umbral 70/30,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,14,14,0,27,,5.0,12.366062645032592
+Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,8,14,14,0,14,5.9120001792907715,5.0,12.891566616719892
+Gemelo (voraz),2,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,8,13,19,0,48,4.162999749183655,21.553143210811694,28.984173770548416
+Gemelo (voraz),3,115,Roma-Dinamarca,270,De la República-Ponciano Arriaga,8,13,21,0,25,3.6890000104904175,39.70598611928744,49.76508855259752
