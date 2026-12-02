@@ -1,17 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,4,8,8,0,27,,5.0,15.51480561897548
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,4,8,8,0,27,,5.0,15.51480561897548
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,259,Tómas Alva Edison-Ponciano Arriaga,9,21,24,0,24,,24.430140006275213,30.073672587989684
-Regla umbral 85/15,3,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,7,18,21,0,26,,40.15081650890361,51.64981861245043
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,4,8,8,0,27,,5.0,15.51480561897548
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,259,Tómas Alva Edison-Ponciano Arriaga,9,21,24,0,24,,24.430140006275213,30.073672587989684
-Regla umbral 80/20,3,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,7,18,21,0,26,,40.15081650890361,51.64981861245043
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,4,8,8,0,27,,5.0,15.51480561897548
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,259,Tómas Alva Edison-Ponciano Arriaga,9,21,24,0,24,,24.430140006275213,30.073672587989684
-Regla umbral 75/25,3,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,7,18,21,0,26,,40.15081650890361,51.64981861245043
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,4,8,8,0,27,,5.0,15.51480561897548
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,259,Tómas Alva Edison-Ponciano Arriaga,9,21,24,0,24,,24.430140006275213,30.073672587989684
-Regla umbral 70/30,3,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,7,18,21,0,26,,40.15081650890361,51.64981861245043
-Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,9,12,14,0,18,8.196999549865723,5.0,14.460769394527489
-Gemelo (voraz),2,116,Londres-Roma,003,Reforma - Insurgentes,10,18,21,0,27,5.067000031471252,24.26198180362439,31.111382732432585
-Gemelo (voraz),3,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,5,8,8,1,28,4.257999897003174,41.62618835140807,51.337825962039034
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
+Regla umbral 85/15,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,16,18,0,14,,22.457746870665446,31.247585312384565
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,8,20,23,0,26,,40.095443550933076,47.59792709343209
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
+Regla umbral 80/20,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,16,18,0,14,,22.457746870665446,31.247585312384565
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,8,20,23,0,26,,40.095443550933076,47.59792709343209
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
+Regla umbral 75/25,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,16,18,0,14,,22.457746870665446,31.247585312384565
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,8,20,23,0,26,,40.095443550933076,47.59792709343209
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,5,11,12,0,18,,5.0,13.4066801515762
+Regla umbral 70/30,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,16,18,0,14,,22.457746870665446,31.247585312384565
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,8,20,23,0,26,,40.095443550933076,47.59792709343209
+Gemelo (voraz),1,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,11,16,18,2,18,8.073000192642212,5.0,16.125868550495188
+Gemelo (voraz),2,107-108,Tolsa-Balderas,115,Roma-Dinamarca,7,11,12,3,22,5.387999773025513,28.571822157496086,39.29363450623511
+Gemelo (voraz),3,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,11,14,0,18,4.021000146865845,47.158516761027144,54.19575225667065
