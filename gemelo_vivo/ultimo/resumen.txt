@@ -1,6 +1,6 @@
-Simulación de una hora — miércoles 02/12/2026 08:36 a 09:36 (en vivo)
+Simulación de una hora — miércoles 02/12/2026 08:51 a 09:51 (en vivo)
 Réplicas: 1000 · phi = 0.1 · ventana: 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-30, 2026-12-01
-Factor del día: retiros 1.28, devoluciones 0.87
+Factor del día: retiros 1.29, devoluciones 0.80
 Estaciones con dato: 30 de 30
 
 Clima pronosticado de 09:00 a 10:00 (día hábil): 12.8 °C (+0.2 °C respecto de lo normal a esa hora), sin lluvia, viento 2 km/h
@@ -11,33 +11,33 @@ Efecto del clima en la hora: retiros ×0.91 (-9 %), devoluciones ×0.92 (-8 %)  
   viento         < 5 km/h                       retiros ×0.988  devoluciones ×0.985
 
 Estaciones con más riesgo:
-       270 De la República-Ponciano A B=1/25  p vacía 1.00  p llena 0.00  B(t+60) 0-2
-       256 Gómez Farías-Sadi Carnot   B=0/18  p vacía 1.00  p llena 0.00  B(t+60) 0-1
-       450 Ramos Arizpe- Av México Te B=1/23  p vacía 1.00  p llena 0.00  B(t+60) 0-2
-       012 Río Lerma - Villalongín    B=0/9  p vacía 1.00  p llena 0.01  B(t+60) 0-4
-       020 Reforma- Río Támesis       B=0/17  p vacía 1.00  p llena 0.00  B(t+60) 0-2
-       086 Sullivan-Insurgentes       B=1/13  p vacía 1.00  p llena 0.00  B(t+60) 0-2
-       555 Ribera de San Cosme - Insu B=0/29  p vacía 1.00  p llena 0.00  B(t+60) 0-3
-       003 Reforma - Insurgentes      B=0/29  p vacía 1.00  p llena 0.00  B(t+60) 0-3
+       263 Sadi Carnot - Gómez Farias B=0/26  p vacía 1.00  p llena 0.00  B(t+60) 0-1
+       270 De la República-Ponciano A B=0/25  p vacía 1.00  p llena 0.00  B(t+60) 0-1
+       259 Tómas Alva Edison-Ponciano B=0/23  p vacía 1.00  p llena 0.00  B(t+60) 0-1
+       555 Ribera de San Cosme - Insu B=0/29  p vacía 1.00  p llena 0.00  B(t+60) 0-1
+   107-108 Tolsa-Balderas             B=1/48  p vacía 1.00  p llena 0.00  B(t+60) 0-1
+       012 Río Lerma - Villalongín    B=0/10  p vacía 1.00  p llena 0.00  B(t+60) 0-4
+       255 José Rosas Moreno-Guillerm B=0/27  p vacía 1.00  p llena 0.00  B(t+60) 0-2
+       086 Sullivan-Insurgentes       B=0/13  p vacía 1.00  p llena 0.00  B(t+60) 0-2
 
-Plan Regla umbral 70/30 (la mejor de las 5 reglas umbral en esta hora):
-  1. llevar 5 bicis de 113 (12/14) a 003 (0/29)
-  2. llevar 6 bicis de 029 (22/31) a 020 (0/17)
+Plan Regla umbral 80/20 (la mejor de las 5 reglas umbral en esta hora):
+  1. llevar 6 bicis de 113 (13/14) a 010 (0/22)
+  2. llevar 9 bicis de 029 (25/31) a 263 (0/26)
 Plan Gemelo (voraz):
-  1. llevar 12 bicis de 113 (12/14) a 270 (1/25)
-  2. llevar 16 bicis de 029 (22/31) a 555 (0/29)
-  3. llevar 12 bicis de 115 (15/22) a 256 (0/18)
+  1. llevar 13 bicis de 113 (13/14) a 270 (0/25)
+  2. llevar 18 bicis de 029 (25/31) a 555 (0/29)
+  3. llevar 12 bicis de 031 (14/32) a 107-108 (1/48)
 
 Demanda no atendida esperada en la hora (30 estaciones, réplicas nuevas y comunes a los planes):
-  Sin acción                              168.2  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
-  Regla umbral 90/10                      168.2  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
-  Regla umbral 85/15                      161.0  (atiende +7.2 vs sin acción, IC95 +7.0 a +7.3)
-  Regla umbral 80/20                      161.0  (atiende +7.2 vs sin acción, IC95 +7.0 a +7.3)
-  Regla umbral 75/25                      161.0  (atiende +7.2 vs sin acción, IC95 +7.0 a +7.3)
-★ Regla umbral 70/30                      155.2  (atiende +12.9 vs sin acción, IC95 +12.7 a +13.1)
-  Gemelo (voraz)                          133.4  (atiende +34.8 vs sin acción, IC95 +34.3 a +35.3)
-  Gemelo (voraz) con tiempos de viaje     146.4  (atiende +21.8 vs sin acción, IC95 +21.3 a +22.3)
+  Sin acción                              165.1  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
+  Regla umbral 90/10                      157.0  (atiende +8.1 vs sin acción, IC95 +7.9 a +8.3)
+  Regla umbral 85/15                      157.0  (atiende +8.1 vs sin acción, IC95 +7.9 a +8.3)
+★ Regla umbral 80/20                      151.7  (atiende +13.4 vs sin acción, IC95 +13.1 a +13.7)
+  Regla umbral 75/25                      151.7  (atiende +13.4 vs sin acción, IC95 +13.1 a +13.7)
+  Regla umbral 70/30                      151.7  (atiende +13.4 vs sin acción, IC95 +13.1 a +13.7)
+  Gemelo (voraz)                          129.2  (atiende +35.9 vs sin acción, IC95 +35.3 a +36.5)
+  Gemelo (voraz) con tiempos de viaje     147.5  (atiende +17.6 vs sin acción, IC95 +17.1 a +18.1)
 
-Validación: |simulada − exacta| máx 0.032, media 0.003 (error de Monte Carlo ≈ 0.016)
+Validación: |simulada − exacta| máx 0.032, media 0.002 (error de Monte Carlo ≈ 0.016)
 
-Tiempo de cálculo: 1.8 s
+Tiempo de cálculo: 1.7 s
