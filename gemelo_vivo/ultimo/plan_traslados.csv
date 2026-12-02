@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,15,,5.0,15.08583701484441
-Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,22.340008170272235,32.60632422904565
-Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,27,28,1,19,,44.806710279506724,55.95130763822015
-Regla umbral 85/15,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,15,,5.0,15.08583701484441
-Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,22.340008170272235,32.60632422904565
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,27,28,1,19,,44.806710279506724,55.95130763822015
-Regla umbral 80/20,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,15,,5.0,15.08583701484441
-Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,22.340008170272235,32.60632422904565
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,27,28,1,19,,44.806710279506724,55.95130763822015
-Regla umbral 75/25,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,15,,5.0,15.08583701484441
-Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,22.340008170272235,32.60632422904565
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,27,28,1,19,,44.806710279506724,55.95130763822015
-Regla umbral 70/30,1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,7,29,29,0,15,,5.0,15.08583701484441
-Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,22.340008170272235,32.60632422904565
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,27,28,1,19,,44.806710279506724,55.95130763822015
-Gemelo (voraz),1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,10,29,29,0,15,7.679999828338623,5.0,15.08583701484441
-Gemelo (voraz),2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,7,27,27,1,19,1.1330000162124634,22.340008170272235,30.625465446031097
-Gemelo (voraz),3,010,Reforma - Ramírez,114,Lucerna-Abraham González,5,6,23,3,19,0.8569999933242798,38.7865406544051,46.48605492597238
+Regla umbral 90/10,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,9,29,29,0,19,,5.0,15.923747289169713
+Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,24.209204564928577,34.47552062370199
+Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,8,27,28,1,19,,46.675906674163066,57.58622874131834
+Regla umbral 85/15,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,9,29,29,0,19,,5.0,15.923747289169713
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,24.209204564928577,34.47552062370199
+Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,8,27,28,1,19,,46.675906674163066,57.58622874131834
+Regla umbral 80/20,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,9,29,29,0,19,,5.0,15.923747289169713
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,24.209204564928577,34.47552062370199
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,8,27,28,1,19,,46.675906674163066,57.58622874131834
+Regla umbral 75/25,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,9,29,29,0,19,,5.0,15.923747289169713
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,24.209204564928577,34.47552062370199
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,8,27,28,1,19,,46.675906674163066,57.58622874131834
+Regla umbral 70/30,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,9,29,29,0,19,,5.0,15.923747289169713
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,27,27,0,16,,24.209204564928577,34.47552062370199
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,8,27,28,1,19,,46.675906674163066,57.58622874131834
+Gemelo (voraz),1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,10,29,29,1,15,7.663999557495117,5.0,15.08583701484441
+Gemelo (voraz),2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,9,27,27,0,19,2.439999997615814,22.340008170272235,30.625465446031097
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,13,27,28,3,19,1.739999994635582,41.770062804744526,52.220889223419164
