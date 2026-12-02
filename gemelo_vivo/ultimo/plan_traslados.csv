@@ -1,5 +1,6 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 70/30,1,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,5,15,20,0,16,,5.0,13.661576594091802
-Gemelo (voraz),1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,18,21,30,1,24,14.053999543190002,5.0,17.220845796407534
-Gemelo (voraz),2,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,9,10,16,0,16,9.474999904632568,30.71344780560962,42.174322133752824
-Gemelo (voraz),3,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,11,17,55,0,13,6.672999620437622,53.24668331489854,66.29473713467254
+Regla umbral 70/30,1,029,Reforma - Bucareli,010,Reforma - Ramírez,7,22,30,0,24,,5.0,12.783949118376132
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,113,General Prim-Versalles,3,12,17,0,14,,21.939910574419777,31.549644580441385
+Gemelo (voraz),1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,16,22,30,3,26,11.82099974155426,5.0,17.220845796407534
+Gemelo (voraz),2,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,11,12,17,0,15,11.091999173164368,30.71344780560962,42.174322133752824
+Gemelo (voraz),3,107-108,Tolsa-Balderas,117,Londres-Nápoles,14,19,55,1,25,9.371000289916992,53.24668331489854,64.11352664561112
