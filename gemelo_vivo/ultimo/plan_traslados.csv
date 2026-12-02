@@ -1,15 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,23,,5.0,12.697387933446448
-Regla umbral 85/15,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,23,,5.0,12.697387933446448
-Regla umbral 85/15,2,117,Londres-Nápoles,041,Reforma - Av. de la República,10,25,29,0,28,,22.28031800351735,34.515865045906786
-Regla umbral 80/20,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,23,,5.0,12.697387933446448
-Regla umbral 80/20,2,117,Londres-Nápoles,041,Reforma - Av. de la República,10,25,29,0,28,,22.28031800351735,34.515865045906786
-Regla umbral 75/25,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,23,,5.0,12.697387933446448
-Regla umbral 75/25,2,117,Londres-Nápoles,041,Reforma - Av. de la República,10,25,29,0,28,,22.28031800351735,34.515865045906786
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,3,8,10,0,24,,45.98479081098887,55.89890973906598
-Regla umbral 70/30,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,23,,5.0,12.697387933446448
-Regla umbral 70/30,2,117,Londres-Nápoles,041,Reforma - Av. de la República,10,25,29,0,28,,22.28031800351735,34.515865045906786
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,3,8,10,0,24,,45.98479081098887,55.89890973906598
-Gemelo (voraz),1,116,Londres-Roma,010,Reforma - Ramírez,14,20,21,0,23,8.681999921798706,5.0,12.697387933446448
-Gemelo (voraz),2,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,15,25,29,0,25,5.134000152349472,22.28031800351735,33.84333787657753
-Gemelo (voraz),3,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,11,15,19,2,26,4.627000138163567,43.340965766809546,54.97976863933553
+Regla umbral 90/10,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,23,,5.0,12.697387933446448
+Regla umbral 85/15,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,23,,5.0,12.697387933446448
+Regla umbral 80/20,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,23,,5.0,12.697387933446448
+Regla umbral 80/20,2,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,6,16,19,0,20,,20.396902205013728,27.838137664780497
+Regla umbral 80/20,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,7,24,29,0,14,,38.53494408077117,46.644316015229094
+Regla umbral 75/25,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,23,,5.0,12.697387933446448
+Regla umbral 75/25,2,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,6,16,19,0,20,,20.396902205013728,27.838137664780497
+Regla umbral 75/25,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,7,24,29,0,14,,38.53494408077117,46.644316015229094
+Regla umbral 70/30,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,23,,5.0,12.697387933446448
+Regla umbral 70/30,2,114,Lucerna-Abraham González,112,Av. Morelos-Abraham González,6,16,19,0,20,,20.396902205013728,27.838137664780497
+Regla umbral 70/30,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,7,24,29,0,14,,38.53494408077117,46.644316015229094
+Gemelo (voraz),1,116,Londres-Roma,010,Reforma - Ramírez,15,21,21,0,23,9.60700011253357,5.0,12.697387933446448
+Gemelo (voraz),2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,12,16,19,0,26,7.010000050067902,20.396902205013728,32.03570507753972
+Gemelo (voraz),3,117,Londres-Nápoles,031,Hamburgo - Insurgentes,12,24,29,0,31,4.8919996209442616,44.908876127599925,50.588605363755946
