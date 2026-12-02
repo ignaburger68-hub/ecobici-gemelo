@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,29,29,1,19,,5.0,13.890917098199335
-Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,8,26,27,1,19,,23.852137380643754,33.17766487509145
-Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,25,27,1,19,,44.08798694224672,55.23258430096015
-Regla umbral 85/15,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,29,29,1,19,,5.0,13.890917098199335
-Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,8,26,27,1,19,,23.852137380643754,33.17766487509145
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,25,27,1,19,,44.08798694224672,55.23258430096015
-Regla umbral 80/20,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,29,29,1,19,,5.0,13.890917098199335
-Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,8,26,27,1,19,,23.852137380643754,33.17766487509145
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,25,27,1,19,,44.08798694224672,55.23258430096015
-Regla umbral 75/25,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,29,29,1,19,,5.0,13.890917098199335
-Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,8,26,27,1,19,,23.852137380643754,33.17766487509145
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,25,27,1,19,,44.08798694224672,55.23258430096015
-Regla umbral 70/30,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,29,29,1,19,,5.0,13.890917098199335
-Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,8,26,27,1,19,,23.852137380643754,33.17766487509145
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,8,25,27,1,19,,44.08798694224672,55.23258430096015
-Gemelo (voraz),1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,9,29,29,3,15,7.9070000648498535,5.0,15.08583701484441
-Gemelo (voraz),2,259,Tómas Alva Edison-Ponciano Arriaga,114,Lucerna-Abraham González,12,21,24,1,19,3.423999920487404,23.95058597204679,33.94534089990062
-Gemelo (voraz),3,029,Reforma - Bucareli,020,Reforma- Río Támesis,9,29,29,1,19,1.4279999285936356,42.83625799809995,53.760005287269664
+Regla umbral 90/10,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,29,29,0,19,,5.0,13.890917098199335
+Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,27,1,19,,23.852137380643754,32.13759465640261
+Regla umbral 90/10,3,256,Gómez Farías-Sadi Carnot,008,Reforma - General Prim,6,17,18,1,15,,40.9055568544832,49.30275755974118
+Regla umbral 85/15,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,29,29,0,19,,5.0,13.890917098199335
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,27,1,19,,23.852137380643754,32.13759465640261
+Regla umbral 85/15,3,256,Gómez Farías-Sadi Carnot,008,Reforma - General Prim,6,17,18,1,15,,40.9055568544832,49.30275755974118
+Regla umbral 80/20,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,29,29,0,19,,5.0,13.890917098199335
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,27,1,19,,23.852137380643754,32.13759465640261
+Regla umbral 80/20,3,256,Gómez Farías-Sadi Carnot,008,Reforma - General Prim,6,17,18,1,15,,40.9055568544832,49.30275755974118
+Regla umbral 75/25,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,29,29,0,19,,5.0,13.890917098199335
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,27,1,19,,23.852137380643754,32.13759465640261
+Regla umbral 75/25,3,256,Gómez Farías-Sadi Carnot,008,Reforma - General Prim,6,17,18,1,15,,40.9055568544832,49.30275755974118
+Regla umbral 70/30,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,29,29,0,19,,5.0,13.890917098199335
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,27,1,19,,23.852137380643754,32.13759465640261
+Regla umbral 70/30,3,256,Gómez Farías-Sadi Carnot,008,Reforma - General Prim,6,17,18,1,15,,40.9055568544832,49.30275755974118
+Gemelo (voraz),1,029,Reforma - Bucareli,086,Sullivan-Insurgentes,11,29,29,2,15,8.932999610900879,5.0,15.08583701484441
+Gemelo (voraz),2,010,Reforma - Ramírez,114,Lucerna-Abraham González,9,13,22,0,19,3.7849998474121094,22.390954715261117,30.090468986828395
+Gemelo (voraz),3,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,4,4,16,1,19,1.5860000252723694,37.75494515527116,45.18996038421186
