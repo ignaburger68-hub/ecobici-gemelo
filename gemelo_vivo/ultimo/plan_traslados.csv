@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,263,Sadi Carnot - Gómez Farias,003,Reforma - Insurgentes,13,27,27,1,30,,5.0,12.68604792875062
-Regla umbral 90/10,2,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,32,32,1,21,,22.57666357114323,31.467580669342563
-Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,9,27,27,1,20,,40.965208559574585,50.844061541267905
-Regla umbral 85/15,1,263,Sadi Carnot - Gómez Farias,003,Reforma - Insurgentes,13,27,27,1,30,,5.0,12.68604792875062
-Regla umbral 85/15,2,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,32,32,1,21,,22.57666357114323,31.467580669342563
-Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,9,27,27,1,20,,40.965208559574585,50.844061541267905
-Regla umbral 80/20,1,263,Sadi Carnot - Gómez Farias,003,Reforma - Insurgentes,13,27,27,1,30,,5.0,12.68604792875062
-Regla umbral 80/20,2,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,32,32,1,21,,22.57666357114323,31.467580669342563
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,9,27,27,1,20,,40.965208559574585,50.844061541267905
-Regla umbral 75/25,1,263,Sadi Carnot - Gómez Farias,003,Reforma - Insurgentes,13,27,27,1,30,,5.0,12.68604792875062
-Regla umbral 75/25,2,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,32,32,1,21,,22.57666357114323,31.467580669342563
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,9,27,27,1,20,,40.965208559574585,50.844061541267905
-Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,003,Reforma - Insurgentes,13,27,27,1,30,,5.0,12.68604792875062
-Regla umbral 70/30,2,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,32,32,1,21,,22.57666357114323,31.467580669342563
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,9,27,27,1,20,,40.965208559574585,50.844061541267905
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,20,32,32,1,30,8.934999138116837,5.0,15.131225101461851
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,11,29,29,1,16,6.278000473976135,25.310393917338303,37.51077996779938
-Gemelo (voraz),3,029,Reforma - Bucareli,113,General Prim-Versalles,9,32,32,1,14,5.087999999523163,48.70352117914064,57.175475210127466
+Regla umbral 90/10,1,259,Tómas Alva Edison-Ponciano Arriaga,113,General Prim-Versalles,7,24,24,0,14,,5.0,14.165569848492977
+Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,13,27,27,0,29,,22.8755646019857,31.790898989285434
+Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,28,28,1,20,,41.97006780516188,53.11466516387531
+Regla umbral 85/15,1,259,Tómas Alva Edison-Ponciano Arriaga,113,General Prim-Versalles,7,24,24,0,14,,5.0,14.165569848492977
+Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,13,27,27,0,29,,22.8755646019857,31.790898989285434
+Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,28,28,1,20,,41.97006780516188,53.11466516387531
+Regla umbral 80/20,1,259,Tómas Alva Edison-Ponciano Arriaga,113,General Prim-Versalles,7,24,24,0,14,,5.0,14.165569848492977
+Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,13,27,27,0,29,,22.8755646019857,31.790898989285434
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,28,28,1,20,,41.97006780516188,53.11466516387531
+Regla umbral 75/25,1,259,Tómas Alva Edison-Ponciano Arriaga,113,General Prim-Versalles,7,24,24,0,14,,5.0,14.165569848492977
+Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,13,27,27,0,29,,22.8755646019857,31.790898989285434
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,28,28,1,20,,41.97006780516188,53.11466516387531
+Regla umbral 70/30,1,259,Tómas Alva Edison-Ponciano Arriaga,113,General Prim-Versalles,7,24,24,0,14,,5.0,14.165569848492977
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,13,27,27,0,29,,22.8755646019857,31.790898989285434
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,28,28,1,20,,41.97006780516188,53.11466516387531
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,20,28,30,0,29,9.049000024795532,5.0,15.131225101461851
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,113,General Prim-Versalles,10,28,28,0,14,6.5579997301101685,25.310393917338303,35.06232319211945
+Gemelo (voraz),3,119,Turín-Abraham González,118,Liverpool-Dinamarca,11,21,22,1,16,5.76099956035614,42.19992155239898,48.56478261826218
