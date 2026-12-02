@@ -1,19 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,1,2,2,0,26,,5.0,15.51480561897548
-Regla umbral 90/10,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,9,20,21,0,26,,22.364206547783674,31.68973404223137
-Regla umbral 90/10,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,25,,40.743032644134345,49.45302739762707
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,1,2,2,0,26,,5.0,15.51480561897548
-Regla umbral 85/15,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,9,20,21,0,26,,22.364206547783674,31.68973404223137
-Regla umbral 85/15,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,25,,40.743032644134345,49.45302739762707
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,1,2,2,0,26,,5.0,15.51480561897548
-Regla umbral 80/20,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,9,20,21,0,26,,22.364206547783674,31.68973404223137
-Regla umbral 80/20,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,25,,40.743032644134345,49.45302739762707
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,1,2,2,0,26,,5.0,15.51480561897548
-Regla umbral 75/25,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,9,20,21,0,26,,22.364206547783674,31.68973404223137
-Regla umbral 75/25,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,25,,40.743032644134345,49.45302739762707
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,1,2,2,0,26,,5.0,15.51480561897548
-Regla umbral 70/30,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,9,20,21,0,26,,22.364206547783674,31.68973404223137
-Regla umbral 70/30,3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,25,,40.743032644134345,49.45302739762707
-Gemelo (voraz),1,116,Londres-Roma,270,De la República-Ponciano Arriaga,13,20,21,0,25,8.864000499248505,5.0,14.745618578077686
-Gemelo (voraz),2,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,22,28,0,26,7.171000048518181,26.30863845113786,39.181809501198074
-Gemelo (voraz),3,113,General Prim-Versalles,010,Reforma - Ramírez,9,13,14,2,23,6.8889999985694885,49.954759618279006,56.768610973853825
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,2,2,0,23,,5.0,14.67985937371558
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,2,2,0,23,,5.0,14.67985937371558
+Regla umbral 85/15,2,113,General Prim-Versalles,003,Reforma - Insurgentes,5,12,14,0,27,,21.4937107292904,28.85977337432299
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,2,2,0,23,,5.0,14.67985937371558
+Regla umbral 80/20,2,113,General Prim-Versalles,003,Reforma - Insurgentes,5,12,14,0,27,,21.4937107292904,28.85977337432299
+Regla umbral 80/20,3,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,7,17,20,0,26,,35.709174303131185,45.034701797578876
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,2,2,0,23,,5.0,14.67985937371558
+Regla umbral 75/25,2,113,General Prim-Versalles,003,Reforma - Insurgentes,5,12,14,0,27,,21.4937107292904,28.85977337432299
+Regla umbral 75/25,3,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,7,17,20,0,26,,35.709174303131185,45.034701797578876
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,1,2,2,0,23,,5.0,14.67985937371558
+Regla umbral 70/30,2,113,General Prim-Versalles,003,Reforma - Insurgentes,5,12,14,0,27,,21.4937107292904,28.85977337432299
+Regla umbral 70/30,3,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,7,17,20,0,26,,35.709174303131185,45.034701797578876
+Gemelo (voraz),1,116,Londres-Roma,010,Reforma - Ramírez,12,17,20,0,23,7.9029998779296875,5.0,12.697387933446448
+Gemelo (voraz),2,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,11,14,19,0,25,6.865000009536743,20.396902205013728,29.894530095245745
+Gemelo (voraz),3,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,11,21,28,0,26,6.6609998643398285,41.45754996830592,54.330721018366134
