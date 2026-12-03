@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,026,Reforma - Versalles,263,Sadi Carnot - Gómez Farias,2,11,11,0,4,,5.0,12.83250757122101
-Regla umbral 90/10,2,020,Reforma- Río Támesis,086,Sullivan-Insurgentes,3,16,16,0,7,,21.117964846979874,27.19242051346167
-Regla umbral 90/10,3,012,Río Lerma - Villalongín,555,Ribera de San Cosme - Insurgentes Centro,5,10,10,2,26,,33.53272148116759,44.04750919751113
-Regla umbral 85/15,1,026,Reforma - Versalles,263,Sadi Carnot - Gómez Farias,2,11,11,0,4,,5.0,12.83250757122101
-Regla umbral 85/15,2,020,Reforma- Río Támesis,086,Sullivan-Insurgentes,3,16,16,0,7,,21.117964846979874,27.19242051346167
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,555,Ribera de San Cosme - Insurgentes Centro,5,10,10,2,26,,33.53272148116759,44.04750919751113
-Regla umbral 80/20,1,026,Reforma - Versalles,263,Sadi Carnot - Gómez Farias,2,11,11,0,4,,5.0,12.83250757122101
-Regla umbral 80/20,2,020,Reforma- Río Támesis,086,Sullivan-Insurgentes,3,16,16,0,7,,21.117964846979874,27.19242051346167
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,555,Ribera de San Cosme - Insurgentes Centro,5,10,10,2,26,,33.53272148116759,44.04750919751113
-Regla umbral 75/25,1,026,Reforma - Versalles,263,Sadi Carnot - Gómez Farias,2,11,11,0,4,,5.0,12.83250757122101
-Regla umbral 75/25,2,020,Reforma- Río Támesis,086,Sullivan-Insurgentes,3,16,16,0,7,,21.117964846979874,27.19242051346167
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,555,Ribera de San Cosme - Insurgentes Centro,5,10,10,2,26,,33.53272148116759,44.04750919751113
-Regla umbral 70/30,1,026,Reforma - Versalles,263,Sadi Carnot - Gómez Farias,2,11,11,0,4,,5.0,12.83250757122101
-Regla umbral 70/30,2,020,Reforma- Río Támesis,086,Sullivan-Insurgentes,3,16,16,0,7,,21.117964846979874,27.19242051346167
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,555,Ribera de San Cosme - Insurgentes Centro,5,10,10,2,26,,33.53272148116759,44.04750919751113
-Gemelo (voraz),1,115,Roma-Dinamarca,555,Ribera de San Cosme - Insurgentes Centro,20,21,22,2,26,20.640999794006348,5.0,16.24636992440178
-Gemelo (voraz),2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,11,18,18,7,18,12.925000190734863,28.862979820884483,39.62193163843249
-Gemelo (voraz),3,026,Reforma - Versalles,041,Reforma - Av. de la República,8,11,11,4,24,5.810999870300293,47.822314164134674,55.851276972751066
+Regla umbral 90/10,1,010,Reforma - Ramírez,263,Sadi Carnot - Gómez Farias,2,25,25,0,4,,5.0,12.430387304566555
+Regla umbral 90/10,2,020,Reforma- Río Támesis,555,Ribera de San Cosme - Insurgentes Centro,8,17,17,0,26,,20.715844580325417,31.566676452974136
+Regla umbral 85/15,1,010,Reforma - Ramírez,263,Sadi Carnot - Gómez Farias,2,25,25,0,4,,5.0,12.430387304566555
+Regla umbral 85/15,2,020,Reforma- Río Támesis,555,Ribera de San Cosme - Insurgentes Centro,8,17,17,0,26,,20.715844580325417,31.566676452974136
+Regla umbral 85/15,3,115,Roma-Dinamarca,256,Gómez Farías-Sadi Carnot,7,21,21,2,18,,42.81304637737592,52.03689462114216
+Regla umbral 80/20,1,010,Reforma - Ramírez,263,Sadi Carnot - Gómez Farias,2,25,25,0,4,,5.0,12.430387304566555
+Regla umbral 80/20,2,020,Reforma- Río Támesis,555,Ribera de San Cosme - Insurgentes Centro,8,17,17,0,26,,20.715844580325417,31.566676452974136
+Regla umbral 80/20,3,115,Roma-Dinamarca,256,Gómez Farías-Sadi Carnot,7,21,21,2,18,,42.81304637737592,52.03689462114216
+Regla umbral 75/25,1,010,Reforma - Ramírez,263,Sadi Carnot - Gómez Farias,2,25,25,0,4,,5.0,12.430387304566555
+Regla umbral 75/25,2,020,Reforma- Río Támesis,555,Ribera de San Cosme - Insurgentes Centro,8,17,17,0,26,,20.715844580325417,31.566676452974136
+Regla umbral 75/25,3,115,Roma-Dinamarca,256,Gómez Farías-Sadi Carnot,7,21,21,2,18,,42.81304637737592,52.03689462114216
+Regla umbral 70/30,1,010,Reforma - Ramírez,263,Sadi Carnot - Gómez Farias,2,25,25,0,4,,5.0,12.430387304566555
+Regla umbral 70/30,2,020,Reforma- Río Támesis,555,Ribera de San Cosme - Insurgentes Centro,8,17,17,0,26,,20.715844580325417,31.566676452974136
+Regla umbral 70/30,3,115,Roma-Dinamarca,256,Gómez Farías-Sadi Carnot,7,21,21,2,18,,42.81304637737592,52.03689462114216
+Gemelo (voraz),1,115,Roma-Dinamarca,555,Ribera de San Cosme - Insurgentes Centro,19,21,21,0,26,21.162999153137207,5.0,16.24636992440178
+Gemelo (voraz),2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,15,17,25,2,18,16.130000114440918,29.11954097446199,39.974525122229544
+Gemelo (voraz),3,010,Reforma - Ramírez,259,Tómas Alva Edison-Ponciano Arriaga,12,25,25,14,26,9.22100019454956,47.7411414772289,55.14701431702911
