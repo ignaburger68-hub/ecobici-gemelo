@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,26,0,16,,5.0,13.285457275758862
-Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,085,Rosas Moreno - Sullivan,6,22,22,0,13,,23.164310257452183,33.093623493355665
-Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,28,1,26,,45.94617267592576,57.563185997636396
-Regla umbral 85/15,1,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,26,0,16,,5.0,13.285457275758862
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,085,Rosas Moreno - Sullivan,6,22,22,0,13,,23.164310257452183,33.093623493355665
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,28,1,26,,45.94617267592576,57.563185997636396
-Regla umbral 80/20,1,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,26,0,16,,5.0,13.285457275758862
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,085,Rosas Moreno - Sullivan,6,22,22,0,13,,23.164310257452183,33.093623493355665
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,28,1,26,,45.94617267592576,57.563185997636396
-Regla umbral 75/25,1,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,26,0,16,,5.0,13.285457275758862
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,085,Rosas Moreno - Sullivan,6,22,22,0,13,,23.164310257452183,33.093623493355665
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,28,1,26,,45.94617267592576,57.563185997636396
-Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,26,26,0,16,,5.0,13.285457275758862
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,085,Rosas Moreno - Sullivan,6,22,22,0,13,,23.164310257452183,33.093623493355665
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,28,1,26,,45.94617267592576,57.563185997636396
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,15,24,24,1,18,12.728999137878418,5.0,16.638802872525986
-Gemelo (voraz),2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,11,14,14,0,16,8.996000051498413,26.484237984210164,38.7560567993257
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,13,28,28,1,21,8.225000143051147,49.900654158039124,60.810976225194395
+Regla umbral 90/10,1,041,Reforma - Av. de la República,114,Lucerna-Abraham González,9,25,25,0,19,,5.0,14.131225575197885
+Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,26,26,0,13,,24.092445857642304,31.99770997092293
+Regla umbral 90/10,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,14,14,0,13,,43.11780525926368,56.14011728450682
+Regla umbral 85/15,1,041,Reforma - Av. de la República,114,Lucerna-Abraham González,9,25,25,0,19,,5.0,14.131225575197885
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,26,26,0,13,,24.092445857642304,31.99770997092293
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,14,14,0,13,,43.11780525926368,56.14011728450682
+Regla umbral 80/20,1,041,Reforma - Av. de la República,114,Lucerna-Abraham González,9,25,25,0,19,,5.0,14.131225575197885
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,26,26,0,13,,24.092445857642304,31.99770997092293
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,14,14,0,13,,43.11780525926368,56.14011728450682
+Regla umbral 75/25,1,041,Reforma - Av. de la República,114,Lucerna-Abraham González,9,25,25,0,19,,5.0,14.131225575197885
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,26,26,0,13,,24.092445857642304,31.99770997092293
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,14,14,0,13,,43.11780525926368,56.14011728450682
+Regla umbral 70/30,1,041,Reforma - Av. de la República,114,Lucerna-Abraham González,9,25,25,0,19,,5.0,14.131225575197885
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,26,26,0,13,,24.092445857642304,31.99770997092293
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,14,14,0,13,,43.11780525926368,56.14011728450682
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,15,24,24,0,19,11.90500020980835,5.0,16.638802872525986
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,15,28,28,1,26,8.086999893188477,27.089629291200627,39.89448727201941
+Gemelo (voraz),3,260,Av. Juárez-Balderas,116,Londres-Roma,10,14,14,2,21,7.678999900817871,53.18165932951081,64.23901363274322
