@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,263,Sadi Carnot - Gómez Farias,117,Londres-Nápoles,13,27,27,0,26,,5.0,15.363431750601787
-Regla umbral 90/10,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,28.70001171701125,40.99432711682712
-Regla umbral 90/10,3,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,7,14,14,1,27,,53.33161962925675,66.82422163845884
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,6,12,12,1,20,,23.472803685059713,29.95120697290649
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,7,26,26,1,17,,40.97535475997297,51.455151035033396
 Regla umbral 85/15,1,263,Sadi Carnot - Gómez Farias,117,Londres-Nápoles,13,27,27,0,26,,5.0,15.363431750601787
-Regla umbral 85/15,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,28.70001171701125,40.99432711682712
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,7,14,14,1,27,,53.33161962925675,66.82422163845884
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,6,12,12,1,20,,23.472803685059713,29.95120697290649
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,7,26,26,1,17,,40.97535475997297,51.455151035033396
 Regla umbral 80/20,1,263,Sadi Carnot - Gómez Farias,117,Londres-Nápoles,13,27,27,0,26,,5.0,15.363431750601787
-Regla umbral 80/20,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,28.70001171701125,40.99432711682712
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,7,14,14,1,27,,53.33161962925675,66.82422163845884
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,6,12,12,1,20,,23.472803685059713,29.95120697290649
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,7,26,26,1,17,,40.97535475997297,51.455151035033396
 Regla umbral 75/25,1,263,Sadi Carnot - Gómez Farias,117,Londres-Nápoles,13,27,27,0,26,,5.0,15.363431750601787
-Regla umbral 75/25,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,28.70001171701125,40.99432711682712
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,7,14,14,1,27,,53.33161962925675,66.82422163845884
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,6,12,12,1,20,,23.472803685059713,29.95120697290649
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,7,26,26,1,17,,40.97535475997297,51.455151035033396
 Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,117,Londres-Nápoles,13,27,27,0,26,,5.0,15.363431750601787
-Regla umbral 70/30,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,28.70001171701125,40.99432711682712
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,7,14,14,1,27,,53.33161962925675,66.82422163845884
-Gemelo (voraz),1,263,Sadi Carnot - Gómez Farias,117,Londres-Nápoles,16,27,27,0,26,7.952000379562378,5.0,15.363431750601787
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,29,29,2,20,6.591999769210815,28.168289731420572,39.487950484409836
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,14,27,28,1,27,4.880000114440918,50.51209827147632,62.53441934914307
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,6,12,12,1,20,,23.472803685059713,29.95120697290649
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,118,Liverpool-Dinamarca,7,26,26,1,17,,40.97535475997297,51.455151035033396
+Gemelo (voraz),1,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,14,27,27,1,20,10.325000286102295,5.0,13.731631008675715
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,14,29,29,2,27,6.275000095367432,25.051291761664977,37.81735329447212
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,14,31,32,0,26,5.486999869346619,49.32384515718442,60.8868650302446
