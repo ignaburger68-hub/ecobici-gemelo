@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,21,21,0,17,,5.0,14.155961456043645
-Regla umbral 90/10,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,31,,23.765695462065253,34.39592409023574
-Regla umbral 90/10,3,116,Londres-Roma,041,Reforma - Av. de la República,9,18,18,2,30,,44.893408811269836,54.96603947071094
-Regla umbral 85/15,1,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,21,21,0,17,,5.0,14.155961456043645
-Regla umbral 85/15,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,31,,23.765695462065253,34.39592409023574
-Regla umbral 85/15,3,116,Londres-Roma,041,Reforma - Av. de la República,9,18,18,2,30,,44.893408811269836,54.96603947071094
-Regla umbral 80/20,1,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,21,21,0,17,,5.0,14.155961456043645
-Regla umbral 80/20,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,31,,23.765695462065253,34.39592409023574
-Regla umbral 80/20,3,116,Londres-Roma,041,Reforma - Av. de la República,9,18,18,2,30,,44.893408811269836,54.96603947071094
-Regla umbral 75/25,1,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,21,21,0,17,,5.0,14.155961456043645
-Regla umbral 75/25,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,31,,23.765695462065253,34.39592409023574
-Regla umbral 75/25,3,116,Londres-Roma,041,Reforma - Av. de la República,9,18,18,2,30,,44.893408811269836,54.96603947071094
-Regla umbral 70/30,1,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,21,21,0,17,,5.0,14.155961456043645
-Regla umbral 70/30,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,31,,23.765695462065253,34.39592409023574
-Regla umbral 70/30,3,116,Londres-Roma,041,Reforma - Av. de la República,9,18,18,2,30,,44.893408811269836,54.96603947071094
-Gemelo (voraz),1,116,Londres-Roma,255,José Rosas Moreno-Guillermo Prieto,15,18,18,1,31,8.598000049591064,5.0,15.497484721034095
-Gemelo (voraz),2,107-108,Tolsa-Balderas,260,Av. Juárez-Balderas,7,12,12,0,17,4.424999952316284,29.29459861489028,39.0210454765496
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,11,27,28,2,21,4.371999800205231,52.51364748575169,63.06379577805822
+Regla umbral 90/10,1,026,Reforma - Versalles,260,Av. Juárez-Balderas,6,12,12,0,17,,5.0,14.23323688937522
+Regla umbral 90/10,2,010,Reforma - Ramírez,085,Rosas Moreno - Sullivan,6,21,21,1,14,,23.389198345418865,32.384145851725116
+Regla umbral 90/10,3,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,3,31,,42.249666826461066,52.87989545463155
+Regla umbral 85/15,1,026,Reforma - Versalles,260,Av. Juárez-Balderas,6,12,12,0,17,,5.0,14.23323688937522
+Regla umbral 85/15,2,010,Reforma - Ramírez,085,Rosas Moreno - Sullivan,6,21,21,1,14,,23.389198345418865,32.384145851725116
+Regla umbral 85/15,3,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,3,31,,42.249666826461066,52.87989545463155
+Regla umbral 80/20,1,026,Reforma - Versalles,260,Av. Juárez-Balderas,6,12,12,0,17,,5.0,14.23323688937522
+Regla umbral 80/20,2,010,Reforma - Ramírez,085,Rosas Moreno - Sullivan,6,21,21,1,14,,23.389198345418865,32.384145851725116
+Regla umbral 80/20,3,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,3,31,,42.249666826461066,52.87989545463155
+Regla umbral 75/25,1,026,Reforma - Versalles,260,Av. Juárez-Balderas,6,12,12,0,17,,5.0,14.23323688937522
+Regla umbral 75/25,2,010,Reforma - Ramírez,085,Rosas Moreno - Sullivan,6,21,21,1,14,,23.389198345418865,32.384145851725116
+Regla umbral 75/25,3,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,3,31,,42.249666826461066,52.87989545463155
+Regla umbral 70/30,1,026,Reforma - Versalles,260,Av. Juárez-Balderas,6,12,12,0,17,,5.0,14.23323688937522
+Regla umbral 70/30,2,010,Reforma - Ramírez,085,Rosas Moreno - Sullivan,6,21,21,1,14,,23.389198345418865,32.384145851725116
+Regla umbral 70/30,3,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,14,14,3,31,,42.249666826461066,52.87989545463155
+Gemelo (voraz),1,116,Londres-Roma,255,José Rosas Moreno-Guillermo Prieto,13,16,18,3,31,6.364000380039215,5.0,15.497484721034095
+Gemelo (voraz),2,113,General Prim-Versalles,085,Rosas Moreno - Sullivan,8,14,14,1,14,4.925000011920929,26.127713349204576,35.99323432394053
+Gemelo (voraz),3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,11,27,28,3,21,4.202000141143799,44.600819372566086,55.15096766487261
