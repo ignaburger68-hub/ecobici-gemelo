@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,003,Reforma - Insurgentes,048,Independencia - Azueta,4,28,28,0,9,,5.0,16.589107084694437
-Regla umbral 90/10,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,14,14,0,20,,28.01128779265089,36.40848849790887
-Regla umbral 90/10,3,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,11,30,30,1,24,,45.98533588248285,53.81738759183136
-Regla umbral 85/15,1,003,Reforma - Insurgentes,048,Independencia - Azueta,4,28,28,0,9,,5.0,16.589107084694437
-Regla umbral 85/15,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,14,14,0,20,,28.01128779265089,36.40848849790887
-Regla umbral 85/15,3,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,11,30,30,1,24,,45.98533588248285,53.81738759183136
-Regla umbral 80/20,1,003,Reforma - Insurgentes,048,Independencia - Azueta,4,28,28,0,9,,5.0,16.589107084694437
-Regla umbral 80/20,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,14,14,0,20,,28.01128779265089,36.40848849790887
-Regla umbral 80/20,3,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,11,30,30,1,24,,45.98533588248285,53.81738759183136
-Regla umbral 75/25,1,003,Reforma - Insurgentes,048,Independencia - Azueta,4,28,28,0,9,,5.0,16.589107084694437
-Regla umbral 75/25,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,14,14,0,20,,28.01128779265089,36.40848849790887
-Regla umbral 75/25,3,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,11,30,30,1,24,,45.98533588248285,53.81738759183136
-Regla umbral 70/30,1,003,Reforma - Insurgentes,048,Independencia - Azueta,4,28,28,0,9,,5.0,16.589107084694437
-Regla umbral 70/30,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,14,14,0,20,,28.01128779265089,36.40848849790887
-Regla umbral 70/30,3,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,11,30,30,1,24,,45.98533588248285,53.81738759183136
-Gemelo (voraz),1,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,11,14,15,0,20,8.473000526428223,5.0,12.74569005360966
-Gemelo (voraz),2,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,14,30,30,1,24,5.523000001907349,22.32253743818364,30.154589147532153
-Gemelo (voraz),3,119,Turín-Abraham González,118,Liverpool-Dinamarca,8,24,25,4,17,5.350000023841858,41.3726582974169,47.73751936328009
+Regla umbral 90/10,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,24,,22.32253743818364,31.187286395386025
+Regla umbral 90/10,3,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,3,7,7,3,32,,42.75221530812742,56.5493292019836
+Regla umbral 85/15,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,24,,22.32253743818364,31.187286395386025
+Regla umbral 85/15,3,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,3,7,7,3,32,,42.75221530812742,56.5493292019836
+Regla umbral 80/20,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,24,,22.32253743818364,31.187286395386025
+Regla umbral 80/20,3,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,3,7,7,3,32,,42.75221530812742,56.5493292019836
+Regla umbral 75/25,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,24,,22.32253743818364,31.187286395386025
+Regla umbral 75/25,3,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,3,7,7,3,32,,42.75221530812742,56.5493292019836
+Regla umbral 70/30,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,24,,22.32253743818364,31.187286395386025
+Regla umbral 70/30,3,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,3,7,7,3,32,,42.75221530812742,56.5493292019836
+Gemelo (voraz),1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,12,16,16,2,24,7.750000357627869,5.0,13.864748957202384
+Gemelo (voraz),2,029,Reforma - Bucareli,041,Reforma - Av. de la República,13,30,30,7,30,5.50799959897995,21.696800666550896,26.972291643962443
+Gemelo (voraz),3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,8,16,17,1,20,4.385000228881836,33.354004436654435,44.21633453924548
