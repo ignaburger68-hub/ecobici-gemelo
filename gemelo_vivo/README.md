@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 03/12/2026 06:41 (hora de Ciudad de México).
+Página actualizada automáticamente el 03/12/2026 06:55 (hora de Ciudad de México).
 
-## Último pronóstico: 03/12 06:41 a 07:41
+## Último pronóstico: 03/12 06:55 a 07:55
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 012 Río Lerma - Villalongín | 10 / 10 | 0.00 | 1.00 | 8-10 |
-| 113 General Prim-Versalles | 0 / 13 | 0.99 | 0.00 | 0-6 |
-| 086 Sullivan-Insurgentes | 0 / 8 | 0.99 | 0.01 | 0-2 |
-| 263 Sadi Carnot - Gómez Farias | 0 / 4 | 0.98 | 0.06 | 0-3 |
-| 010 Reforma - Ramírez | 19 / 24 | 0.00 | 0.81 | 18-24 |
-| 116 Londres-Roma | 1 / 21 | 0.61 | 0.00 | 0-6 |
-| 114 Lucerna-Abraham González | 3 / 21 | 0.54 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 16 / 18 | 0.00 | 0.52 | 14-18 |
-| 085 Rosas Moreno - Sullivan | 12 / 14 | 0.00 | 0.52 | 8-14 |
-| 003 Reforma - Insurgentes | 24 / 26 | 0.00 | 0.44 | 22-26 |
+| 086 Sullivan-Insurgentes | 0 / 8 | 1.00 | 0.01 | 0-3 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 4 | 0.98 | 0.09 | 0-3 |
+| 010 Reforma - Ramírez | 23 / 24 | 0.00 | 0.98 | 17-24 |
+| 048 Independencia - Azueta | 9 / 9 | 0.01 | 0.98 | 4-9 |
+| 114 Lucerna-Abraham González | 1 / 21 | 0.85 | 0.00 | 0-2 |
+| 012 Río Lerma - Villalongín | 9 / 10 | 0.01 | 0.83 | 5-10 |
+| 112 Av. Morelos-Abraham González | 18 / 19 | 0.00 | 0.81 | 15-19 |
+| 003 Reforma - Insurgentes | 25 / 26 | 0.00 | 0.71 | 22-26 |
+| 116 Londres-Roma | 1 / 21 | 0.62 | 0.00 | 0-5 |
+| 020 Reforma- Río Támesis | 16 / 18 | 0.00 | 0.55 | 13-18 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 010 (19/24) a 086 (0/8)
-2. Llevar **6 bicis** de 012 (10/10) a 113 (0/13)
-3. Llevar **9 bicis** de 020 (16/18) a 114 (3/21)
+1. Llevar **7 bicis** de 010 (23/24) a 086 (0/8)
+2. Llevar **11 bicis** de 112 (18/19) a 555 (12/26)
+3. Llevar **5 bicis** de 012 (9/10) a 114 (1/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
