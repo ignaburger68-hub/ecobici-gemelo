@@ -1,17 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,2,4,4,1,32,,5.0,18.797113893856185
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,2,4,4,1,32,,5.0,18.797113893856185
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,7,29,29,2,19,,27.381583452864593,34.53116578053161
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,6,13,13,3,27,,42.896689524267856,50.83748777479191
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,2,4,4,1,32,,5.0,18.797113893856185
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,7,29,29,2,19,,27.381583452864593,34.53116578053161
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,6,13,13,3,27,,42.896689524267856,50.83748777479191
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,2,4,4,1,32,,5.0,18.797113893856185
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,7,29,29,2,19,,27.381583452864593,34.53116578053161
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,6,13,13,3,27,,42.896689524267856,50.83748777479191
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,255,José Rosas Moreno-Guillermo Prieto,2,4,4,1,32,,5.0,18.797113893856185
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,7,29,29,2,19,,27.381583452864593,34.53116578053161
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,6,13,13,3,27,,42.896689524267856,50.83748777479191
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,20,29,29,1,32,14.575000047683716,5.0,13.584469559008408
-Gemelo (voraz),2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,14,16,19,3,27,9.344000160694122,26.330563258159113,37.15848514494567
-Gemelo (voraz),3,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,12,27,30,7,24,6.777999699115753,46.65769686542175,54.48974857477026
+Regla umbral 90/10,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,6,13,13,1,32,,5.0,13.946992603070793
+Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,8,29,29,1,19,,22.5314621620792,29.68104448974622
+Regla umbral 85/15,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,6,13,13,1,32,,5.0,13.946992603070793
+Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,8,29,29,1,19,,22.5314621620792,29.68104448974622
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,10,27,27,3,27,,41.315764256870466,52.69591448779157
+Regla umbral 80/20,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,6,13,13,1,32,,5.0,13.946992603070793
+Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,8,29,29,1,19,,22.5314621620792,29.68104448974622
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,10,27,27,3,27,,41.315764256870466,52.69591448779157
+Regla umbral 75/25,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,6,13,13,1,32,,5.0,13.946992603070793
+Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,8,29,29,1,19,,22.5314621620792,29.68104448974622
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,10,27,27,3,27,,41.315764256870466,52.69591448779157
+Regla umbral 70/30,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,6,13,13,1,32,,5.0,13.946992603070793
+Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,8,29,29,1,19,,22.5314621620792,29.68104448974622
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,10,27,27,3,27,,41.315764256870466,52.69591448779157
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,20,29,29,1,32,16.94499945640564,5.0,13.584469559008408
+Gemelo (voraz),2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,16,24,29,3,27,8.550999522209167,25.01557784078768,34.514789561263754
+Gemelo (voraz),3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,11,13,19,9,30,6.29800021648407,45.34271144805031,51.724424240742295
