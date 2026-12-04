@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,14,14,0,29,,5.0,13.678659987005002
-Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,26,27,0,26,,20.76350193668597,28.265985479184984
-Regla umbral 90/10,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,7,16,17,1,20,,37.591512973632675,47.39272538272958
-Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,14,14,0,29,,5.0,13.678659987005002
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,26,27,0,26,,20.76350193668597,28.265985479184984
-Regla umbral 85/15,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,7,16,17,1,20,,37.591512973632675,47.39272538272958
-Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,14,14,0,29,,5.0,13.678659987005002
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,26,27,0,26,,20.76350193668597,28.265985479184984
-Regla umbral 80/20,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,7,16,17,1,20,,37.591512973632675,47.39272538272958
-Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,14,14,0,29,,5.0,13.678659987005002
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,26,27,0,26,,20.76350193668597,28.265985479184984
-Regla umbral 75/25,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,7,16,17,1,20,,37.591512973632675,47.39272538272958
-Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,14,14,0,29,,5.0,13.678659987005002
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,26,27,0,26,,20.76350193668597,28.265985479184984
-Regla umbral 70/30,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,7,16,17,1,20,,37.591512973632675,47.39272538272958
-Gemelo (voraz),1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,10,14,15,0,26,7.178999900817871,5.0,12.254171155427827
-Gemelo (voraz),2,116,Londres-Roma,085,Rosas Moreno - Sullivan,8,16,17,2,13,5.0350000858306885,21.57969864987552,30.892988042307874
-Gemelo (voraz),3,113,General Prim-Versalles,041,Reforma - Av. de la República,6,14,14,0,29,3.593000054359436,40.75850901704382,49.437169004048826
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,012,Río Lerma - Villalongín,7,28,30,0,14,,5.0,12.498286828110192
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,13,28,30,1,28,,24.717502186359795,36.793905432146396
+Regla umbral 90/10,3,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,49.52657313375246,60.65244168424765
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,012,Río Lerma - Villalongín,7,28,30,0,14,,5.0,12.498286828110192
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,13,28,30,1,28,,24.717502186359795,36.793905432146396
+Regla umbral 85/15,3,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,49.52657313375246,60.65244168424765
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,012,Río Lerma - Villalongín,7,28,30,0,14,,5.0,12.498286828110192
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,13,28,30,1,28,,24.717502186359795,36.793905432146396
+Regla umbral 80/20,3,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,49.52657313375246,60.65244168424765
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,012,Río Lerma - Villalongín,7,28,30,0,14,,5.0,12.498286828110192
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,13,28,30,1,28,,24.717502186359795,36.793905432146396
+Regla umbral 75/25,3,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,49.52657313375246,60.65244168424765
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,012,Río Lerma - Villalongín,7,28,30,0,14,,5.0,12.498286828110192
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,13,28,30,1,28,,24.717502186359795,36.793905432146396
+Regla umbral 70/30,3,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,49.52657313375246,60.65244168424765
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,012,Río Lerma - Villalongín,10,28,30,0,14,6.028000116348267,5.0,12.498286828110192
+Gemelo (voraz),2,086,Sullivan-Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,8,11,15,1,28,4.57699990272522,18.83858779581611,28.630180240625524
+Gemelo (voraz),3,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,15,17,1,12,3.652999997138977,40.12918234417234,49.442471736604695
