@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 04/12/2026 12:27 (hora de Ciudad de México).
+Página actualizada automáticamente el 04/12/2026 12:41 (hora de Ciudad de México).
 
-## Último pronóstico: 04/12 12:27 a 13:27
+## Último pronóstico: 04/12 12:41 a 13:41
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 04/12/2026 12:27 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**18.9 °C** · sin lluvia · viento 2 km/h · día hábil
+**20.1 °C** · sin lluvia · viento 3 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 263 Sadi Carnot - Gómez Farias | 0 / 26 | 1.00 | 0.00 | 0-3 |
-| 116 Londres-Roma | 18 / 18 | 0.00 | 0.99 | 13-18 |
-| 012 Río Lerma - Villalongín | 0 / 14 | 0.98 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 7 / 7 | 0.07 | 0.97 | 2-7 |
-| 118 Liverpool-Dinamarca | 18 / 18 | 0.00 | 0.96 | 9-17 |
-| 114 Lucerna-Abraham González | 16 / 17 | 0.00 | 0.84 | 14-17 |
-| 041 Reforma - Av. de la Repúblic | 1 / 29 | 0.79 | 0.00 | 0-4 |
-| 555 Ribera de San Cosme - Insurg | 3 / 29 | 0.77 | 0.00 | 0-5 |
-| 086 Sullivan-Insurgentes | 1 / 15 | 0.76 | 0.00 | 0-5 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 20 | 0.72 | 0.00 | 0-4 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 26 | 0.99 | 0.00 | 0-3 |
+| 114 Lucerna-Abraham González | 16 / 16 | 0.00 | 0.99 | 12-16 |
+| 003 Reforma - Insurgentes | 0 / 29 | 0.98 | 0.00 | 0-6 |
+| 026 Reforma - Versalles | 12 / 12 | 0.00 | 0.98 | 8-12 |
+| 115 Roma-Dinamarca | 23 / 23 | 0.00 | 0.95 | 16-23 |
+| 119 Turín-Abraham González | 22 / 23 | 0.00 | 0.87 | 19-23 |
+| 555 Ribera de San Cosme - Insurg | 2 / 30 | 0.84 | 0.00 | 0-5 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 20 | 0.80 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 1 / 29 | 0.78 | 0.00 | 0-6 |
+| 117 Londres-Nápoles | 25 / 26 | 0.00 | 0.72 | 18-26 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 116 (18/18) a 555 (3/29)
-2. Llevar **8 bicis** de 114 (16/17) a 012 (0/14)
-3. Llevar **7 bicis** de 118 (18/18) a 041 (1/29)
+1. Llevar **11 bicis** de 114 (16/16) a 003 (0/29)
+2. Llevar **13 bicis** de 119 (22/23) a 555 (2/30)
+3. Llevar **11 bicis** de 115 (23/23) a 256 (2/20)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1249 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1250 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
