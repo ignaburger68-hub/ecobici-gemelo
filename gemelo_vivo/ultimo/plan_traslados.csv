@@ -1,15 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
-Regla umbral 85/15,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
-Regla umbral 80/20,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
-Regla umbral 80/20,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,10,10,2,13,,21.746976068781358,34.98223475631531
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,6,20,20,3,19,,47.76924270529402,57.6146778169782
-Regla umbral 75/25,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
-Regla umbral 75/25,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,10,10,2,13,,21.746976068781358,34.98223475631531
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,6,20,20,3,19,,47.76924270529402,57.6146778169782
-Regla umbral 70/30,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
-Regla umbral 70/30,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,10,10,2,13,,21.746976068781358,34.98223475631531
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,6,20,20,3,19,,47.76924270529402,57.6146778169782
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,15,33,34,3,19,12.869999170303345,5.0,16.638802872525986
-Gemelo (voraz),2,260,Av. Juárez-Balderas,113,General Prim-Versalles,8,20,20,0,11,7.524000406265259,26.484237984210164,36.09397199023177
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,11,30,30,11,28,6.74499973654747,45.84590126501291,54.42201443234901
+Regla umbral 80/20,1,008,Reforma - General Prim,113,General Prim-Versalles,4,16,16,2,13,,5.0,12.099680277735938
+Regla umbral 75/25,1,008,Reforma - General Prim,113,General Prim-Versalles,4,16,16,2,13,,5.0,12.099680277735938
+Regla umbral 75/25,2,041,Reforma - Av. de la República,012,Río Lerma - Villalongín,4,30,30,3,14,,20.77834026474094,32.247266029823024
+Regla umbral 70/30,1,008,Reforma - General Prim,113,General Prim-Versalles,4,16,16,2,13,,5.0,12.099680277735938
+Regla umbral 70/30,2,041,Reforma - Av. de la República,012,Río Lerma - Villalongín,4,30,30,3,14,,20.77834026474094,32.247266029823024
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,13,32,34,6,20,9.113999664783478,5.0,16.638802872525986
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,11,31,32,13,29,6.703000247478485,26.136430762758003,33.63891430525702
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,113,General Prim-Versalles,8,31,31,2,13,5.791999638080597,42.215027472593114,51.966956747374255
