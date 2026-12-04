@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 04/12/2026 05:47 (hora de Ciudad de México).
+Página actualizada automáticamente el 04/12/2026 06:01 (hora de Ciudad de México).
 
-## Último pronóstico: 03/12 22:56 a 23:56
+## Último pronóstico: 04/12 06:01 a 07:01
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,35 @@ Página actualizada automáticamente el 04/12/2026 05:47 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**11.4 °C** · sin lluvia · viento 4 km/h · día hábil
+**9.7 °C** · sin lluvia · viento 0 km/h · día hábil
 
-El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | normal (±1 °C) | 0.944 | 0.951 |
+| temperatura | más cálido (1 a 3 °C) | 1.019 | 1.036 |
 | viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 112 Av. Morelos-Abraham González | 20 / 20 | 0.00 | 0.99 | 18-20 |
-| 107-108 Tolsa-Balderas | 4 / 4 | 0.11 | 0.99 | 2-4 |
-| 048 Independencia - Azueta | 11 / 11 | 0.01 | 0.97 | 6-11 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.97 | 16-20 |
-| 116 Londres-Roma | 19 / 19 | 0.00 | 0.96 | 13-19 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.89 | 27-30 |
-| 450 Ramos Arizpe- Av México Teno | 30 / 31 | 0.00 | 0.88 | 29-31 |
-| 031 Hamburgo - Insurgentes | 1 / 33 | 0.85 | 0.00 | 1-7 |
-| 113 General Prim-Versalles | 1 / 13 | 0.79 | 0.00 | 0-3 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.67 | 0.00 | 0-3 |
+| 113 General Prim-Versalles | 0 / 12 | 1.00 | 0.00 | 0-3 |
+| 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.99 | 8-11 |
+| 107-108 Tolsa-Balderas | 2 / 2 | 0.98 | 0.99 | 0-1 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.97 | 13-20 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.97 | 0.00 | 1-8 |
+| 085 Rosas Moreno - Sullivan | 11 / 13 | 0.00 | 0.56 | 9-13 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.50 | 26-30 |
+| 270 De la República-Ponciano Arr | 24 / 28 | 0.00 | 0.32 | 23-28 |
+| 119 Turín-Abraham González | 24 / 26 | 0.00 | 0.24 | 21-26 |
+| 031 Hamburgo - Insurgentes | 2 / 33 | 0.19 | 0.00 | 1-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 450 (30/31) a 031 (1/33)
-2. Llevar **8 bicis** de 098 (29/30) a 113 (1/13)
-3. Llevar **14 bicis** de 555 (32/35) a 010 (2/23)
+1. Llevar **5 bicis** de 048 (11/11) a 113 (0/12)
+2. Llevar **6 bicis** de 085 (11/13) a 256 (7/20)
+3. Llevar **4 bicis** de 260 (20/20) a 118 (0/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
