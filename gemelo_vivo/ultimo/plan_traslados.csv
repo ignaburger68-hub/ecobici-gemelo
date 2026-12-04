@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,010,Reforma - Ramírez,4,9,9,0,24,,5.0,14.624981443743394
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,19,20,0,13,,23.78094289978704,36.80325492503018
-Regla umbral 90/10,3,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,12,28,30,1,27,,45.41083997365574,55.73853270617854
-Regla umbral 85/15,1,048,Independencia - Azueta,010,Reforma - Ramírez,4,9,9,0,24,,5.0,14.624981443743394
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,19,20,0,13,,23.78094289978704,36.80325492503018
-Regla umbral 85/15,3,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,12,28,30,1,27,,45.41083997365574,55.73853270617854
-Regla umbral 80/20,1,048,Independencia - Azueta,010,Reforma - Ramírez,4,9,9,0,24,,5.0,14.624981443743394
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,19,20,0,13,,23.78094289978704,36.80325492503018
-Regla umbral 80/20,3,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,12,28,30,1,27,,45.41083997365574,55.73853270617854
-Regla umbral 75/25,1,048,Independencia - Azueta,010,Reforma - Ramírez,4,9,9,0,24,,5.0,14.624981443743394
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,19,20,0,13,,23.78094289978704,36.80325492503018
-Regla umbral 75/25,3,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,12,28,30,1,27,,45.41083997365574,55.73853270617854
-Regla umbral 70/30,1,048,Independencia - Azueta,010,Reforma - Ramírez,4,9,9,0,24,,5.0,14.624981443743394
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,19,20,0,13,,23.78094289978704,36.80325492503018
-Regla umbral 70/30,3,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,12,28,30,1,27,,45.41083997365574,55.73853270617854
-Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,16,19,20,0,24,13.976999759674072,5.0,14.155961456043645
-Gemelo (voraz),2,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,7,9,9,0,13,7.57800030708313,23.78094289978704,37.384030864020716
-Gemelo (voraz),3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,8,29,33,2,13,4.439999938011169,49.02505156444502,60.43240578356255
+Regla umbral 90/10,1,048,Independencia - Azueta,450,Ramos Arizpe- Av México Tenochtitlan,4,9,9,2,29,,5.0,14.046216979583118
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,10,20,20,2,27,,22.034730538118477,34.78082423726919
+Regla umbral 85/15,1,048,Independencia - Azueta,450,Ramos Arizpe- Av México Tenochtitlan,4,9,9,2,29,,5.0,14.046216979583118
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,10,20,20,2,27,,22.034730538118477,34.78082423726919
+Regla umbral 85/15,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,15,2,20,,42.83417046292126,50.579860516530914
+Regla umbral 80/20,1,048,Independencia - Azueta,450,Ramos Arizpe- Av México Tenochtitlan,4,9,9,2,29,,5.0,14.046216979583118
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,10,20,20,2,27,,22.034730538118477,34.78082423726919
+Regla umbral 80/20,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,15,2,20,,42.83417046292126,50.579860516530914
+Regla umbral 75/25,1,048,Independencia - Azueta,450,Ramos Arizpe- Av México Tenochtitlan,4,9,9,2,29,,5.0,14.046216979583118
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,10,20,20,2,27,,22.034730538118477,34.78082423726919
+Regla umbral 75/25,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,15,2,20,,42.83417046292126,50.579860516530914
+Regla umbral 70/30,1,048,Independencia - Azueta,450,Ramos Arizpe- Av México Tenochtitlan,4,9,9,2,29,,5.0,14.046216979583118
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,10,20,20,2,27,,22.034730538118477,34.78082423726919
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,15,2,20,,42.83417046292126,50.579860516530914
+Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,14,20,20,6,24,9.871000289916992,5.0,14.155961456043645
+Gemelo (voraz),2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,10,14,15,13,26,7.203999996185303,21.461079156460354,27.93948244430713
+Gemelo (voraz),3,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,6,9,9,2,20,5.305000066757202,40.350537028059904,52.029068006639804
