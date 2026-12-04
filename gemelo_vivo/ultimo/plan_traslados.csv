@@ -1,19 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,7,30,30,0,15,,5.0,16.192741211341254
-Regla umbral 90/10,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,5,10,10,1,13,,28.487056611157122,41.72231529869107
-Regla umbral 90/10,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,10,10,1,11,,53.93351406290137,62.13305934379325
-Regla umbral 85/15,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,7,30,30,0,15,,5.0,16.192741211341254
-Regla umbral 85/15,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,5,10,10,1,13,,28.487056611157122,41.72231529869107
-Regla umbral 85/15,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,10,10,1,11,,53.93351406290137,62.13305934379325
-Regla umbral 80/20,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,7,30,30,0,15,,5.0,16.192741211341254
-Regla umbral 80/20,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,5,10,10,1,13,,28.487056611157122,41.72231529869107
-Regla umbral 80/20,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,10,10,1,11,,53.93351406290137,62.13305934379325
-Regla umbral 75/25,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,7,30,30,0,15,,5.0,16.192741211341254
-Regla umbral 75/25,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,5,10,10,1,13,,28.487056611157122,41.72231529869107
-Regla umbral 75/25,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,10,10,1,11,,53.93351406290137,62.13305934379325
-Regla umbral 70/30,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,7,30,30,0,15,,5.0,16.192741211341254
-Regla umbral 70/30,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,5,10,10,1,13,,28.487056611157122,41.72231529869107
-Regla umbral 70/30,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,10,10,1,11,,53.93351406290137,62.13305934379325
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,14,29,31,2,20,11.675999879837036,5.0,16.638802872525986
-Gemelo (voraz),2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,11,17,20,0,15,8.886000037193298,26.484237984210164,38.821530496639795
-Gemelo (voraz),3,107-108,Tolsa-Balderas,113,General Prim-Versalles,8,10,10,1,11,6.6089999079704285,48.49805832516803,56.697603606059914
+Regla umbral 90/10,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
+Regla umbral 85/15,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
+Regla umbral 80/20,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
+Regla umbral 80/20,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,10,10,2,13,,21.746976068781358,34.98223475631531
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,6,20,20,3,19,,47.76924270529402,57.6146778169782
+Regla umbral 75/25,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
+Regla umbral 75/25,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,10,10,2,13,,21.746976068781358,34.98223475631531
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,6,20,20,3,19,,47.76924270529402,57.6146778169782
+Regla umbral 70/30,1,008,Reforma - General Prim,113,General Prim-Versalles,5,16,16,0,11,,5.0,12.099680277735938
+Regla umbral 70/30,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,10,10,2,13,,21.746976068781358,34.98223475631531
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,6,20,20,3,19,,47.76924270529402,57.6146778169782
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,15,33,34,3,19,12.869999170303345,5.0,16.638802872525986
+Gemelo (voraz),2,260,Av. Juárez-Balderas,113,General Prim-Versalles,8,20,20,0,11,7.524000406265259,26.484237984210164,36.09397199023177
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,11,30,30,11,28,6.74499973654747,45.84590126501291,54.42201443234901
