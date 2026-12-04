@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 04/12/2026 06:01 (hora de Ciudad de México).
+Página actualizada automáticamente el 04/12/2026 06:16 (hora de Ciudad de México).
 
-## Último pronóstico: 04/12 06:01 a 07:01
+## Último pronóstico: 04/12 06:16 a 07:16
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 0 / 12 | 1.00 | 0.00 | 0-3 |
-| 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.99 | 8-11 |
-| 107-108 Tolsa-Balderas | 2 / 2 | 0.98 | 0.99 | 0-1 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.97 | 13-20 |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.97 | 0.00 | 1-8 |
-| 085 Rosas Moreno - Sullivan | 11 / 13 | 0.00 | 0.56 | 9-13 |
-| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.50 | 26-30 |
-| 270 De la República-Ponciano Arr | 24 / 28 | 0.00 | 0.32 | 23-28 |
-| 119 Turín-Abraham González | 24 / 26 | 0.00 | 0.24 | 21-26 |
-| 031 Hamburgo - Insurgentes | 2 / 33 | 0.19 | 0.00 | 1-7 |
+| 107-108 Tolsa-Balderas | 1 / 1 | 1.00 | 1.00 | 0-1 |
+| 113 General Prim-Versalles | 0 / 12 | 1.00 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.98 | 7-11 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.97 | 0.06 | 3-16 |
+| 085 Rosas Moreno - Sullivan | 11 / 13 | 0.00 | 0.63 | 8-13 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.47 | 25-30 |
+| 270 De la República-Ponciano Arr | 24 / 28 | 0.00 | 0.40 | 22-28 |
+| 260 Av. Juárez-Balderas | 19 / 20 | 0.00 | 0.32 | 9-19 |
+| 031 Hamburgo - Insurgentes | 2 / 33 | 0.30 | 0.00 | 1-8 |
+| 256 Gómez Farías-Sadi Carnot | 7 / 20 | 0.30 | 0.00 | 0-9 |
 
 ### Plan recomendado del camión
 
-1. Llevar **5 bicis** de 048 (11/11) a 113 (0/12)
-2. Llevar **6 bicis** de 085 (11/13) a 256 (7/20)
-3. Llevar **4 bicis** de 260 (20/20) a 118 (0/19)
+1. Llevar **5 bicis** de 085 (11/13) a 113 (0/12)
+2. Llevar **5 bicis** de 048 (11/11) a 256 (7/20)
+3. Llevar **14 bicis** de 270 (24/28) a 031 (2/33)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
