@@ -1,16 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
-Regla umbral 90/10,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,7,20,22,0,15,,22.32581384229765,33.39817502344336
-Regla umbral 85/15,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,7,20,22,0,15,,22.32581384229765,33.39817502344336
-Regla umbral 80/20,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,7,20,22,0,15,,22.32581384229765,33.39817502344336
-Regla umbral 75/25,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,7,20,22,0,15,,22.32581384229765,33.39817502344336
-Regla umbral 75/25,3,020,Reforma- Río Támesis,263,Sadi Carnot - Gómez Farias,5,14,18,2,27,,39.472630689925154,47.75808796568401
-Regla umbral 70/30,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,7,20,22,0,15,,22.32581384229765,33.39817502344336
-Regla umbral 70/30,3,020,Reforma- Río Támesis,263,Sadi Carnot - Gómez Farias,5,14,18,2,27,,39.472630689925154,47.75808796568401
-Gemelo (voraz),1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,12,12,12,2,27,15.330999374389648,5.0,14.053298601902974
-Gemelo (voraz),2,116,Londres-Roma,086,Sullivan-Insurgentes,10,14,18,0,15,8.175999641418457,23.378826096350668,30.834156889081775
-Gemelo (voraz),3,117,Londres-Nápoles,012,Río Lerma - Villalongín,7,9,22,1,13,3.9820001125335693,38.9435288235397,46.96453727362307
+Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,5,11,11,0,29,,5.0,13.678659987005002
+Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,5,11,11,0,29,,5.0,13.678659987005002
+Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,5,11,11,0,29,,5.0,13.678659987005002
+Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,5,11,11,0,29,,5.0,13.678659987005002
+Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,5,11,11,0,29,,5.0,13.678659987005002
+Gemelo (voraz),1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,10,11,11,1,26,12.395999431610107,5.0,14.053298601902974
+Gemelo (voraz),2,117,Londres-Nápoles,086,Sullivan-Insurgentes,10,12,23,0,15,6.316999793052673,24.41673035250476,32.52610228696268
+Gemelo (voraz),3,118,Liverpool-Dinamarca,555,Ribera de San Cosme - Insurgentes Centro,9,12,18,2,31,4.84799987077713,40.641412207752076,53.25802210423478
