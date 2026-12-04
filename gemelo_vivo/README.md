@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 04/12/2026 06:59 (hora de Ciudad de México).
+Página actualizada automáticamente el 04/12/2026 07:13 (hora de Ciudad de México).
 
-## Último pronóstico: 04/12 06:59 a 07:59
+## Último pronóstico: 04/12 07:13 a 08:13
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 04/12/2026 06:59 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**9.9 °C** · sin lluvia · viento 0 km/h · día hábil
+**10.1 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 107-108 Tolsa-Balderas | 3 / 3 | 0.98 | 0.90 | 0-2 |
-| 263 Sadi Carnot - Gómez Farias | 2 / 27 | 0.83 | 0.00 | 0-2 |
-| 041 Reforma - Av. de la Repúblic | 1 / 29 | 0.76 | 0.00 | 0-4 |
-| 086 Sullivan-Insurgentes | 5 / 15 | 0.65 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 10 / 11 | 0.00 | 0.65 | 6-11 |
-| 085 Rosas Moreno - Sullivan | 11 / 13 | 0.00 | 0.60 | 6-13 |
-| 012 Río Lerma - Villalongín | 10 / 13 | 0.00 | 0.60 | 7-13 |
-| 256 Gómez Farías-Sadi Carnot | 7 / 20 | 0.40 | 0.00 | 0-8 |
-| 270 De la República-Ponciano Arr | 24 / 28 | 0.00 | 0.38 | 20-28 |
-| 555 Ribera de San Cosme - Insurg | 15 / 35 | 0.31 | 0.00 | 0-13 |
+| 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.97 | 6-11 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 27 | 0.97 | 0.00 | 0-1 |
+| 107-108 Tolsa-Balderas | 5 / 5 | 0.96 | 0.86 | 0-2 |
+| 086 Sullivan-Insurgentes | 3 / 14 | 0.92 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 12 / 13 | 0.01 | 0.84 | 5-12 |
+| 041 Reforma - Av. de la Repúblic | 3 / 29 | 0.84 | 0.00 | 0-3 |
+| 256 Gómez Farías-Sadi Carnot | 7 / 20 | 0.51 | 0.00 | 0-7 |
+| 450 Ramos Arizpe- Av México Teno | 28 / 30 | 0.00 | 0.18 | 17-26 |
+| 020 Reforma- Río Támesis | 11 / 19 | 0.00 | 0.17 | 10-19 |
+| 118 Liverpool-Dinamarca | 4 / 19 | 0.01 | 0.15 | 6-18 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 012 (10/13) a 263 (2/27)
-2. Llevar **6 bicis** de 085 (11/13) a 086 (5/15)
-3. Llevar **14 bicis** de 270 (24/28) a 041 (1/29)
+1. Llevar **8 bicis** de 012 (12/13) a 086 (3/14)
+2. Llevar **7 bicis** de 048 (11/11) a 263 (1/27)
+3. Llevar **13 bicis** de 450 (28/30) a 041 (3/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1226 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1227 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |

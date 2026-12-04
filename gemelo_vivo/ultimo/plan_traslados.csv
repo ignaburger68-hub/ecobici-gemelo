@@ -1,18 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,1,3,3,1,29,,5.0,14.711637610630966
-Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,11,27,29,2,27,,21.691491027397646,30.267604194733742
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,1,3,3,1,29,,5.0,14.711637610630966
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,11,27,29,2,27,,21.691491027397646,30.267604194733742
-Regla umbral 85/15,3,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,10,11,2,19,,41.84974497127623,54.144060371092095
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,1,3,3,1,29,,5.0,14.711637610630966
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,11,27,29,2,27,,21.691491027397646,30.267604194733742
-Regla umbral 80/20,3,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,10,11,2,19,,41.84974497127623,54.144060371092095
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,1,3,3,1,29,,5.0,14.711637610630966
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,11,27,29,2,27,,21.691491027397646,30.267604194733742
-Regla umbral 75/25,3,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,10,11,2,19,,41.84974497127623,54.144060371092095
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,1,3,3,1,29,,5.0,14.711637610630966
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,11,27,29,2,27,,21.691491027397646,30.267604194733742
-Regla umbral 70/30,3,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,10,11,2,19,,41.84974497127623,54.144060371092095
-Gemelo (voraz),1,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,7,10,13,2,27,3.7279999256134033,5.0,12.940798250524052
-Gemelo (voraz),2,085,Rosas Moreno - Sullivan,086,Sullivan-Insurgentes,6,11,13,5,15,3.3259998559951782,20.476198576960286,27.45226919665017
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,14,24,28,1,29,3.1720001101493835,36.30012743519868,43.38496938487965
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,2,5,5,1,27,,5.0,17.099547390350327
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,2,5,5,1,27,,5.0,17.099547390350327
+Regla umbral 85/15,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,3,29,,28.681688166892815,35.90625471443278
+Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,9,28,30,3,24,,42.88610813119946,54.20576888418872
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,2,5,5,1,27,,5.0,17.099547390350327
+Regla umbral 80/20,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,3,29,,28.681688166892815,35.90625471443278
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,9,28,30,3,24,,42.88610813119946,54.20576888418872
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,2,5,5,1,27,,5.0,17.099547390350327
+Regla umbral 75/25,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,3,29,,28.681688166892815,35.90625471443278
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,9,28,30,3,24,,42.88610813119946,54.20576888418872
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,263,Sadi Carnot - Gómez Farias,2,5,5,1,27,,5.0,17.099547390350327
+Regla umbral 70/30,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,3,29,,28.681688166892815,35.90625471443278
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,9,28,30,3,24,,42.88610813119946,54.20576888418872
+Gemelo (voraz),1,012,Río Lerma - Villalongín,086,Sullivan-Insurgentes,8,12,13,3,14,6.206999897956848,5.0,11.340300967705922
+Gemelo (voraz),2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,7,11,11,1,27,4.665999889373779,23.235281392215455,34.81742216875794
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,30,3,29,4.06799990683794,43.39353533609404,50.37338875286072
