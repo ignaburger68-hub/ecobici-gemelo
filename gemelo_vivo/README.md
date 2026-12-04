@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 04/12/2026 09:21 (hora de Ciudad de México).
+Página actualizada automáticamente el 04/12/2026 09:35 (hora de Ciudad de México).
 
-## Último pronóstico: 04/12 09:21 a 10:21
+## Último pronóstico: 04/12 09:35 a 10:35
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 04/12/2026 09:21 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**13.8 °C** · sin lluvia · viento 2 km/h · día hábil
+**15.8 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 11 / 11 | 0.00 | 1.00 | 9-11 |
-| 086 Sullivan-Insurgentes | 0 / 15 | 0.99 | 0.00 | 0-3 |
-| 020 Reforma- Río Támesis | 1 / 20 | 0.81 | 0.00 | 0-6 |
-| 263 Sadi Carnot - Gómez Farias | 1 / 27 | 0.77 | 0.00 | 0-2 |
-| 041 Reforma - Av. de la Repúblic | 1 / 29 | 0.77 | 0.00 | 0-4 |
-| 117 Londres-Nápoles | 22 / 26 | 0.00 | 0.75 | 22-26 |
-| 555 Ribera de San Cosme - Insurg | 3 / 31 | 0.71 | 0.00 | 0-5 |
-| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.70 | 0.00 | 0-6 |
-| 255 José Rosas Moreno-Guillermo  | 2 / 31 | 0.57 | 0.00 | 0-4 |
-| 114 Lucerna-Abraham González | 12 / 18 | 0.00 | 0.55 | 12-18 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 26 | 1.00 | 0.00 | 0-2 |
+| 113 General Prim-Versalles | 11 / 11 | 0.00 | 0.99 | 9-11 |
+| 041 Reforma - Av. de la Repúblic | 0 / 29 | 0.99 | 0.00 | 0-3 |
+| 003 Reforma - Insurgentes | 0 / 29 | 0.98 | 0.00 | 0-6 |
+| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.97 | 0.00 | 0-6 |
+| 117 Londres-Nápoles | 19 / 26 | 0.00 | 0.76 | 22-26 |
+| 114 Lucerna-Abraham González | 15 / 18 | 0.00 | 0.74 | 14-18 |
+| 012 Río Lerma - Villalongín | 1 / 13 | 0.72 | 0.01 | 1-7 |
+| 020 Reforma- Río Támesis | 1 / 20 | 0.70 | 0.00 | 0-5 |
+| 555 Ribera de San Cosme - Insurg | 4 / 31 | 0.64 | 0.00 | 0-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **11 bicis** de 117 (22/26) a 086 (0/15)
-2. Llevar **8 bicis** de 113 (11/11) a 555 (3/31)
-3. Llevar **9 bicis** de 114 (12/18) a 041 (1/29)
+1. Llevar **8 bicis** de 113 (11/11) a 041 (0/29)
+2. Llevar **15 bicis** de 117 (19/26) a 263 (0/26)
+3. Llevar **10 bicis** de 114 (15/18) a 555 (4/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1236 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1237 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |

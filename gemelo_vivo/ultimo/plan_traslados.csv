@@ -1,16 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,5,11,11,0,15,,5.0,12.891566616719892
-Regla umbral 85/15,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,5,11,11,0,15,,5.0,12.891566616719892
-Regla umbral 85/15,2,116,Londres-Roma,041,Reforma - Av. de la República,7,16,18,1,29,,20.346897409451,30.419528068892102
-Regla umbral 80/20,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,5,11,11,0,15,,5.0,12.891566616719892
-Regla umbral 80/20,2,116,Londres-Roma,041,Reforma - Av. de la República,7,16,18,1,29,,20.346897409451,30.419528068892102
-Regla umbral 80/20,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,9,22,26,1,27,,42.65507511128153,53.018506861883324
-Regla umbral 75/25,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,5,11,11,0,15,,5.0,12.891566616719892
-Regla umbral 75/25,2,116,Londres-Roma,041,Reforma - Av. de la República,7,16,18,1,29,,20.346897409451,30.419528068892102
-Regla umbral 75/25,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,9,22,26,1,27,,42.65507511128153,53.018506861883324
-Regla umbral 70/30,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,5,11,11,0,15,,5.0,12.891566616719892
-Regla umbral 70/30,2,116,Londres-Roma,041,Reforma - Av. de la República,7,16,18,1,29,,20.346897409451,30.419528068892102
-Regla umbral 70/30,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,9,22,26,1,27,,42.65507511128153,53.018506861883324
-Gemelo (voraz),1,117,Londres-Nápoles,086,Sullivan-Insurgentes,11,22,26,0,15,8.256000280380249,5.0,13.109371934457926
-Gemelo (voraz),2,113,General Prim-Versalles,555,Ribera de San Cosme - Insurgentes Centro,8,11,11,3,31,6.367000102996826,21.000938551177818,31.773888668258746
-Gemelo (voraz),3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,12,18,1,29,3.4850000143051147,43.412691540784735,52.54391711598262
+Regla umbral 90/10,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,29,,5.0,12.366062645032592
+Regla umbral 85/15,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,29,,5.0,12.366062645032592
+Regla umbral 85/15,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,7,16,18,0,26,,19.215463573840786,28.54099106828848
+Regla umbral 80/20,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,29,,5.0,12.366062645032592
+Regla umbral 80/20,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,7,16,18,0,26,,19.215463573840786,28.54099106828848
+Regla umbral 80/20,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,6,15,18,0,29,,38.5022113507329,47.63343692593078
+Regla umbral 75/25,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,29,,5.0,12.366062645032592
+Regla umbral 75/25,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,7,16,18,0,26,,19.215463573840786,28.54099106828848
+Regla umbral 75/25,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,6,15,18,0,29,,38.5022113507329,47.63343692593078
+Regla umbral 70/30,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,29,,5.0,12.366062645032592
+Regla umbral 70/30,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,7,16,18,0,26,,19.215463573840786,28.54099106828848
+Regla umbral 70/30,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,6,15,18,0,29,,38.5022113507329,47.63343692593078
+Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,8,11,11,0,29,6.855000019073486,5.0,13.678659987005002
+Gemelo (voraz),2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,15,19,26,0,26,5.97599983215332,25.914207029394436,36.277638779996224
+Gemelo (voraz),3,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,15,18,4,31,4.451000213623047,46.23885906244064,57.877661934966625
