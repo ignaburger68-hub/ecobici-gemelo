@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 04/12/2026 17:28 (hora de Ciudad de México).
+Página actualizada automáticamente el 04/12/2026 17:42 (hora de Ciudad de México).
 
-## Último pronóstico: 04/12 17:28 a 18:28
+## Último pronóstico: 04/12 17:42 a 18:42
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 04/12/2026 17:28 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**18.9 °C** · sin lluvia · viento 4 km/h · día hábil
+**17.2 °C** · sin lluvia · viento 4 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 048 Independencia - Azueta | 9 / 9 | 0.00 | 1.00 | 5-9 |
-| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.99 | 0.00 | 0-4 |
-| 029 Reforma - Bucareli | 32 / 33 | 0.00 | 0.96 | 27-33 |
-| 086 Sullivan-Insurgentes | 13 / 14 | 0.04 | 0.95 | 4-13 |
-| 256 Gómez Farías-Sadi Carnot | 0 / 19 | 0.95 | 0.00 | 0-9 |
-| 010 Reforma - Ramírez | 1 / 22 | 0.95 | 0.00 | 0-7 |
-| 026 Reforma - Versalles | 1 / 11 | 0.82 | 0.03 | 0-8 |
-| 255 José Rosas Moreno-Guillermo  | 1 / 26 | 0.81 | 0.00 | 0-6 |
-| 115 Roma-Dinamarca | 8 / 23 | 0.74 | 0.00 | 0-5 |
-| 116 Londres-Roma | 14 / 16 | 0.01 | 0.67 | 6-15 |
+| 029 Reforma - Bucareli | 33 / 33 | 0.00 | 1.00 | 26-33 |
+| 048 Independencia - Azueta | 9 / 9 | 0.01 | 0.99 | 6-9 |
+| 260 Av. Juárez-Balderas | 17 / 20 | 0.00 | 0.95 | 16-20 |
+| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.94 | 0.00 | 0-6 |
+| 086 Sullivan-Insurgentes | 14 / 14 | 0.10 | 0.93 | 2-13 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 20 | 0.91 | 0.00 | 1-10 |
+| 031 Hamburgo - Insurgentes | 29 / 29 | 0.03 | 0.89 | 7-24 |
+| 012 Río Lerma - Villalongín | 3 / 13 | 0.87 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 1 / 12 | 0.86 | 0.03 | 0-7 |
+| 113 General Prim-Versalles | 4 / 14 | 0.80 | 0.00 | 0-4 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 029 (32/33) a 010 (1/22)
-2. Llevar **8 bicis** de 048 (9/9) a 085 (0/13)
-3. Llevar **9 bicis** de 086 (13/14) a 115 (8/23)
+1. Llevar **16 bicis** de 029 (33/33) a 115 (8/25)
+2. Llevar **11 bicis** de 260 (17/20) a 085 (1/13)
+3. Llevar **7 bicis** de 048 (9/9) a 012 (3/13)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1270 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1271 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
