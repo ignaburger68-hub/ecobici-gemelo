@@ -1,10 +1,13 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,8,30,30,2,20,,5.0,14.57684738457398
-Regla umbral 80/20,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,8,30,30,2,20,,5.0,14.57684738457398
-Regla umbral 75/25,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,8,30,30,2,20,,5.0,14.57684738457398
-Regla umbral 70/30,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,8,30,30,2,20,,5.0,14.57684738457398
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,3,28,28,4,15,,26.211567151698226,39.06411633426832
-Regla umbral 70/30,3,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,1,2,2,7,25,,52.112170154042325,63.50909952025294
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,031,Hamburgo - Insurgentes,17,27,29,7,25,15.132000088691711,5.0,17.628641696340626
-Gemelo (voraz),2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,16,18,19,8,27,13.041999787092209,31.12124370554271,41.949165592329265
-Gemelo (voraz),3,029,Reforma - Bucareli,115,Roma-Dinamarca,12,30,30,9,23,9.09100067615509,51.44837731280534,62.31805948132106
+Regla umbral 90/10,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 85/15,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 80/20,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 75/25,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,6,19,19,5,23,,25.439177487165022,37.620115315245215
+Regla umbral 75/25,3,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,1,2,2,6,26,,48.34192766398424,59.73885703019485
+Regla umbral 70/30,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,30,30,1,20,,5.0,14.57684738457398
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,6,19,19,5,23,,25.439177487165022,37.620115315245215
+Regla umbral 70/30,3,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,1,2,2,6,26,,48.34192766398424,59.73885703019485
+Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,17,19,19,5,23,17.30099856853485,5.0,17.18093782808019
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,031,Hamburgo - Insurgentes,18,28,29,6,26,15.903000712394714,28.42730775248197,41.055949448822595
+Gemelo (voraz),3,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,15,30,30,10,27,10.59600031375885,53.276795245230126,62.7760069657062
