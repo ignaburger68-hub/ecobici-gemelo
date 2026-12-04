@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,2,5,5,0,12,,5.0,13.199545280891883
-Regla umbral 90/10,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,11,11,1,19,,22.846841071937305,35.14115647175318
-Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,14,29,30,2,33,,47.341542522214255,60.1076040550214
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,2,5,5,0,12,,5.0,13.199545280891883
-Regla umbral 85/15,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,11,11,1,19,,22.846841071937305,35.14115647175318
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,14,29,30,2,33,,47.341542522214255,60.1076040550214
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,2,5,5,0,12,,5.0,13.199545280891883
-Regla umbral 80/20,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,11,11,1,19,,22.846841071937305,35.14115647175318
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,14,29,30,2,33,,47.341542522214255,60.1076040550214
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,2,5,5,0,12,,5.0,13.199545280891883
-Regla umbral 75/25,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,11,11,1,19,,22.846841071937305,35.14115647175318
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,14,29,30,2,33,,47.341542522214255,60.1076040550214
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,2,5,5,0,12,,5.0,13.199545280891883
-Regla umbral 70/30,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,11,11,1,19,,22.846841071937305,35.14115647175318
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,14,29,30,2,33,,47.341542522214255,60.1076040550214
-Gemelo (voraz),1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,11,11,6,15,2.1059998273849487,5.0,16.894980424509534
-Gemelo (voraz),2,085,Rosas Moreno - Sullivan,113,General Prim-Versalles,4,11,13,0,12,2.0149999856948853,23.871051044199422,33.73657201893538
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,7,24,28,7,20,1.5640000700950623,42.4465667724281,49.90816150507892
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,1,2,2,0,12,,5.0,13.199545280891883
+Regla umbral 90/10,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,1,28,,22.846841071937305,30.071407619477263
+Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,29,30,1,19,,37.05126103624394,49.25164708670502
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,1,2,2,0,12,,5.0,13.199545280891883
+Regla umbral 85/15,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,1,28,,22.846841071937305,30.071407619477263
+Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,29,30,1,19,,37.05126103624394,49.25164708670502
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,1,2,2,0,12,,5.0,13.199545280891883
+Regla umbral 80/20,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,1,28,,22.846841071937305,30.071407619477263
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,29,30,1,19,,37.05126103624394,49.25164708670502
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,1,2,2,0,12,,5.0,13.199545280891883
+Regla umbral 75/25,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,1,28,,22.846841071937305,30.071407619477263
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,29,30,1,19,,37.05126103624394,49.25164708670502
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,113,General Prim-Versalles,1,2,2,0,12,,5.0,13.199545280891883
+Regla umbral 70/30,2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,11,11,1,28,,22.846841071937305,30.071407619477263
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,29,30,1,19,,37.05126103624394,49.25164708670502
+Gemelo (voraz),1,048,Independencia - Azueta,041,Reforma - Av. de la República,6,11,11,1,28,3.2360000610351562,5.0,12.22456654753996
+Gemelo (voraz),2,085,Rosas Moreno - Sullivan,263,Sadi Carnot - Gómez Farias,6,11,13,4,27,2.1480000615119934,23.880514478957856,31.415914805394088
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,8,24,28,7,20,1.6749999523162842,38.9183983478931,46.379993080543926
