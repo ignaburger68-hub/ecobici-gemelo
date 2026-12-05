@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 05/12/2026 05:46 (hora de Ciudad de México).
+Página actualizada automáticamente el 05/12/2026 06:00 (hora de Ciudad de México).
 
-## Último pronóstico: 04/12 22:56 a 23:56
+## Último pronóstico: 05/12 06:00 a 07:00
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,34 @@ Página actualizada automáticamente el 05/12/2026 05:46 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**10.8 °C** · sin lluvia · viento 3 km/h · día hábil
+**6.7 °C** · sin lluvia · viento 0 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
-| lluvia | sin lluvia | 0.988 | 0.981 |
-| lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | normal (±1 °C) | 0.944 | 0.951 |
-| viento | < 5 km/h | 0.988 | 0.985 |
+| lluvia | sin lluvia | 0.991 | 0.996 |
+| lluvia previa | seco antes | 1.006 | 1.009 |
+| temperatura | normal (±1 °C) | 0.977 | 0.981 |
+| viento | < 5 km/h | 0.943 | 0.954 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 020 Reforma- Río Támesis | 0 / 19 | 1.00 | 0.00 | 0-0 |
-| 010 Reforma - Ramírez | 0 / 26 | 0.99 | 0.00 | 0-2 |
-| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.98 | 27-30 |
-| 003 Reforma - Insurgentes | 1 / 30 | 0.92 | 0.00 | 0-1 |
-| 029 Reforma - Bucareli | 1 / 34 | 0.91 | 0.00 | 0-3 |
-| 117 Londres-Nápoles | 1 / 28 | 0.89 | 0.00 | 0-2 |
-| 115 Roma-Dinamarca | 1 / 27 | 0.79 | 0.00 | 0-2 |
-| 008 Reforma - General Prim | 1 / 16 | 0.78 | 0.00 | 0-2 |
-| 119 Turín-Abraham González | 23 / 25 | 0.00 | 0.55 | 20-25 |
-| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.52 | 13-19 |
+| 048 Independencia - Azueta | 10 / 10 | 0.00 | 1.00 | 9-10 |
+| 107-108 Tolsa-Balderas | 23 / 23 | 0.00 | 1.00 | 22-23 |
+| 115 Roma-Dinamarca | 0 / 27 | 0.99 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 0 / 14 | 0.98 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 0 / 26 | 0.96 | 0.00 | 1-8 |
+| 003 Reforma - Insurgentes | 1 / 30 | 0.64 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 1 / 12 | 0.33 | 0.00 | 0-2 |
+| 020 Reforma- Río Támesis | 2 / 19 | 0.22 | 0.00 | 0-4 |
+| 117 Londres-Nápoles | 1 / 27 | 0.16 | 0.00 | 0-3 |
+| 119 Turín-Abraham González | 22 / 25 | 0.00 | 0.13 | 21-25 |
 
 ### Plan recomendado del camión
 
-1. Llevar **17 bicis** de 098 (30/30) a 020 (0/19)
-2. Llevar **12 bicis** de 119 (23/25) a 003 (1/30)
-3. Llevar **9 bicis** de 260 (18/19) a 029 (1/34)
+1. Llevar **10 bicis** de 107-108 (23/23) a 003 (1/30)
+2. Llevar **5 bicis** de 048 (10/10) a 115 (0/27)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
