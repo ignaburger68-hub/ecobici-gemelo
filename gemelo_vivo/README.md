@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 05/12/2026 06:15 (hora de Ciudad de México).
+Página actualizada automáticamente el 05/12/2026 06:29 (hora de Ciudad de México).
 
-## Último pronóstico: 05/12 06:15 a 07:15
+## Último pronóstico: 05/12 06:29 a 07:29
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 05/12/2026 06:15 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**6.7 °C** · sin lluvia · viento 0 km/h · día fin de semana
+**6.3 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -23,16 +23,16 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 048 Independencia - Azueta | 10 / 10 | 0.00 | 0.99 | 8-10 |
+| 048 Independencia - Azueta | 10 / 10 | 0.00 | 0.99 | 9-10 |
 | 115 Roma-Dinamarca | 0 / 27 | 0.99 | 0.00 | 0-3 |
 | 107-108 Tolsa-Balderas | 23 / 23 | 0.00 | 0.99 | 20-23 |
-| 010 Reforma - Ramírez | 0 / 26 | 0.97 | 0.00 | 0-5 |
-| 118 Liverpool-Dinamarca | 1 / 18 | 0.42 | 0.00 | 0-2 |
-| 012 Río Lerma - Villalongín | 1 / 12 | 0.39 | 0.00 | 0-2 |
-| 003 Reforma - Insurgentes | 2 / 30 | 0.38 | 0.00 | 0-3 |
-| 117 Londres-Nápoles | 1 / 27 | 0.25 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 1 / 14 | 0.22 | 0.00 | 0-4 |
-| 041 Reforma - Av. de la Repúblic | 2 / 29 | 0.20 | 0.00 | 1-5 |
+| 118 Liverpool-Dinamarca | 1 / 18 | 0.46 | 0.00 | 0-2 |
+| 003 Reforma - Insurgentes | 2 / 30 | 0.41 | 0.00 | 0-3 |
+| 031 Hamburgo - Insurgentes | 2 / 31 | 0.37 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 1 / 12 | 0.37 | 0.00 | 0-2 |
+| 117 Londres-Nápoles | 1 / 27 | 0.27 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 1 / 14 | 0.26 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.25 | 0.00 | 1-6 |
 
 ### Plan recomendado del camión
 
