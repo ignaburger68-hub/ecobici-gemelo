@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 05/12/2026 06:00 (hora de Ciudad de México).
+Página actualizada automáticamente el 05/12/2026 06:15 (hora de Ciudad de México).
 
-## Último pronóstico: 05/12 06:00 a 07:00
+## Último pronóstico: 05/12 06:15 a 07:15
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,21 +23,21 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 048 Independencia - Azueta | 10 / 10 | 0.00 | 1.00 | 9-10 |
-| 107-108 Tolsa-Balderas | 23 / 23 | 0.00 | 1.00 | 22-23 |
-| 115 Roma-Dinamarca | 0 / 27 | 0.99 | 0.00 | 0-4 |
-| 026 Reforma - Versalles | 0 / 14 | 0.98 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 0 / 26 | 0.96 | 0.00 | 1-8 |
-| 003 Reforma - Insurgentes | 1 / 30 | 0.64 | 0.00 | 0-3 |
-| 012 Río Lerma - Villalongín | 1 / 12 | 0.33 | 0.00 | 0-2 |
-| 020 Reforma- Río Támesis | 2 / 19 | 0.22 | 0.00 | 0-4 |
-| 117 Londres-Nápoles | 1 / 27 | 0.16 | 0.00 | 0-3 |
-| 119 Turín-Abraham González | 22 / 25 | 0.00 | 0.13 | 21-25 |
+| 048 Independencia - Azueta | 10 / 10 | 0.00 | 0.99 | 8-10 |
+| 115 Roma-Dinamarca | 0 / 27 | 0.99 | 0.00 | 0-3 |
+| 107-108 Tolsa-Balderas | 23 / 23 | 0.00 | 0.99 | 20-23 |
+| 010 Reforma - Ramírez | 0 / 26 | 0.97 | 0.00 | 0-5 |
+| 118 Liverpool-Dinamarca | 1 / 18 | 0.42 | 0.00 | 0-2 |
+| 012 Río Lerma - Villalongín | 1 / 12 | 0.39 | 0.00 | 0-2 |
+| 003 Reforma - Insurgentes | 2 / 30 | 0.38 | 0.00 | 0-3 |
+| 117 Londres-Nápoles | 1 / 27 | 0.25 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 1 / 14 | 0.22 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 2 / 29 | 0.20 | 0.00 | 1-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 107-108 (23/23) a 003 (1/30)
-2. Llevar **5 bicis** de 048 (10/10) a 115 (0/27)
+1. Llevar **7 bicis** de 107-108 (23/23) a 115 (0/27)
+2. Llevar **5 bicis** de 048 (10/10) a 003 (2/30)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
