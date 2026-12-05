@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,6,12,12,1,27,,5.0,11.730950023382425
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,29,30,1,26,,22.755097810448902,31.759224078714368
-Regla umbral 90/10,3,112,Av. Morelos-Abraham González,003,Reforma - Insurgentes,10,21,22,2,30,,38.650907335263014,47.42895215496759
-Regla umbral 85/15,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,6,12,12,1,27,,5.0,11.730950023382425
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,29,30,1,26,,22.755097810448902,31.759224078714368
-Regla umbral 85/15,3,112,Av. Morelos-Abraham González,003,Reforma - Insurgentes,10,21,22,2,30,,38.650907335263014,47.42895215496759
-Regla umbral 80/20,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,6,12,12,1,27,,5.0,11.730950023382425
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,29,30,1,26,,22.755097810448902,31.759224078714368
-Regla umbral 80/20,3,112,Av. Morelos-Abraham González,003,Reforma - Insurgentes,10,21,22,2,30,,38.650907335263014,47.42895215496759
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,6,12,12,1,27,,5.0,11.730950023382425
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,29,30,1,26,,22.755097810448902,31.759224078714368
-Regla umbral 75/25,3,112,Av. Morelos-Abraham González,003,Reforma - Insurgentes,10,21,22,2,30,,38.650907335263014,47.42895215496759
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,6,12,12,1,27,,5.0,11.730950023382425
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,29,30,1,26,,22.755097810448902,31.759224078714368
-Regla umbral 70/30,3,112,Av. Morelos-Abraham González,003,Reforma - Insurgentes,10,21,22,2,30,,38.650907335263014,47.42895215496759
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,18,29,30,1,26,6.550999879837036,5.0,14.004126268265464
-Gemelo (voraz),2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,12,16,1,27,4.374999761581421,21.309243968682175,27.787647256528953
-Gemelo (voraz),3,112,Av. Morelos-Abraham González,085,Rosas Moreno - Sullivan,7,21,22,1,15,3.259000062942505,37.41802452159891,48.29860808277546
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 90/10,2,112,Av. Morelos-Abraham González,008,Reforma - General Prim,7,21,22,1,16,,20.895809524814112,29.510733950524248
+Regla umbral 90/10,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,11,12,2,30,,36.516700311739044,43.26233099156554
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 85/15,2,112,Av. Morelos-Abraham González,008,Reforma - General Prim,7,21,22,1,16,,20.895809524814112,29.510733950524248
+Regla umbral 85/15,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,11,12,2,30,,36.516700311739044,43.26233099156554
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 80/20,2,112,Av. Morelos-Abraham González,008,Reforma - General Prim,7,21,22,1,16,,20.895809524814112,29.510733950524248
+Regla umbral 80/20,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,11,12,2,30,,36.516700311739044,43.26233099156554
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 75/25,2,112,Av. Morelos-Abraham González,008,Reforma - General Prim,7,21,22,1,16,,20.895809524814112,29.510733950524248
+Regla umbral 75/25,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,11,12,2,30,,36.516700311739044,43.26233099156554
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 70/30,2,112,Av. Morelos-Abraham González,008,Reforma - General Prim,7,21,22,1,16,,20.895809524814112,29.510733950524248
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,11,12,2,30,,36.516700311739044,43.26233099156554
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,19,30,30,0,26,8.625000238418579,5.0,14.004126268265464
+Gemelo (voraz),2,112,Av. Morelos-Abraham González,117,Londres-Nápoles,14,21,22,4,29,3.537999987602234,20.895809524814112,31.592615940804784
+Gemelo (voraz),3,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,16,21,2,27,2.552000045776367,44.87978799829618,57.06072582637637
