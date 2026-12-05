@@ -1,16 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,11,23,23,1,31,,5.0,15.51480561897548
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,11,23,23,1,31,,5.0,15.51480561897548
-Regla umbral 85/15,2,048,Independencia - Azueta,117,Londres-Nápoles,4,9,10,1,27,,27.103912703669916,40.44049267007938
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,11,23,23,1,31,,5.0,15.51480561897548
-Regla umbral 80/20,2,048,Independencia - Azueta,117,Londres-Nápoles,4,9,10,1,27,,27.103912703669916,40.44049267007938
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,25,31,1,16,,53.24535065089816,63.45237084288536
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,11,23,23,1,31,,5.0,15.51480561897548
-Regla umbral 75/25,2,048,Independencia - Azueta,117,Londres-Nápoles,4,9,10,1,27,,27.103912703669916,40.44049267007938
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,25,31,1,16,,53.24535065089816,63.45237084288536
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,11,23,23,1,31,,5.0,15.51480561897548
-Regla umbral 70/30,2,048,Independencia - Azueta,117,Londres-Nápoles,4,9,10,1,27,,27.103912703669916,40.44049267007938
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,25,31,1,16,,53.24535065089816,63.45237084288536
-Gemelo (voraz),1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,10,23,23,1,31,2.550999939441681,5.0,15.51480561897548
-Gemelo (voraz),2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,9,10,3,28,1.7909998893737793,27.103912703669916,34.32847925120988
-Gemelo (voraz),3,260,Av. Juárez-Balderas,119,Turín-Abraham González,7,15,19,2,23,0.9830000102519989,40.71019204390186,52.20711806467487
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
+Regla umbral 90/10,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
+Regla umbral 85/15,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
+Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,27,31,1,16,,44.97197985649321,55.17900004848042
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
+Regla umbral 80/20,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,27,31,1,16,,44.97197985649321,55.17900004848042
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
+Regla umbral 75/25,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,27,31,1,16,,44.97197985649321,55.17900004848042
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
+Regla umbral 70/30,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,27,31,1,16,,44.97197985649321,55.17900004848042
+Gemelo (voraz),1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,11,21,23,1,31,2.1820000410079956,5.0,15.51480561897548
+Gemelo (voraz),2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,10,11,3,28,1.8930000066757202,27.103912703669916,34.32847925120988
+Gemelo (voraz),3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,15,19,1,26,1.2319999933242798,40.71019204390186,49.86615349994551
