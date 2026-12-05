@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,14,33,33,0,28,,5.0,12.21283952748481
-Regla umbral 90/10,2,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,9,28,28,1,20,,23.719331390197112,34.26947968250364
-Regla umbral 90/10,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,19,1,13,,45.13180978509469,58.15412181033783
-Regla umbral 85/15,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,14,33,33,0,28,,5.0,12.21283952748481
-Regla umbral 85/15,2,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,9,28,28,1,20,,23.719331390197112,34.26947968250364
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,19,1,13,,45.13180978509469,58.15412181033783
-Regla umbral 80/20,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,14,33,33,0,28,,5.0,12.21283952748481
-Regla umbral 80/20,2,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,9,28,28,1,20,,23.719331390197112,34.26947968250364
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,19,1,13,,45.13180978509469,58.15412181033783
-Regla umbral 75/25,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,14,33,33,0,28,,5.0,12.21283952748481
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,9,28,28,1,20,,23.719331390197112,34.26947968250364
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,19,1,13,,45.13180978509469,58.15412181033783
-Regla umbral 70/30,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,14,33,33,0,28,,5.0,12.21283952748481
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,9,28,28,1,20,,23.719331390197112,34.26947968250364
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,19,1,13,,45.13180978509469,58.15412181033783
-Gemelo (voraz),1,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,17,18,19,0,28,12.943999528884888,5.0,13.41962582412959
-Gemelo (voraz),2,029,Reforma - Bucareli,115,Roma-Dinamarca,16,33,33,5,25,11.7930006980896,20.6324653516144,31.502147520130116
-Gemelo (voraz),3,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,9,19,22,1,13,6.527000188827515,42.22395986886914,55.27201368864314
+Regla umbral 90/10,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
+Regla umbral 90/10,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
+Regla umbral 85/15,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
+Regla umbral 85/15,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,9,19,20,3,28,,46.197164041965586,54.616789866095175
+Regla umbral 80/20,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
+Regla umbral 80/20,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,9,19,20,3,28,,46.197164041965586,54.616789866095175
+Regla umbral 75/25,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
+Regla umbral 75/25,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,9,19,20,3,28,,46.197164041965586,54.616789866095175
+Regla umbral 70/30,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
+Regla umbral 70/30,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,9,19,20,3,28,,46.197164041965586,54.616789866095175
+Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,15,19,20,6,24,13.159999370574951,5.0,17.18093782808019
+Gemelo (voraz),2,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,10,22,22,0,13,9.398000478744507,27.90275017681921,40.950803996593216
+Gemelo (voraz),3,029,Reforma - Bucareli,010,Reforma - Ramírez,14,29,32,2,24,7.148000001907349,52.59182469701752,60.37577381539365
