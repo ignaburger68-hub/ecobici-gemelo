@@ -1,16 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,116,Londres-Roma,010,Reforma - Ramírez,8,18,20,0,26,,5.0,12.697387933446448
-Regla umbral 85/15,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,20,23,0,17,,20.396902205013728,28.195697544303048
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,12,14,0,30,,35.20166390551784,41.94729458534434
-Regla umbral 80/20,1,116,Londres-Roma,010,Reforma - Ramírez,8,18,20,0,26,,5.0,12.697387933446448
-Regla umbral 80/20,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,20,23,0,17,,20.396902205013728,28.195697544303048
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,12,14,0,30,,35.20166390551784,41.94729458534434
-Regla umbral 75/25,1,116,Londres-Roma,010,Reforma - Ramírez,8,18,20,0,26,,5.0,12.697387933446448
-Regla umbral 75/25,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,20,23,0,17,,20.396902205013728,28.195697544303048
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,12,14,0,30,,35.20166390551784,41.94729458534434
-Regla umbral 70/30,1,116,Londres-Roma,010,Reforma - Ramírez,8,18,20,0,26,,5.0,12.697387933446448
-Regla umbral 70/30,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,20,23,0,17,,20.396902205013728,28.195697544303048
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,12,14,0,30,,35.20166390551784,41.94729458534434
-Gemelo (voraz),1,116,Londres-Roma,041,Reforma - Av. de la República,11,18,20,0,31,6.79099977016449,5.0,15.072630659441103
-Gemelo (voraz),2,114,Lucerna-Abraham González,031,Hamburgo - Insurgentes,14,20,23,0,36,5.6469999849796295,24.203856234638987,33.40876592135996
-Gemelo (voraz),3,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,17,20,0,24,4.61599987745285,46.901367930562046,59.082305758642235
+Regla umbral 90/10,1,048,Independencia - Azueta,010,Reforma - Ramírez,5,11,11,0,26,,5.0,14.624981443743394
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,9,19,20,0,20,,23.78094289978704,31.37170531247404
+Regla umbral 90/10,3,114,Lucerna-Abraham González,115,Roma-Dinamarca,9,21,23,0,24,,38.81294077224081,47.14727136704495
+Regla umbral 85/15,1,048,Independencia - Azueta,010,Reforma - Ramírez,5,11,11,0,26,,5.0,14.624981443743394
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,9,19,20,0,20,,23.78094289978704,31.37170531247404
+Regla umbral 85/15,3,114,Lucerna-Abraham González,115,Roma-Dinamarca,9,21,23,0,24,,38.81294077224081,47.14727136704495
+Regla umbral 80/20,1,048,Independencia - Azueta,010,Reforma - Ramírez,5,11,11,0,26,,5.0,14.624981443743394
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,9,19,20,0,20,,23.78094289978704,31.37170531247404
+Regla umbral 80/20,3,114,Lucerna-Abraham González,115,Roma-Dinamarca,9,21,23,0,24,,38.81294077224081,47.14727136704495
+Regla umbral 75/25,1,048,Independencia - Azueta,010,Reforma - Ramírez,5,11,11,0,26,,5.0,14.624981443743394
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,9,19,20,0,20,,23.78094289978704,31.37170531247404
+Regla umbral 75/25,3,114,Lucerna-Abraham González,115,Roma-Dinamarca,9,21,23,0,24,,38.81294077224081,47.14727136704495
+Regla umbral 70/30,1,048,Independencia - Azueta,010,Reforma - Ramírez,5,11,11,0,26,,5.0,14.624981443743394
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,9,19,20,0,20,,23.78094289978704,31.37170531247404
+Regla umbral 70/30,3,114,Lucerna-Abraham González,115,Roma-Dinamarca,9,21,23,0,24,,38.81294077224081,47.14727136704495
+Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,11,19,20,0,24,5.874999761581421,5.0,17.18093782808019
+Gemelo (voraz),2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,14,21,23,1,31,5.216999709606171,25.515268422884333,34.64649399808222
+Gemelo (voraz),3,116,Londres-Roma,010,Reforma - Ramírez,9,17,20,0,26,4.262000203132629,44.719124657523324,52.416512590969774
