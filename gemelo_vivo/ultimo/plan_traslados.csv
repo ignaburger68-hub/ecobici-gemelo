@@ -1,16 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,012,Río Lerma - Villalongín,6,23,23,0,12,,5.0,17.211198764210298
-Regla umbral 90/10,2,048,Independencia - Azueta,003,Reforma - Insurgentes,5,10,10,1,30,,30.44645745174425,42.035564536438685
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,012,Río Lerma - Villalongín,6,23,23,0,12,,5.0,17.211198764210298
-Regla umbral 85/15,2,048,Independencia - Azueta,003,Reforma - Insurgentes,5,10,10,1,30,,30.44645745174425,42.035564536438685
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,012,Río Lerma - Villalongín,6,23,23,0,12,,5.0,17.211198764210298
-Regla umbral 80/20,2,048,Independencia - Azueta,003,Reforma - Insurgentes,5,10,10,1,30,,30.44645745174425,42.035564536438685
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,26,31,1,30,,52.214733352315136,58.48066901622341
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,012,Río Lerma - Villalongín,6,23,23,0,12,,5.0,17.211198764210298
-Regla umbral 75/25,2,048,Independencia - Azueta,003,Reforma - Insurgentes,5,10,10,1,30,,30.44645745174425,42.035564536438685
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,26,31,1,30,,52.214733352315136,58.48066901622341
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,012,Río Lerma - Villalongín,6,23,23,0,12,,5.0,17.211198764210298
-Regla umbral 70/30,2,048,Independencia - Azueta,003,Reforma - Insurgentes,5,10,10,1,30,,30.44645745174425,42.035564536438685
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,26,31,1,30,,52.214733352315136,58.48066901622341
-Gemelo (voraz),1,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,5,10,10,1,30,1.7170000672340393,5.0,14.305961514291754
-Gemelo (voraz),2,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,5,23,23,1,30,1.0059999823570251,25.263577592293082,35.77838321126856
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,117,Londres-Nápoles,11,23,23,0,27,,5.0,15.86684333071258
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,117,Londres-Nápoles,11,23,23,0,27,,5.0,15.86684333071258
+Regla umbral 85/15,2,048,Independencia - Azueta,003,Reforma - Insurgentes,4,9,10,1,30,,29.203423297122043,40.792530381816476
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,117,Londres-Nápoles,11,23,23,0,27,,5.0,15.86684333071258
+Regla umbral 80/20,2,048,Independencia - Azueta,003,Reforma - Insurgentes,4,9,10,1,30,,29.203423297122043,40.792530381816476
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,10,26,31,1,27,,50.97169919769293,62.29135995068219
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,117,Londres-Nápoles,11,23,23,0,27,,5.0,15.86684333071258
+Regla umbral 75/25,2,048,Independencia - Azueta,003,Reforma - Insurgentes,4,9,10,1,30,,29.203423297122043,40.792530381816476
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,10,26,31,1,27,,50.97169919769293,62.29135995068219
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,117,Londres-Nápoles,11,23,23,0,27,,5.0,15.86684333071258
+Regla umbral 70/30,2,048,Independencia - Azueta,003,Reforma - Insurgentes,4,9,10,1,30,,29.203423297122043,40.792530381816476
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,10,26,31,1,27,,50.97169919769293,62.29135995068219
+Gemelo (voraz),1,107-108,Tolsa-Balderas,117,Londres-Nápoles,8,23,23,0,27,1.5320000052452087,5.0,15.86684333071258
+Gemelo (voraz),2,048,Independencia - Azueta,003,Reforma - Insurgentes,4,9,10,1,30,1.1330000162124634,29.203423297122043,40.792530381816476
