@@ -1,16 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,19,20,0,13,,5.0,14.23323688937522
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,19,20,0,13,,5.0,14.23323688937522
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,11,26,30,0,25,,22.965998167275476,31.97012443554094
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,19,20,0,13,,5.0,14.23323688937522
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,11,26,30,0,25,,22.965998167275476,31.97012443554094
-Regla umbral 80/20,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,9,11,0,20,,41.59510587928433,49.406168222245455
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,19,20,0,13,,5.0,14.23323688937522
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,11,26,30,0,25,,22.965998167275476,31.97012443554094
-Regla umbral 75/25,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,9,11,0,20,,41.59510587928433,49.406168222245455
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,19,20,0,13,,5.0,14.23323688937522
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,11,26,30,0,25,,22.965998167275476,31.97012443554094
-Regla umbral 70/30,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,9,11,0,20,,41.59510587928433,49.406168222245455
-Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,19,20,0,25,5.206999897956848,5.0,14.155961456043645
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,12,26,30,0,21,3.6749998927116394,23.160087724309108,34.521365484034376
-Gemelo (voraz),3,114,Lucerna-Abraham González,115,Roma-Dinamarca,10,17,23,0,24,3.2399998903274536,43.3009902232513,51.63532081805544
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,20,20,0,13,,5.0,14.23323688937522
+Regla umbral 90/10,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,0,25,,23.82048208030051,33.4454635240439
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,20,20,0,13,,5.0,14.23323688937522
+Regla umbral 85/15,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,0,25,,23.82048208030051,33.4454635240439
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,26,30,0,20,,42.44958979230937,49.703284400883504
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,20,20,0,13,,5.0,14.23323688937522
+Regla umbral 80/20,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,0,25,,23.82048208030051,33.4454635240439
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,26,30,0,20,,42.44958979230937,49.703284400883504
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,20,20,0,13,,5.0,14.23323688937522
+Regla umbral 75/25,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,0,25,,23.82048208030051,33.4454635240439
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,26,30,0,20,,42.44958979230937,49.703284400883504
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,026,Reforma - Versalles,6,20,20,0,13,,5.0,14.23323688937522
+Regla umbral 70/30,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,0,25,,23.82048208030051,33.4454635240439
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,26,30,0,20,,42.44958979230937,49.703284400883504
+Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,0,25,6.068000078201294,5.0,14.155961456043645
+Gemelo (voraz),2,048,Independencia - Azueta,020,Reforma- Río Támesis,6,10,11,0,21,4.413999915122986,23.78094289978704,36.37357036631029
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,11,26,30,0,17,3.6980000734329224,47.73484812603556,57.96979234280844
