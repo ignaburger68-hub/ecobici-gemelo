@@ -1,12 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,20,23,0,21,,5.0,13.779624739216917
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,12,29,34,1,31,,24.630456611865633,33.21492617087404
-Regla umbral 80/20,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,20,23,0,21,,5.0,13.779624739216917
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,12,29,34,1,31,,24.630456611865633,33.21492617087404
-Regla umbral 75/25,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,20,23,0,21,,5.0,13.779624739216917
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,12,29,34,1,31,,24.630456611865633,33.21492617087404
-Regla umbral 70/30,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,20,23,0,21,,5.0,13.779624739216917
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,12,29,34,1,31,,24.630456611865633,33.21492617087404
-Gemelo (voraz),1,114,Lucerna-Abraham González,010,Reforma - Ramírez,12,20,23,1,26,4.362000018358231,5.0,12.699514271567278
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,11,29,34,0,21,3.938000038266182,21.662347693532865,32.513179566181584
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,10,19,29,1,30,3.5530000291764736,43.87445732590685,54.34992267642397
+Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,7,32,34,0,14,,5.0,14.452708146848739
+Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,7,32,34,0,14,,5.0,14.452708146848739
+Regla umbral 85/15,2,114,Lucerna-Abraham González,010,Reforma - Ramírez,8,19,22,0,26,,21.6688225734349,29.368336845002176
+Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,7,32,34,0,14,,5.0,14.452708146848739
+Regla umbral 80/20,2,114,Lucerna-Abraham González,010,Reforma - Ramírez,8,19,22,0,26,,21.6688225734349,29.368336845002176
+Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,7,32,34,0,14,,5.0,14.452708146848739
+Regla umbral 75/25,2,114,Lucerna-Abraham González,010,Reforma - Ramírez,8,19,22,0,26,,21.6688225734349,29.368336845002176
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,6,16,20,1,30,,38.524298301045825,49.76635010572604
+Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,7,32,34,0,14,,5.0,14.452708146848739
+Regla umbral 70/30,2,114,Lucerna-Abraham González,010,Reforma - Ramírez,8,19,22,0,26,,21.6688225734349,29.368336845002176
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,6,16,20,1,30,,38.524298301045825,49.76635010572604
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,13,32,34,0,26,4.998000204563141,5.0,13.96283342196559
+Gemelo (voraz),2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,12,19,22,2,31,4.55200007557869,21.66234769353287,30.793573268730754
+Gemelo (voraz),3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,8,16,20,1,30,3.015999957919121,37.17528606142274,48.417337866102955
