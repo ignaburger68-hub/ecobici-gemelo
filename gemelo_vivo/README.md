@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 05/12/2026 07:26 (hora de Ciudad de México).
+Página actualizada automáticamente el 05/12/2026 07:40 (hora de Ciudad de México).
 
-## Último pronóstico: 05/12 07:26 a 08:26
+## Último pronóstico: 05/12 07:40 a 08:40
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 05/12/2026 07:26 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**7.0 °C** · sin lluvia · viento 1 km/h · día fin de semana
+**9.8 °C** · sin lluvia · viento 2 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -23,25 +23,26 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 117 Londres-Nápoles | 0 / 27 | 0.99 | 0.00 | 0-4 |
-| 107-108 Tolsa-Balderas | 23 / 23 | 0.00 | 0.98 | 18-23 |
-| 048 Independencia - Azueta | 9 / 10 | 0.00 | 0.65 | 7-10 |
-| 003 Reforma - Insurgentes | 1 / 30 | 0.61 | 0.00 | 0-2 |
-| 008 Reforma - General Prim | 1 / 16 | 0.51 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 1 / 27 | 0.48 | 0.00 | 0-5 |
-| 118 Liverpool-Dinamarca | 1 / 18 | 0.41 | 0.00 | 0-5 |
-| 012 Río Lerma - Villalongín | 1 / 12 | 0.37 | 0.00 | 0-4 |
-| 270 De la República-Ponciano Arr | 2 / 30 | 0.29 | 0.00 | 1-7 |
-| 020 Reforma- Río Támesis | 3 / 19 | 0.18 | 0.00 | 0-6 |
+| 117 Londres-Nápoles | 0 / 27 | 0.99 | 0.00 | 0-5 |
+| 107-108 Tolsa-Balderas | 23 / 23 | 0.00 | 0.95 | 19-23 |
+| 003 Reforma - Insurgentes | 1 / 30 | 0.73 | 0.00 | 0-2 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.60 | 0.00 | 0-6 |
+| 008 Reforma - General Prim | 1 / 16 | 0.54 | 0.00 | 0-3 |
+| 115 Roma-Dinamarca | 1 / 27 | 0.50 | 0.00 | 0-5 |
+| 012 Río Lerma - Villalongín | 1 / 12 | 0.47 | 0.00 | 0-4 |
+| 112 Av. Morelos-Abraham González | 3 / 20 | 0.37 | 0.00 | 0-5 |
+| 270 De la República-Ponciano Arr | 2 / 30 | 0.34 | 0.00 | 1-8 |
+| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.33 | 5-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 107-108 (23/23) a 117 (0/27)
-2. Llevar **4 bicis** de 048 (9/10) a 003 (1/30)
+1. Llevar **7 bicis** de 107-108 (23/23) a 117 (0/27)
+2. Llevar **3 bicis** de 048 (8/10) a 003 (1/30)
+3. Llevar **6 bicis** de 260 (15/19) a 010 (1/26)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1300 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1301 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
