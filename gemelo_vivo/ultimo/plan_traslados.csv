@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
-Regla umbral 90/10,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
-Regla umbral 85/15,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,27,31,1,16,,44.97197985649321,55.17900004848042
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
-Regla umbral 80/20,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,27,31,1,16,,44.97197985649321,55.17900004848042
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
-Regla umbral 75/25,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,27,31,1,16,,44.97197985649321,55.17900004848042
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,21,23,1,31,,5.0,15.51480561897548
-Regla umbral 70/30,2,048,Independencia - Azueta,010,Reforma - Ramírez,4,10,11,1,26,,27.103912703669916,36.728894147413314
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,27,31,1,16,,44.97197985649321,55.17900004848042
-Gemelo (voraz),1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,11,21,23,1,31,2.1820000410079956,5.0,15.51480561897548
-Gemelo (voraz),2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,10,11,3,28,1.8930000066757202,27.103912703669916,34.32847925120988
-Gemelo (voraz),3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,15,19,1,26,1.2319999933242798,40.71019204390186,49.86615349994551
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,10,22,23,1,31,,5.0,15.51480561897548
+Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,11,29,31,2,27,,25.69397443485193,33.93706014393183
+Regla umbral 90/10,3,048,Independencia - Azueta,115,Roma-Dinamarca,4,10,11,2,27,,43.562041587675225,55.973096171428
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,10,22,23,1,31,,5.0,15.51480561897548
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,11,29,31,2,27,,25.69397443485193,33.93706014393183
+Regla umbral 85/15,3,048,Independencia - Azueta,115,Roma-Dinamarca,4,10,11,2,27,,43.562041587675225,55.973096171428
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,10,22,23,1,31,,5.0,15.51480561897548
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,11,29,31,2,27,,25.69397443485193,33.93706014393183
+Regla umbral 80/20,3,048,Independencia - Azueta,115,Roma-Dinamarca,4,10,11,2,27,,43.562041587675225,55.973096171428
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,10,22,23,1,31,,5.0,15.51480561897548
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,11,29,31,2,27,,25.69397443485193,33.93706014393183
+Regla umbral 75/25,3,048,Independencia - Azueta,115,Roma-Dinamarca,4,10,11,2,27,,43.562041587675225,55.973096171428
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,10,22,23,1,31,,5.0,15.51480561897548
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,11,29,31,2,27,,25.69397443485193,33.93706014393183
+Regla umbral 70/30,3,048,Independencia - Azueta,115,Roma-Dinamarca,4,10,11,2,27,,43.562041587675225,55.973096171428
+Gemelo (voraz),1,107-108,Tolsa-Balderas,003,Reforma - Insurgentes,9,22,23,1,31,2.5700000524520874,5.0,15.51480561897548
+Gemelo (voraz),2,048,Independencia - Azueta,041,Reforma - Av. de la República,5,10,11,4,30,1.8329998850822449,27.103912703669916,34.32847925120988
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,012,Río Lerma - Villalongín,4,29,31,1,12,0.9330000281333923,41.30833266797656,52.552704903975574
