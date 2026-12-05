@@ -1,16 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,29,31,0,17,,5.0,11.782685824186938
-Regla umbral 85/15,1,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,29,31,0,17,,5.0,11.782685824186938
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,048,Independencia - Azueta,4,16,18,0,9,,19.217701053127634,31.512016452943502
-Regla umbral 80/20,1,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,29,31,0,17,,5.0,11.782685824186938
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,048,Independencia - Azueta,4,16,18,0,9,,19.217701053127634,31.512016452943502
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,8,24,29,1,19,,42.916790397974005,50.066372725641024
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,29,31,0,17,,5.0,11.782685824186938
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,048,Independencia - Azueta,4,16,18,0,9,,19.217701053127634,31.512016452943502
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,8,24,29,1,19,,42.916790397974005,50.066372725641024
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,29,31,0,17,,5.0,11.782685824186938
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,048,Independencia - Azueta,4,16,18,0,9,,19.217701053127634,31.512016452943502
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,8,24,29,1,19,,42.916790397974005,50.066372725641024
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,14,29,31,0,17,8.18999981880188,5.0,11.782685824186938
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,13,24,29,3,26,4.734999775886536,22.633517696835654,32.764742798297505
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,11,21,29,2,23,2.2150001525878906,42.943911614173956,51.186997323253856
+Regla umbral 90/10,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,7,16,17,0,26,,5.0,13.091219284422253
+Regla umbral 85/15,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,7,16,17,0,26,,5.0,13.091219284422253
+Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,25,29,0,17,,23.222444385884103,34.07327625853282
+Regla umbral 80/20,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,7,16,17,0,26,,5.0,13.091219284422253
+Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,25,29,0,17,,23.222444385884103,34.07327625853282
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,010,Reforma - Ramírez,5,14,17,1,24,,41.508291487473514,50.472798297248914
+Regla umbral 75/25,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,7,16,17,0,26,,5.0,13.091219284422253
+Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,25,29,0,17,,23.222444385884103,34.07327625853282
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,010,Reforma - Ramírez,5,14,17,1,24,,41.508291487473514,50.472798297248914
+Regla umbral 70/30,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,7,16,17,0,26,,5.0,13.091219284422253
+Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,25,29,0,17,,23.222444385884103,34.07327625853282
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,010,Reforma - Ramírez,5,14,17,1,24,,41.508291487473514,50.472798297248914
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,13,25,29,0,26,6.973000407218933,5.0,15.131225101461851
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,13,21,29,0,17,4.919000260531902,25.310393917338303,36.45499127605173
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,15,20,30,2,27,3.6500000432133675,47.816269035777,58.84041682284348
