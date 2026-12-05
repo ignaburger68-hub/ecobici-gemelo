@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 04/12/2026 21:15 (hora de Ciudad de México).
+Página actualizada automáticamente el 04/12/2026 21:30 (hora de Ciudad de México).
 
-## Último pronóstico: 04/12 21:15 a 22:15
+## Último pronóstico: 04/12 21:30 a 22:30
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 04/12/2026 21:15 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**12.5 °C** · sin lluvia · viento 4 km/h · día hábil
+**11.8 °C** · sin lluvia · viento 5 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 012 Río Lerma - Villalongín | 14 / 14 | 0.00 | 0.96 | 9-14 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.89 | 28-30 |
-| 115 Roma-Dinamarca | 1 / 27 | 0.89 | 0.00 | 0-4 |
-| 085 Rosas Moreno - Sullivan | 1 / 15 | 0.63 | 0.00 | 0-6 |
-| 112 Av. Morelos-Abraham González | 20 / 22 | 0.00 | 0.61 | 18-22 |
-| 114 Lucerna-Abraham González | 20 / 22 | 0.00 | 0.56 | 18-22 |
-| 260 Av. Juárez-Balderas | 15 / 20 | 0.00 | 0.50 | 14-20 |
-| 010 Reforma - Ramírez | 4 / 27 | 0.43 | 0.00 | 0-6 |
-| 026 Reforma - Versalles | 2 / 15 | 0.40 | 0.00 | 0-6 |
-| 116 Londres-Roma | 17 / 22 | 0.00 | 0.26 | 15-22 |
+| 012 Río Lerma - Villalongín | 12 / 12 | 0.00 | 0.98 | 8-12 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.93 | 28-30 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.88 | 0.00 | 0-3 |
+| 112 Av. Morelos-Abraham González | 21 / 22 | 0.00 | 0.85 | 19-22 |
+| 115 Roma-Dinamarca | 1 / 27 | 0.82 | 0.00 | 0-4 |
+| 085 Rosas Moreno - Sullivan | 1 / 15 | 0.76 | 0.00 | 1-7 |
+| 086 Sullivan-Insurgentes | 12 / 16 | 0.00 | 0.66 | 11-16 |
+| 114 Lucerna-Abraham González | 19 / 21 | 0.00 | 0.60 | 17-21 |
+| 260 Av. Juárez-Balderas | 16 / 20 | 0.00 | 0.58 | 13-20 |
+| 116 Londres-Roma | 15 / 19 | 0.00 | 0.46 | 12-19 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 098 (29/30) a 115 (1/27)
-2. Llevar **10 bicis** de 260 (15/20) a 010 (4/27)
-3. Llevar **6 bicis** de 112 (20/22) a 085 (1/15)
+1. Llevar **18 bicis** de 098 (29/30) a 010 (1/26)
+2. Llevar **8 bicis** de 086 (12/16) a 115 (1/27)
+3. Llevar **7 bicis** de 112 (21/22) a 085 (1/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1286 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1287 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
