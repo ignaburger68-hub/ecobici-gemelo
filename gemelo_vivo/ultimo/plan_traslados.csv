@@ -1,13 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,5.0,14.226982136354996
-Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,5.0,14.226982136354996
-Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,5.0,14.226982136354996
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,7,18,22,0,15,,23.938619746985964,36.98667356675997
-Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,5.0,14.226982136354996
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,7,18,22,0,15,,23.938619746985964,36.98667356675997
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,5.0,14.226982136354996
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,7,18,22,0,15,,23.938619746985964,36.98667356675997
-Regla umbral 70/30,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,5,17,23,0,13,,47.61924691171998,57.399498134566784
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,17,33,35,0,31,5.565000236034393,5.0,14.226982136354996
-Gemelo (voraz),2,107-108,Tolsa-Balderas,012,Río Lerma - Villalongín,7,18,22,0,13,2.7669998705387115,23.938619746985964,36.14981851119626
-Gemelo (voraz),3,114,Lucerna-Abraham González,003,Reforma - Insurgentes,10,17,23,1,30,2.6489999908953905,45.93006973404306,54.02128901846531
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,8,19,21,0,30,,5.0,16.242051804680216
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,8,19,21,0,30,,5.0,16.242051804680216
+Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,7,30,35,0,15,,26.373276906142067,36.30906563784178
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,8,19,21,0,30,,5.0,16.242051804680216
+Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,7,30,35,0,15,,26.373276906142067,36.30906563784178
+Regla umbral 80/20,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,7,19,23,1,31,,46.9416389828018,56.07286455799968
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,8,19,21,0,30,,5.0,16.242051804680216
+Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,7,30,35,0,15,,26.373276906142067,36.30906563784178
+Regla umbral 75/25,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,7,19,23,1,31,,46.9416389828018,56.07286455799968
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,8,19,21,0,30,,5.0,16.242051804680216
+Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,7,30,35,0,15,,26.373276906142067,36.30906563784178
+Regla umbral 70/30,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,7,19,23,1,31,,46.9416389828018,56.07286455799968
+Gemelo (voraz),1,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,10,19,21,0,30,4.396000027656555,5.0,16.242051804680216
+Gemelo (voraz),2,116,Londres-Roma,041,Reforma - Av. de la República,9,17,21,1,31,3.2959998846054077,23.09145273348841,33.16408339292951
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,7,30,35,0,15,2.2999999821186066,42.39106552928451,52.32685426098423
