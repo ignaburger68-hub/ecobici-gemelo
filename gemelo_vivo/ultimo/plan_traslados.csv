@@ -1,18 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
-Regla umbral 90/10,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
-Regla umbral 85/15,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,9,19,20,3,28,,46.197164041965586,54.616789866095175
-Regla umbral 80/20,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,9,19,20,3,28,,46.197164041965586,54.616789866095175
-Regla umbral 75/25,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,9,19,20,3,28,,46.197164041965586,54.616789866095175
-Regla umbral 70/30,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,6,16,16,0,13,,5.0,14.313289392432353
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,22,22,2,24,,27.361343212206357,37.04120258592194
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,9,19,20,3,28,,46.197164041965586,54.616789866095175
-Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,15,19,20,6,24,13.159999370574951,5.0,17.18093782808019
-Gemelo (voraz),2,107-108,Tolsa-Balderas,085,Rosas Moreno - Sullivan,10,22,22,0,13,9.398000478744507,27.90275017681921,40.950803996593216
-Gemelo (voraz),3,029,Reforma - Bucareli,010,Reforma - Ramírez,14,29,32,2,24,7.148000001907349,52.59182469701752,60.37577381539365
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,115,Roma-Dinamarca,9,20,21,2,25,,5.0,15.721812348739022
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,115,Roma-Dinamarca,9,20,21,2,25,,5.0,15.721812348739022
+Regla umbral 85/15,2,048,Independencia - Azueta,010,Reforma - Ramírez,3,8,9,2,24,,28.132866932491794,37.75784837623519
+Regla umbral 85/15,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,29,33,1,12,,45.541797494611316,56.949151713728845
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,115,Roma-Dinamarca,9,20,21,2,25,,5.0,15.721812348739022
+Regla umbral 80/20,2,048,Independencia - Azueta,010,Reforma - Ramírez,3,8,9,2,24,,28.132866932491794,37.75784837623519
+Regla umbral 80/20,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,29,33,1,12,,45.541797494611316,56.949151713728845
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,115,Roma-Dinamarca,9,20,21,2,25,,5.0,15.721812348739022
+Regla umbral 75/25,2,048,Independencia - Azueta,010,Reforma - Ramírez,3,8,9,2,24,,28.132866932491794,37.75784837623519
+Regla umbral 75/25,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,29,33,1,12,,45.541797494611316,56.949151713728845
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,115,Roma-Dinamarca,9,20,21,2,25,,5.0,15.721812348739022
+Regla umbral 70/30,2,048,Independencia - Azueta,010,Reforma - Ramírez,3,8,9,2,24,,28.132866932491794,37.75784837623519
+Regla umbral 70/30,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,29,33,1,12,,45.541797494611316,56.949151713728845
+Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,16,17,20,2,25,15.691999912261963,5.0,17.18093782808019
+Gemelo (voraz),2,029,Reforma - Bucareli,010,Reforma - Ramírez,16,29,33,2,24,10.352999925613403,28.050619996595906,35.834569114972034
+Gemelo (voraz),3,107-108,Tolsa-Balderas,012,Río Lerma - Villalongín,9,20,21,1,12,9.59499979019165,45.514428488687614,57.72562725289791

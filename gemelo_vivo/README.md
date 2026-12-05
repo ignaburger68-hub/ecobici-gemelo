@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 04/12/2026 18:11 (hora de Ciudad de México).
+Página actualizada automáticamente el 04/12/2026 18:25 (hora de Ciudad de México).
 
-## Último pronóstico: 04/12 18:10 a 19:10
+## Último pronóstico: 04/12 18:25 a 19:25
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 04/12/2026 18:11 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**17.2 °C** · sin lluvia · viento 4 km/h · día hábil
+**17.1 °C** · sin lluvia · viento 4 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 260 Av. Juárez-Balderas | 19 / 20 | 0.00 | 0.99 | 19-20 |
-| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.99 | 0.00 | 0-4 |
-| 107-108 Tolsa-Balderas | 22 / 22 | 0.00 | 0.98 | 17-22 |
-| 116 Londres-Roma | 16 / 16 | 0.01 | 0.92 | 8-16 |
-| 048 Independencia - Azueta | 7 / 9 | 0.01 | 0.86 | 5-9 |
-| 113 General Prim-Versalles | 3 / 13 | 0.85 | 0.00 | 0-5 |
-| 010 Reforma - Ramírez | 2 / 24 | 0.77 | 0.00 | 0-6 |
-| 029 Reforma - Bucareli | 29 / 32 | 0.00 | 0.77 | 28-32 |
-| 012 Río Lerma - Villalongín | 4 / 13 | 0.73 | 0.01 | 0-5 |
-| 115 Roma-Dinamarca | 6 / 24 | 0.61 | 0.00 | 0-8 |
+| 260 Av. Juárez-Balderas | 17 / 20 | 0.00 | 1.00 | 18-20 |
+| 107-108 Tolsa-Balderas | 20 / 21 | 0.00 | 0.99 | 17-21 |
+| 048 Independencia - Azueta | 8 / 9 | 0.01 | 0.95 | 6-9 |
+| 029 Reforma - Bucareli | 29 / 33 | 0.00 | 0.94 | 30-33 |
+| 012 Río Lerma - Villalongín | 1 / 12 | 0.94 | 0.00 | 0-3 |
+| 555 Ribera de San Cosme - Insurg | 16 / 29 | 0.00 | 0.86 | 26-29 |
+| 115 Roma-Dinamarca | 2 / 25 | 0.84 | 0.00 | 0-6 |
+| 116 Londres-Roma | 14 / 16 | 0.01 | 0.78 | 8-16 |
+| 010 Reforma - Ramírez | 2 / 24 | 0.75 | 0.00 | 0-7 |
+| 008 Reforma - General Prim | 5 / 14 | 0.64 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 260 (19/20) a 115 (6/24)
-2. Llevar **10 bicis** de 107-108 (22/22) a 085 (0/13)
-3. Llevar **14 bicis** de 029 (29/32) a 010 (2/24)
+1. Llevar **16 bicis** de 260 (17/20) a 115 (2/25)
+2. Llevar **16 bicis** de 029 (29/33) a 010 (2/24)
+3. Llevar **9 bicis** de 107-108 (20/21) a 012 (1/12)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1273 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1274 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
