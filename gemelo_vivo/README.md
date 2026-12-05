@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 05/12/2026 06:29 (hora de Ciudad de México).
+Página actualizada automáticamente el 05/12/2026 06:43 (hora de Ciudad de México).
 
-## Último pronóstico: 05/12 06:29 a 07:29
+## Último pronóstico: 05/12 06:43 a 07:43
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 05/12/2026 06:29 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**6.3 °C** · sin lluvia · viento 1 km/h · día fin de semana
+**7.0 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -23,21 +23,21 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 048 Independencia - Azueta | 10 / 10 | 0.00 | 0.99 | 9-10 |
+| 048 Independencia - Azueta | 10 / 10 | 0.00 | 0.99 | 8-10 |
 | 115 Roma-Dinamarca | 0 / 27 | 0.99 | 0.00 | 0-3 |
-| 107-108 Tolsa-Balderas | 23 / 23 | 0.00 | 0.99 | 20-23 |
+| 107-108 Tolsa-Balderas | 23 / 23 | 0.00 | 0.99 | 19-23 |
+| 041 Reforma - Av. de la Repúblic | 0 / 29 | 0.98 | 0.00 | 0-4 |
 | 118 Liverpool-Dinamarca | 1 / 18 | 0.46 | 0.00 | 0-2 |
-| 003 Reforma - Insurgentes | 2 / 30 | 0.41 | 0.00 | 0-3 |
-| 031 Hamburgo - Insurgentes | 2 / 31 | 0.37 | 0.00 | 0-4 |
-| 012 Río Lerma - Villalongín | 1 / 12 | 0.37 | 0.00 | 0-2 |
-| 117 Londres-Nápoles | 1 / 27 | 0.27 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 1 / 14 | 0.26 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 1 / 26 | 0.25 | 0.00 | 1-6 |
+| 031 Hamburgo - Insurgentes | 2 / 31 | 0.39 | 0.00 | 0-3 |
+| 003 Reforma - Insurgentes | 2 / 30 | 0.36 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 1 / 12 | 0.36 | 0.00 | 0-3 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.28 | 0.00 | 0-5 |
+| 026 Reforma - Versalles | 1 / 14 | 0.27 | 0.00 | 0-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 107-108 (23/23) a 115 (0/27)
-2. Llevar **5 bicis** de 048 (10/10) a 003 (2/30)
+1. Llevar **7 bicis** de 107-108 (23/23) a 041 (0/29)
+2. Llevar **5 bicis** de 048 (10/10) a 115 (0/27)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
