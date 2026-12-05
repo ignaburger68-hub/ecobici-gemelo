@@ -1,9 +1,9 @@
 plan,traslados,bicis_movidas,no_atendida_media,ic95_inf,ic95_sup,atendidos_extra_vs_sin_accion,dif_ic95_inf,dif_ic95_sup,mejor_regla
-Sin acción,0,0,37.705,36.757,38.653,0.0,0.0,0.0,False
-Regla umbral 90/10,3,23,24.278,23.491,25.065,13.427,13.058,13.796,True
-Regla umbral 85/15,3,23,24.278,23.491,25.065,13.427,13.058,13.796,False
-Regla umbral 80/20,3,23,24.278,23.491,25.065,13.427,13.058,13.796,False
-Regla umbral 75/25,3,23,24.278,23.491,25.065,13.427,13.058,13.796,False
-Regla umbral 70/30,3,23,24.278,23.491,25.065,13.427,13.058,13.796,False
-Gemelo (voraz),3,34,22.432,21.726,23.138,15.273,14.844,15.702,False
-Gemelo (voraz) con tiempos de viaje,3,34,31.119,30.277,31.961,6.586,6.319,6.853,False
+Sin acción,0,0,32.5,31.618,33.382,0.0,0.0,0.0,False
+Regla umbral 90/10,3,22,19.977,19.244,20.71,12.523,12.206,12.84,True
+Regla umbral 85/15,3,22,19.977,19.244,20.71,12.523,12.206,12.84,False
+Regla umbral 80/20,3,22,19.977,19.244,20.71,12.523,12.206,12.84,False
+Regla umbral 75/25,3,22,19.977,19.244,20.71,12.523,12.206,12.84,False
+Regla umbral 70/30,3,22,19.977,19.244,20.71,12.523,12.206,12.84,False
+Gemelo (voraz),3,26,19.125,18.433,19.817,13.375,13.005,13.745,False
+Gemelo (voraz) con tiempos de viaje,3,26,26.136,25.355,26.917,6.364,6.083,6.645,False
