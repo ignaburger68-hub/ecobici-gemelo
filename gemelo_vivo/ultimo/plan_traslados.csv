@@ -1,14 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,0,26,,5.0,14.155961456043645
+Regla umbral 90/10,2,048,Independencia - Azueta,112,Av. Morelos-Abraham González,4,10,11,0,20,,23.78094289978704,31.592005242748165
 Regla umbral 85/15,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,0,26,,5.0,14.155961456043645
+Regla umbral 85/15,2,048,Independencia - Azueta,112,Av. Morelos-Abraham González,4,10,11,0,20,,23.78094289978704,31.592005242748165
 Regla umbral 80/20,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,0,26,,5.0,14.155961456043645
-Regla umbral 80/20,2,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,9,11,0,20,,23.78094289978704,31.592005242748165
+Regla umbral 80/20,2,048,Independencia - Azueta,112,Av. Morelos-Abraham González,4,10,11,0,20,,23.78094289978704,31.592005242748165
+Regla umbral 80/20,3,114,Lucerna-Abraham González,115,Roma-Dinamarca,7,19,23,0,24,,39.03324070251493,47.367571297319074
 Regla umbral 75/25,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,0,26,,5.0,14.155961456043645
-Regla umbral 75/25,2,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,9,11,0,20,,23.78094289978704,31.592005242748165
-Regla umbral 75/25,3,113,General Prim-Versalles,029,Reforma - Bucareli,4,12,15,1,32,,38.62924073839167,47.1011947693785
+Regla umbral 75/25,2,048,Independencia - Azueta,112,Av. Morelos-Abraham González,4,10,11,0,20,,23.78094289978704,31.592005242748165
+Regla umbral 75/25,3,114,Lucerna-Abraham González,115,Roma-Dinamarca,7,19,23,0,24,,39.03324070251493,47.367571297319074
 Regla umbral 70/30,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,0,26,,5.0,14.155961456043645
-Regla umbral 70/30,2,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,9,11,0,20,,23.78094289978704,31.592005242748165
-Regla umbral 70/30,3,113,General Prim-Versalles,029,Reforma - Bucareli,4,12,15,1,32,,38.62924073839167,47.1011947693785
-Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,11,20,20,0,26,5.688999891281128,5.0,14.155961456043645
-Gemelo (voraz),2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,18,23,2,31,3.481000065803528,21.855475727610923,30.986701302808807
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,9,21,30,0,20,2.7899999395012856,39.10823681581854,46.36193142439268
+Regla umbral 70/30,2,048,Independencia - Azueta,112,Av. Morelos-Abraham González,4,10,11,0,20,,23.78094289978704,31.592005242748165
+Regla umbral 70/30,3,114,Lucerna-Abraham González,115,Roma-Dinamarca,7,19,23,0,24,,39.03324070251493,47.367571297319074
+Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,0,26,5.547000169754028,5.0,14.155961456043645
+Gemelo (voraz),2,114,Lucerna-Abraham González,115,Roma-Dinamarca,11,19,23,0,24,3.8570001125335693,21.855475727610923,30.189806322415066
+Gemelo (voraz),3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,5,10,11,0,20,3.1720001101493835,42.60086090616784,50.41192324912896
