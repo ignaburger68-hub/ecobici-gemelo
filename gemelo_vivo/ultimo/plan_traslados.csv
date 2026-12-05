@@ -1,15 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,20,22,0,16,,5.0,15.22613356456171
-Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,12,28,31,0,31,,25.43315375654891,32.41300717331559
-Regla umbral 85/15,1,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,20,22,0,16,,5.0,15.22613356456171
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,12,28,31,0,31,,25.43315375654891,32.41300717331559
-Regla umbral 80/20,1,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,20,22,0,16,,5.0,15.22613356456171
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,12,28,31,0,31,,25.43315375654891,32.41300717331559
-Regla umbral 75/25,1,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,20,22,0,16,,5.0,15.22613356456171
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,12,28,31,0,31,,25.43315375654891,32.41300717331559
-Regla umbral 70/30,1,107-108,Tolsa-Balderas,008,Reforma - General Prim,8,20,22,0,16,,5.0,15.22613356456171
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,12,28,31,0,31,,25.43315375654891,32.41300717331559
-Regla umbral 70/30,3,113,General Prim-Versalles,085,Rosas Moreno - Sullivan,3,11,15,0,14,,41.09166716032059,50.95718813505654
-Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,19,28,31,0,31,7.347999839112163,5.0,11.979853416766678
-Gemelo (voraz),2,107-108,Tolsa-Balderas,119,Turín-Abraham González,12,20,22,1,24,3.897999942302704,21.691491027397646,30.02531162657759
-Gemelo (voraz),3,263,Sadi Carnot - Gómez Farias,085,Rosas Moreno - Sullivan,10,19,29,0,14,3.522000065073371,40.68254387282656,48.21794419926279
+Regla umbral 90/10,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,21,23,0,21,,5.0,13.4066801515762
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,21,23,0,21,,5.0,13.4066801515762
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,11,27,31,0,31,,21.602578556073674,28.582431972840354
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,21,23,0,21,,5.0,13.4066801515762
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,11,27,31,0,31,,21.602578556073674,28.582431972840354
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,21,23,0,21,,5.0,13.4066801515762
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,11,27,31,0,31,,21.602578556073674,28.582431972840354
+Regla umbral 75/25,3,113,General Prim-Versalles,115,Roma-Dinamarca,4,12,15,1,24,,37.26109195984535,45.12597421463738
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,9,21,23,0,21,,5.0,13.4066801515762
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,11,27,31,0,31,,21.602578556073674,28.582431972840354
+Regla umbral 70/30,3,113,General Prim-Versalles,115,Roma-Dinamarca,4,12,15,1,24,,37.26109195984535,45.12597421463738
+Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,20,27,31,0,31,9.625999733805656,5.0,11.979853416766678
+Gemelo (voraz),2,107-108,Tolsa-Balderas,112,Av. Morelos-Abraham González,12,21,23,0,21,4.481000006198883,21.691491027397646,30.098171178973846
+Gemelo (voraz),3,263,Sadi Carnot - Gómez Farias,119,Turín-Abraham González,11,18,29,1,24,3.7209999822080135,39.25769850986198,49.91493075611095
