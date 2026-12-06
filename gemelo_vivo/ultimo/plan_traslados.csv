@@ -1,18 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,21,21,0,16,,5.0,16.46087432814321
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,7,27,29,0,15,,27.39328075313003,40.24582993570012
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,21,21,0,16,,5.0,16.46087432814321
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,7,27,29,0,15,,27.39328075313003,40.24582993570012
-Regla umbral 85/15,3,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,12,28,32,1,35,,51.88685063612443,64.10769643253197
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,21,21,0,16,,5.0,16.46087432814321
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,7,27,29,0,15,,27.39328075313003,40.24582993570012
-Regla umbral 80/20,3,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,12,28,32,1,35,,51.88685063612443,64.10769643253197
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,21,21,0,16,,5.0,16.46087432814321
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,7,27,29,0,15,,27.39328075313003,40.24582993570012
-Regla umbral 75/25,3,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,12,28,32,1,35,,51.88685063612443,64.10769643253197
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,21,21,0,16,,5.0,16.46087432814321
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,7,27,29,0,15,,27.39328075313003,40.24582993570012
-Regla umbral 70/30,3,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,12,28,32,1,35,,51.88685063612443,64.10769643253197
-Gemelo (voraz),1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,8,21,21,0,15,4.680000066757202,5.0,18.02231202524314
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,27,29,0,16,2.952000141143799,30.874861207813233,41.807267632800055
-Gemelo (voraz),3,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,15,28,32,1,35,2.6759999990463257,51.89310464764446,64.113950444052
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,9,21,21,0,18,,5.0,17.337292512429627
+Regla umbral 90/10,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,31,32,0,18,,28.53003372377088,38.106881108344865
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,9,21,21,0,18,,5.0,17.337292512429627
+Regla umbral 85/15,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,31,32,0,18,,28.53003372377088,38.106881108344865
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,9,21,21,0,18,,5.0,17.337292512429627
+Regla umbral 80/20,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,31,32,0,18,,28.53003372377088,38.106881108344865
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,10,25,30,1,26,,49.74160087546911,61.12175110639022
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,9,21,21,0,18,,5.0,17.337292512429627
+Regla umbral 75/25,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,31,32,0,18,,28.53003372377088,38.106881108344865
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,10,25,30,1,26,,49.74160087546911,61.12175110639022
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,9,21,21,0,18,,5.0,17.337292512429627
+Regla umbral 70/30,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,31,32,0,18,,28.53003372377088,38.106881108344865
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,10,25,30,1,26,,49.74160087546911,61.12175110639022
+Gemelo (voraz),1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,31,32,0,18,5.297000050544739,5.0,14.57684738457398
+Gemelo (voraz),2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,11,21,21,0,18,4.473999977111816,25.439177487165022,37.77646999959465
+Gemelo (voraz),3,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,4,9,11,1,15,2.0500000715255737,50.070785399410525,63.6738733636442
