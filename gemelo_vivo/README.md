@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 06/12/2026 06:16 (hora de Ciudad de México).
+Página actualizada automáticamente el 06/12/2026 06:30 (hora de Ciudad de México).
 
-## Último pronóstico: 06/12 06:16 a 07:16
+## Último pronóstico: 06/12 06:30 a 07:30
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 06/12/2026 06:16 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**6.8 °C** · sin lluvia · viento 1 km/h · día fin de semana
+**7.8 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -23,20 +23,21 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
+| 086 Sullivan-Insurgentes | 0 / 15 | 1.00 | 0.00 | 0-2 |
+| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.98 | 28-30 |
 | 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.98 | 18-21 |
-| 086 Sullivan-Insurgentes | 1 / 16 | 0.86 | 0.00 | 0-3 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.25 | 27-30 |
-| 010 Reforma - Ramírez | 1 / 26 | 0.25 | 0.00 | 1-6 |
-| 031 Hamburgo - Insurgentes | 3 / 36 | 0.15 | 0.00 | 1-4 |
-| 115 Roma-Dinamarca | 2 / 26 | 0.06 | 0.00 | 1-5 |
-| 116 Londres-Roma | 4 / 23 | 0.05 | 0.00 | 2-6 |
-| 026 Reforma - Versalles | 2 / 15 | 0.04 | 0.00 | 1-5 |
-| 020 Reforma- Río Támesis | 4 / 22 | 0.03 | 0.00 | 2-6 |
-| 008 Reforma - General Prim | 2 / 17 | 0.01 | 0.00 | 1-3 |
+| 003 Reforma - Insurgentes | 2 / 29 | 0.39 | 0.00 | 0-3 |
+| 031 Hamburgo - Insurgentes | 2 / 36 | 0.38 | 0.00 | 0-3 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.32 | 0.00 | 0-4 |
+| 115 Roma-Dinamarca | 2 / 26 | 0.09 | 0.00 | 1-4 |
+| 116 Londres-Roma | 4 / 23 | 0.08 | 0.00 | 1-5 |
+| 026 Reforma - Versalles | 2 / 15 | 0.06 | 0.00 | 1-4 |
+| 008 Reforma - General Prim | 2 / 17 | 0.05 | 0.00 | 1-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 260 (21/21) a 086 (1/16)
+1. Llevar **10 bicis** de 260 (21/21) a 086 (0/15)
+2. Llevar **5 bicis** de 098 (30/30) a 031 (2/36)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
