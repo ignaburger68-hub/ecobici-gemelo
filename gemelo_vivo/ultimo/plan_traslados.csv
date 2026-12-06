@@ -1,19 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,15,,5.0,13.16809495217743
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,21,21,0,17,,22.777828958199038,33.897924246539795
-Regla umbral 90/10,3,029,Reforma - Bucareli,115,Roma-Dinamarca,12,30,32,0,24,,43.68399650919008,54.5536786777058
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,15,,5.0,13.16809495217743
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,21,21,0,17,,22.777828958199038,33.897924246539795
-Regla umbral 85/15,3,029,Reforma - Bucareli,115,Roma-Dinamarca,12,30,32,0,24,,43.68399650919008,54.5536786777058
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,15,,5.0,13.16809495217743
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,21,21,0,17,,22.777828958199038,33.897924246539795
-Regla umbral 80/20,3,029,Reforma - Bucareli,115,Roma-Dinamarca,12,30,32,0,24,,43.68399650919008,54.5536786777058
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,15,,5.0,13.16809495217743
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,21,21,0,17,,22.777828958199038,33.897924246539795
-Regla umbral 75/25,3,029,Reforma - Bucareli,115,Roma-Dinamarca,12,30,32,0,24,,43.68399650919008,54.5536786777058
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,15,,5.0,13.16809495217743
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,21,21,0,17,,22.777828958199038,33.897924246539795
-Regla umbral 70/30,3,029,Reforma - Bucareli,115,Roma-Dinamarca,12,30,32,0,24,,43.68399650919008,54.5536786777058
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,17,30,30,1,29,8.673999786376953,5.0,13.121535513009736
-Gemelo (voraz),2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,12,21,21,1,25,7.466000080108643,19.503248305701725,28.65920976174537
-Gemelo (voraz),3,029,Reforma - Bucareli,117,Londres-Nápoles,16,30,32,0,28,6.109000205993652,36.4431588801215,48.50946547315399
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,21,21,0,15,,5.0,14.609734006021608
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,17,,22.777828958199038,33.01277317497192
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,21,21,0,15,,5.0,14.609734006021608
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,17,,22.777828958199038,33.01277317497192
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,21,21,0,15,,5.0,14.609734006021608
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,17,,22.777828958199038,33.01277317497192
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,21,21,0,15,,5.0,14.609734006021608
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,17,,22.777828958199038,33.01277317497192
+Regla umbral 75/25,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,8,24,31,0,29,,42.798845437622205,54.22995371940148
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,21,21,0,15,,5.0,14.609734006021608
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,17,,22.777828958199038,33.01277317497192
+Regla umbral 70/30,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,8,24,31,0,29,,42.798845437622205,54.22995371940148
+Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,2,27,5.611000061035156,5.0,14.155961456043645
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,11,29,30,1,22,5.096999883651733,23.160087724309108,34.521365484034376
+Gemelo (voraz),3,029,Reforma - Bucareli,008,Reforma - General Prim,9,24,31,0,17,2.847999930381775,45.44511277320409,55.23118503585437
