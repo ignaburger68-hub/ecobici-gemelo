@@ -1,16 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,117,Londres-Nápoles,020,Reforma- Río Támesis,10,29,30,0,21,,5.0,12.136533198636466
-Regla umbral 85/15,1,117,Londres-Nápoles,020,Reforma- Río Támesis,10,29,30,0,21,,5.0,12.136533198636466
-Regla umbral 85/15,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,8,28,32,0,16,,23.06028048780618,33.14611750265059
-Regla umbral 80/20,1,117,Londres-Nápoles,020,Reforma- Río Támesis,10,29,30,0,21,,5.0,12.136533198636466
-Regla umbral 80/20,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,8,28,32,0,16,,23.06028048780618,33.14611750265059
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,7,17,20,0,15,,44.606991830793795,57.629303856036934
-Regla umbral 75/25,1,117,Londres-Nápoles,020,Reforma- Río Támesis,10,29,30,0,21,,5.0,12.136533198636466
-Regla umbral 75/25,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,8,28,32,0,16,,23.06028048780618,33.14611750265059
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,7,17,20,0,15,,44.606991830793795,57.629303856036934
-Regla umbral 70/30,1,117,Londres-Nápoles,020,Reforma- Río Támesis,10,29,30,0,21,,5.0,12.136533198636466
-Regla umbral 70/30,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,8,28,32,0,16,,23.06028048780618,33.14611750265059
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,7,17,20,0,15,,44.606991830793795,57.629303856036934
-Gemelo (voraz),1,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,9,17,20,0,21,4.471999883651733,5.0,17.271818815115534
-Gemelo (voraz),2,117,Londres-Nápoles,041,Reforma - Av. de la República,13,29,30,2,31,3.5849997997283936,24.408352013752,36.643899056141436
-Gemelo (voraz),3,029,Reforma - Bucareli,086,Sullivan-Insurgentes,8,28,32,0,16,3.1600000262260437,41.91939003355298,52.00522704839739
+Regla umbral 90/10,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,29,30,0,26,,5.0,15.363431750601787
+Regla umbral 85/15,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,29,30,0,26,,5.0,15.363431750601787
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,18,20,0,16,,26.191353637388346,37.65222796553155
+Regla umbral 80/20,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,29,30,0,26,,5.0,15.363431750601787
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,18,20,0,16,,26.191353637388346,37.65222796553155
+Regla umbral 80/20,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,7,28,33,0,15,,47.73806498037596,59.379085680800266
+Regla umbral 75/25,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,29,30,0,26,,5.0,15.363431750601787
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,18,20,0,16,,26.191353637388346,37.65222796553155
+Regla umbral 75/25,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,7,28,33,0,15,,47.73806498037596,59.379085680800266
+Regla umbral 70/30,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,29,30,0,26,,5.0,15.363431750601787
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,8,18,20,0,16,,26.191353637388346,37.65222796553155
+Regla umbral 70/30,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,7,28,33,0,15,,47.73806498037596,59.379085680800266
+Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,18,20,1,24,3.321000099182129,5.0,17.18093782808019
+Gemelo (voraz),2,117,Londres-Nápoles,010,Reforma - Ramírez,11,29,30,1,25,2.597000002861023,23.813432732042923,33.39636280211383
+Gemelo (voraz),3,029,Reforma - Bucareli,020,Reforma- Río Támesis,10,28,33,1,21,2.198999971151352,41.180311920489956,52.10405920965967
