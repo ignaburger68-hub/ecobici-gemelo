@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 06/12/2026 05:47 (hora de Ciudad de México).
+Página actualizada automáticamente el 06/12/2026 06:02 (hora de Ciudad de México).
 
-## Último pronóstico: 05/12 22:55 a 23:55
+## Último pronóstico: 06/12 06:02 a 07:02
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,33 @@ Página actualizada automáticamente el 06/12/2026 05:47 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**10.5 °C** · sin lluvia · viento 1 km/h · día fin de semana
+**6.8 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.82** y las **devoluciones por 0.86** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.991 | 0.996 |
 | lluvia previa | seco antes | 1.006 | 1.009 |
-| temperatura | más frío (−3 a −1 °C) | 0.843 | 0.875 |
+| temperatura | normal (±1 °C) | 0.977 | 0.981 |
 | viento | < 5 km/h | 0.943 | 0.954 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 263 Sadi Carnot - Gómez Farias | 0 / 27 | 0.99 | 0.00 | 0-2 |
-| 010 Reforma - Ramírez | 0 / 24 | 0.99 | 0.00 | 0-2 |
-| 086 Sullivan-Insurgentes | 1 / 16 | 0.69 | 0.00 | 0-4 |
-| 029 Reforma - Bucareli | 34 / 35 | 0.00 | 0.60 | 32-35 |
-| 041 Reforma - Av. de la Repúblic | 2 / 31 | 0.54 | 0.00 | 0-3 |
-| 117 Londres-Nápoles | 29 / 30 | 0.00 | 0.43 | 27-30 |
-| 098 Emilio Dondé-Av. Balderas | 28 / 30 | 0.00 | 0.38 | 26-30 |
-| 116 Londres-Roma | 22 / 23 | 0.00 | 0.38 | 19-23 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 19 | 0.35 | 0.00 | 0-3 |
-| 260 Av. Juárez-Balderas | 19 / 21 | 0.00 | 0.22 | 16-21 |
+| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 1.00 | 19-21 |
+| 086 Sullivan-Insurgentes | 2 / 16 | 0.51 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.13 | 0.00 | 2-7 |
+| 098 Emilio Dondé-Av. Balderas | 28 / 30 | 0.00 | 0.08 | 26-29 |
+| 020 Reforma- Río Támesis | 3 / 22 | 0.07 | 0.00 | 1-5 |
+| 116 Londres-Roma | 3 / 23 | 0.04 | 0.00 | 2-6 |
+| 270 De la República-Ponciano Arr | 20 / 32 | 0.00 | 0.02 | 21-29 |
+| 115 Roma-Dinamarca | 2 / 26 | 0.02 | 0.00 | 2-6 |
+| 026 Reforma - Versalles | 2 / 15 | 0.01 | 0.00 | 2-5 |
+| 008 Reforma - General Prim | 2 / 17 | 0.01 | 0.00 | 2-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 029 (34/35) a 010 (0/24)
-2. Llevar **8 bicis** de 098 (28/30) a 086 (1/16)
-3. Llevar **7 bicis** de 117 (29/30) a 263 (0/27)
+1. Llevar **7 bicis** de 260 (21/21) a 086 (2/16)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
