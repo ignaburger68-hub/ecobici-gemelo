@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 06/12/2026 06:02 (hora de Ciudad de México).
+Página actualizada automáticamente el 06/12/2026 06:16 (hora de Ciudad de México).
 
-## Último pronóstico: 06/12 06:02 a 07:02
+## Último pronóstico: 06/12 06:16 a 07:16
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,20 +23,20 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 1.00 | 19-21 |
-| 086 Sullivan-Insurgentes | 2 / 16 | 0.51 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 1 / 26 | 0.13 | 0.00 | 2-7 |
-| 098 Emilio Dondé-Av. Balderas | 28 / 30 | 0.00 | 0.08 | 26-29 |
-| 020 Reforma- Río Támesis | 3 / 22 | 0.07 | 0.00 | 1-5 |
-| 116 Londres-Roma | 3 / 23 | 0.04 | 0.00 | 2-6 |
-| 270 De la República-Ponciano Arr | 20 / 32 | 0.00 | 0.02 | 21-29 |
-| 115 Roma-Dinamarca | 2 / 26 | 0.02 | 0.00 | 2-6 |
-| 026 Reforma - Versalles | 2 / 15 | 0.01 | 0.00 | 2-5 |
-| 008 Reforma - General Prim | 2 / 17 | 0.01 | 0.00 | 2-3 |
+| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.98 | 18-21 |
+| 086 Sullivan-Insurgentes | 1 / 16 | 0.86 | 0.00 | 0-3 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.25 | 27-30 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.25 | 0.00 | 1-6 |
+| 031 Hamburgo - Insurgentes | 3 / 36 | 0.15 | 0.00 | 1-4 |
+| 115 Roma-Dinamarca | 2 / 26 | 0.06 | 0.00 | 1-5 |
+| 116 Londres-Roma | 4 / 23 | 0.05 | 0.00 | 2-6 |
+| 026 Reforma - Versalles | 2 / 15 | 0.04 | 0.00 | 1-5 |
+| 020 Reforma- Río Támesis | 4 / 22 | 0.03 | 0.00 | 2-6 |
+| 008 Reforma - General Prim | 2 / 17 | 0.01 | 0.00 | 1-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 260 (21/21) a 086 (2/16)
+1. Llevar **10 bicis** de 260 (21/21) a 086 (1/16)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
