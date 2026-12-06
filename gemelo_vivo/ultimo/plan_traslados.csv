@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,23.160087724309108,33.39503194108199
-Regla umbral 90/10,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,29,,43.181104203732275,53.071719846124886
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,23.160087724309108,33.39503194108199
-Regla umbral 85/15,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,29,,43.181104203732275,53.071719846124886
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,23.160087724309108,33.39503194108199
-Regla umbral 80/20,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,29,,43.181104203732275,53.071719846124886
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,23.160087724309108,33.39503194108199
-Regla umbral 75/25,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,29,,43.181104203732275,53.071719846124886
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,23.160087724309108,33.39503194108199
-Regla umbral 70/30,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,29,,43.181104203732275,53.071719846124886
-Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,11,21,21,0,25,6.20799994468689,5.0,14.155961456043645
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,19,29,30,0,36,5.8480000495910645,23.160087724309108,35.18240880197586
-Gemelo (voraz),3,029,Reforma - Bucareli,115,Roma-Dinamarca,14,30,32,0,24,5.259999990463257,47.40325459838339,58.27293676689911
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 90/10,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,15,,23.62910771200886,35.05128841996531
+Regla umbral 90/10,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,10,21,21,0,29,,46.17138370830607,57.41343551298628
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 85/15,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,15,,23.62910771200886,35.05128841996531
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,10,21,21,0,29,,46.17138370830607,57.41343551298628
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 80/20,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,15,,23.62910771200886,35.05128841996531
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,10,21,21,0,29,,46.17138370830607,57.41343551298628
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 75/25,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,15,,23.62910771200886,35.05128841996531
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,10,21,21,0,29,,46.17138370830607,57.41343551298628
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,,5.0,14.004126268265464
+Regla umbral 70/30,2,048,Independencia - Azueta,008,Reforma - General Prim,5,11,11,0,15,,23.62910771200886,35.05128841996531
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,10,21,21,0,29,,46.17138370830607,57.41343551298628
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,14,30,30,0,26,7.188999891281128,5.0,14.004126268265464
+Gemelo (voraz),2,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,9,21,21,0,16,6.430999755859375,23.16008772430911,34.62096205245232
+Gemelo (voraz),3,048,Independencia - Azueta,003,Reforma - Insurgentes,6,11,11,0,29,4.811000108718872,46.515942476961854,58.10504956165629
