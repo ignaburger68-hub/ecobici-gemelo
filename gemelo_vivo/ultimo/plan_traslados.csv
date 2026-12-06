@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 90/10,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,34,1,26,,21.939910574419777,31.439122294895853
-Regla umbral 90/10,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,2,31,,41.802554045497644,54.03810108788708
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 85/15,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,34,1,26,,21.939910574419777,31.439122294895853
-Regla umbral 85/15,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,2,31,,41.802554045497644,54.03810108788708
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 80/20,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,34,1,26,,21.939910574419777,31.439122294895853
-Regla umbral 80/20,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,2,31,,41.802554045497644,54.03810108788708
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 75/25,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,34,1,26,,21.939910574419777,31.439122294895853
-Regla umbral 75/25,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,2,31,,41.802554045497644,54.03810108788708
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,21,21,0,25,,5.0,14.155961456043645
-Regla umbral 70/30,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,34,1,26,,21.939910574419777,31.439122294895853
-Regla umbral 70/30,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,2,31,,41.802554045497644,54.03810108788708
-Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,14,21,21,0,25,4.289999961853027,5.0,14.155961456043645
-Gemelo (voraz),2,029,Reforma - Bucareli,041,Reforma - Av. de la República,12,32,34,2,31,3.0540000796318054,21.939910574419777,27.215401551831324
-Gemelo (voraz),3,117,Londres-Nápoles,008,Reforma - General Prim,5,28,30,3,17,0.9830000102519989,39.450948594220755,47.08729642578377
+Regla umbral 90/10,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,32,34,0,26,,5.0,14.499211720476076
+Regla umbral 90/10,2,117,Londres-Nápoles,010,Reforma - Ramírez,11,28,30,1,25,,24.862643471077863,34.44557354114877
+Regla umbral 90/10,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,43.60153499719242,54.46386509978346
+Regla umbral 85/15,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,32,34,0,26,,5.0,14.499211720476076
+Regla umbral 85/15,2,117,Londres-Nápoles,010,Reforma - Ramírez,11,28,30,1,25,,24.862643471077863,34.44557354114877
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,43.60153499719242,54.46386509978346
+Regla umbral 80/20,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,32,34,0,26,,5.0,14.499211720476076
+Regla umbral 80/20,2,117,Londres-Nápoles,010,Reforma - Ramírez,11,28,30,1,25,,24.862643471077863,34.44557354114877
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,43.60153499719242,54.46386509978346
+Regla umbral 75/25,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,32,34,0,26,,5.0,14.499211720476076
+Regla umbral 75/25,2,117,Londres-Nápoles,010,Reforma - Ramírez,11,28,30,1,25,,24.862643471077863,34.44557354114877
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,43.60153499719242,54.46386509978346
+Regla umbral 70/30,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,32,34,0,26,,5.0,14.499211720476076
+Regla umbral 70/30,2,117,Londres-Nápoles,010,Reforma - Ramírez,11,28,30,1,25,,24.862643471077863,34.44557354114877
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,8,19,21,1,20,,43.60153499719242,54.46386509978346
+Gemelo (voraz),1,029,Reforma - Bucareli,041,Reforma - Av. de la República,13,32,34,2,31,2.587999939918518,5.0,10.275490977411547
+Gemelo (voraz),2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,8,19,21,1,25,1.5789999961853027,16.657203770103536,25.81316522614718
+Gemelo (voraz),3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,8,28,30,0,26,0.9659999907016754,35.396095296218085,45.75952704681987
