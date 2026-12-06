@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 05/12/2026 22:27 (hora de Ciudad de México).
+Página actualizada automáticamente el 05/12/2026 22:41 (hora de Ciudad de México).
 
-## Último pronóstico: 05/12 22:27 a 23:27
+## Último pronóstico: 05/12 22:41 a 23:41
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,39 +10,39 @@ Página actualizada automáticamente el 05/12/2026 22:27 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**11.7 °C** · sin lluvia · viento 2 km/h · día fin de semana
+**10.5 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.86** y las **devoluciones por 0.89** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.991 | 0.996 |
 | lluvia previa | seco antes | 1.006 | 1.009 |
-| temperatura | normal (±1 °C) | 0.977 | 0.981 |
+| temperatura | más frío (−3 a −1 °C) | 0.843 | 0.875 |
 | viento | < 5 km/h | 0.943 | 0.954 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 029 Reforma - Bucareli | 35 / 35 | 0.00 | 0.99 | 33-35 |
-| 256 Gómez Farías-Sadi Carnot | 0 / 19 | 0.99 | 0.00 | 0-3 |
-| 041 Reforma - Av. de la Repúblic | 0 / 31 | 0.97 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.72 | 18-21 |
-| 117 Londres-Nápoles | 29 / 30 | 0.00 | 0.60 | 27-30 |
-| 098 Emilio Dondé-Av. Balderas | 26 / 30 | 0.00 | 0.41 | 26-30 |
-| 263 Sadi Carnot - Gómez Farias | 1 / 27 | 0.33 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 2 / 26 | 0.33 | 0.00 | 0-5 |
-| 026 Reforma - Versalles | 2 / 15 | 0.28 | 0.00 | 0-5 |
-| 116 Londres-Roma | 21 / 23 | 0.00 | 0.24 | 17-23 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 19 | 0.98 | 0.00 | 0-2 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 27 | 0.98 | 0.00 | 0-2 |
+| 086 Sullivan-Insurgentes | 1 / 16 | 0.69 | 0.00 | 0-4 |
+| 117 Londres-Nápoles | 29 / 30 | 0.00 | 0.47 | 27-30 |
+| 010 Reforma - Ramírez | 2 / 26 | 0.38 | 0.00 | 0-4 |
+| 116 Londres-Roma | 22 / 23 | 0.00 | 0.37 | 18-23 |
+| 098 Emilio Dondé-Av. Balderas | 27 / 30 | 0.00 | 0.33 | 26-30 |
+| 041 Reforma - Av. de la Repúblic | 3 / 31 | 0.31 | 0.00 | 0-5 |
+| 260 Av. Juárez-Balderas | 19 / 21 | 0.00 | 0.27 | 16-21 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 029 (35/35) a 041 (0/31)
-2. Llevar **10 bicis** de 260 (20/21) a 256 (0/19)
-3. Llevar **10 bicis** de 098 (26/30) a 010 (2/26)
+1. Llevar **8 bicis** de 029 (35/35) a 256 (0/19)
+2. Llevar **7 bicis** de 098 (27/30) a 086 (1/16)
+3. Llevar **6 bicis** de 117 (29/30) a 263 (0/27)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1363 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1364 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
