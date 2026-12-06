@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 06/12/2026 14:21 (hora de Ciudad de México).
+Página actualizada automáticamente el 06/12/2026 14:35 (hora de Ciudad de México).
 
-## Último pronóstico: 06/12 14:21 a 15:21
+## Último pronóstico: 06/12 14:35 a 15:35
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 06/12/2026 14:21 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**21.4 °C** · sin lluvia · viento 4 km/h · día fin de semana
+**21.6 °C** · sin lluvia · viento 4 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -24,25 +24,25 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 003 Reforma - Insurgentes | 0 / 29 | 0.99 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 0 / 22 | 0.99 | 0.00 | 0-4 |
 | 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-3 |
-| 010 Reforma - Ramírez | 0 / 27 | 0.99 | 0.00 | 0-5 |
-| 255 José Rosas Moreno-Guillermo  | 0 / 29 | 0.99 | 0.00 | 0-4 |
-| 115 Roma-Dinamarca | 0 / 24 | 0.98 | 0.00 | 0-5 |
-| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.97 | 13-21 |
-| 041 Reforma - Av. de la Repúblic | 29 / 29 | 0.00 | 0.95 | 18-28 |
-| 026 Reforma - Versalles | 1 / 15 | 0.83 | 0.00 | 0-4 |
-| 086 Sullivan-Insurgentes | 1 / 16 | 0.81 | 0.00 | 0-7 |
+| 255 José Rosas Moreno-Guillermo  | 0 / 29 | 0.98 | 0.00 | 0-4 |
+| 115 Roma-Dinamarca | 0 / 23 | 0.98 | 0.00 | 0-4 |
+| 031 Hamburgo - Insurgentes | 0 / 36 | 0.98 | 0.00 | 0-6 |
+| 010 Reforma - Ramírez | 0 / 27 | 0.98 | 0.00 | 0-4 |
+| 020 Reforma- Río Támesis | 0 / 22 | 0.98 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 0 / 16 | 0.98 | 0.00 | 0-6 |
+| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.97 | 14-21 |
+| 041 Reforma - Av. de la Repúblic | 29 / 29 | 0.00 | 0.94 | 19-28 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 260 (21/21) a 010 (0/27)
-2. Llevar **12 bicis** de 041 (29/29) a 003 (0/29)
-3. Llevar **14 bicis** de 029 (30/32) a 020 (0/22)
+1. Llevar **11 bicis** de 260 (21/21) a 031 (0/36)
+2. Llevar **13 bicis** de 041 (29/29) a 003 (0/29)
+3. Llevar **15 bicis** de 029 (30/32) a 010 (0/27)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1401 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1402 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
