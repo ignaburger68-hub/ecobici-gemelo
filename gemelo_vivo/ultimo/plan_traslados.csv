@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,13,13,0,28,,5.0,14.053298601902974
-Regla umbral 90/10,2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,22,1,32,,24.01451888434739,35.653321756873375
+Regla umbral 90/10,2,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,9,22,22,0,18,,24.01451888434739,31.678995052790153
+Regla umbral 90/10,3,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,27,29,0,32,,37.86940974215435,50.74258079221457
 Regla umbral 85/15,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,13,13,0,28,,5.0,14.053298601902974
-Regla umbral 85/15,2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,22,1,32,,24.01451888434739,35.653321756873375
-Regla umbral 85/15,3,117,Londres-Nápoles,450,Ramos Arizpe- Av México Tenochtitlan,11,26,29,1,30,,48.52649280693358,61.33135078775236
+Regla umbral 85/15,2,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,9,22,22,0,18,,24.01451888434739,31.678995052790153
+Regla umbral 85/15,3,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,27,29,0,32,,37.86940974215435,50.74258079221457
 Regla umbral 80/20,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,13,13,0,28,,5.0,14.053298601902974
-Regla umbral 80/20,2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,22,1,32,,24.01451888434739,35.653321756873375
-Regla umbral 80/20,3,117,Londres-Nápoles,450,Ramos Arizpe- Av México Tenochtitlan,11,26,29,1,30,,48.52649280693358,61.33135078775236
+Regla umbral 80/20,2,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,9,22,22,0,18,,24.01451888434739,31.678995052790153
+Regla umbral 80/20,3,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,27,29,0,32,,37.86940974215435,50.74258079221457
 Regla umbral 75/25,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,13,13,0,28,,5.0,14.053298601902974
-Regla umbral 75/25,2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,22,1,32,,24.01451888434739,35.653321756873375
-Regla umbral 75/25,3,117,Londres-Nápoles,450,Ramos Arizpe- Av México Tenochtitlan,11,26,29,1,30,,48.52649280693358,61.33135078775236
+Regla umbral 75/25,2,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,9,22,22,0,18,,24.01451888434739,31.678995052790153
+Regla umbral 75/25,3,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,27,29,0,32,,37.86940974215435,50.74258079221457
 Regla umbral 70/30,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,13,13,0,28,,5.0,14.053298601902974
-Regla umbral 70/30,2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,22,1,32,,24.01451888434739,35.653321756873375
-Regla umbral 70/30,3,117,Londres-Nápoles,450,Ramos Arizpe- Av México Tenochtitlan,11,26,29,1,30,,48.52649280693358,61.33135078775236
-Gemelo (voraz),1,113,General Prim-Versalles,555,Ribera de San Cosme - Insurgentes Centro,8,13,13,1,32,5.177000045776367,5.0,15.772950117080928
-Gemelo (voraz),2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,21,22,2,30,3.6850000619888306,27.411752989606917,36.5429785648048
-Gemelo (voraz),3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,26,29,1,19,2.8479999899864197,48.77852560719423,59.633509754961786
+Regla umbral 70/30,2,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,9,22,22,0,18,,24.01451888434739,31.678995052790153
+Regla umbral 70/30,3,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,27,29,0,32,,37.86940974215435,50.74258079221457
+Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,9,13,13,1,30,6.7890002727508545,5.0,13.678659987005002
+Gemelo (voraz),2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,13,22,22,0,32,5.168999910354614,22.809885562202886,34.44868843472887
+Gemelo (voraz),3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,28,3.486999988555908,47.32185948478908,57.685291235390864
