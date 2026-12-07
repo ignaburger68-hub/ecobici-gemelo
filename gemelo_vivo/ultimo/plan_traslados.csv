@@ -1,7 +1,4 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,6,17,21,0,24,,5.0,17.18093782808019
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,6,17,21,0,24,,5.0,17.18093782808019
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,6,17,21,0,24,,5.0,17.18093782808019
-Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,9,17,28,0,27,1.9679999561049044,5.0,11.979853416766678
-Gemelo (voraz),2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,4,5,17,4,16,0.9700000137090683,23.36716011215068,31.482470032940068
-Gemelo (voraz),3,012,Río Lerma - Villalongín,115,Roma-Dinamarca,4,8,14,0,24,0.7569999918341637,37.822771000645986,44.55372102402841
+Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,6,7,17,3,16,3.0769999027252197,5.0,13.11530992078939
+Gemelo (voraz),2,012,Río Lerma - Villalongín,114,Lucerna-Abraham González,6,9,14,1,23,2.1039999127388,19.455610888495308,29.235862111342108
+Gemelo (voraz),3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,7,12,20,1,27,1.4219999555498362,38.01548685055903,49.04339045921414
