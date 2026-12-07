@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
-Regla umbral 90/10,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,8,31,32,0,17,,26.04805856347828,33.88642665839363
-Regla umbral 90/10,3,114,Lucerna-Abraham González,048,Independencia - Azueta,4,20,22,0,9,,42.54800325248544,52.21810885201458
-Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
-Regla umbral 85/15,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,8,31,32,0,17,,26.04805856347828,33.88642665839363
-Regla umbral 85/15,3,114,Lucerna-Abraham González,048,Independencia - Azueta,4,20,22,0,9,,42.54800325248544,52.21810885201458
-Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
-Regla umbral 80/20,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,8,31,32,0,17,,26.04805856347828,33.88642665839363
-Regla umbral 80/20,3,114,Lucerna-Abraham González,048,Independencia - Azueta,4,20,22,0,9,,42.54800325248544,52.21810885201458
-Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,8,31,32,0,17,,26.04805856347828,33.88642665839363
-Regla umbral 75/25,3,114,Lucerna-Abraham González,048,Independencia - Azueta,4,20,22,0,9,,42.54800325248544,52.21810885201458
-Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,8,31,32,0,17,,26.04805856347828,33.88642665839363
-Regla umbral 70/30,3,114,Lucerna-Abraham González,048,Independencia - Azueta,4,20,22,0,9,,42.54800325248544,52.21810885201458
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,13,31,32,0,20,5.855000019073486,5.0,15.550148292306528
-Gemelo (voraz),2,113,General Prim-Versalles,048,Independencia - Azueta,7,13,13,0,9,5.711999893188477,25.010917686834016,34.658213477879436
-Gemelo (voraz),3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,10,20,22,0,17,4.281999945640564,44.32831907740858,52.98989567150038
+Regla umbral 90/10,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,17,,5.0,12.891566616719892
+Regla umbral 90/10,2,114,Lucerna-Abraham González,048,Independencia - Azueta,5,22,22,0,10,,21.553143210811694,31.223248810340834
+Regla umbral 90/10,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,14,32,32,1,31,,44.84842589903379,57.614487431840935
+Regla umbral 85/15,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,17,,5.0,12.891566616719892
+Regla umbral 85/15,2,114,Lucerna-Abraham González,048,Independencia - Azueta,5,22,22,0,10,,21.553143210811694,31.223248810340834
+Regla umbral 85/15,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,14,32,32,1,31,,44.84842589903379,57.614487431840935
+Regla umbral 80/20,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,17,,5.0,12.891566616719892
+Regla umbral 80/20,2,114,Lucerna-Abraham González,048,Independencia - Azueta,5,22,22,0,10,,21.553143210811694,31.223248810340834
+Regla umbral 80/20,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,14,32,32,1,31,,44.84842589903379,57.614487431840935
+Regla umbral 75/25,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,17,,5.0,12.891566616719892
+Regla umbral 75/25,2,114,Lucerna-Abraham González,048,Independencia - Azueta,5,22,22,0,10,,21.553143210811694,31.223248810340834
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,14,32,32,1,31,,44.84842589903379,57.614487431840935
+Regla umbral 70/30,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,17,,5.0,12.891566616719892
+Regla umbral 70/30,2,114,Lucerna-Abraham González,048,Independencia - Azueta,5,22,22,0,10,,21.553143210811694,31.223248810340834
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,14,32,32,1,31,,44.84842589903379,57.614487431840935
+Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,9,13,13,0,17,6.964000225067139,5.0,12.891566616719892
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,048,Independencia - Azueta,7,32,32,0,10,5.512999773025513,20.729934711635245,34.3551118003282
+Gemelo (voraz),3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,11,22,22,1,19,4.89900016784668,44.02521739985735,54.395639045501284
