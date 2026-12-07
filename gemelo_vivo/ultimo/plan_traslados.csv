@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,27,,5.0,11.813851355574819
-Regla umbral 90/10,2,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,13,31,31,3,33,,19.59780047395095,31.818646270358485
-Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,27,,5.0,11.813851355574819
-Regla umbral 85/15,2,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,13,31,31,3,33,,19.59780047395095,31.818646270358485
-Regla umbral 85/15,3,116,Londres-Roma,117,Londres-Nápoles,9,22,23,4,27,,39.40428766374585,46.65576454978442
-Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,27,,5.0,11.813851355574819
-Regla umbral 80/20,2,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,13,31,31,3,33,,19.59780047395095,31.818646270358485
-Regla umbral 80/20,3,116,Londres-Roma,117,Londres-Nápoles,9,22,23,4,27,,39.40428766374585,46.65576454978442
-Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,27,,5.0,11.813851355574819
-Regla umbral 75/25,2,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,13,31,31,3,33,,19.59780047395095,31.818646270358485
-Regla umbral 75/25,3,116,Londres-Roma,117,Londres-Nápoles,9,22,23,4,27,,39.40428766374585,46.65576454978442
-Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,27,,5.0,11.813851355574819
-Regla umbral 70/30,2,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,13,31,31,3,33,,19.59780047395095,31.818646270358485
-Regla umbral 70/30,3,116,Londres-Roma,117,Londres-Nápoles,9,22,23,4,27,,39.40428766374585,46.65576454978442
-Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,11,31,31,2,27,3.0869999527931213,5.0,12.783949118376132
-Gemelo (voraz),2,113,General Prim-Versalles,008,Reforma - General Prim,6,15,15,3,16,1.423000007867813,19.59780047395095,26.69748075168689
-Gemelo (voraz),3,116,Londres-Roma,031,Hamburgo - Insurgentes,9,22,23,3,33,1.117000013589859,33.248267472863304,40.83390886625067
+Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,1,27,,5.0,11.813851355574819
+Regla umbral 90/10,2,029,Reforma - Bucareli,048,Independencia - Azueta,4,31,31,1,11,,19.59780047395095,26.702787938103935
+Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,1,27,,5.0,11.813851355574819
+Regla umbral 85/15,2,029,Reforma - Bucareli,048,Independencia - Azueta,4,31,31,1,11,,19.59780047395095,26.702787938103935
+Regla umbral 85/15,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,3,24,,37.788246271719025,44.51809647443418
+Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,1,27,,5.0,11.813851355574819
+Regla umbral 80/20,2,029,Reforma - Bucareli,048,Independencia - Azueta,4,31,31,1,11,,19.59780047395095,26.702787938103935
+Regla umbral 80/20,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,3,24,,37.788246271719025,44.51809647443418
+Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,1,27,,5.0,11.813851355574819
+Regla umbral 75/25,2,029,Reforma - Bucareli,048,Independencia - Azueta,4,31,31,1,11,,19.59780047395095,26.702787938103935
+Regla umbral 75/25,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,3,24,,37.788246271719025,44.51809647443418
+Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,1,27,,5.0,11.813851355574819
+Regla umbral 70/30,2,029,Reforma - Bucareli,048,Independencia - Azueta,4,31,31,1,11,,19.59780047395095,26.702787938103935
+Regla umbral 70/30,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,3,24,,37.788246271719025,44.51809647443418
+Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,14,31,31,1,27,2.9779999256134033,5.0,12.783949118376132
+Gemelo (voraz),2,113,General Prim-Versalles,008,Reforma - General Prim,7,15,15,2,16,1.719999983906746,19.59780047395095,26.69748075168689
+Gemelo (voraz),3,116,Londres-Roma,048,Independencia - Azueta,4,21,23,1,11,0.5520000159740448,33.248267472863304,44.3337258064784
