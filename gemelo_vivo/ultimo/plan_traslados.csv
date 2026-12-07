@@ -1,18 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,031,Hamburgo - Insurgentes,7,15,15,0,33,,5.0,13.982394352101924
-Regla umbral 90/10,2,029,Reforma - Bucareli,117,Londres-Nápoles,12,31,31,1,27,,26.203240148509458,38.269546741541944
-Regla umbral 90/10,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,2,24,,45.52102362758052,52.250873830295674
-Regla umbral 85/15,1,113,General Prim-Versalles,031,Hamburgo - Insurgentes,7,15,15,0,33,,5.0,13.982394352101924
-Regla umbral 85/15,2,029,Reforma - Bucareli,117,Londres-Nápoles,12,31,31,1,27,,26.203240148509458,38.269546741541944
-Regla umbral 85/15,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,2,24,,45.52102362758052,52.250873830295674
-Regla umbral 80/20,1,113,General Prim-Versalles,031,Hamburgo - Insurgentes,7,15,15,0,33,,5.0,13.982394352101924
-Regla umbral 80/20,2,029,Reforma - Bucareli,117,Londres-Nápoles,12,31,31,1,27,,26.203240148509458,38.269546741541944
-Regla umbral 80/20,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,2,24,,45.52102362758052,52.250873830295674
-Regla umbral 75/25,1,113,General Prim-Versalles,031,Hamburgo - Insurgentes,7,15,15,0,33,,5.0,13.982394352101924
-Regla umbral 75/25,2,029,Reforma - Bucareli,117,Londres-Nápoles,12,31,31,1,27,,26.203240148509458,38.269546741541944
-Regla umbral 75/25,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,2,24,,45.52102362758052,52.250873830295674
-Regla umbral 70/30,1,113,General Prim-Versalles,031,Hamburgo - Insurgentes,7,15,15,0,33,,5.0,13.982394352101924
-Regla umbral 70/30,2,029,Reforma - Bucareli,117,Londres-Nápoles,12,31,31,1,27,,26.203240148509458,38.269546741541944
-Regla umbral 70/30,3,116,Londres-Roma,115,Roma-Dinamarca,9,21,23,2,24,,45.52102362758052,52.250873830295674
-Gemelo (voraz),1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,9,31,31,0,33,2.4329999685287476,5.0,17.220845796407534
-Gemelo (voraz),2,113,General Prim-Versalles,048,Independencia - Azueta,6,15,15,1,10,1.1660000383853912,26.203240148509458,35.85053593955488
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,7,18,21,0,24,,5.0,17.18093782808019
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,7,18,21,0,24,,5.0,17.18093782808019
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,7,18,21,0,24,,5.0,17.18093782808019
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,7,18,21,0,24,,5.0,17.18093782808019
+Gemelo (voraz),1,260,Av. Juárez-Balderas,086,Sullivan-Insurgentes,6,18,21,2,16,1.1220000050961971,5.0,16.46087432814321
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,9,17,28,1,28,0.5479999780654907,26.570867926538707,33.55072134330538
