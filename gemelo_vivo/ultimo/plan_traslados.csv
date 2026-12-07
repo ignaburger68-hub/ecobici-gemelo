@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,048,Independencia - Azueta,5,20,21,0,10,,5.0,14.670105599529142
-Regla umbral 90/10,2,008,Reforma - General Prim,555,Ribera de San Cosme - Insurgentes Centro,7,16,17,0,32,,26.092286307485594,36.38493816937037
-Regla umbral 85/15,1,114,Lucerna-Abraham González,048,Independencia - Azueta,5,20,21,0,10,,5.0,14.670105599529142
-Regla umbral 85/15,2,008,Reforma - General Prim,555,Ribera de San Cosme - Insurgentes Centro,7,16,17,0,32,,26.092286307485594,36.38493816937037
-Regla umbral 85/15,3,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,9,22,25,0,30,,49.11760587097643,60.95782459644053
-Regla umbral 80/20,1,114,Lucerna-Abraham González,048,Independencia - Azueta,5,20,21,0,10,,5.0,14.670105599529142
-Regla umbral 80/20,2,008,Reforma - General Prim,555,Ribera de San Cosme - Insurgentes Centro,7,16,17,0,32,,26.092286307485594,36.38493816937037
-Regla umbral 80/20,3,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,9,22,25,0,30,,49.11760587097643,60.95782459644053
-Regla umbral 75/25,1,114,Lucerna-Abraham González,048,Independencia - Azueta,5,20,21,0,10,,5.0,14.670105599529142
-Regla umbral 75/25,2,008,Reforma - General Prim,555,Ribera de San Cosme - Insurgentes Centro,7,16,17,0,32,,26.092286307485594,36.38493816937037
-Regla umbral 75/25,3,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,9,22,25,0,30,,49.11760587097643,60.95782459644053
-Regla umbral 70/30,1,114,Lucerna-Abraham González,048,Independencia - Azueta,5,20,21,0,10,,5.0,14.670105599529142
-Regla umbral 70/30,2,008,Reforma - General Prim,555,Ribera de San Cosme - Insurgentes Centro,7,16,17,0,32,,26.092286307485594,36.38493816937037
-Regla umbral 70/30,3,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,9,22,25,0,30,,49.11760587097643,60.95782459644053
-Gemelo (voraz),1,119,Turín-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,12,22,25,0,32,5.28900009393692,5.0,17.73266770160606
-Gemelo (voraz),2,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,10,20,21,1,18,4.801000118255615,29.371470574132047,39.74189221977599
-Gemelo (voraz),3,008,Reforma - General Prim,048,Independencia - Azueta,6,16,17,0,10,3.720000147819519,48.13909292503397,59.56127363299042
+Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
+Regla umbral 90/10,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,10,21,21,0,28,,22.809885562202886,32.7711058446473
+Regla umbral 90/10,3,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,16,17,0,19,,40.67636995792793,49.07357066318591
+Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
+Regla umbral 85/15,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,10,21,21,0,28,,22.809885562202886,32.7711058446473
+Regla umbral 85/15,3,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,16,17,0,19,,40.67636995792793,49.07357066318591
+Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
+Regla umbral 80/20,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,10,21,21,0,28,,22.809885562202886,32.7711058446473
+Regla umbral 80/20,3,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,16,17,0,19,,40.67636995792793,49.07357066318591
+Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
+Regla umbral 75/25,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,10,21,21,0,28,,22.809885562202886,32.7711058446473
+Regla umbral 75/25,3,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,16,17,0,19,,40.67636995792793,49.07357066318591
+Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,30,,5.0,13.678659987005002
+Regla umbral 70/30,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,10,21,21,0,28,,22.809885562202886,32.7711058446473
+Regla umbral 70/30,3,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,7,16,17,0,19,,40.67636995792793,49.07357066318591
+Gemelo (voraz),1,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,11,20,22,0,19,5.593999862670898,5.0,14.801212409096902
+Gemelo (voraz),2,114,Lucerna-Abraham González,118,Liverpool-Dinamarca,10,21,21,2,18,4.8379998207092285,25.171634054740842,32.83611022318361
+Gemelo (voraz),3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,13,13,0,28,4.2850000858306885,40.56844804603956,49.62174664794254
