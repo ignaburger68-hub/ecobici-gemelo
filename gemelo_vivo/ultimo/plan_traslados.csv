@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,119,Turín-Abraham González,041,Reforma - Av. de la República,11,23,24,0,30,,5.0,15.738318085997953
-Regla umbral 90/10,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,22,0,28,,25.810948745439056,35.13647623988675
-Regla umbral 90/10,3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,7,16,17,0,14,,43.04174035316737,50.885519218311885
-Regla umbral 85/15,1,119,Turín-Abraham González,041,Reforma - Av. de la República,11,23,24,0,30,,5.0,15.738318085997953
-Regla umbral 85/15,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,22,0,28,,25.810948745439056,35.13647623988675
-Regla umbral 85/15,3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,7,16,17,0,14,,43.04174035316737,50.885519218311885
-Regla umbral 80/20,1,119,Turín-Abraham González,041,Reforma - Av. de la República,11,23,24,0,30,,5.0,15.738318085997953
-Regla umbral 80/20,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,22,0,28,,25.810948745439056,35.13647623988675
-Regla umbral 80/20,3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,7,16,17,0,14,,43.04174035316737,50.885519218311885
-Regla umbral 75/25,1,119,Turín-Abraham González,041,Reforma - Av. de la República,11,23,24,0,30,,5.0,15.738318085997953
-Regla umbral 75/25,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,22,0,28,,25.810948745439056,35.13647623988675
-Regla umbral 75/25,3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,7,16,17,0,14,,43.04174035316737,50.885519218311885
-Regla umbral 70/30,1,119,Turín-Abraham González,041,Reforma - Av. de la República,11,23,24,0,30,,5.0,15.738318085997953
-Regla umbral 70/30,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,22,0,28,,25.810948745439056,35.13647623988675
-Regla umbral 70/30,3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,7,16,17,0,14,,43.04174035316737,50.885519218311885
-Gemelo (voraz),1,119,Turín-Abraham González,041,Reforma - Av. de la República,13,23,24,0,30,5.357999801635742,5.0,15.738318085997953
-Gemelo (voraz),2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,19,21,2,29,3.7239999771118164,24.869543661195838,36.50834653372183
-Gemelo (voraz),3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,6,16,17,0,14,3.278999924659729,46.800998395606605,54.64477726075112
+Regla umbral 90/10,1,114,Lucerna-Abraham González,085,Rosas Moreno - Sullivan,7,21,21,0,14,,5.0,15.632573344960019
+Regla umbral 90/10,2,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,23.476352210104533,33.38077445925384
+Regla umbral 90/10,3,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,13,27,28,1,30,,45.61632150164328,56.43377108088143
+Regla umbral 85/15,1,114,Lucerna-Abraham González,085,Rosas Moreno - Sullivan,7,21,21,0,14,,5.0,15.632573344960019
+Regla umbral 85/15,2,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,23.476352210104533,33.38077445925384
+Regla umbral 85/15,3,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,13,27,28,1,30,,45.61632150164328,56.43377108088143
+Regla umbral 80/20,1,114,Lucerna-Abraham González,085,Rosas Moreno - Sullivan,7,21,21,0,14,,5.0,15.632573344960019
+Regla umbral 80/20,2,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,23.476352210104533,33.38077445925384
+Regla umbral 80/20,3,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,13,27,28,1,30,,45.61632150164328,56.43377108088143
+Regla umbral 75/25,1,114,Lucerna-Abraham González,085,Rosas Moreno - Sullivan,7,21,21,0,14,,5.0,15.632573344960019
+Regla umbral 75/25,2,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,23.476352210104533,33.38077445925384
+Regla umbral 75/25,3,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,13,27,28,1,30,,45.61632150164328,56.43377108088143
+Regla umbral 70/30,1,114,Lucerna-Abraham González,085,Rosas Moreno - Sullivan,7,21,21,0,14,,5.0,15.632573344960019
+Regla umbral 70/30,2,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,23.476352210104533,33.38077445925384
+Regla umbral 70/30,3,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,13,27,28,1,30,,45.61632150164328,56.43377108088143
+Gemelo (voraz),1,008,Reforma - General Prim,041,Reforma - Av. de la República,12,17,17,1,30,7.169999837875366,5.0,14.904422249149311
+Gemelo (voraz),2,119,Turín-Abraham González,118,Liverpool-Dinamarca,9,22,23,3,18,4.762999773025513,25.642740335147266,32.00760140101046
+Gemelo (voraz),3,114,Lucerna-Abraham González,085,Rosas Moreno - Sullivan,7,21,21,0,14,4.38700008392334,39.67207756945322,50.304650914413244
