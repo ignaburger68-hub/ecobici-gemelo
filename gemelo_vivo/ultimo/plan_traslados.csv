@@ -1,4 +1,5 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,6,7,17,3,16,3.0769999027252197,5.0,13.11530992078939
-Gemelo (voraz),2,012,Río Lerma - Villalongín,114,Lucerna-Abraham González,6,9,14,1,23,2.1039999127388,19.455610888495308,29.235862111342108
-Gemelo (voraz),3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,7,12,20,1,27,1.4219999555498362,38.01548685055903,49.04339045921414
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,114,Lucerna-Abraham González,3,10,14,0,23,,5.0,14.780251222846799
+Gemelo (voraz),1,118,Liverpool-Dinamarca,555,Ribera de San Cosme - Insurgentes Centro,11,11,17,1,30,11.393000602722168,5.0,17.616609896482704
+Gemelo (voraz),2,012,Río Lerma - Villalongín,086,Sullivan-Insurgentes,8,10,14,1,16,4.256000101566315,28.131397612826248,34.47169858053217
+Gemelo (voraz),3,020,Reforma- Río Támesis,114,Lucerna-Abraham González,6,11,20,0,23,2.257999986410141,40.546154247013966,49.32577898623089
