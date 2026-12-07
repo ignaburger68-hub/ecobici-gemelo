@@ -1,13 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.26631605877341
-Regla umbral 85/15,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.26631605877341
-Regla umbral 85/15,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,0,27,,24.319614660676386,32.998274647681384
-Regla umbral 80/20,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.26631605877341
-Regla umbral 80/20,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,0,27,,24.319614660676386,32.998274647681384
-Regla umbral 75/25,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.26631605877341
-Regla umbral 75/25,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,0,27,,24.319614660676386,32.998274647681384
-Regla umbral 70/30,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.26631605877341
-Regla umbral 70/30,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,0,27,,24.319614660676386,32.998274647681384
-Gemelo (voraz),1,113,General Prim-Versalles,107-108,Tolsa-Balderas,12,12,14,0,50,13.817000389099121,5.0,13.199545280891883
-Gemelo (voraz),2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,13,17,18,0,18,10.584999561309814,22.87607310942012,33.63502492696813
-Gemelo (voraz),3,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,15,17,26,0,29,9.253000259399414,44.49000907473568,55.307458653973825
+Regla umbral 90/10,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,18,18,0,26,,5.0,15.26631605877341
+Regla umbral 90/10,2,113,General Prim-Versalles,003,Reforma - Insurgentes,6,13,14,1,31,,24.319614660676386,31.68567730570898
+Regla umbral 85/15,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,18,18,0,26,,5.0,15.26631605877341
+Regla umbral 85/15,2,113,General Prim-Versalles,003,Reforma - Insurgentes,6,13,14,1,31,,24.319614660676386,31.68567730570898
+Regla umbral 80/20,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,18,18,0,26,,5.0,15.26631605877341
+Regla umbral 80/20,2,113,General Prim-Versalles,003,Reforma - Insurgentes,6,13,14,1,31,,24.319614660676386,31.68567730570898
+Regla umbral 75/25,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,18,18,0,26,,5.0,15.26631605877341
+Regla umbral 75/25,2,113,General Prim-Versalles,003,Reforma - Insurgentes,6,13,14,1,31,,24.319614660676386,31.68567730570898
+Regla umbral 70/30,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,18,18,0,26,,5.0,15.26631605877341
+Regla umbral 70/30,2,113,General Prim-Versalles,003,Reforma - Insurgentes,6,13,14,1,31,,24.319614660676386,31.68567730570898
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,7,25,35,1,30,,39.28605758522026,49.61375031774306
+Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,12,13,14,2,17,10.508999824523926,5.0,12.891566616719892
+Gemelo (voraz),2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,12,18,18,1,19,8.1899995803833,21.00687653750928,31.76582835505729
+Gemelo (voraz),3,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,13,18,28,2,32,6.267000198364258,42.62081250282484,54.18383237588502
