@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 07/12/2026 06:01 (hora de Ciudad de México).
+Página actualizada automáticamente el 07/12/2026 06:15 (hora de Ciudad de México).
 
-## Último pronóstico: 07/12 06:01 a 07:01
+## Último pronóstico: 07/12 06:15 a 07:15
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,21 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 048 Independencia - Azueta | 0 / 3 | 0.99 | 0.25 | 0-3 |
-| 115 Roma-Dinamarca | 0 / 24 | 0.99 | 0.00 | 0-4 |
-| 086 Sullivan-Insurgentes | 2 / 16 | 0.60 | 0.00 | 0-6 |
-| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.53 | 0.00 | 0-6 |
-| 117 Londres-Nápoles | 1 / 27 | 0.33 | 0.00 | 1-6 |
-| 114 Lucerna-Abraham González | 3 / 23 | 0.29 | 0.00 | 0-3 |
-| 031 Hamburgo - Insurgentes | 2 / 33 | 0.19 | 0.00 | 1-6 |
-| 112 Av. Morelos-Abraham González | 2 / 20 | 0.16 | 0.00 | 1-6 |
-| 116 Londres-Roma | 3 / 23 | 0.07 | 0.00 | 2-7 |
-| 260 Av. Juárez-Balderas | 18 / 21 | 0.00 | 0.06 | 12-19 |
+| 041 Reforma - Av. de la Repúblic | 0 / 27 | 0.99 | 0.00 | 0-4 |
+| 115 Roma-Dinamarca | 0 / 24 | 0.99 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 0 / 3 | 0.99 | 0.34 | 0-3 |
+| 086 Sullivan-Insurgentes | 2 / 16 | 0.70 | 0.00 | 0-5 |
+| 031 Hamburgo - Insurgentes | 1 / 33 | 0.51 | 0.00 | 0-7 |
+| 114 Lucerna-Abraham González | 3 / 23 | 0.49 | 0.00 | 0-3 |
+| 117 Londres-Nápoles | 2 / 27 | 0.18 | 0.00 | 2-10 |
+| 555 Ribera de San Cosme - Insurg | 16 / 31 | 0.17 | 0.00 | 1-14 |
+| 256 Gómez Farías-Sadi Carnot | 8 / 18 | 0.15 | 0.00 | 1-10 |
+| 118 Liverpool-Dinamarca | 5 / 17 | 0.00 | 0.14 | 7-17 |
 
 ### Plan recomendado del camión
 
-1. Llevar **6 bicis** de 260 (18/21) a 086 (2/16)
-2. Llevar **9 bicis** de 450 (17/28) a 041 (1/28)
+1. Llevar **4 bicis** de 118 (5/17) a 041 (0/27)
+2. Llevar **8 bicis** de 450 (17/28) a 086 (2/16)
+3. Llevar **7 bicis** de 003 (12/29) a 114 (3/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
