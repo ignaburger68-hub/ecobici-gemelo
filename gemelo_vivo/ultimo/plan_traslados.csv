@@ -2,6 +2,6 @@ plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B
 Regla umbral 80/20,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,6,17,21,0,24,,5.0,17.18093782808019
 Regla umbral 75/25,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,6,17,21,0,24,,5.0,17.18093782808019
 Regla umbral 70/30,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,6,17,21,0,24,,5.0,17.18093782808019
-Gemelo (voraz),1,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,4,5,17,0,27,2.011000022292137,5.0,16.387306695383998
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,086,Sullivan-Insurgentes,8,17,28,2,16,1.9290001601912081,23.36716011215068,33.477153710546176
-Gemelo (voraz),3,003,Reforma - Insurgentes,114,Lucerna-Abraham González,7,12,29,3,23,0.7469999743625522,39.08435461521892,47.17557389964117
+Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,9,17,28,0,27,1.9679999561049044,5.0,11.979853416766678
+Gemelo (voraz),2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,4,5,17,4,16,0.9700000137090683,23.36716011215068,31.482470032940068
+Gemelo (voraz),3,012,Río Lerma - Villalongín,115,Roma-Dinamarca,4,8,14,0,24,0.7569999918341637,37.822771000645986,44.55372102402841

@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 07/12/2026 06:15 (hora de Ciudad de México).
+Página actualizada automáticamente el 07/12/2026 06:29 (hora de Ciudad de México).
 
-## Último pronóstico: 07/12 06:15 a 07:15
+## Último pronóstico: 07/12 06:29 a 07:29
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 07/12/2026 06:15 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**9.8 °C** · sin lluvia · viento 4 km/h · día hábil
+**9.7 °C** · sin lluvia · viento 5 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -25,20 +25,20 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 | --- | --- | --- | --- | --- |
 | 041 Reforma - Av. de la Repúblic | 0 / 27 | 0.99 | 0.00 | 0-4 |
 | 115 Roma-Dinamarca | 0 / 24 | 0.99 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 0 / 3 | 0.99 | 0.34 | 0-3 |
-| 086 Sullivan-Insurgentes | 2 / 16 | 0.70 | 0.00 | 0-5 |
-| 031 Hamburgo - Insurgentes | 1 / 33 | 0.51 | 0.00 | 0-7 |
-| 114 Lucerna-Abraham González | 3 / 23 | 0.49 | 0.00 | 0-3 |
-| 117 Londres-Nápoles | 2 / 27 | 0.18 | 0.00 | 2-10 |
-| 555 Ribera de San Cosme - Insurg | 16 / 31 | 0.17 | 0.00 | 1-14 |
-| 256 Gómez Farías-Sadi Carnot | 8 / 18 | 0.15 | 0.00 | 1-10 |
-| 118 Liverpool-Dinamarca | 5 / 17 | 0.00 | 0.14 | 7-17 |
+| 048 Independencia - Azueta | 0 / 3 | 0.99 | 0.33 | 0-3 |
+| 031 Hamburgo - Insurgentes | 1 / 33 | 0.52 | 0.00 | 0-7 |
+| 114 Lucerna-Abraham González | 3 / 23 | 0.47 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 4 / 16 | 0.43 | 0.00 | 0-6 |
+| 117 Londres-Nápoles | 2 / 27 | 0.19 | 0.00 | 2-9 |
+| 256 Gómez Farías-Sadi Carnot | 8 / 18 | 0.17 | 0.00 | 1-10 |
+| 118 Liverpool-Dinamarca | 5 / 17 | 0.00 | 0.13 | 7-17 |
+| 112 Av. Morelos-Abraham González | 3 / 20 | 0.13 | 0.00 | 1-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **4 bicis** de 118 (5/17) a 041 (0/27)
-2. Llevar **8 bicis** de 450 (17/28) a 086 (2/16)
-3. Llevar **7 bicis** de 003 (12/29) a 114 (3/23)
+1. Llevar **9 bicis** de 450 (17/28) a 041 (0/27)
+2. Llevar **4 bicis** de 118 (5/17) a 086 (4/16)
+3. Llevar **4 bicis** de 012 (8/14) a 115 (0/24)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
