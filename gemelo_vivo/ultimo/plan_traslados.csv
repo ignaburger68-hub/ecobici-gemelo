@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
-Regla umbral 90/10,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
-Regla umbral 90/10,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
-Regla umbral 85/15,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
-Regla umbral 85/15,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
-Regla umbral 85/15,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
-Regla umbral 80/20,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
-Regla umbral 80/20,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
-Regla umbral 80/20,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
-Regla umbral 75/25,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
-Regla umbral 75/25,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
-Regla umbral 75/25,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
-Regla umbral 70/30,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
-Regla umbral 70/30,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
-Regla umbral 70/30,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
-Gemelo (voraz),1,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,10,17,17,1,19,6.902000188827515,5.0,13.39720070525798
-Gemelo (voraz),2,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,12,21,22,1,31,5.534999847412109,23.19841311435488,34.6974152179017
-Gemelo (voraz),3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,21,21,3,30,4.5290000438690186,46.336218090427685,55.46744366562557
+Regla umbral 90/10,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,7,17,17,0,15,,5.0,12.005966361214792
+Regla umbral 90/10,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,30,,21.53982671122234,33.38004543668643
+Regla umbral 90/10,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,9,21,22,0,19,,43.87753015772053,53.678742566817434
+Regla umbral 85/15,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,7,17,17,0,15,,5.0,12.005966361214792
+Regla umbral 85/15,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,30,,21.53982671122234,33.38004543668643
+Regla umbral 85/15,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,9,21,22,0,19,,43.87753015772053,53.678742566817434
+Regla umbral 80/20,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,7,17,17,0,15,,5.0,12.005966361214792
+Regla umbral 80/20,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,30,,21.53982671122234,33.38004543668643
+Regla umbral 80/20,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,9,21,22,0,19,,43.87753015772053,53.678742566817434
+Regla umbral 75/25,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,7,17,17,0,15,,5.0,12.005966361214792
+Regla umbral 75/25,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,30,,21.53982671122234,33.38004543668643
+Regla umbral 75/25,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,9,21,22,0,19,,43.87753015772053,53.678742566817434
+Regla umbral 70/30,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,7,17,17,0,15,,5.0,12.005966361214792
+Regla umbral 70/30,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,30,,21.53982671122234,33.38004543668643
+Regla umbral 70/30,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,9,21,22,0,19,,43.87753015772053,53.678742566817434
+Gemelo (voraz),1,008,Reforma - General Prim,012,Río Lerma - Villalongín,10,17,17,0,15,8.561999797821045,5.0,12.005966361214792
+Gemelo (voraz),2,116,Londres-Roma,041,Reforma - Av. de la República,14,21,22,2,30,7.756999492645264,20.33403512143775,30.406665780878853
+Gemelo (voraz),3,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,9,22,23,0,19,5.139999985694885,41.14498386687681,52.270852417372
