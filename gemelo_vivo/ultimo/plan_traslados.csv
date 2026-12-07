@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,30,,5.0,14.131225575197885
-Regla umbral 90/10,2,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,22,22,0,14,,24.203856234638987,33.51714562707134
-Regla umbral 90/10,3,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,8,17,17,1,29,,41.36092449221586,50.307917095286655
-Regla umbral 85/15,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,30,,5.0,14.131225575197885
-Regla umbral 85/15,2,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,22,22,0,14,,24.203856234638987,33.51714562707134
-Regla umbral 85/15,3,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,8,17,17,1,29,,41.36092449221586,50.307917095286655
-Regla umbral 80/20,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,30,,5.0,14.131225575197885
-Regla umbral 80/20,2,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,22,22,0,14,,24.203856234638987,33.51714562707134
-Regla umbral 80/20,3,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,8,17,17,1,29,,41.36092449221586,50.307917095286655
-Regla umbral 75/25,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,30,,5.0,14.131225575197885
-Regla umbral 75/25,2,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,22,22,0,14,,24.203856234638987,33.51714562707134
-Regla umbral 75/25,3,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,8,17,17,1,29,,41.36092449221586,50.307917095286655
-Regla umbral 70/30,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,30,,5.0,14.131225575197885
-Regla umbral 70/30,2,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,22,22,0,14,,24.203856234638987,33.51714562707134
-Regla umbral 70/30,3,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,8,17,17,1,29,,41.36092449221586,50.307917095286655
-Gemelo (voraz),1,008,Reforma - General Prim,041,Reforma - Av. de la República,13,17,17,0,30,9.016000032424927,5.0,14.904422249149311
-Gemelo (voraz),2,116,Londres-Roma,085,Rosas Moreno - Sullivan,8,22,22,0,14,5.349999904632568,24.977052908590416,34.29034230102277
-Gemelo (voraz),3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,10,21,21,1,19,4.618000030517578,44.92291564598278,55.29333729162673
+Regla umbral 90/10,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
+Regla umbral 90/10,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
+Regla umbral 90/10,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
+Regla umbral 85/15,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
+Regla umbral 85/15,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
+Regla umbral 85/15,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
+Regla umbral 80/20,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
+Regla umbral 80/20,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
+Regla umbral 80/20,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
+Regla umbral 75/25,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
+Regla umbral 75/25,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
+Regla umbral 75/25,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
+Regla umbral 70/30,1,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,10,21,21,1,31,,5.0,16.638802872525986
+Regla umbral 70/30,2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,8,17,17,1,19,,26.931454734410767,35.32865543966875
+Regla umbral 70/30,3,119,Turín-Abraham González,012,Río Lerma - Villalongín,6,22,23,1,15,,46.454523990163935,55.988384340171486
+Gemelo (voraz),1,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,10,17,17,1,19,6.902000188827515,5.0,13.39720070525798
+Gemelo (voraz),2,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,12,21,22,1,31,5.534999847412109,23.19841311435488,34.6974152179017
+Gemelo (voraz),3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,21,21,3,30,4.5290000438690186,46.336218090427685,55.46744366562557
