@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 08/12/2026 06:17 (hora de Ciudad de México).
+Página actualizada automáticamente el 08/12/2026 06:31 (hora de Ciudad de México).
 
-## Último pronóstico: 08/12 06:16 a 07:16
+## Último pronóstico: 08/12 06:31 a 07:31
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 08/12/2026 06:17 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**6.8 °C** · sin lluvia · viento 1 km/h · día hábil
+**7.8 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 041 Reforma - Av. de la Repúblic | 0 / 29 | 0.98 | 0.00 | 0-5 |
-| 117 Londres-Nápoles | 0 / 29 | 0.98 | 0.00 | 1-10 |
-| 118 Liverpool-Dinamarca | 0 / 15 | 0.96 | 0.07 | 3-13 |
-| 116 Londres-Roma | 1 / 22 | 0.61 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 8 / 9 | 0.01 | 0.49 | 4-9 |
-| 114 Lucerna-Abraham González | 3 / 18 | 0.43 | 0.00 | 0-4 |
-| 085 Rosas Moreno - Sullivan | 9 / 12 | 0.00 | 0.43 | 7-12 |
-| 020 Reforma- Río Támesis | 2 / 18 | 0.38 | 0.00 | 0-6 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.23 | 23-29 |
-| 115 Roma-Dinamarca | 2 / 23 | 0.14 | 0.00 | 1-7 |
+| 041 Reforma - Av. de la Repúblic | 0 / 30 | 0.99 | 0.00 | 0-5 |
+| 118 Liverpool-Dinamarca | 0 / 15 | 0.97 | 0.09 | 3-14 |
+| 114 Lucerna-Abraham González | 1 / 18 | 0.89 | 0.00 | 0-2 |
+| 117 Londres-Nápoles | 1 / 29 | 0.45 | 0.00 | 2-11 |
+| 020 Reforma- Río Támesis | 2 / 18 | 0.34 | 0.00 | 0-6 |
+| 113 General Prim-Versalles | 2 / 15 | 0.33 | 0.00 | 1-7 |
+| 085 Rosas Moreno - Sullivan | 8 / 12 | 0.01 | 0.28 | 4-12 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.26 | 22-29 |
+| 115 Roma-Dinamarca | 2 / 23 | 0.25 | 0.00 | 1-7 |
+| 008 Reforma - General Prim | 2 / 15 | 0.24 | 0.00 | 1-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **6 bicis** de 085 (9/12) a 041 (0/29)
-2. Llevar **3 bicis** de 048 (8/9) a 117 (0/29)
-3. Llevar **6 bicis** de 098 (29/30) a 116 (1/22)
+1. Llevar **15 bicis** de 098 (29/30) a 041 (0/30)
+2. Llevar **11 bicis** de 450 (26/30) a 114 (1/18)
+3. Llevar **3 bicis** de 085 (8/12) a 117 (1/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
