@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,6,13,13,0,23,,5.0,11.813851355574819
-Regla umbral 90/10,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,19.513365627142097,29.474585909586516
-Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,29,29,1,56,,40.854736140507626,47.639825935716445
-Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,6,13,13,0,23,,5.0,11.813851355574819
-Regla umbral 85/15,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,19.513365627142097,29.474585909586516
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,29,29,1,56,,40.854736140507626,47.639825935716445
-Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,6,13,13,0,23,,5.0,11.813851355574819
-Regla umbral 80/20,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,19.513365627142097,29.474585909586516
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,29,29,1,56,,40.854736140507626,47.639825935716445
-Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,6,13,13,0,23,,5.0,11.813851355574819
-Regla umbral 75/25,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,19.513365627142097,29.474585909586516
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,29,29,1,56,,40.854736140507626,47.639825935716445
-Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,6,13,13,0,23,,5.0,11.813851355574819
-Regla umbral 70/30,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,19.513365627142097,29.474585909586516
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,29,29,1,56,,40.854736140507626,47.639825935716445
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,17,29,29,0,23,11.421999454498291,5.0,14.004126268265464
-Gemelo (voraz),2,113,General Prim-Versalles,112,Av. Morelos-Abraham González,7,13,13,2,21,5.114000082015991,20.817977623840285,27.855213119483793
-Gemelo (voraz),3,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,10,23,23,2,30,4.193999886512756,35.296448579250566,44.79407646948258
+Regla umbral 90/10,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,13,1,31,,5.0,13.709994753492722
+Regla umbral 90/10,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,1,28,,23.455613331570408,32.7811408260181
+Regla umbral 90/10,3,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,10,23,23,1,23,,42.74236110846252,52.73711603631635
+Regla umbral 85/15,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,13,1,31,,5.0,13.709994753492722
+Regla umbral 85/15,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,1,28,,23.455613331570408,32.7811408260181
+Regla umbral 85/15,3,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,10,23,23,1,23,,42.74236110846252,52.73711603631635
+Regla umbral 80/20,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,13,1,31,,5.0,13.709994753492722
+Regla umbral 80/20,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,1,28,,23.455613331570408,32.7811408260181
+Regla umbral 80/20,3,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,10,23,23,1,23,,42.74236110846252,52.73711603631635
+Regla umbral 75/25,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,13,1,31,,5.0,13.709994753492722
+Regla umbral 75/25,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,1,28,,23.455613331570408,32.7811408260181
+Regla umbral 75/25,3,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,10,23,23,1,23,,42.74236110846252,52.73711603631635
+Regla umbral 70/30,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,13,1,31,,5.0,13.709994753492722
+Regla umbral 70/30,2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,1,28,,23.455613331570408,32.7811408260181
+Regla umbral 70/30,3,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,10,23,23,1,23,,42.74236110846252,52.73711603631635
+Gemelo (voraz),1,116,Londres-Roma,112,Av. Morelos-Abraham González,11,20,20,1,21,7.114999771118164,5.0,13.474323598357286
+Gemelo (voraz),2,113,General Prim-Versalles,041,Reforma - Av. de la República,8,13,13,5,31,5.704999923706055,20.51155909400079,29.190219081005793
+Gemelo (voraz),3,086,Sullivan-Insurgentes,270,De la República-Ponciano Arriaga,7,10,13,1,31,5.0259997844696045,39.34945410918727,48.19731234773578

@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 08/12/2026 16:32 (hora de Ciudad de México).
+Página actualizada automáticamente el 08/12/2026 16:46 (hora de Ciudad de México).
 
-## Último pronóstico: 08/12 16:32 a 17:32
+## Último pronóstico: 08/12 16:46 a 17:46
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **20.6 °C** · sin lluvia · viento 5 km/h · día hábil
 
-El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 010 Reforma - Ramírez | 0 / 23 | 1.00 | 0.00 | 0-2 |
-| 263 Sadi Carnot - Gómez Farias | 0 / 28 | 0.99 | 0.00 | 0-5 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 29 | 0.00 | 0.99 | 23-29 |
-| 113 General Prim-Versalles | 13 / 13 | 0.01 | 0.95 | 6-13 |
-| 114 Lucerna-Abraham González | 23 / 23 | 0.00 | 0.93 | 12-21 |
-| 112 Av. Morelos-Abraham González | 2 / 21 | 0.81 | 0.00 | 0-4 |
-| 270 De la República-Ponciano Arr | 2 / 30 | 0.81 | 0.00 | 0-8 |
-| 450 Ramos Arizpe- Av México Teno | 1 / 28 | 0.77 | 0.00 | 0-7 |
-| 048 Independencia - Azueta | 1 / 10 | 0.76 | 0.07 | 1-8 |
-| 116 Londres-Roma | 19 / 20 | 0.00 | 0.75 | 11-20 |
+| 113 General Prim-Versalles | 13 / 13 | 0.02 | 0.99 | 4-12 |
+| 114 Lucerna-Abraham González | 23 / 23 | 0.00 | 0.96 | 13-22 |
+| 116 Londres-Roma | 20 / 20 | 0.00 | 0.95 | 12-20 |
+| 112 Av. Morelos-Abraham González | 1 / 21 | 0.94 | 0.00 | 0-5 |
+| 115 Roma-Dinamarca | 23 / 23 | 0.08 | 0.88 | 2-18 |
+| 098 Emilio Dondé-Av. Balderas | 28 / 29 | 0.00 | 0.81 | 24-29 |
+| 270 De la República-Ponciano Arr | 1 / 31 | 0.80 | 0.00 | 0-8 |
+| 086 Sullivan-Insurgentes | 10 / 13 | 0.02 | 0.80 | 5-13 |
+| 041 Reforma - Av. de la Repúblic | 5 / 31 | 0.77 | 0.00 | 0-8 |
+| 259 Tómas Alva Edison-Ponciano A | 1 / 23 | 0.77 | 0.00 | 0-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **17 bicis** de 098 (29/29) a 010 (0/23)
-2. Llevar **7 bicis** de 113 (13/13) a 112 (2/21)
-3. Llevar **10 bicis** de 114 (23/23) a 270 (2/30)
+1. Llevar **11 bicis** de 116 (20/20) a 112 (1/21)
+2. Llevar **8 bicis** de 113 (13/13) a 041 (5/31)
+3. Llevar **7 bicis** de 086 (10/13) a 270 (1/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1554 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1555 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
