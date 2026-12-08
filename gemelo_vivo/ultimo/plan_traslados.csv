@@ -1,18 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,32,32,0,18,,5.0,15.850831872648717
-Regla umbral 90/10,2,029,Reforma - Bucareli,117,Londres-Nápoles,13,29,30,1,29,,26.77457916181843,38.840885754850916
-Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,32,32,0,18,,5.0,15.850831872648717
-Regla umbral 85/15,2,029,Reforma - Bucareli,117,Londres-Nápoles,13,29,30,1,29,,26.77457916181843,38.840885754850916
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,20,1,13,,52.12805781234231,65.15036983758546
-Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,32,32,0,18,,5.0,15.850831872648717
-Regla umbral 80/20,2,029,Reforma - Bucareli,117,Londres-Nápoles,13,29,30,1,29,,26.77457916181843,38.840885754850916
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,20,1,13,,52.12805781234231,65.15036983758546
-Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,32,32,0,18,,5.0,15.850831872648717
-Regla umbral 75/25,2,029,Reforma - Bucareli,117,Londres-Nápoles,13,29,30,1,29,,26.77457916181843,38.840885754850916
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,20,1,13,,52.12805781234231,65.15036983758546
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,32,32,0,18,,5.0,15.850831872648717
-Regla umbral 70/30,2,029,Reforma - Bucareli,117,Londres-Nápoles,13,29,30,1,29,,26.77457916181843,38.840885754850916
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,18,20,1,13,,52.12805781234231,65.15036983758546
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,12,32,32,0,18,7.134000062942505,5.0,15.850831872648717
-Gemelo (voraz),2,260,Av. Juárez-Balderas,117,Londres-Nápoles,13,18,20,1,29,5.914999723434448,28.12265068776425,41.409822745255646
-Gemelo (voraz),3,029,Reforma - Bucareli,114,Lucerna-Abraham González,11,29,30,4,20,3.904000163078308,53.47612933828813,62.36704643648747
+Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,31,32,0,18,,5.0,15.850831872648717
+Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,31,32,0,18,,5.0,15.850831872648717
+Regla umbral 85/15,2,029,Reforma - Bucareli,117,Londres-Nápoles,11,26,30,1,29,,26.77457916181843,38.840885754850916
+Regla umbral 85/15,3,255,José Rosas Moreno-Guillermo Prieto,012,Río Lerma - Villalongín,6,26,30,1,15,,49.65833533408907,57.49031747931222
+Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,31,32,0,18,,5.0,15.850831872648717
+Regla umbral 80/20,2,029,Reforma - Bucareli,117,Londres-Nápoles,11,26,30,1,29,,26.77457916181843,38.840885754850916
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,012,Río Lerma - Villalongín,6,26,30,1,15,,49.65833533408907,57.49031747931222
+Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,31,32,0,18,,5.0,15.850831872648717
+Regla umbral 75/25,2,029,Reforma - Bucareli,117,Londres-Nápoles,11,26,30,1,29,,26.77457916181843,38.840885754850916
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,012,Río Lerma - Villalongín,6,26,30,1,15,,49.65833533408907,57.49031747931222
+Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,9,31,32,0,18,,5.0,15.850831872648717
+Regla umbral 70/30,2,029,Reforma - Bucareli,117,Londres-Nápoles,11,26,30,1,29,,26.77457916181843,38.840885754850916
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,012,Río Lerma - Villalongín,6,26,30,1,15,,49.65833533408907,57.49031747931222
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,117,Londres-Nápoles,16,31,32,1,29,6.026000022888184,5.0,17.87317105006021
+Gemelo (voraz),2,029,Reforma - Bucareli,020,Reforma- Río Támesis,10,26,30,0,18,3.9450000524520874,29.939477643092697,40.86322493226241
+Gemelo (voraz),3,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,15,20,2,22,2.7510000467300415,53.13504374737795,65.31598157545814
