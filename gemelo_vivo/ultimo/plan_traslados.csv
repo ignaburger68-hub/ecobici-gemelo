@@ -1,17 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,29,1,30,,5.0,11.979853416766678
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,30,2,29,,20.101388929776412,31.718402251487053
-Regla umbral 85/15,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,29,1,30,,5.0,11.979853416766678
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,30,2,29,,20.101388929776412,31.718402251487053
-Regla umbral 80/20,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,29,1,30,,5.0,11.979853416766678
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,30,2,29,,20.101388929776412,31.718402251487053
-Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,008,Reforma - General Prim,5,28,33,1,13,,42.5358518307252,51.48284443379599
-Regla umbral 75/25,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,29,1,30,,5.0,11.979853416766678
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,30,2,29,,20.101388929776412,31.718402251487053
-Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,008,Reforma - General Prim,5,28,33,1,13,,42.5358518307252,51.48284443379599
-Regla umbral 70/30,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,29,1,30,,5.0,11.979853416766678
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,28,30,2,29,,20.101388929776412,31.718402251487053
-Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,008,Reforma - General Prim,5,28,33,1,13,,42.5358518307252,51.48284443379599
-Gemelo (voraz),1,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,6,6,15,1,30,3.756999969482422,5.0,16.387306695383998
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,086,Sullivan-Insurgentes,7,28,29,6,16,2.332000106573105,23.36716011215068,33.477153710546176
-Gemelo (voraz),3,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,9,12,2,18,1.3439999222755432,40.45322433023606,51.085797675196076
+Regla umbral 90/10,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,30,0,30,,5.0,11.979853416766678
+Regla umbral 85/15,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,30,0,30,,5.0,11.979853416766678
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,27,30,2,29,,20.101388929776412,31.718402251487053
+Regla umbral 85/15,3,255,José Rosas Moreno-Guillermo Prieto,113,General Prim-Versalles,6,29,33,1,14,,42.5358518307252,53.166080458895685
+Regla umbral 80/20,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,30,0,30,,5.0,11.979853416766678
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,27,30,2,29,,20.101388929776412,31.718402251487053
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,113,General Prim-Versalles,6,29,33,1,14,,42.5358518307252,53.166080458895685
+Regla umbral 75/25,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,30,0,30,,5.0,11.979853416766678
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,27,30,2,29,,20.101388929776412,31.718402251487053
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,113,General Prim-Versalles,6,29,33,1,14,,42.5358518307252,53.166080458895685
+Regla umbral 70/30,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,13,28,30,0,30,,5.0,11.979853416766678
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,12,27,30,2,29,,20.101388929776412,31.718402251487053
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,113,General Prim-Versalles,6,29,33,1,14,,42.5358518307252,53.166080458895685
+Gemelo (voraz),1,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,15,22,26,0,30,7.983000203967094,5.0,12.683940982773784
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,086,Sullivan-Insurgentes,12,28,30,2,16,6.717999875545502,19.663794399540464,29.773787997935962
+Gemelo (voraz),3,118,Liverpool-Dinamarca,010,Reforma - Ramírez,6,6,15,6,25,2.9230000972747803,37.889097918725355,46.853604728500756
