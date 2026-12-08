@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
-Regla umbral 90/10,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
-Regla umbral 85/15,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
-Regla umbral 85/15,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
-Regla umbral 80/20,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
-Regla umbral 80/20,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
-Regla umbral 75/25,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
-Regla umbral 75/25,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
-Regla umbral 70/30,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
-Regla umbral 70/30,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
-Gemelo (voraz),1,116,Londres-Roma,270,De la República-Ponciano Arriaga,13,21,21,1,31,7.373999834060669,5.0,14.745618578077686
-Gemelo (voraz),2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,10,12,0,20,5.236999988555908,23.455613331570408,32.91638272609789
-Gemelo (voraz),3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,12,20,23,0,31,4.729999899864197,43.28680437174184,52.418029946939726
+Regla umbral 90/10,1,008,Reforma - General Prim,041,Reforma - Av. de la República,7,15,16,0,31,,5.0,14.904422249149311
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,26.29172894453331,36.558045003306724
+Regla umbral 85/15,1,008,Reforma - General Prim,041,Reforma - Av. de la República,7,15,16,0,31,,5.0,14.904422249149311
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,26.29172894453331,36.558045003306724
+Regla umbral 85/15,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,18,20,0,20,,45.883572497754415,55.68478490685132
+Regla umbral 80/20,1,008,Reforma - General Prim,041,Reforma - Av. de la República,7,15,16,0,31,,5.0,14.904422249149311
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,26.29172894453331,36.558045003306724
+Regla umbral 80/20,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,18,20,0,20,,45.883572497754415,55.68478490685132
+Regla umbral 75/25,1,008,Reforma - General Prim,041,Reforma - Av. de la República,7,15,16,0,31,,5.0,14.904422249149311
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,26.29172894453331,36.558045003306724
+Regla umbral 75/25,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,18,20,0,20,,45.883572497754415,55.68478490685132
+Regla umbral 70/30,1,008,Reforma - General Prim,041,Reforma - Av. de la República,7,15,16,0,31,,5.0,14.904422249149311
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,15,16,0,29,,26.29172894453331,36.558045003306724
+Regla umbral 70/30,3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,18,20,0,20,,45.883572497754415,55.68478490685132
+Gemelo (voraz),1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,13,20,23,0,31,6.15500009059906,5.0,14.131225575197885
+Gemelo (voraz),2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,9,18,20,0,20,5.180000185966492,24.203856234638987,34.00506864373589
+Gemelo (voraz),3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,10,13,2,31,3.646000027656555,43.46583803826338,52.1758327917561
