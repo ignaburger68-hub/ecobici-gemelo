@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,31,,5.0,13.678659987005002
-Regla umbral 90/10,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,21,21,0,31,,23.751290646446105,33.49690922452379
-Regla umbral 90/10,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,0,13,,42.99453711475581,52.77478833760261
-Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,31,,5.0,13.678659987005002
-Regla umbral 85/15,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,21,21,0,31,,23.751290646446105,33.49690922452379
-Regla umbral 85/15,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,0,13,,42.99453711475581,52.77478833760261
-Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,31,,5.0,13.678659987005002
-Regla umbral 80/20,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,21,21,0,31,,23.751290646446105,33.49690922452379
-Regla umbral 80/20,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,0,13,,42.99453711475581,52.77478833760261
-Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,31,,5.0,13.678659987005002
-Regla umbral 75/25,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,21,21,0,31,,23.751290646446105,33.49690922452379
-Regla umbral 75/25,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,0,13,,42.99453711475581,52.77478833760261
-Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,0,31,,5.0,13.678659987005002
-Regla umbral 70/30,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,21,21,0,31,,23.751290646446105,33.49690922452379
-Regla umbral 70/30,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,0,13,,42.99453711475581,52.77478833760261
-Gemelo (voraz),1,116,Londres-Roma,270,De la República-Ponciano Arriaga,13,21,21,0,31,8.296000003814697,5.0,14.745618578077686
-Gemelo (voraz),2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,15,22,22,0,31,6.660999774932861,24.243246468309703,33.37447204350759
-Gemelo (voraz),3,113,General Prim-Versalles,012,Río Lerma - Villalongín,7,13,13,0,13,5.301000118255615,42.053132030512586,51.158123585768074
+Regla umbral 90/10,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
+Regla umbral 90/10,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
+Regla umbral 85/15,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
+Regla umbral 85/15,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
+Regla umbral 80/20,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
+Regla umbral 80/20,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
+Regla umbral 75/25,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
+Regla umbral 75/25,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
+Regla umbral 70/30,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,21,21,0,29,,5.0,14.325527494447694
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,16,0,31,,24.591843553221103,35.9791502486051
+Regla umbral 70/30,3,020,Reforma- Río Támesis,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,23,,47.0070538572602,56.93612179690065
+Gemelo (voraz),1,116,Londres-Roma,270,De la República-Ponciano Arriaga,13,21,21,1,31,7.373999834060669,5.0,14.745618578077686
+Gemelo (voraz),2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,10,12,0,20,5.236999988555908,23.455613331570408,32.91638272609789
+Gemelo (voraz),3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,12,20,23,0,31,4.729999899864197,43.28680437174184,52.418029946939726

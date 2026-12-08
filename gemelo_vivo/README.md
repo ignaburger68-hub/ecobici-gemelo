@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 08/12/2026 12:29 (hora de Ciudad de México).
+Página actualizada automáticamente el 08/12/2026 12:43 (hora de Ciudad de México).
 
-## Último pronóstico: 08/12 12:29 a 13:29
+## Último pronóstico: 08/12 12:43 a 13:43
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 08/12/2026 12:29 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**20.4 °C** · sin lluvia · viento 4 km/h · día hábil
+**21.6 °C** · sin lluvia · viento 4 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 270 De la República-Ponciano Arr | 0 / 31 | 0.99 | 0.00 | 0-4 |
-| 116 Londres-Roma | 21 / 21 | 0.00 | 0.99 | 14-21 |
-| 041 Reforma - Av. de la Repúblic | 0 / 31 | 0.99 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 20 / 20 | 0.00 | 0.99 | 14-20 |
-| 114 Lucerna-Abraham González | 22 / 22 | 0.00 | 0.99 | 18-22 |
-| 012 Río Lerma - Villalongín | 0 / 13 | 0.99 | 0.00 | 0-6 |
-| 450 Ramos Arizpe- Av México Teno | 0 / 29 | 0.98 | 0.00 | 0-4 |
-| 008 Reforma - General Prim | 16 / 16 | 0.00 | 0.98 | 10-16 |
-| 113 General Prim-Versalles | 13 / 13 | 0.00 | 0.98 | 9-13 |
-| 048 Independencia - Azueta | 11 / 11 | 0.02 | 0.96 | 4-11 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 20 | 0.99 | 0.00 | 0-3 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 29 | 0.99 | 0.00 | 0-3 |
+| 259 Tómas Alva Edison-Ponciano A | 0 / 23 | 0.99 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 0 / 31 | 0.98 | 0.00 | 0-5 |
+| 116 Londres-Roma | 21 / 21 | 0.00 | 0.97 | 15-21 |
+| 270 De la República-Ponciano Arr | 1 / 31 | 0.97 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 1 / 13 | 0.87 | 0.00 | 0-6 |
+| 118 Liverpool-Dinamarca | 16 / 16 | 0.01 | 0.87 | 5-15 |
+| 012 Río Lerma - Villalongín | 1 / 13 | 0.75 | 0.01 | 0-7 |
+| 113 General Prim-Versalles | 10 / 12 | 0.00 | 0.73 | 7-12 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 116 (21/21) a 270 (0/31)
-2. Llevar **15 bicis** de 114 (22/22) a 041 (0/31)
-3. Llevar **7 bicis** de 113 (13/13) a 012 (0/13)
+1. Llevar **13 bicis** de 116 (21/21) a 270 (1/31)
+2. Llevar **7 bicis** de 113 (10/12) a 256 (0/20)
+3. Llevar **12 bicis** de 114 (20/23) a 041 (0/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1537 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1538 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
