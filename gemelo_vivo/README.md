@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 08/12/2026 05:48 (hora de Ciudad de México).
+Página actualizada automáticamente el 08/12/2026 06:02 (hora de Ciudad de México).
 
-## Último pronóstico: 07/12 22:56 a 23:56
+## Último pronóstico: 08/12 06:02 a 07:02
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,9 +10,9 @@ Página actualizada automáticamente el 08/12/2026 05:48 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**11.0 °C** · sin lluvia · viento 1 km/h · día hábil
+**6.8 °C** · sin lluvia · viento 1 km/h · día hábil
 
-El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 117 Londres-Nápoles | 0 / 29 | 1.00 | 0.00 | 0-2 |
-| 010 Reforma - Ramírez | 0 / 26 | 0.99 | 0.00 | 0-2 |
-| 118 Liverpool-Dinamarca | 0 / 16 | 0.99 | 0.00 | 0-2 |
-| 026 Reforma - Versalles | 0 / 13 | 0.99 | 0.00 | 0-2 |
-| 020 Reforma- Río Támesis | 1 / 18 | 0.98 | 0.00 | 0-0 |
-| 555 Ribera de San Cosme - Insurg | 32 / 32 | 0.00 | 0.96 | 25-32 |
-| 031 Hamburgo - Insurgentes | 1 / 35 | 0.89 | 0.00 | 0-5 |
-| 113 General Prim-Versalles | 1 / 15 | 0.86 | 0.00 | 0-2 |
-| 114 Lucerna-Abraham González | 1 / 17 | 0.72 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 2 / 23 | 0.53 | 0.00 | 0-3 |
+| 116 Londres-Roma | 0 / 22 | 0.99 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 0 / 15 | 0.96 | 0.01 | 2-9 |
+| 117 Londres-Nápoles | 0 / 29 | 0.95 | 0.00 | 0-7 |
+| 555 Ribera de San Cosme - Insurg | 31 / 32 | 0.00 | 0.68 | 16-29 |
+| 048 Independencia - Azueta | 8 / 9 | 0.00 | 0.58 | 5-9 |
+| 041 Reforma - Av. de la Repúblic | 1 / 30 | 0.55 | 0.00 | 1-7 |
+| 260 Av. Juárez-Balderas | 19 / 20 | 0.00 | 0.45 | 13-20 |
+| 085 Rosas Moreno - Sullivan | 8 / 12 | 0.00 | 0.29 | 7-12 |
+| 114 Lucerna-Abraham González | 3 / 18 | 0.28 | 0.00 | 0-3 |
+| 115 Roma-Dinamarca | 1 / 23 | 0.23 | 0.00 | 1-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 555 (32/32) a 020 (1/18)
-2. Llevar **15 bicis** de 098 (28/30) a 117 (0/29)
-3. Llevar **14 bicis** de 255 (30/33) a 031 (1/35)
+1. Llevar **8 bicis** de 555 (31/32) a 116 (0/22)
+2. Llevar **4 bicis** de 048 (8/9) a 041 (1/30)
+3. Llevar **5 bicis** de 085 (8/12) a 117 (0/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
