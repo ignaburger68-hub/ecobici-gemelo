@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 08/12/2026 16:03 (hora de Ciudad de México).
+Página actualizada automáticamente el 08/12/2026 16:17 (hora de Ciudad de México).
 
-## Último pronóstico: 08/12 16:03 a 17:03
+## Último pronóstico: 08/12 16:17 a 17:17
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **22.1 °C** · sin lluvia · viento 6 km/h · día hábil
 
-El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.90** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 270 De la República-Ponciano Arr | 0 / 31 | 1.00 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 0 / 9 | 0.99 | 0.01 | 0-5 |
-| 450 Ramos Arizpe- Av México Teno | 0 / 28 | 0.98 | 0.00 | 0-6 |
-| 113 General Prim-Versalles | 13 / 13 | 0.01 | 0.95 | 7-13 |
-| 116 Londres-Roma | 20 / 20 | 0.00 | 0.91 | 10-19 |
-| 114 Lucerna-Abraham González | 22 / 23 | 0.00 | 0.76 | 16-23 |
-| 115 Roma-Dinamarca | 23 / 24 | 0.00 | 0.76 | 12-23 |
-| 259 Tómas Alva Edison-Ponciano A | 1 / 24 | 0.63 | 0.00 | 1-9 |
-| 107-108 Tolsa-Balderas | 2 / 55 | 0.61 | 0.00 | 1-12 |
-| 010 Reforma - Ramírez | 4 / 24 | 0.60 | 0.00 | 0-8 |
+| 048 Independencia - Azueta | 0 / 10 | 0.98 | 0.01 | 0-6 |
+| 113 General Prim-Versalles | 13 / 13 | 0.00 | 0.98 | 7-13 |
+| 259 Tómas Alva Edison-Ponciano A | 0 / 24 | 0.97 | 0.00 | 0-7 |
+| 450 Ramos Arizpe- Av México Teno | 0 / 28 | 0.96 | 0.00 | 0-6 |
+| 114 Lucerna-Abraham González | 23 / 23 | 0.00 | 0.95 | 15-22 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 28 | 0.93 | 0.00 | 0-5 |
+| 270 De la República-Ponciano Arr | 1 / 30 | 0.88 | 0.00 | 0-5 |
+| 010 Reforma - Ramírez | 3 / 24 | 0.80 | 0.00 | 0-4 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 19 | 0.79 | 0.00 | 0-5 |
+| 098 Emilio Dondé-Av. Balderas | 26 / 29 | 0.00 | 0.51 | 23-29 |
 
 ### Plan recomendado del camión
 
-1. Llevar **11 bicis** de 115 (23/24) a 270 (0/31)
-2. Llevar **6 bicis** de 113 (13/13) a 048 (0/9)
-3. Llevar **10 bicis** de 114 (22/23) a 450 (0/28)
+1. Llevar **8 bicis** de 113 (13/13) a 010 (3/24)
+2. Llevar **11 bicis** de 114 (23/23) a 270 (1/30)
+3. Llevar **11 bicis** de 098 (26/29) a 256 (2/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1552 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1553 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
