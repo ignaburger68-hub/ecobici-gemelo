@@ -1,17 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,35,35,0,17,,5.0,15.850831872648717
-Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,35,35,0,17,,5.0,15.850831872648717
-Regla umbral 85/15,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,9,10,0,15,,28.443459339171962,41.678718026705916
-Regla umbral 85/15,3,029,Reforma - Bucareli,117,Londres-Nápoles,11,27,31,2,30,,53.086072245823445,65.15237883885592
-Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,35,35,0,17,,5.0,15.850831872648717
-Regla umbral 80/20,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,9,10,0,15,,28.443459339171962,41.678718026705916
-Regla umbral 80/20,3,029,Reforma - Bucareli,117,Londres-Nápoles,11,27,31,2,30,,53.086072245823445,65.15237883885592
-Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,35,35,0,17,,5.0,15.850831872648717
-Regla umbral 75/25,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,9,10,0,15,,28.443459339171962,41.678718026705916
-Regla umbral 75/25,3,029,Reforma - Bucareli,117,Londres-Nápoles,11,27,31,2,30,,53.086072245823445,65.15237883885592
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,35,35,0,17,,5.0,15.850831872648717
-Regla umbral 70/30,2,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,9,10,0,15,,28.443459339171962,41.678718026705916
-Regla umbral 70/30,3,029,Reforma - Bucareli,117,Londres-Nápoles,11,27,31,2,30,,53.086072245823445,65.15237883885592
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,10,35,35,0,17,6.068999767303467,5.0,15.850831872648717
-Gemelo (voraz),2,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,27,31,2,27,3.7669999599456787,26.77457916181843,36.66519480421104
-Gemelo (voraz),3,048,Independencia - Azueta,117,Londres-Nápoles,6,9,10,2,30,3.563000202178955,48.254301888905474,61.59088185531493
+Regla umbral 90/10,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,17,,5.0,17.592627466523247
+Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,33,34,0,15,,28.443459339171966,38.958247055515514
+Regla umbral 85/15,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,17,,5.0,17.592627466523247
+Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,33,34,0,15,,28.443459339171966,38.958247055515514
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,11,26,30,1,29,,51.17746241376511,62.79447573547576
+Regla umbral 80/20,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,17,,5.0,17.592627466523247
+Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,33,34,0,15,,28.443459339171966,38.958247055515514
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,11,26,30,1,29,,51.17746241376511,62.79447573547576
+Regla umbral 75/25,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,17,,5.0,17.592627466523247
+Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,33,34,0,15,,28.443459339171966,38.958247055515514
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,11,26,30,1,29,,51.17746241376511,62.79447573547576
+Regla umbral 70/30,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,17,,5.0,17.592627466523247
+Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,33,34,0,15,,28.443459339171966,38.958247055515514
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,11,26,30,1,29,,51.17746241376511,62.79447573547576
+Gemelo (voraz),1,048,Independencia - Azueta,020,Reforma- Río Támesis,8,10,10,0,17,5.691999912261963,5.0,17.592627466523247
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,10,33,34,0,15,4.809000015258789,28.443459339171966,38.958247055515514
+Gemelo (voraz),3,029,Reforma - Bucareli,117,Londres-Nápoles,13,24,31,1,29,2.146999955177307,50.36560127463304,62.43190786766553
