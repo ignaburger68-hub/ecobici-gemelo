@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 07/12/2026 19:38 (hora de Ciudad de México).
+Página actualizada automáticamente el 07/12/2026 19:52 (hora de Ciudad de México).
 
-## Último pronóstico: 07/12 19:38 a 20:38
+## Último pronóstico: 07/12 19:52 a 20:52
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **13.3 °C** · sin lluvia · viento 7 km/h · día hábil
 
-El clima multiplica los **retiros por 0.76** y las **devoluciones por 0.81** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.74** y las **devoluciones por 0.79** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,33 +23,33 @@ El clima multiplica los **retiros por 0.76** y las **devoluciones por 0.81** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 29 / 29 | 0.00 | 0.95 | 17-28 |
-| 048 Independencia - Azueta | 9 / 9 | 0.04 | 0.94 | 4-9 |
-| 114 Lucerna-Abraham González | 1 / 19 | 0.91 | 0.00 | 0-3 |
-| 112 Av. Morelos-Abraham González | 1 / 16 | 0.86 | 0.00 | 0-5 |
-| 260 Av. Juárez-Balderas | 15 / 18 | 0.00 | 0.84 | 14-18 |
-| 555 Ribera de San Cosme - Insurg | 30 / 32 | 0.00 | 0.81 | 25-32 |
-| 117 Londres-Nápoles | 2 / 28 | 0.75 | 0.00 | 0-6 |
-| 012 Río Lerma - Villalongín | 2 / 14 | 0.62 | 0.00 | 0-6 |
-| 026 Reforma - Versalles | 2 / 11 | 0.59 | 0.00 | 0-5 |
-| 003 Reforma - Insurgentes | 4 / 24 | 0.57 | 0.00 | 0-7 |
+| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.94 | 16-19 |
+| 555 Ribera de San Cosme - Insurg | 31 / 32 | 0.00 | 0.93 | 26-32 |
+| 114 Lucerna-Abraham González | 2 / 20 | 0.88 | 0.00 | 0-4 |
+| 020 Reforma- Río Támesis | 2 / 18 | 0.77 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 8 / 9 | 0.02 | 0.71 | 4-9 |
+| 117 Londres-Nápoles | 2 / 29 | 0.68 | 0.00 | 0-6 |
+| 113 General Prim-Versalles | 2 / 13 | 0.62 | 0.00 | 0-5 |
+| 026 Reforma - Versalles | 2 / 11 | 0.62 | 0.01 | 0-5 |
+| 259 Tómas Alva Edison-Ponciano A | 22 / 25 | 0.00 | 0.52 | 20-25 |
+| 029 Reforma - Bucareli | 28 / 29 | 0.00 | 0.51 | 18-28 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 555 (30/32) a 114 (1/19)
-2. Llevar **11 bicis** de 260 (15/18) a 117 (2/28)
-3. Llevar **8 bicis** de 029 (29/29) a 112 (1/16)
+1. Llevar **14 bicis** de 555 (31/32) a 114 (2/20)
+2. Llevar **11 bicis** de 260 (18/19) a 020 (2/18)
+3. Llevar **14 bicis** de 259 (22/25) a 117 (2/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1495 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1496 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
 | Gemelo | 0.102 | 0.045 |
 | Sin resincronizar | 0.217 | 0.094 |
-| Persistencia | 0.218 | 0.079 |
-| Persistencia 0/1 | 0.218 | 0.079 |
+| Persistencia | 0.217 | 0.079 |
+| Persistencia 0/1 | 0.217 | 0.079 |
 
 ![Brier por día](brier_vivo.png)
 
