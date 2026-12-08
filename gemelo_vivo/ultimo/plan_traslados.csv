@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,5.0,14.961220282444417
-Regla umbral 90/10,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,20,20,1,31,,24.28674777689211,34.032366354969795
-Regla umbral 90/10,3,118,Liverpool-Dinamarca,107-108,Tolsa-Balderas,8,16,16,2,55,,45.04234287412797,54.718870702656204
-Regla umbral 85/15,1,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,5.0,14.961220282444417
-Regla umbral 85/15,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,20,20,1,31,,24.28674777689211,34.032366354969795
-Regla umbral 85/15,3,118,Liverpool-Dinamarca,107-108,Tolsa-Balderas,8,16,16,2,55,,45.04234287412797,54.718870702656204
-Regla umbral 80/20,1,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,5.0,14.961220282444417
-Regla umbral 80/20,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,20,20,1,31,,24.28674777689211,34.032366354969795
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,107-108,Tolsa-Balderas,8,16,16,2,55,,45.04234287412797,54.718870702656204
-Regla umbral 75/25,1,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,5.0,14.961220282444417
-Regla umbral 75/25,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,20,20,1,31,,24.28674777689211,34.032366354969795
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,107-108,Tolsa-Balderas,8,16,16,2,55,,45.04234287412797,54.718870702656204
-Regla umbral 70/30,1,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,11,23,23,0,28,,5.0,14.961220282444417
-Regla umbral 70/30,2,116,Londres-Roma,270,De la República-Ponciano Arriaga,10,20,20,1,31,,24.28674777689211,34.032366354969795
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,107-108,Tolsa-Balderas,8,16,16,2,55,,45.04234287412797,54.718870702656204
-Gemelo (voraz),1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,15,23,23,1,31,8.905999898910522,5.0,14.497627890232017
-Gemelo (voraz),2,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,9,20,20,0,28,5.854000091552734,24.243246468309703,33.5687739627574
-Gemelo (voraz),3,118,Liverpool-Dinamarca,010,Reforma - Ramírez,8,16,16,4,24,4.297000169754028,43.83509002153081,52.79959683130621
+Regla umbral 90/10,1,020,Reforma- Río Támesis,263,Sadi Carnot - Gómez Farias,10,20,20,0,28,,5.0,13.285457275758862
+Regla umbral 90/10,2,012,Río Lerma - Villalongín,270,De la República-Ponciano Arriaga,6,13,13,0,31,,21.226255526282912,31.234296427567507
+Regla umbral 90/10,3,117,Londres-Nápoles,048,Independencia - Azueta,5,29,30,0,10,,42.797316300627685,56.133896267037144
+Regla umbral 85/15,1,020,Reforma- Río Támesis,263,Sadi Carnot - Gómez Farias,10,20,20,0,28,,5.0,13.285457275758862
+Regla umbral 85/15,2,012,Río Lerma - Villalongín,270,De la República-Ponciano Arriaga,6,13,13,0,31,,21.226255526282912,31.234296427567507
+Regla umbral 85/15,3,117,Londres-Nápoles,048,Independencia - Azueta,5,29,30,0,10,,42.797316300627685,56.133896267037144
+Regla umbral 80/20,1,020,Reforma- Río Támesis,263,Sadi Carnot - Gómez Farias,10,20,20,0,28,,5.0,13.285457275758862
+Regla umbral 80/20,2,012,Río Lerma - Villalongín,270,De la República-Ponciano Arriaga,6,13,13,0,31,,21.226255526282912,31.234296427567507
+Regla umbral 80/20,3,117,Londres-Nápoles,048,Independencia - Azueta,5,29,30,0,10,,42.797316300627685,56.133896267037144
+Regla umbral 75/25,1,020,Reforma- Río Támesis,263,Sadi Carnot - Gómez Farias,10,20,20,0,28,,5.0,13.285457275758862
+Regla umbral 75/25,2,012,Río Lerma - Villalongín,270,De la República-Ponciano Arriaga,6,13,13,0,31,,21.226255526282912,31.234296427567507
+Regla umbral 75/25,3,117,Londres-Nápoles,048,Independencia - Azueta,5,29,30,0,10,,42.797316300627685,56.133896267037144
+Regla umbral 70/30,1,020,Reforma- Río Támesis,263,Sadi Carnot - Gómez Farias,10,20,20,0,28,,5.0,13.285457275758862
+Regla umbral 70/30,2,012,Río Lerma - Villalongín,270,De la República-Ponciano Arriaga,6,13,13,0,31,,21.226255526282912,31.234296427567507
+Regla umbral 70/30,3,117,Londres-Nápoles,048,Independencia - Azueta,5,29,30,0,10,,42.797316300627685,56.133896267037144
+Gemelo (voraz),1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,17,22,23,0,31,10.89799976348877,5.0,14.497627890232017
+Gemelo (voraz),2,020,Reforma- Río Támesis,263,Sadi Carnot - Gómez Farias,12,20,20,0,28,6.408000230789185,24.376480871925338,32.6619381476842
+Gemelo (voraz),3,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,7,18,19,1,27,3.3299999237060547,41.98746564213189,52.89778770928716
