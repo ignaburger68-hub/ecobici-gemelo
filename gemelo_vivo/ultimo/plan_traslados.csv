@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,0,29,,5.0,14.325527494447694
-Regla umbral 90/10,2,020,Reforma- Río Támesis,107-108,Tolsa-Balderas,10,20,20,1,57,,22.610984770206557,33.81071730596366
-Regla umbral 90/10,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,1,31,,46.02191607017396,57.49084183525604
-Regla umbral 85/15,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,0,29,,5.0,14.325527494447694
-Regla umbral 85/15,2,020,Reforma- Río Támesis,107-108,Tolsa-Balderas,10,20,20,1,57,,22.610984770206557,33.81071730596366
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,1,31,,46.02191607017396,57.49084183525604
-Regla umbral 80/20,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,0,29,,5.0,14.325527494447694
-Regla umbral 80/20,2,020,Reforma- Río Támesis,107-108,Tolsa-Balderas,10,20,20,1,57,,22.610984770206557,33.81071730596366
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,1,31,,46.02191607017396,57.49084183525604
-Regla umbral 75/25,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,0,29,,5.0,14.325527494447694
-Regla umbral 75/25,2,020,Reforma- Río Támesis,107-108,Tolsa-Balderas,10,20,20,1,57,,22.610984770206557,33.81071730596366
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,1,31,,46.02191607017396,57.49084183525604
-Regla umbral 70/30,1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,10,20,20,0,29,,5.0,14.325527494447694
-Regla umbral 70/30,2,020,Reforma- Río Támesis,107-108,Tolsa-Balderas,10,20,20,1,57,,22.610984770206557,33.81071730596366
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,1,31,,46.02191607017396,57.49084183525604
-Gemelo (voraz),1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,12,20,20,0,29,5.692999839782715,5.0,14.325527494447694
-Gemelo (voraz),2,119,Turín-Abraham González,107-108,Tolsa-Balderas,13,21,23,1,57,4.174999952316284,24.98275974069666,33.31658033987661
-Gemelo (voraz),3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,18,20,1,31,3.296999931335449,43.043027201535935,49.42473999422792
+Regla umbral 90/10,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,20,20,0,31,,5.0,16.027903608655105
+Regla umbral 90/10,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,23,24,0,29,,27.028245401873768,35.75987641054948
+Regla umbral 90/10,3,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,22,23,4,57,,45.721096692993896,53.15212725273062
+Regla umbral 85/15,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,20,20,0,31,,5.0,16.027903608655105
+Regla umbral 85/15,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,23,24,0,29,,27.028245401873768,35.75987641054948
+Regla umbral 85/15,3,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,22,23,4,57,,45.721096692993896,53.15212725273062
+Regla umbral 80/20,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,20,20,0,31,,5.0,16.027903608655105
+Regla umbral 80/20,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,23,24,0,29,,27.028245401873768,35.75987641054948
+Regla umbral 80/20,3,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,22,23,4,57,,45.721096692993896,53.15212725273062
+Regla umbral 75/25,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,20,20,0,31,,5.0,16.027903608655105
+Regla umbral 75/25,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,23,24,0,29,,27.028245401873768,35.75987641054948
+Regla umbral 75/25,3,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,22,23,4,57,,45.721096692993896,53.15212725273062
+Regla umbral 70/30,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,20,20,0,31,,5.0,16.027903608655105
+Regla umbral 70/30,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,23,24,0,29,,27.028245401873768,35.75987641054948
+Regla umbral 70/30,3,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,22,23,4,57,,45.721096692993896,53.15212725273062
+Gemelo (voraz),1,116,Londres-Roma,263,Sadi Carnot - Gómez Farias,12,19,20,0,29,6.704999923706055,5.0,14.325527494447694
+Gemelo (voraz),2,020,Reforma- Río Támesis,010,Reforma - Ramírez,10,20,20,3,24,4.281999945640564,22.610984770206557,30.772059978580558
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,27,29,2,20,2.6759999990463257,39.776186246846024,51.41090601397027
