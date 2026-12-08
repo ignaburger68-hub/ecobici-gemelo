@@ -1,19 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,11,31,32,0,22,,5.0,16.49900210354682
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,7,19,20,0,15,,27.55635640677923,39.89364891920886
-Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,13,28,30,0,29,,50.37344519426928,61.990458515979924
-Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,11,31,32,0,22,,5.0,16.49900210354682
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,7,19,20,0,15,,27.55635640677923,39.89364891920886
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,13,28,30,0,29,,50.37344519426928,61.990458515979924
-Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,11,31,32,0,22,,5.0,16.49900210354682
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,7,19,20,0,15,,27.55635640677923,39.89364891920886
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,13,28,30,0,29,,50.37344519426928,61.990458515979924
-Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,11,31,32,0,22,,5.0,16.49900210354682
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,7,19,20,0,15,,27.55635640677923,39.89364891920886
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,13,28,30,0,29,,50.37344519426928,61.990458515979924
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,11,31,32,0,22,,5.0,16.49900210354682
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,7,19,20,0,15,,27.55635640677923,39.89364891920886
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,13,28,30,0,29,,50.37344519426928,61.990458515979924
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,8,31,32,0,22,2.087999999523163,5.0,16.49900210354682
-Gemelo (voraz),2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,8,9,1,30,0.8749999701976776,27.584460437161912,34.80902698470187
-Gemelo (voraz),3,085,Rosas Moreno - Sullivan,117,Londres-Nápoles,5,8,12,0,29,0.7310000061988831,46.46497491611977,55.61885476841412
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,29,30,0,29,,5.0,13.121535513009736
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,29,30,0,29,,5.0,13.121535513009736
+Regla umbral 85/15,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,3,8,9,0,15,,20.346102060549697,32.64041746036557
+Regla umbral 85/15,3,255,José Rosas Moreno-Guillermo Prieto,117,Londres-Nápoles,12,29,33,0,29,,43.74531080432598,54.562760383564125
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,29,30,0,29,,5.0,13.121535513009736
+Regla umbral 80/20,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,3,8,9,0,15,,20.346102060549697,32.64041746036557
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,117,Londres-Nápoles,12,29,33,0,29,,43.74531080432598,54.562760383564125
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,29,30,0,29,,5.0,13.121535513009736
+Regla umbral 75/25,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,3,8,9,0,15,,20.346102060549697,32.64041746036557
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,117,Londres-Nápoles,12,29,33,0,29,,43.74531080432598,54.562760383564125
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,29,30,0,29,,5.0,13.121535513009736
+Regla umbral 70/30,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,3,8,9,0,15,,20.346102060549697,32.64041746036557
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,117,Londres-Nápoles,12,29,33,0,29,,43.74531080432598,54.562760383564125
+Gemelo (voraz),1,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,6,9,12,0,29,2.371000051498413,5.0,16.6559479314179
+Gemelo (voraz),2,048,Independencia - Azueta,117,Londres-Nápoles,3,8,9,0,29,0.9860000014305115,23.880514478957856,37.217094445367316
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,116,Londres-Roma,6,29,30,1,22,0.6410000026226044,48.83410776707795,58.275047172543545
