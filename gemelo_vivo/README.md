@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 09/12/2026 13:25 (hora de Ciudad de México).
+Página actualizada automáticamente el 09/12/2026 13:39 (hora de Ciudad de México).
 
-## Último pronóstico: 09/12 13:25 a 14:25
+## Último pronóstico: 09/12 13:39 a 14:39
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 09/12/2026 13:25 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**21.9 °C** · sin lluvia · viento 2 km/h · día hábil
+**22.7 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,31 +23,31 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 13 / 13 | 0.00 | 0.99 | 8-13 |
-| 048 Independencia - Azueta | 0 / 8 | 0.97 | 0.07 | 0-6 |
-| 263 Sadi Carnot - Gómez Farias | 1 / 27 | 0.79 | 0.00 | 0-4 |
-| 026 Reforma - Versalles | 9 / 11 | 0.00 | 0.63 | 5-11 |
-| 086 Sullivan-Insurgentes | 2 / 10 | 0.62 | 0.11 | 1-9 |
-| 041 Reforma - Av. de la Repúblic | 3 / 29 | 0.58 | 0.00 | 0-6 |
-| 114 Lucerna-Abraham González | 20 / 23 | 0.00 | 0.41 | 16-23 |
-| 256 Gómez Farías-Sadi Carnot | 3 / 19 | 0.41 | 0.00 | 0-8 |
-| 010 Reforma - Ramírez | 5 / 22 | 0.35 | 0.00 | 2-12 |
-| 260 Av. Juárez-Balderas | 6 / 19 | 0.34 | 0.00 | 0-9 |
+| 048 Independencia - Azueta | 0 / 9 | 0.99 | 0.03 | 0-5 |
+| 114 Lucerna-Abraham González | 23 / 23 | 0.00 | 0.98 | 18-23 |
+| 116 Londres-Roma | 17 / 18 | 0.00 | 0.90 | 14-18 |
+| 026 Reforma - Versalles | 10 / 11 | 0.00 | 0.88 | 8-11 |
+| 113 General Prim-Versalles | 12 / 13 | 0.00 | 0.85 | 9-13 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 27 | 0.70 | 0.00 | 0-4 |
+| 119 Turín-Abraham González | 8 / 16 | 0.01 | 0.51 | 9-16 |
+| 086 Sullivan-Insurgentes | 6 / 10 | 0.09 | 0.46 | 3-10 |
+| 041 Reforma - Av. de la Repúblic | 4 / 29 | 0.46 | 0.00 | 0-7 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 20 | 0.43 | 0.00 | 1-9 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 113 (13/13) a 041 (3/29)
-2. Llevar **4 bicis** de 026 (9/11) a 048 (0/8)
-3. Llevar **10 bicis** de 114 (20/23) a 263 (1/27)
+1. Llevar **6 bicis** de 116 (17/18) a 048 (0/9)
+2. Llevar **13 bicis** de 114 (23/23) a 041 (4/29)
+3. Llevar **7 bicis** de 113 (12/13) a 263 (1/27)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1613 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1614 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
 | Gemelo | 0.101 | 0.046 |
-| Sin resincronizar | 0.213 | 0.095 |
+| Sin resincronizar | 0.212 | 0.095 |
 | Persistencia | 0.211 | 0.082 |
 | Persistencia 0/1 | 0.211 | 0.082 |
 
