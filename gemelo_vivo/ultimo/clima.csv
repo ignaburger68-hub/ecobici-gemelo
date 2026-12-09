@@ -1,6 +1,6 @@
 hora,tipo_dia,fuente,temperatura_c,temp_dif_c,precipitacion_mm,viento_kmh,variable,categoria,factor_retiros,factor_devoluciones
-2026-12-08 21:00,hábil,pronosticado,13.95,0.039,0.0,5.2,lluvia,sin lluvia,0.988,0.981
-2026-12-08 21:00,hábil,pronosticado,13.95,0.039,0.0,5.2,lluvia previa,seco antes,0.99,1.001
-2026-12-08 21:00,hábil,pronosticado,13.95,0.039,0.0,5.2,temperatura,normal (±1 °C),0.944,0.951
-2026-12-08 21:00,hábil,pronosticado,13.95,0.039,0.0,5.2,viento,5-10 km/h,0.872,0.905
-2026-12-08 21:00,hábil,pronosticado,13.95,0.039,0.0,5.2,efecto total en la hora,,0.832,0.864
+2026-12-08 22:00,hábil,pronosticado,13.75,0.8,0.0,4.95,lluvia,sin lluvia,0.988,0.981
+2026-12-08 22:00,hábil,pronosticado,13.75,0.8,0.0,4.95,lluvia previa,seco antes,0.99,1.001
+2026-12-08 22:00,hábil,pronosticado,13.75,0.8,0.0,4.95,temperatura,normal (±1 °C),0.944,0.951
+2026-12-08 22:00,hábil,pronosticado,13.75,0.8,0.0,4.95,viento,< 5 km/h,0.988,0.985
+2026-12-08 22:00,hábil,pronosticado,13.75,0.8,0.0,4.95,efecto total en la hora,,0.859,0.883
