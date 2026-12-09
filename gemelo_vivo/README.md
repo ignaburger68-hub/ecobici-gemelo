@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 08/12/2026 20:06 (hora de Ciudad de México).
+Página actualizada automáticamente el 08/12/2026 20:21 (hora de Ciudad de México).
 
-## Último pronóstico: 08/12 20:06 a 21:06
+## Último pronóstico: 08/12 20:21 a 21:21
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **14.5 °C** · sin lluvia · viento 3 km/h · día hábil
 
-El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 008 Reforma - General Prim | 0 / 14 | 1.00 | 0.00 | 0-2 |
-| 114 Lucerna-Abraham González | 0 / 23 | 0.99 | 0.00 | 0-5 |
-| 020 Reforma- Río Támesis | 0 / 17 | 0.99 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.98 | 15-20 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.99 | 15-20 |
 | 113 General Prim-Versalles | 0 / 13 | 0.98 | 0.00 | 0-5 |
-| 116 Londres-Roma | 19 / 19 | 0.00 | 0.97 | 12-19 |
-| 029 Reforma - Bucareli | 34 / 34 | 0.00 | 0.93 | 27-34 |
-| 086 Sullivan-Insurgentes | 0 / 13 | 0.93 | 0.06 | 0-9 |
-| 115 Roma-Dinamarca | 1 / 21 | 0.92 | 0.00 | 0-6 |
-| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.91 | 25-28 |
+| 008 Reforma - General Prim | 0 / 14 | 0.98 | 0.00 | 0-3 |
+| 116 Londres-Roma | 19 / 19 | 0.00 | 0.98 | 13-19 |
+| 112 Av. Morelos-Abraham González | 0 / 21 | 0.97 | 0.00 | 0-6 |
+| 270 De la República-Ponciano Arr | 28 / 29 | 0.00 | 0.92 | 25-29 |
+| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.92 | 25-28 |
+| 117 Londres-Nápoles | 1 / 29 | 0.86 | 0.00 | 0-6 |
+| 118 Liverpool-Dinamarca | 1 / 16 | 0.73 | 0.00 | 0-4 |
+| 114 Lucerna-Abraham González | 1 / 23 | 0.69 | 0.00 | 0-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 260 (20/20) a 114 (0/23)
-2. Llevar **13 bicis** de 270 (28/29) a 020 (0/17)
-3. Llevar **10 bicis** de 116 (19/19) a 115 (1/21)
+1. Llevar **18 bicis** de 270 (28/29) a 117 (1/29)
+2. Llevar **12 bicis** de 260 (20/20) a 112 (0/21)
+3. Llevar **9 bicis** de 116 (19/19) a 113 (0/13)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1569 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1570 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
