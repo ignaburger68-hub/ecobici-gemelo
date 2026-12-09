@@ -1,16 +1,12 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,119,Turín-Abraham González,010,Reforma - Ramírez,7,15,16,0,21,,5.0,13.81311801830052
-Regla umbral 85/15,1,119,Turín-Abraham González,010,Reforma - Ramírez,7,15,16,0,21,,5.0,13.81311801830052
-Regla umbral 85/15,2,114,Lucerna-Abraham González,098,Emilio Dondé-Av. Balderas,8,20,23,0,25,,21.5126322898678,29.341634073417303
-Regla umbral 80/20,1,119,Turín-Abraham González,010,Reforma - Ramírez,7,15,16,0,21,,5.0,13.81311801830052
-Regla umbral 80/20,2,114,Lucerna-Abraham González,098,Emilio Dondé-Av. Balderas,8,20,23,0,25,,21.5126322898678,29.341634073417303
-Regla umbral 80/20,3,116,Londres-Roma,048,Independencia - Azueta,4,14,17,0,9,,38.782573478882895,49.86803181249799
-Regla umbral 75/25,1,119,Turín-Abraham González,010,Reforma - Ramírez,7,15,16,0,21,,5.0,13.81311801830052
-Regla umbral 75/25,2,114,Lucerna-Abraham González,098,Emilio Dondé-Av. Balderas,8,20,23,0,25,,21.5126322898678,29.341634073417303
-Regla umbral 75/25,3,116,Londres-Roma,048,Independencia - Azueta,4,14,17,0,9,,38.782573478882895,49.86803181249799
-Regla umbral 70/30,1,119,Turín-Abraham González,010,Reforma - Ramírez,7,15,16,0,21,,5.0,13.81311801830052
-Regla umbral 70/30,2,114,Lucerna-Abraham González,098,Emilio Dondé-Av. Balderas,8,20,23,0,25,,21.5126322898678,29.341634073417303
-Regla umbral 70/30,3,116,Londres-Roma,048,Independencia - Azueta,4,14,17,0,9,,38.782573478882895,49.86803181249799
-Gemelo (voraz),1,114,Lucerna-Abraham González,010,Reforma - Ramírez,15,20,23,0,21,9.067999601364136,5.0,12.699514271567278
-Gemelo (voraz),2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,13,26,56,1,29,3.431999985128641,22.379373645282858,32.09101125591383
-Gemelo (voraz),3,119,Turín-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,6,15,16,1,20,3.292000114917755,42.82932934191178,54.04739849179652
+Regla umbral 90/10,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,9,21,23,1,27,,5.0,14.497627890232017
+Regla umbral 85/15,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,9,21,23,1,27,,5.0,14.497627890232017
+Regla umbral 80/20,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,9,21,23,1,27,,5.0,14.497627890232017
+Regla umbral 75/25,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,9,21,23,1,27,,5.0,14.497627890232017
+Regla umbral 75/25,2,119,Turín-Abraham González,008,Reforma - General Prim,4,12,15,1,15,,25.308774832022404,33.20349078293821
+Regla umbral 70/30,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,9,21,23,1,27,,5.0,14.497627890232017
+Regla umbral 70/30,2,119,Turín-Abraham González,008,Reforma - General Prim,4,12,15,1,15,,25.308774832022404,33.20349078293821
+Regla umbral 70/30,3,117,Londres-Nápoles,041,Reforma - Av. de la República,7,21,28,2,29,,40.839838614501225,53.07538565689066
+Gemelo (voraz),1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,14,21,23,1,27,8.600000262260437,5.0,14.497627890232017
+Gemelo (voraz),2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,15,31,56,2,22,5.104000113904476,25.455243968233347,35.13510334194893
+Gemelo (voraz),3,107-108,Tolsa-Balderas,555,Ribera de San Cosme - Insurgentes Centro,8,31,56,2,26,3.4489998519420624,44.81496271566451,58.11067831225161
