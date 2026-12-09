@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 09/12/2026 06:32 (hora de Ciudad de México).
+Página actualizada automáticamente el 09/12/2026 06:46 (hora de Ciudad de México).
 
-## Último pronóstico: 09/12 06:31 a 07:31
+## Último pronóstico: 09/12 06:46 a 07:46
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **9.3 °C** · sin lluvia · viento 1 km/h · día hábil
 
-El clima multiplica los **retiros por 0.95** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.97** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.95** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 0 / 13 | 1.00 | 0.01 | 1-7 |
 | 008 Reforma - General Prim | 0 / 14 | 0.99 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 0 / 16 | 0.97 | 0.19 | 4-16 |
-| 107-108 Tolsa-Balderas | 0 / 53 | 0.92 | 0.00 | 4-18 |
-| 116 Londres-Roma | 1 / 18 | 0.66 | 0.00 | 0-6 |
-| 114 Lucerna-Abraham González | 2 / 23 | 0.65 | 0.00 | 0-3 |
-| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.57 | 21-28 |
-| 020 Reforma- Río Támesis | 1 / 18 | 0.56 | 0.00 | 0-6 |
-| 256 Gómez Farías-Sadi Carnot | 17 / 19 | 0.00 | 0.55 | 9-18 |
-| 012 Río Lerma - Villalongín | 8 / 12 | 0.00 | 0.47 | 6-12 |
+| 113 General Prim-Versalles | 0 / 13 | 0.98 | 0.00 | 1-7 |
+| 116 Londres-Roma | 0 / 18 | 0.97 | 0.00 | 0-5 |
+| 115 Roma-Dinamarca | 0 / 22 | 0.93 | 0.00 | 1-8 |
+| 107-108 Tolsa-Balderas | 0 / 53 | 0.89 | 0.00 | 4-18 |
+| 086 Sullivan-Insurgentes | 4 / 11 | 0.71 | 0.02 | 0-6 |
+| 020 Reforma- Río Támesis | 1 / 18 | 0.69 | 0.00 | 1-7 |
+| 114 Lucerna-Abraham González | 2 / 23 | 0.63 | 0.00 | 0-3 |
+| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.61 | 20-27 |
+| 031 Hamburgo - Insurgentes | 2 / 29 | 0.40 | 0.00 | 1-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **6 bicis** de 256 (17/19) a 008 (0/14)
-2. Llevar **4 bicis** de 012 (8/12) a 113 (0/13)
-3. Llevar **9 bicis** de 450 (27/28) a 114 (2/23)
+1. Llevar **5 bicis** de 450 (27/28) a 086 (4/11)
+2. Llevar **8 bicis** de 259 (19/22) a 116 (0/18)
+3. Llevar **4 bicis** de 012 (8/12) a 008 (0/14)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
