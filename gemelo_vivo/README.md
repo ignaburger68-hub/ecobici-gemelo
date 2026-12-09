@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 09/12/2026 08:11 (hora de Ciudad de México).
+Página actualizada automáticamente el 09/12/2026 08:25 (hora de Ciudad de México).
 
-## Último pronóstico: 09/12 08:11 a 09:11
+## Último pronóstico: 09/12 08:25 a 09:25
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 09/12/2026 08:11 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**12.6 °C** · sin lluvia · viento 2 km/h · día hábil
+**12.0 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 555 Ribera de San Cosme - Insurg | 0 / 29 | 1.00 | 0.00 | 0-3 |
-| 118 Liverpool-Dinamarca | 14 / 16 | 0.00 | 0.97 | 13-16 |
-| 026 Reforma - Versalles | 11 / 12 | 0.00 | 0.93 | 9-12 |
-| 086 Sullivan-Insurgentes | 1 / 10 | 0.92 | 0.03 | 0-4 |
-| 450 Ramos Arizpe- Av México Teno | 7 / 27 | 0.92 | 0.00 | 0-2 |
-| 114 Lucerna-Abraham González | 0 / 23 | 0.87 | 0.00 | 1-12 |
-| 107-108 Tolsa-Balderas | 0 / 53 | 0.81 | 0.00 | 3-11 |
-| 270 De la República-Ponciano Arr | 7 / 29 | 0.79 | 0.00 | 0-5 |
-| 003 Reforma - Insurgentes | 3 / 29 | 0.74 | 0.00 | 0-4 |
-| 112 Av. Morelos-Abraham González | 1 / 20 | 0.74 | 0.00 | 0-6 |
+| 086 Sullivan-Insurgentes | 0 / 9 | 1.00 | 0.00 | 0-2 |
+| 270 De la República-Ponciano Arr | 0 / 27 | 1.00 | 0.00 | 0-2 |
+| 259 Tómas Alva Edison-Ponciano A | 0 / 21 | 1.00 | 0.00 | 0-2 |
+| 450 Ramos Arizpe- Av México Teno | 0 / 27 | 1.00 | 0.00 | 0-2 |
+| 085 Rosas Moreno - Sullivan | 0 / 12 | 1.00 | 0.00 | 0-2 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 19 | 1.00 | 0.00 | 0-2 |
+| 026 Reforma - Versalles | 11 / 11 | 0.01 | 0.99 | 4-11 |
+| 555 Ribera de San Cosme - Insurg | 2 / 30 | 0.98 | 0.00 | 0-5 |
+| 260 Av. Juárez-Balderas | 1 / 18 | 0.92 | 0.00 | 0-4 |
+| 107-108 Tolsa-Balderas | 0 / 53 | 0.90 | 0.00 | 3-13 |
 
 ### Plan recomendado del camión
 
-1. Llevar **18 bicis** de 117 (19/28) a 555 (0/29)
-2. Llevar **13 bicis** de 118 (14/16) a 450 (7/27)
-3. Llevar **9 bicis** de 026 (11/12) a 270 (7/29)
+1. Llevar **20 bicis** de 117 (24/29) a 270 (0/27)
+2. Llevar **11 bicis** de 026 (11/11) a 259 (0/21)
+3. Llevar **12 bicis** de 118 (13/16) a 450 (0/27)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1591 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1592 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
