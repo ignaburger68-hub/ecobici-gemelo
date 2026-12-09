@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,33,33,0,12,,5.0,12.9004445055547
-Regla umbral 90/10,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,22.48768969647999,33.90987040443644
-Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,003,Reforma - Insurgentes,13,27,28,0,29,,44.116890596423644,54.296059412300096
-Regla umbral 85/15,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,33,33,0,12,,5.0,12.9004445055547
-Regla umbral 85/15,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,22.48768969647999,33.90987040443644
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,003,Reforma - Insurgentes,13,27,28,0,29,,44.116890596423644,54.296059412300096
-Regla umbral 80/20,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,33,33,0,12,,5.0,12.9004445055547
-Regla umbral 80/20,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,22.48768969647999,33.90987040443644
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,003,Reforma - Insurgentes,13,27,28,0,29,,44.116890596423644,54.296059412300096
-Regla umbral 75/25,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,33,33,0,12,,5.0,12.9004445055547
-Regla umbral 75/25,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,22.48768969647999,33.90987040443644
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,003,Reforma - Insurgentes,13,27,28,0,29,,44.116890596423644,54.296059412300096
-Regla umbral 70/30,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,33,33,0,12,,5.0,12.9004445055547
-Regla umbral 70/30,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,22.48768969647999,33.90987040443644
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,003,Reforma - Insurgentes,13,27,28,0,29,,44.116890596423644,54.296059412300096
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,11,29,31,0,12,7.1080002784729,5.0,14.452708146848739
-Gemelo (voraz),2,029,Reforma - Bucareli,117,Londres-Nápoles,18,33,33,2,29,5.391999959945679,22.35315265240344,34.41945924543593
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,11,27,28,0,16,4.332000136375427,47.22431722625471,59.42470327671579
+Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,6,31,31,0,13,,5.0,15.772950117080928
+Regla umbral 90/10,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,25.420245908126347,36.8424266160828
+Regla umbral 90/10,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,33,34,0,29,,46.62849887873308,56.519114521125694
+Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,6,31,31,0,13,,5.0,15.772950117080928
+Regla umbral 85/15,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,25.420245908126347,36.8424266160828
+Regla umbral 85/15,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,33,34,0,29,,46.62849887873308,56.519114521125694
+Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,6,31,31,0,13,,5.0,15.772950117080928
+Regla umbral 80/20,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,25.420245908126347,36.8424266160828
+Regla umbral 80/20,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,33,34,0,29,,46.62849887873308,56.519114521125694
+Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,6,31,31,0,13,,5.0,15.772950117080928
+Regla umbral 75/25,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,25.420245908126347,36.8424266160828
+Regla umbral 75/25,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,33,34,0,29,,46.62849887873308,56.519114521125694
+Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,6,31,31,0,13,,5.0,15.772950117080928
+Regla umbral 70/30,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,14,,25.420245908126347,36.8424266160828
+Regla umbral 70/30,3,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,33,34,0,29,,46.62849887873308,56.519114521125694
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,031,Hamburgo - Insurgentes,19,31,31,1,29,8.91100025177002,5.0,17.628641696340626
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,15,27,28,2,29,4.66700005531311,30.39470322914777,43.199561209966554
+Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,113,General Prim-Versalles,10,22,23,0,13,3.551999807357788,54.94782069636618,64.11339054485916
