@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,115,Roma-Dinamarca,8,22,22,0,16,,5.0,13.334330594804143
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,5,10,10,0,18,,19.812733882650924,25.88718954913272
-Regla umbral 90/10,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,11,12,0,26,,34.084338788726654,43.13763739062963
-Regla umbral 85/15,1,114,Lucerna-Abraham González,115,Roma-Dinamarca,8,22,22,0,16,,5.0,13.334330594804143
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,5,10,10,0,18,,19.812733882650924,25.88718954913272
-Regla umbral 85/15,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,11,12,0,26,,34.084338788726654,43.13763739062963
-Regla umbral 80/20,1,114,Lucerna-Abraham González,115,Roma-Dinamarca,8,22,22,0,16,,5.0,13.334330594804143
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,5,10,10,0,18,,19.812733882650924,25.88718954913272
-Regla umbral 80/20,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,11,12,0,26,,34.084338788726654,43.13763739062963
-Regla umbral 75/25,1,114,Lucerna-Abraham González,115,Roma-Dinamarca,8,22,22,0,16,,5.0,13.334330594804143
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,5,10,10,0,18,,19.812733882650924,25.88718954913272
-Regla umbral 75/25,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,11,12,0,26,,34.084338788726654,43.13763739062963
-Regla umbral 70/30,1,114,Lucerna-Abraham González,115,Roma-Dinamarca,8,22,22,0,16,,5.0,13.334330594804143
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,5,10,10,0,18,,19.812733882650924,25.88718954913272
-Regla umbral 70/30,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,11,12,0,26,,34.084338788726654,43.13763739062963
-Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,9,10,10,0,16,10.800999879837036,5.0,11.478403287846778
-Gemelo (voraz),2,114,Lucerna-Abraham González,010,Reforma - Ramírez,14,22,22,1,22,9.359999895095825,19.81273388265092,27.5122481542182
-Gemelo (voraz),3,116,Londres-Roma,020,Reforma- Río Támesis,8,13,18,0,18,4.526999920606613,35.20963608766465,42.46163980464604
+Regla umbral 90/10,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
+Regla umbral 90/10,2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,20,21,0,29,,19.89847561702526,29.029701192223143
+Regla umbral 85/15,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
+Regla umbral 85/15,2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,20,21,0,29,,19.89847561702526,29.029701192223143
+Regla umbral 85/15,3,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,3,8,9,0,18,,39.18893622040462,45.26339188688642
+Regla umbral 80/20,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
+Regla umbral 80/20,2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,20,21,0,29,,19.89847561702526,29.029701192223143
+Regla umbral 80/20,3,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,3,8,9,0,18,,39.18893622040462,45.26339188688642
+Regla umbral 75/25,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
+Regla umbral 75/25,2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,20,21,0,29,,19.89847561702526,29.029701192223143
+Regla umbral 75/25,3,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,3,8,9,0,18,,39.18893622040462,45.26339188688642
+Regla umbral 70/30,1,113,General Prim-Versalles,008,Reforma - General Prim,6,12,12,0,15,,5.0,12.099680277735938
+Regla umbral 70/30,2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,20,21,0,29,,19.89847561702526,29.029701192223143
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,3,8,9,0,18,,39.18893622040462,45.26339188688642
+Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,8,9,3,15,7.69100022315979,5.0,11.478403287846778
+Gemelo (voraz),2,114,Lucerna-Abraham González,008,Reforma - General Prim,9,20,21,0,15,5.058000266551971,19.81273388265092,27.61152922194024
+Gemelo (voraz),3,113,General Prim-Versalles,020,Reforma- Río Támesis,6,12,12,0,18,4.4599997997283936,34.71120949967618,42.90835873927011
