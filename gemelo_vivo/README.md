@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 09/12/2026 15:19 (hora de Ciudad de México).
+Página actualizada automáticamente el 09/12/2026 15:33 (hora de Ciudad de México).
 
-## Último pronóstico: 09/12 15:19 a 16:19
+## Último pronóstico: 09/12 15:33 a 16:33
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 09/12/2026 15:19 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**22.9 °C** · sin lluvia · viento 3 km/h · día hábil
+**22.5 °C** · sin lluvia · viento 5 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 112 Av. Morelos-Abraham González | 0 / 20 | 0.99 | 0.00 | 0-7 |
-| 086 Sullivan-Insurgentes | 10 / 10 | 0.05 | 0.99 | 3-10 |
-| 010 Reforma - Ramírez | 0 / 21 | 0.99 | 0.00 | 0-4 |
-| 012 Río Lerma - Villalongín | 0 / 12 | 0.99 | 0.00 | 0-4 |
-| 114 Lucerna-Abraham González | 22 / 23 | 0.00 | 0.86 | 19-23 |
-| 020 Reforma- Río Támesis | 1 / 18 | 0.82 | 0.00 | 0-6 |
-| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.78 | 11-19 |
-| 119 Turín-Abraham González | 15 / 16 | 0.01 | 0.74 | 6-16 |
-| 263 Sadi Carnot - Gómez Farias | 2 / 27 | 0.74 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 1 / 9 | 0.73 | 0.07 | 0-6 |
+| 010 Reforma - Ramírez | 0 / 21 | 0.99 | 0.00 | 0-3 |
+| 098 Emilio Dondé-Av. Balderas | 0 / 25 | 0.97 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 0 / 9 | 0.96 | 0.02 | 0-5 |
+| 259 Tómas Alva Edison-Ponciano A | 1 / 20 | 0.93 | 0.00 | 0-6 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 27 | 0.92 | 0.00 | 0-5 |
+| 012 Río Lerma - Villalongín | 1 / 12 | 0.91 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 1 / 29 | 0.90 | 0.00 | 0-6 |
+| 008 Reforma - General Prim | 1 / 15 | 0.86 | 0.00 | 1-7 |
+| 114 Lucerna-Abraham González | 20 / 23 | 0.00 | 0.67 | 17-23 |
+| 086 Sullivan-Insurgentes | 8 / 10 | 0.11 | 0.65 | 2-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 114 (22/23) a 010 (0/21)
-2. Llevar **6 bicis** de 086 (10/10) a 012 (0/12)
-3. Llevar **8 bicis** de 260 (18/19) a 112 (0/20)
+1. Llevar **15 bicis** de 114 (20/23) a 010 (0/21)
+2. Llevar **13 bicis** de 107-108 (26/56) a 041 (1/29)
+3. Llevar **6 bicis** de 119 (15/16) a 259 (1/20)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1621 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1622 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
