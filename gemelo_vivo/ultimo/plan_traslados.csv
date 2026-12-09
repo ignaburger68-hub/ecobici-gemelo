@@ -1,17 +1,12 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,11,12,0,18,,5.0,13.32806876022296
-Regla umbral 85/15,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,11,12,0,18,,5.0,13.32806876022296
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,25,28,0,14,,24.238390827378232,34.44541101936544
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,8,19,22,0,53,,43.55765929824063,55.12258821098202
-Regla umbral 80/20,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,11,12,0,18,,5.0,13.32806876022296
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,25,28,0,14,,24.238390827378232,34.44541101936544
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,8,19,22,0,53,,43.55765929824063,55.12258821098202
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,11,12,0,18,,5.0,13.32806876022296
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,25,28,0,14,,24.238390827378232,34.44541101936544
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,8,19,22,0,53,,43.55765929824063,55.12258821098202
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,11,12,0,18,,5.0,13.32806876022296
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,7,25,28,0,14,,24.238390827378232,34.44541101936544
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,8,19,22,0,53,,43.55765929824063,55.12258821098202
-Gemelo (voraz),1,118,Liverpool-Dinamarca,119,Turín-Abraham González,5,5,16,3,19,2.8550000190734863,5.0,11.364861065863197
-Gemelo (voraz),2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,9,13,28,2,20,2.192999929189682,18.914123222176315,29.610929638166986
-Gemelo (voraz),3,012,Río Lerma - Villalongín,116,Londres-Roma,4,11,12,0,18,2.065999925136566,40.048438689703275,48.37650744992624
+Regla umbral 90/10,1,259,Tómas Alva Edison-Ponciano Arriaga,116,Londres-Roma,8,20,22,0,17,,5.0,15.077143920913926
+Regla umbral 85/15,1,259,Tómas Alva Edison-Ponciano Arriaga,116,Londres-Roma,8,20,22,0,17,,5.0,15.077143920913926
+Regla umbral 80/20,1,259,Tómas Alva Edison-Ponciano Arriaga,116,Londres-Roma,8,20,22,0,17,,5.0,15.077143920913926
+Regla umbral 75/25,1,259,Tómas Alva Edison-Ponciano Arriaga,116,Londres-Roma,8,20,22,0,17,,5.0,15.077143920913926
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,8,22,28,0,22,,25.987465988069196,37.30712674105846
+Regla umbral 70/30,1,259,Tómas Alva Edison-Ponciano Arriaga,116,Londres-Roma,8,20,22,0,17,,5.0,15.077143920913926
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,8,22,28,0,22,,25.987465988069196,37.30712674105846
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,3,9,12,0,53,,44.03807676444089,56.24927552865118
+Gemelo (voraz),1,117,Londres-Nápoles,119,Turín-Abraham González,11,14,28,1,19,5.517999649047852,5.0,12.54926215631312
+Gemelo (voraz),2,118,Liverpool-Dinamarca,112,Av. Morelos-Abraham González,6,7,16,3,20,2.728000044822693,18.914123222176315,28.683314149265374
+Gemelo (voraz),3,026,Reforma - Versalles,116,Londres-Roma,3,8,12,0,17,1.4130001068115234,35.46616504328999,42.738085088193415
