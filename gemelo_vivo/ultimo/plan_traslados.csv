@@ -1,16 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,026,Reforma - Versalles,041,Reforma - Av. de la República,7,14,14,3,31,,5.0,13.028962808616388
-Regla umbral 85/15,1,026,Reforma - Versalles,041,Reforma - Av. de la República,7,14,14,3,31,,5.0,13.028962808616388
-Regla umbral 85/15,2,113,General Prim-Versalles,048,Independencia - Azueta,4,13,13,1,10,,21.70762279562139,31.354918586666813
-Regla umbral 80/20,1,026,Reforma - Versalles,041,Reforma - Av. de la República,7,14,14,3,31,,5.0,13.028962808616388
-Regla umbral 80/20,2,113,General Prim-Versalles,048,Independencia - Azueta,4,13,13,1,10,,21.70762279562139,31.354918586666813
-Regla umbral 80/20,3,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,23,23,5,32,,41.02502418619596,52.528863535762454
-Regla umbral 75/25,1,026,Reforma - Versalles,041,Reforma - Av. de la República,7,14,14,3,31,,5.0,13.028962808616388
-Regla umbral 75/25,2,113,General Prim-Versalles,048,Independencia - Azueta,4,13,13,1,10,,21.70762279562139,31.354918586666813
-Regla umbral 75/25,3,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,23,23,5,32,,41.02502418619596,52.528863535762454
-Regla umbral 70/30,1,026,Reforma - Versalles,041,Reforma - Av. de la República,7,14,14,3,31,,5.0,13.028962808616388
-Regla umbral 70/30,2,113,General Prim-Versalles,048,Independencia - Azueta,4,13,13,1,10,,21.70762279562139,31.354918586666813
-Regla umbral 70/30,3,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,23,23,5,32,,41.02502418619596,52.528863535762454
-Gemelo (voraz),1,117,Londres-Nápoles,041,Reforma - Av. de la República,16,29,29,3,31,4.359000027179718,5.0,17.235547042389435
-Gemelo (voraz),2,113,General Prim-Versalles,048,Independencia - Azueta,6,13,13,1,10,4.181999921798706,25.914207029394436,35.561502820439856
-Gemelo (voraz),3,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,15,23,23,5,32,3.619999997317791,45.231608419969,56.7354477695355
+Regla umbral 90/10,1,026,Reforma - Versalles,048,Independencia - Azueta,4,14,14,0,9,,5.0,14.587245190925291
+Regla umbral 85/15,1,026,Reforma - Versalles,048,Independencia - Azueta,4,14,14,0,9,,5.0,14.587245190925291
+Regla umbral 85/15,2,010,Reforma - Ramírez,041,Reforma - Av. de la República,11,26,26,4,31,,24.212226634668685,32.08353320612929
+Regla umbral 80/20,1,026,Reforma - Versalles,048,Independencia - Azueta,4,14,14,0,9,,5.0,14.587245190925291
+Regla umbral 80/20,2,010,Reforma - Ramírez,041,Reforma - Av. de la República,11,26,26,4,31,,24.212226634668685,32.08353320612929
+Regla umbral 75/25,1,026,Reforma - Versalles,048,Independencia - Azueta,4,14,14,0,9,,5.0,14.587245190925291
+Regla umbral 75/25,2,010,Reforma - Ramírez,041,Reforma - Av. de la República,11,26,26,4,31,,24.212226634668685,32.08353320612929
+Regla umbral 75/25,3,114,Lucerna-Abraham González,098,Emilio Dondé-Av. Balderas,8,23,23,6,29,,41.21475878132718,49.04376056487668
+Regla umbral 70/30,1,026,Reforma - Versalles,048,Independencia - Azueta,4,14,14,0,9,,5.0,14.587245190925291
+Regla umbral 70/30,2,010,Reforma - Ramírez,041,Reforma - Av. de la República,11,26,26,4,31,,24.212226634668685,32.08353320612929
+Regla umbral 70/30,3,114,Lucerna-Abraham González,098,Emilio Dondé-Av. Balderas,8,23,23,6,29,,41.21475878132718,49.04376056487668
+Gemelo (voraz),1,114,Lucerna-Abraham González,048,Independencia - Azueta,6,23,23,0,9,4.641999959945679,5.0,14.670105599529142
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,17,34,34,4,31,3.5470000207424164,28.295282688222102,40.664681264695375
+Gemelo (voraz),3,010,Reforma - Ramírez,555,Ribera de San Cosme - Insurgentes Centro,11,26,26,12,31,3.1349998731166124,48.53598783615598,57.49882125812157
