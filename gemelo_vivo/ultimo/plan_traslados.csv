@@ -1,15 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,10,20,20,3,28,,5.0,15.910322067155272
-Regla umbral 85/15,2,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,4,31,,28.715180047974055,40.950727090363486
-Regla umbral 80/20,1,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,10,20,20,3,28,,5.0,15.910322067155272
-Regla umbral 80/20,2,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,4,31,,28.715180047974055,40.950727090363486
-Regla umbral 80/20,3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,6,32,33,3,19,,53.32012566683676,63.87027395914329
-Regla umbral 75/25,1,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,10,20,20,3,28,,5.0,15.910322067155272
-Regla umbral 75/25,2,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,4,31,,28.715180047974055,40.950727090363486
-Regla umbral 75/25,3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,6,32,33,3,19,,53.32012566683676,63.87027395914329
-Regla umbral 70/30,1,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,10,20,20,3,28,,5.0,15.910322067155272
-Regla umbral 70/30,2,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,4,31,,28.715180047974055,40.950727090363486
-Regla umbral 70/30,3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,6,32,33,3,19,,53.32012566683676,63.87027395914329
-Gemelo (voraz),1,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,10,20,20,3,19,3.7329999208450317,5.0,14.801212409096902
-Gemelo (voraz),2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,12,21,23,4,31,2.934000074863434,25.171634054740842,34.30285962993872
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,14,32,33,7,31,2.527000069618225,46.672258206411996,59.30089990275262
+Regla umbral 90/10,1,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,30,30,3,31,,5.0,17.87317105006021
+Regla umbral 85/15,1,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,30,30,3,31,,5.0,17.87317105006021
+Regla umbral 85/15,2,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,7,26,26,2,19,,30.60583875166627,41.73170730216145
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,450,Ramos Arizpe- Av México Tenochtitlan,11,29,31,3,28,,49.19330203481228,55.45923769872055
+Regla umbral 80/20,1,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,30,30,3,31,,5.0,17.87317105006021
+Regla umbral 80/20,2,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,7,26,26,2,19,,30.60583875166627,41.73170730216145
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,450,Ramos Arizpe- Av México Tenochtitlan,11,29,31,3,28,,49.19330203481228,55.45923769872055
+Regla umbral 75/25,1,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,30,30,3,31,,5.0,17.87317105006021
+Regla umbral 75/25,2,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,7,26,26,2,19,,30.60583875166627,41.73170730216145
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,450,Ramos Arizpe- Av México Tenochtitlan,11,29,31,3,28,,49.19330203481228,55.45923769872055
+Regla umbral 70/30,1,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,30,30,3,31,,5.0,17.87317105006021
+Regla umbral 70/30,2,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,7,26,26,2,19,,30.60583875166627,41.73170730216145
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,450,Ramos Arizpe- Av México Tenochtitlan,11,29,31,3,28,,49.19330203481228,55.45923769872055
+Gemelo (voraz),1,119,Turín-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,16,26,26,3,31,6.066999912261963,5.0,17.73266770160606
+Gemelo (voraz),2,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,11,20,23,2,19,3.375,29.371470574132047,39.74189221977599
+Gemelo (voraz),3,117,Londres-Nápoles,010,Reforma - Ramírez,11,30,30,4,25,2.431999921798706,50.596876367543544,60.179806437614445
