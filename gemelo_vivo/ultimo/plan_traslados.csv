@@ -1,10 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,7,17,19,0,18,,5.0,17.271818815115534
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,7,17,19,0,18,,5.0,17.271818815115534
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,7,17,19,0,18,,5.0,17.271818815115534
-Regla umbral 75/25,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,3,10,13,0,28,,25.468968054709467,36.09919668287995
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,7,17,19,0,18,,5.0,17.271818815115534
-Regla umbral 70/30,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,3,10,13,0,28,,25.468968054709467,36.09919668287995
-Gemelo (voraz),1,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,16,17,19,1,28,14.102999687194824,5.0,18.492602009202084
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,117,Londres-Nápoles,15,18,31,1,28,9.402000188827515,31.12124370554271,43.99441475560292
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,10,12,28,0,18,5.375000223517418,56.7992727364217,67.94387009513513
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,16,19,0,12,,5.0,18.02231202524314
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,16,19,0,12,,5.0,18.02231202524314
+Regla umbral 75/25,2,113,General Prim-Versalles,117,Londres-Nápoles,3,10,13,2,28,,27.88783299997909,36.58665613213004
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,6,16,19,0,12,,5.0,18.02231202524314
+Regla umbral 70/30,2,113,General Prim-Versalles,117,Londres-Nápoles,3,10,13,2,28,,27.88783299997909,36.58665613213004
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,11,22,32,2,16,8.488999843597412,5.0,16.24636992440178
+Gemelo (voraz),2,260,Av. Juárez-Balderas,117,Londres-Nápoles,12,16,19,2,28,7.480999708175659,28.42730775248197,41.71447980997337
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,12,16,28,2,20,4.58899986743927,54.51933779079215,65.66393514950558
