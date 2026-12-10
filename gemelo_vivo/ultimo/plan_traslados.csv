@@ -1,18 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,5,11,11,0,28,,5.0,12.254171155427827
-Regla umbral 90/10,2,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,34,1,20,,21.753382875903903,28.138066990861887
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,5,11,11,0,28,,5.0,12.254171155427827
-Regla umbral 85/15,2,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,34,1,20,,21.753382875903903,28.138066990861887
-Regla umbral 85/15,3,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,6,25,29,1,15,,41.42523904835328,50.57911890064763
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,5,11,11,0,28,,5.0,12.254171155427827
-Regla umbral 80/20,2,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,34,1,20,,21.753382875903903,28.138066990861887
-Regla umbral 80/20,3,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,6,25,29,1,15,,41.42523904835328,50.57911890064763
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,5,11,11,0,28,,5.0,12.254171155427827
-Regla umbral 75/25,2,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,34,1,20,,21.753382875903903,28.138066990861887
-Regla umbral 75/25,3,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,6,25,29,1,15,,41.42523904835328,50.57911890064763
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,5,11,11,0,28,,5.0,12.254171155427827
-Regla umbral 70/30,2,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,34,1,20,,21.753382875903903,28.138066990861887
-Regla umbral 70/30,3,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,6,25,29,1,15,,41.42523904835328,50.57911890064763
-Gemelo (voraz),1,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,9,11,11,1,15,9.20300006866455,5.0,11.976070619689887
-Gemelo (voraz),2,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,34,4,20,6.455000162124634,23.61709132011419,34.48677348862991
-Gemelo (voraz),3,003,Reforma - Insurgentes,012,Río Lerma - Villalongín,7,23,28,2,14,2.6079999208450317,40.64220609002887,47.38783676985537
+Regla umbral 90/10,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,33,34,1,28,,5.0,14.499211720476076
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,4,10,11,1,14,,21.753382875903903,28.093683843609824
+Regla umbral 85/15,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,33,34,1,28,,5.0,14.499211720476076
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,4,10,11,1,14,,21.753382875903903,28.093683843609824
+Regla umbral 80/20,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,33,34,1,28,,5.0,14.499211720476076
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,4,10,11,1,14,,21.753382875903903,28.093683843609824
+Regla umbral 80/20,3,117,Londres-Nápoles,259,Tómas Alva Edison-Ponciano Arriaga,10,25,30,3,26,,36.114692293693196,47.86295178009282
+Regla umbral 75/25,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,33,34,1,28,,5.0,14.499211720476076
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,4,10,11,1,14,,21.753382875903903,28.093683843609824
+Regla umbral 75/25,3,117,Londres-Nápoles,259,Tómas Alva Edison-Ponciano Arriaga,10,25,30,3,26,,36.114692293693196,47.86295178009282
+Regla umbral 70/30,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,33,34,1,28,,5.0,14.499211720476076
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,4,10,11,1,14,,21.753382875903903,28.093683843609824
+Regla umbral 70/30,3,117,Londres-Nápoles,259,Tómas Alva Edison-Ponciano Arriaga,10,25,30,3,26,,36.114692293693196,47.86295178009282
+Gemelo (voraz),1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,34,4,20,9.097999572753906,5.0,15.869682168515716
+Gemelo (voraz),2,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,8,10,11,1,14,7.194999694824219,22.348085456362494,28.688386424068415
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,9,17,31,2,15,3.91799995303154,39.20317414041196,49.13896287211168
