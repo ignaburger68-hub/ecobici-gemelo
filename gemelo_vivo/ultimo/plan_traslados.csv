@@ -1,19 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,116,Londres-Roma,4,9,9,0,8,,5.0,16.08545833361509
-Regla umbral 90/10,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,0,29,,24.41352709383805,35.88245285892013
-Regla umbral 90/10,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,24,26,0,15,,43.566393841693916,54.78446299157866
-Regla umbral 85/15,1,048,Independencia - Azueta,116,Londres-Roma,4,9,9,0,8,,5.0,16.08545833361509
-Regla umbral 85/15,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,0,29,,24.41352709383805,35.88245285892013
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,24,26,0,15,,43.566393841693916,54.78446299157866
-Regla umbral 80/20,1,048,Independencia - Azueta,116,Londres-Roma,4,9,9,0,8,,5.0,16.08545833361509
-Regla umbral 80/20,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,0,29,,24.41352709383805,35.88245285892013
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,24,26,0,15,,43.566393841693916,54.78446299157866
-Regla umbral 75/25,1,048,Independencia - Azueta,116,Londres-Roma,4,9,9,0,8,,5.0,16.08545833361509
-Regla umbral 75/25,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,0,29,,24.41352709383805,35.88245285892013
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,24,26,0,15,,43.566393841693916,54.78446299157866
-Regla umbral 70/30,1,048,Independencia - Azueta,116,Londres-Roma,4,9,9,0,8,,5.0,16.08545833361509
-Regla umbral 70/30,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,0,29,,24.41352709383805,35.88245285892013
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,24,26,0,15,,43.566393841693916,54.78446299157866
-Gemelo (voraz),1,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,9,9,18,0,29,8.806000232696533,5.0,16.387306695383998
-Gemelo (voraz),2,012,Río Lerma - Villalongín,260,Av. Juárez-Balderas,6,13,13,5,17,3.9760000705718994,27.85623246046608,40.64324040944479
-Gemelo (voraz),3,048,Independencia - Azueta,114,Lucerna-Abraham González,3,9,9,1,23,1.7179999351501465,46.75504213462271,56.42514773415186
+Regla umbral 90/10,1,048,Independencia - Azueta,114,Lucerna-Abraham González,5,10,10,0,23,,5.0,14.670105599529142
+Regla umbral 85/15,1,048,Independencia - Azueta,114,Lucerna-Abraham González,5,10,10,0,23,,5.0,14.670105599529142
+Regla umbral 85/15,2,112,Av. Morelos-Abraham González,116,Londres-Roma,4,19,22,0,8,,22.11134105929591,30.585664657653197
+Regla umbral 85/15,3,263,Sadi Carnot - Gómez Farias,119,Turín-Abraham González,7,25,29,0,15,,39.91119215210089,50.568424398349855
+Regla umbral 80/20,1,048,Independencia - Azueta,114,Lucerna-Abraham González,5,10,10,0,23,,5.0,14.670105599529142
+Regla umbral 80/20,2,112,Av. Morelos-Abraham González,116,Londres-Roma,4,19,22,0,8,,22.11134105929591,30.585664657653197
+Regla umbral 80/20,3,263,Sadi Carnot - Gómez Farias,119,Turín-Abraham González,7,25,29,0,15,,39.91119215210089,50.568424398349855
+Regla umbral 75/25,1,048,Independencia - Azueta,114,Lucerna-Abraham González,5,10,10,0,23,,5.0,14.670105599529142
+Regla umbral 75/25,2,112,Av. Morelos-Abraham González,116,Londres-Roma,4,19,22,0,8,,22.11134105929591,30.585664657653197
+Regla umbral 75/25,3,263,Sadi Carnot - Gómez Farias,119,Turín-Abraham González,7,25,29,0,15,,39.91119215210089,50.568424398349855
+Regla umbral 70/30,1,048,Independencia - Azueta,114,Lucerna-Abraham González,5,10,10,0,23,,5.0,14.670105599529142
+Regla umbral 70/30,2,112,Av. Morelos-Abraham González,116,Londres-Roma,4,19,22,0,8,,22.11134105929591,30.585664657653197
+Regla umbral 70/30,3,263,Sadi Carnot - Gómez Farias,119,Turín-Abraham González,7,25,29,0,15,,39.91119215210089,50.568424398349855
+Gemelo (voraz),1,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,8,18,3,30,4.749999761581421,5.0,16.387306695383998
+Gemelo (voraz),2,117,Londres-Nápoles,012,Río Lerma - Villalongín,7,10,31,1,14,3.6549999117851257,28.622853737773433,36.643862187856804
+Gemelo (voraz),3,112,Av. Morelos-Abraham González,260,Av. Juárez-Balderas,9,19,22,4,18,3.216999888420105,47.08137123939309,54.67213365208009
