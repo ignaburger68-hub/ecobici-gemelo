@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,4,29,29,0,8,,5.0,14.325527494447694
-Regla umbral 90/10,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,11,11,0,16,,22.653596254670653,29.659562615885445
-Regla umbral 90/10,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,25,26,0,15,,38.771810894760634,49.989880044645375
+Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,8,26,28,0,16,,25.23584956160297,35.44286975359017
+Regla umbral 90/10,3,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,11,24,26,0,29,,44.555118032465366,52.23905901523915
 Regla umbral 85/15,1,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,4,29,29,0,8,,5.0,14.325527494447694
-Regla umbral 85/15,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,11,11,0,16,,22.653596254670653,29.659562615885445
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,25,26,0,15,,38.771810894760634,49.989880044645375
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,8,26,28,0,16,,25.23584956160297,35.44286975359017
+Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,11,24,26,0,29,,44.555118032465366,52.23905901523915
 Regla umbral 80/20,1,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,4,29,29,0,8,,5.0,14.325527494447694
-Regla umbral 80/20,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,11,11,0,16,,22.653596254670653,29.659562615885445
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,25,26,0,15,,38.771810894760634,49.989880044645375
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,8,26,28,0,16,,25.23584956160297,35.44286975359017
+Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,11,24,26,0,29,,44.555118032465366,52.23905901523915
 Regla umbral 75/25,1,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,4,29,29,0,8,,5.0,14.325527494447694
-Regla umbral 75/25,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,11,11,0,16,,22.653596254670653,29.659562615885445
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,25,26,0,15,,38.771810894760634,49.989880044645375
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,8,26,28,0,16,,25.23584956160297,35.44286975359017
+Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,11,24,26,0,29,,44.555118032465366,52.23905901523915
 Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,4,29,29,0,8,,5.0,14.325527494447694
-Regla umbral 70/30,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,11,11,0,16,,22.653596254670653,29.659562615885445
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,119,Turín-Abraham González,7,25,26,0,15,,38.771810894760634,49.989880044645375
-Gemelo (voraz),1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,8,11,11,1,28,5.018999814987183,5.0,16.468925765082084
-Gemelo (voraz),2,085,Rosas Moreno - Sullivan,008,Reforma - General Prim,6,12,13,0,16,3.021999955177307,28.124873696499982,35.9686525616445
-Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,020,Reforma- Río Támesis,7,25,26,1,19,1.5190000534057617,45.08090084051969,55.009968780160136
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,8,26,28,0,16,,25.23584956160297,35.44286975359017
+Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,11,24,26,0,29,,44.555118032465366,52.23905901523915
+Gemelo (voraz),1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,7,10,11,0,29,5.10099983215332,5.0,16.468925765082084
+Gemelo (voraz),2,085,Rosas Moreno - Sullivan,008,Reforma - General Prim,6,11,13,0,16,2.4549999833106995,28.124873696499982,35.9686525616445
+Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,020,Reforma- Río Támesis,6,24,26,1,19,1.4679999947547913,45.08090084051969,55.009968780160136
