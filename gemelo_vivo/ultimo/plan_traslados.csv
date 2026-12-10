@@ -1,17 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,23,23,3,31,,5.0,14.131225575197885
-Regla umbral 85/15,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,23,23,3,31,,5.0,14.131225575197885
-Regla umbral 85/15,2,116,Londres-Roma,048,Independencia - Azueta,4,20,20,1,10,,24.203856234638987,35.28931456825408
-Regla umbral 85/15,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,11,34,34,3,28,,48.914491656947035,61.68055318975418
-Regla umbral 80/20,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,23,23,3,31,,5.0,14.131225575197885
-Regla umbral 80/20,2,116,Londres-Roma,048,Independencia - Azueta,4,20,20,1,10,,24.203856234638987,35.28931456825408
-Regla umbral 80/20,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,11,34,34,3,28,,48.914491656947035,61.68055318975418
-Regla umbral 75/25,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,23,23,3,31,,5.0,14.131225575197885
-Regla umbral 75/25,2,116,Londres-Roma,048,Independencia - Azueta,4,20,20,1,10,,24.203856234638987,35.28931456825408
-Regla umbral 75/25,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,11,34,34,3,28,,48.914491656947035,61.68055318975418
-Regla umbral 70/30,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,11,23,23,3,31,,5.0,14.131225575197885
-Regla umbral 70/30,2,116,Londres-Roma,048,Independencia - Azueta,4,20,20,1,10,,24.203856234638987,35.28931456825408
-Regla umbral 70/30,3,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,11,34,34,3,28,,48.914491656947035,61.68055318975418
-Gemelo (voraz),1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,14,23,23,3,31,4.445999979972839,5.0,14.131225575197885
-Gemelo (voraz),2,116,Londres-Roma,048,Independencia - Azueta,5,20,20,1,10,3.6440000534057617,24.203856234638987,35.28931456825408
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,10,34,34,4,19,3.319999933242798,48.914491656947035,59.464639949253566
+Regla umbral 85/15,1,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,10,20,20,3,28,,5.0,15.910322067155272
+Regla umbral 85/15,2,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,4,31,,28.715180047974055,40.950727090363486
+Regla umbral 80/20,1,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,10,20,20,3,28,,5.0,15.910322067155272
+Regla umbral 80/20,2,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,4,31,,28.715180047974055,40.950727090363486
+Regla umbral 80/20,3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,6,32,33,3,19,,53.32012566683676,63.87027395914329
+Regla umbral 75/25,1,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,10,20,20,3,28,,5.0,15.910322067155272
+Regla umbral 75/25,2,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,4,31,,28.715180047974055,40.950727090363486
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,6,32,33,3,19,,53.32012566683676,63.87027395914329
+Regla umbral 70/30,1,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,10,20,20,3,28,,5.0,15.910322067155272
+Regla umbral 70/30,2,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,4,31,,28.715180047974055,40.950727090363486
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,6,32,33,3,19,,53.32012566683676,63.87027395914329
+Gemelo (voraz),1,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,10,20,20,3,19,3.7329999208450317,5.0,14.801212409096902
+Gemelo (voraz),2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,12,21,23,4,31,2.934000074863434,25.171634054740842,34.30285962993872
+Gemelo (voraz),3,031,Hamburgo - Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,14,32,33,7,31,2.527000069618225,46.672258206411996,59.30089990275262
