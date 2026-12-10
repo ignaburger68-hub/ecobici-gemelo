@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 10/12/2026 05:51 (hora de Ciudad de México).
+Página actualizada automáticamente el 10/12/2026 06:05 (hora de Ciudad de México).
 
-## Último pronóstico: 09/12 23:00 a 00:00
+## Último pronóstico: 10/12 06:05 a 07:05
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,35 @@ Página actualizada automáticamente el 10/12/2026 05:51 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**13.8 °C** · sin lluvia · viento 4 km/h · día hábil
+**10.9 °C** · sin lluvia · viento 5 km/h · día hábil
 
-El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | más cálido (1 a 3 °C) | 1.019 | 1.036 |
+| temperatura | mucho más cálido (> 3 °C) | 0.925 | 0.927 |
 | viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 008 Reforma - General Prim | 0 / 16 | 1.00 | 0.00 | 0-2 |
-| 260 Av. Juárez-Balderas | 17 / 17 | 0.00 | 0.98 | 13-17 |
-| 115 Roma-Dinamarca | 1 / 23 | 0.76 | 0.00 | 0-2 |
-| 117 Londres-Nápoles | 1 / 29 | 0.71 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 1 / 15 | 0.70 | 0.00 | 0-2 |
-| 555 Ribera de San Cosme - Insurg | 31 / 32 | 0.00 | 0.67 | 25-32 |
-| 010 Reforma - Ramírez | 1 / 21 | 0.67 | 0.00 | 0-2 |
-| 086 Sullivan-Insurgentes | 11 / 13 | 0.00 | 0.61 | 9-13 |
-| 118 Liverpool-Dinamarca | 1 / 18 | 0.60 | 0.00 | 0-3 |
-| 020 Reforma- Río Támesis | 2 / 19 | 0.57 | 0.00 | 0-3 |
+| 008 Reforma - General Prim | 0 / 15 | 1.00 | 0.00 | 0-2 |
+| 119 Turín-Abraham González | 0 / 15 | 0.99 | 0.00 | 0-3 |
+| 020 Reforma- Río Támesis | 0 / 19 | 0.99 | 0.00 | 0-2 |
+| 116 Londres-Roma | 0 / 8 | 0.99 | 0.00 | 0-4 |
+| 263 Sadi Carnot - Gómez Farias | 29 / 29 | 0.00 | 0.98 | 26-29 |
+| 041 Reforma - Av. de la Repúblic | 1 / 29 | 0.72 | 0.00 | 0-4 |
+| 085 Rosas Moreno - Sullivan | 12 / 13 | 0.00 | 0.67 | 10-13 |
+| 113 General Prim-Versalles | 1 / 15 | 0.56 | 0.00 | 0-2 |
+| 003 Reforma - Insurgentes | 1 / 28 | 0.49 | 0.00 | 0-3 |
+| 117 Londres-Nápoles | 1 / 29 | 0.44 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 260 (17/17) a 008 (0/16)
-2. Llevar **6 bicis** de 086 (11/13) a 115 (1/23)
-3. Llevar **12 bicis** de 555 (31/32) a 020 (2/19)
+1. Llevar **6 bicis** de 085 (12/13) a 020 (0/19)
+2. Llevar **7 bicis** de 263 (29/29) a 008 (0/15)
+3. Llevar **7 bicis** de 256 (19/21) a 041 (1/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
