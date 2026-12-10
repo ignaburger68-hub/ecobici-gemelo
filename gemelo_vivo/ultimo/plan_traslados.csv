@@ -1,17 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,010,Reforma - Ramírez,9,18,18,0,22,,5.0,12.697387933446448
-Regla umbral 90/10,2,114,Lucerna-Abraham González,115,Roma-Dinamarca,7,22,23,0,15,,20.396902205013728,28.73123279981787
-Regla umbral 85/15,1,116,Londres-Roma,010,Reforma - Ramírez,9,18,18,0,22,,5.0,12.697387933446448
-Regla umbral 85/15,2,114,Lucerna-Abraham González,115,Roma-Dinamarca,7,22,23,0,15,,20.396902205013728,28.73123279981787
-Regla umbral 80/20,1,116,Londres-Roma,010,Reforma - Ramírez,9,18,18,0,22,,5.0,12.697387933446448
-Regla umbral 80/20,2,114,Lucerna-Abraham González,115,Roma-Dinamarca,7,22,23,0,15,,20.396902205013728,28.73123279981787
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,16,19,0,10,,40.912170627898064,53.699178576876776
-Regla umbral 75/25,1,116,Londres-Roma,010,Reforma - Ramírez,9,18,18,0,22,,5.0,12.697387933446448
-Regla umbral 75/25,2,114,Lucerna-Abraham González,115,Roma-Dinamarca,7,22,23,0,15,,20.396902205013728,28.73123279981787
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,16,19,0,10,,40.912170627898064,53.699178576876776
-Regla umbral 70/30,1,116,Londres-Roma,010,Reforma - Ramírez,9,18,18,0,22,,5.0,12.697387933446448
-Regla umbral 70/30,2,114,Lucerna-Abraham González,115,Roma-Dinamarca,7,22,23,0,15,,20.396902205013728,28.73123279981787
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,16,19,0,10,,40.912170627898064,53.699178576876776
-Gemelo (voraz),1,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,15,16,19,1,29,15.95199966430664,5.0,18.492602009202084
-Gemelo (voraz),2,116,Londres-Roma,115,Roma-Dinamarca,11,18,18,0,15,10.343999862670898,26.078243402589447,32.808093605304606
-Gemelo (voraz),3,107-108,Tolsa-Balderas,008,Reforma - General Prim,11,36,54,1,15,5.1489997413009405,43.52990595404363,53.756039518605334
+Regla umbral 90/10,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,22,,5.0,12.699514271567278
+Regla umbral 90/10,2,116,Londres-Roma,008,Reforma - General Prim,6,19,19,0,13,,20.396902205013724,26.947688926190143
+Regla umbral 90/10,3,113,General Prim-Versalles,020,Reforma- Río Támesis,5,11,12,0,19,,34.04736920392608,42.244518443520015
+Regla umbral 85/15,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,22,,5.0,12.699514271567278
+Regla umbral 85/15,2,116,Londres-Roma,008,Reforma - General Prim,6,19,19,0,13,,20.396902205013724,26.947688926190143
+Regla umbral 85/15,3,113,General Prim-Versalles,020,Reforma- Río Támesis,5,11,12,0,19,,34.04736920392608,42.244518443520015
+Regla umbral 80/20,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,22,,5.0,12.699514271567278
+Regla umbral 80/20,2,116,Londres-Roma,008,Reforma - General Prim,6,19,19,0,13,,20.396902205013724,26.947688926190143
+Regla umbral 80/20,3,113,General Prim-Versalles,020,Reforma- Río Támesis,5,11,12,0,19,,34.04736920392608,42.244518443520015
+Regla umbral 75/25,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,22,,5.0,12.699514271567278
+Regla umbral 75/25,2,116,Londres-Roma,008,Reforma - General Prim,6,19,19,0,13,,20.396902205013724,26.947688926190143
+Regla umbral 75/25,3,113,General Prim-Versalles,020,Reforma- Río Támesis,5,11,12,0,19,,34.04736920392608,42.244518443520015
+Regla umbral 70/30,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,23,23,0,22,,5.0,12.699514271567278
+Regla umbral 70/30,2,116,Londres-Roma,008,Reforma - General Prim,6,19,19,0,13,,20.396902205013724,26.947688926190143
+Regla umbral 70/30,3,113,General Prim-Versalles,020,Reforma- Río Támesis,5,11,12,0,19,,34.04736920392608,42.244518443520015
+Gemelo (voraz),1,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,14,17,19,1,29,15.64300012588501,5.0,18.492602009202084
+Gemelo (voraz),2,116,Londres-Roma,115,Roma-Dinamarca,12,19,19,1,16,9.151999473571777,26.078243402589447,32.808093605304606
+Gemelo (voraz),3,107-108,Tolsa-Balderas,020,Reforma- Río Támesis,16,39,54,0,19,8.081000564619899,43.52990595404363,54.72963848980073
