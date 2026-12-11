@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,15,15,0,18,,5.0,13.197149239593934
-Regla umbral 90/10,2,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,2,31,,20.449152956575325,30.521783616016428
-Regla umbral 85/15,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,15,15,0,18,,5.0,13.197149239593934
-Regla umbral 85/15,2,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,2,31,,20.449152956575325,30.521783616016428
-Regla umbral 85/15,3,114,Lucerna-Abraham González,260,Av. Juárez-Balderas,7,21,21,2,19,,39.65300919121431,49.49844430289849
-Regla umbral 80/20,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,15,15,0,18,,5.0,13.197149239593934
-Regla umbral 80/20,2,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,2,31,,20.449152956575325,30.521783616016428
-Regla umbral 80/20,3,114,Lucerna-Abraham González,260,Av. Juárez-Balderas,7,21,21,2,19,,39.65300919121431,49.49844430289849
-Regla umbral 75/25,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,15,15,0,18,,5.0,13.197149239593934
-Regla umbral 75/25,2,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,2,31,,20.449152956575325,30.521783616016428
-Regla umbral 75/25,3,114,Lucerna-Abraham González,260,Av. Juárez-Balderas,7,21,21,2,19,,39.65300919121431,49.49844430289849
-Regla umbral 70/30,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,15,15,0,18,,5.0,13.197149239593934
-Regla umbral 70/30,2,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,2,31,,20.449152956575325,30.521783616016428
-Regla umbral 70/30,3,114,Lucerna-Abraham González,260,Av. Juárez-Balderas,7,21,21,2,19,,39.65300919121431,49.49844430289849
-Gemelo (voraz),1,116,Londres-Roma,041,Reforma - Av. de la República,16,22,22,2,31,7.240999937057495,5.0,15.072630659441103
-Gemelo (voraz),2,114,Lucerna-Abraham González,260,Av. Juárez-Balderas,11,21,21,2,19,5.9420002698898315,24.203856234638987,34.049291346323166
-Gemelo (voraz),3,010,Reforma - Ramírez,020,Reforma- Río Támesis,11,19,20,0,18,5.503999829292297,43.205252802366815,51.366328010740816
+Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,1,31,,5.0,13.678659987005002
+Regla umbral 90/10,2,116,Londres-Roma,020,Reforma- Río Támesis,8,22,22,1,19,,23.751290646446105,31.003294363427493
+Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,1,31,,5.0,13.678659987005002
+Regla umbral 85/15,2,116,Londres-Roma,020,Reforma- Río Támesis,8,22,22,1,19,,23.751290646446105,31.003294363427493
+Regla umbral 85/15,3,115,Roma-Dinamarca,003,Reforma - Insurgentes,10,25,26,4,29,,36.63810210571822,42.79353470711718
+Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,1,31,,5.0,13.678659987005002
+Regla umbral 80/20,2,116,Londres-Roma,020,Reforma- Río Támesis,8,22,22,1,19,,23.751290646446105,31.003294363427493
+Regla umbral 80/20,3,115,Roma-Dinamarca,003,Reforma - Insurgentes,10,25,26,4,29,,36.63810210571822,42.79353470711718
+Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,1,31,,5.0,13.678659987005002
+Regla umbral 75/25,2,116,Londres-Roma,020,Reforma- Río Támesis,8,22,22,1,19,,23.751290646446105,31.003294363427493
+Regla umbral 75/25,3,115,Roma-Dinamarca,003,Reforma - Insurgentes,10,25,26,4,29,,36.63810210571822,42.79353470711718
+Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,1,31,,5.0,13.678659987005002
+Regla umbral 70/30,2,116,Londres-Roma,020,Reforma- Río Támesis,8,22,22,1,19,,23.751290646446105,31.003294363427493
+Regla umbral 70/30,3,115,Roma-Dinamarca,003,Reforma - Insurgentes,10,25,26,4,29,,36.63810210571822,42.79353470711718
+Gemelo (voraz),1,116,Londres-Roma,041,Reforma - Av. de la República,17,22,22,1,31,9.376000165939331,5.0,15.072630659441103
+Gemelo (voraz),2,113,General Prim-Versalles,260,Av. Juárez-Balderas,8,15,15,4,19,3.9039998054504395,23.751290646446105,33.36102465246771
+Gemelo (voraz),3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,9,21,22,1,19,3.056000053882599,43.20645976415189,51.9860845033688
