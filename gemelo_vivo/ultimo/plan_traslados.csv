@@ -1,16 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,11,27,28,0,22,,5.0,14.497627890232017
-Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,11,27,28,0,22,,5.0,14.497627890232017
-Regla umbral 85/15,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,9,25,26,3,25,,24.492382818085847,31.898255657886054
-Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,11,27,28,0,22,,5.0,14.497627890232017
-Regla umbral 80/20,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,9,25,26,3,25,,24.492382818085847,31.898255657886054
-Regla umbral 80/20,3,026,Reforma - Versalles,112,Av. Morelos-Abraham González,5,11,12,3,20,,37.388242847411995,44.171093741436614
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,11,27,28,0,22,,5.0,14.497627890232017
-Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,9,25,26,3,25,,24.492382818085847,31.898255657886054
-Regla umbral 75/25,3,026,Reforma - Versalles,112,Av. Morelos-Abraham González,5,11,12,3,20,,37.388242847411995,44.171093741436614
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,11,27,28,0,22,,5.0,14.497627890232017
-Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,9,25,26,3,25,,24.492382818085847,31.898255657886054
-Regla umbral 70/30,3,026,Reforma - Versalles,112,Av. Morelos-Abraham González,5,11,12,3,20,,37.388242847411995,44.171093741436614
-Gemelo (voraz),1,026,Reforma - Versalles,041,Reforma - Av. de la República,9,11,12,5,30,5.346999824047089,5.0,13.028962808616388
-Gemelo (voraz),2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,7,15,20,13,21,3.9570001363754272,23.10159346805749,32.90280587715439
-Gemelo (voraz),3,118,Liverpool-Dinamarca,107-108,Tolsa-Balderas,11,12,19,26,55,3.5069997906684875,43.6617576947024,53.33828552323064
+Regla umbral 90/10,1,116,Londres-Roma,114,Lucerna-Abraham González,10,20,20,1,22,,5.0,11.647858784737117
+Regla umbral 85/15,1,116,Londres-Roma,114,Lucerna-Abraham González,10,20,20,1,22,,5.0,11.647858784737117
+Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,11,28,29,4,30,,21.145486674969135,28.230328624650102
+Regla umbral 80/20,1,116,Londres-Roma,114,Lucerna-Abraham González,10,20,20,1,22,,5.0,11.647858784737117
+Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,11,28,29,4,30,,21.145486674969135,28.230328624650102
+Regla umbral 80/20,3,026,Reforma - Versalles,112,Av. Morelos-Abraham González,4,10,12,4,22,,36.25929143326649,43.04214232729111
+Regla umbral 75/25,1,116,Londres-Roma,114,Lucerna-Abraham González,10,20,20,1,22,,5.0,11.647858784737117
+Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,11,28,29,4,30,,21.145486674969135,28.230328624650102
+Regla umbral 75/25,3,026,Reforma - Versalles,112,Av. Morelos-Abraham González,4,10,12,4,22,,36.25929143326649,43.04214232729111
+Regla umbral 70/30,1,116,Londres-Roma,114,Lucerna-Abraham González,10,20,20,1,22,,5.0,11.647858784737117
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,11,28,29,4,30,,21.145486674969135,28.230328624650102
+Regla umbral 70/30,3,026,Reforma - Versalles,112,Av. Morelos-Abraham González,4,10,12,4,22,,36.25929143326649,43.04214232729111
+Gemelo (voraz),1,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,12,20,20,7,21,7.4679999351501465,5.0,14.801212409096902
+Gemelo (voraz),2,113,General Prim-Versalles,041,Reforma - Av. de la República,7,8,14,4,30,5.290000081062317,24.26198180362439,32.94064179062939
+Gemelo (voraz),3,026,Reforma - Versalles,086,Sullivan-Insurgentes,5,10,12,6,13,3.818000078201294,40.96960459924578,48.285773642290465
