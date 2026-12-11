@@ -1,17 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,7,21,21,0,15,,5.0,18.02231202524314
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,7,21,21,0,15,,5.0,18.02231202524314
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,26,30,1,21,,30.874861207813233,42.50958097493748
-Regla umbral 85/15,3,255,José Rosas Moreno-Guillermo Prieto,020,Reforma- Río Támesis,9,30,35,2,22,,49.41745319052149,58.1391289533681
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,7,21,21,0,15,,5.0,18.02231202524314
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,26,30,1,21,,30.874861207813233,42.50958097493748
-Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,020,Reforma- Río Támesis,9,30,35,2,22,,49.41745319052149,58.1391289533681
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,7,21,21,0,15,,5.0,18.02231202524314
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,26,30,1,21,,30.874861207813233,42.50958097493748
-Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,020,Reforma- Río Támesis,9,30,35,2,22,,49.41745319052149,58.1391289533681
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,7,21,21,0,15,,5.0,18.02231202524314
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,26,30,1,21,,30.874861207813233,42.50958097493748
-Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,020,Reforma- Río Támesis,9,30,35,2,22,,49.41745319052149,58.1391289533681
-Gemelo (voraz),1,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,11,21,21,7,31,5.916999816894531,5.0,13.41962582412959
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,8,26,30,0,15,3.5779998302459717,23.144346224519484,35.99689540708958
-Gemelo (voraz),3,112,Av. Morelos-Abraham González,256,Gómez Farías-Sadi Carnot,9,17,23,1,21,2.5799999833106995,46.87747896826613,56.267562011530345
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,21,21,1,28,,5.0,11.381712792691989
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,28,30,1,22,,19.503248305701725,31.13796807282597
+Regla umbral 90/10,3,255,José Rosas Moreno-Guillermo Prieto,085,Rosas Moreno - Sullivan,6,32,35,1,15,,38.045840288409984,44.84209444296368
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,21,21,1,28,,5.0,11.381712792691989
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,28,30,1,22,,19.503248305701725,31.13796807282597
+Regla umbral 85/15,3,255,José Rosas Moreno-Guillermo Prieto,085,Rosas Moreno - Sullivan,6,32,35,1,15,,38.045840288409984,44.84209444296368
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,21,21,1,28,,5.0,11.381712792691989
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,28,30,1,22,,19.503248305701725,31.13796807282597
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,085,Rosas Moreno - Sullivan,6,32,35,1,15,,38.045840288409984,44.84209444296368
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,21,21,1,28,,5.0,11.381712792691989
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,28,30,1,22,,19.503248305701725,31.13796807282597
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,085,Rosas Moreno - Sullivan,6,32,35,1,15,,38.045840288409984,44.84209444296368
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,21,21,1,28,,5.0,11.381712792691989
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,28,30,1,22,,19.503248305701725,31.13796807282597
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,085,Rosas Moreno - Sullivan,6,32,35,1,15,,38.045840288409984,44.84209444296368
+Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,21,21,1,28,5.788000106811523,5.0,11.381712792691989
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,8,28,30,2,15,4.130000114440918,19.503248305701725,31.722463663951327
+Gemelo (voraz),3,112,Av. Morelos-Abraham González,085,Rosas Moreno - Sullivan,8,17,23,1,15,3.3989999294281006,42.15997271548761,53.04055627666416
