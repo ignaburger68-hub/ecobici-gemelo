@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,0,29,,5.0,13.678659987005002
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,25.065966682389,32.500981911329696
-Regla umbral 90/10,3,116,Londres-Roma,270,De la República-Ponciano Arriaga,8,18,19,3,31,,39.75298562831109,49.49860420638878
-Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,0,29,,5.0,13.678659987005002
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,25.065966682389,32.500981911329696
-Regla umbral 85/15,3,116,Londres-Roma,270,De la República-Ponciano Arriaga,8,18,19,3,31,,39.75298562831109,49.49860420638878
-Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,0,29,,5.0,13.678659987005002
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,25.065966682389,32.500981911329696
-Regla umbral 80/20,3,116,Londres-Roma,270,De la República-Ponciano Arriaga,8,18,19,3,31,,39.75298562831109,49.49860420638878
-Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,0,29,,5.0,13.678659987005002
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,25.065966682389,32.500981911329696
-Regla umbral 75/25,3,116,Londres-Roma,270,De la República-Ponciano Arriaga,8,18,19,3,31,,39.75298562831109,49.49860420638878
-Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,0,29,,5.0,13.678659987005002
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,25.065966682389,32.500981911329696
-Regla umbral 70/30,3,116,Londres-Roma,270,De la República-Ponciano Arriaga,8,18,19,3,31,,39.75298562831109,49.49860420638878
-Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,11,15,15,0,29,8.152000427246094,5.0,13.678659987005002
-Gemelo (voraz),2,116,Londres-Roma,020,Reforma- Río Támesis,11,18,19,1,22,5.120000123977661,23.751290646446105,31.003294363427493
-Gemelo (voraz),3,118,Liverpool-Dinamarca,029,Reforma - Bucareli,10,19,19,3,29,4.023000121116638,38.438309592368185,49.63105080370944
+Regla umbral 90/10,1,116,Londres-Roma,041,Reforma - Av. de la República,9,19,19,0,29,,5.0,15.072630659441103
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,26.4599373548251,33.8949525837658
+Regla umbral 90/10,3,010,Reforma - Ramírez,270,De la República-Ponciano Arriaga,11,25,27,3,31,,42.0560277921398,49.105146340345385
+Regla umbral 85/15,1,116,Londres-Roma,041,Reforma - Av. de la República,9,19,19,0,29,,5.0,15.072630659441103
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,26.4599373548251,33.8949525837658
+Regla umbral 85/15,3,010,Reforma - Ramírez,270,De la República-Ponciano Arriaga,11,25,27,3,31,,42.0560277921398,49.105146340345385
+Regla umbral 80/20,1,116,Londres-Roma,041,Reforma - Av. de la República,9,19,19,0,29,,5.0,15.072630659441103
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,26.4599373548251,33.8949525837658
+Regla umbral 80/20,3,010,Reforma - Ramírez,270,De la República-Ponciano Arriaga,11,25,27,3,31,,42.0560277921398,49.105146340345385
+Regla umbral 75/25,1,116,Londres-Roma,041,Reforma - Av. de la República,9,19,19,0,29,,5.0,15.072630659441103
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,26.4599373548251,33.8949525837658
+Regla umbral 75/25,3,010,Reforma - Ramírez,270,De la República-Ponciano Arriaga,11,25,27,3,31,,42.0560277921398,49.105146340345385
+Regla umbral 70/30,1,116,Londres-Roma,041,Reforma - Av. de la República,9,19,19,0,29,,5.0,15.072630659441103
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,9,19,19,1,22,,26.4599373548251,33.8949525837658
+Regla umbral 70/30,3,010,Reforma - Ramírez,270,De la República-Ponciano Arriaga,11,25,27,3,31,,42.0560277921398,49.105146340345385
+Gemelo (voraz),1,116,Londres-Roma,041,Reforma - Av. de la República,13,19,19,0,29,9.231000423431396,5.0,15.072630659441103
+Gemelo (voraz),2,010,Reforma - Ramírez,020,Reforma- Río Támesis,12,25,27,1,22,5.129999995231628,22.94393723090171,31.10501243927571
+Gemelo (voraz),3,118,Liverpool-Dinamarca,029,Reforma - Bucareli,11,19,19,4,31,4.265999972820282,38.5400276682164,49.73276887955765
