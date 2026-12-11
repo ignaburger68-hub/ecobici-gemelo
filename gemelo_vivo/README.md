@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 11/12/2026 07:19 (hora de Ciudad de México).
+Página actualizada automáticamente el 11/12/2026 07:33 (hora de Ciudad de México).
 
-## Último pronóstico: 11/12 07:19 a 08:19
+## Último pronóstico: 11/12 07:33 a 08:33
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,39 +10,39 @@ Página actualizada automáticamente el 11/12/2026 07:19 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**8.5 °C** · sin lluvia · viento 1 km/h · día hábil
+**9.3 °C** · sin lluvia · viento 1 km/h · día hábil
 
-El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.86** y las **devoluciones por 0.88** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | normal (±1 °C) | 0.944 | 0.951 |
+| temperatura | más frío (−3 a −1 °C) | 0.841 | 0.872 |
 | viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 012 Río Lerma - Villalongín | 12 / 12 | 0.01 | 0.99 | 6-12 |
-| 116 Londres-Roma | 15 / 19 | 0.00 | 0.79 | 16-19 |
-| 114 Lucerna-Abraham González | 1 / 22 | 0.74 | 0.00 | 1-6 |
-| 086 Sullivan-Insurgentes | 8 / 10 | 0.11 | 0.64 | 3-10 |
-| 085 Rosas Moreno - Sullivan | 12 / 14 | 0.01 | 0.64 | 5-13 |
-| 270 De la República-Ponciano Arr | 25 / 27 | 0.00 | 0.64 | 19-26 |
-| 555 Ribera de San Cosme - Insurg | 6 / 30 | 0.64 | 0.00 | 0-6 |
-| 010 Reforma - Ramírez | 22 / 24 | 0.00 | 0.58 | 17-24 |
-| 041 Reforma - Av. de la Repúblic | 4 / 27 | 0.51 | 0.00 | 0-7 |
-| 115 Roma-Dinamarca | 1 / 21 | 0.46 | 0.00 | 3-14 |
+| 012 Río Lerma - Villalongín | 12 / 12 | 0.01 | 0.96 | 6-12 |
+| 116 Londres-Roma | 15 / 19 | 0.00 | 0.86 | 16-19 |
+| 270 De la República-Ponciano Arr | 26 / 27 | 0.00 | 0.83 | 18-26 |
+| 041 Reforma - Av. de la Repúblic | 3 / 27 | 0.72 | 0.00 | 0-6 |
+| 010 Reforma - Ramírez | 2 / 22 | 0.62 | 0.01 | 2-13 |
+| 555 Ribera de San Cosme - Insurg | 6 / 30 | 0.59 | 0.00 | 0-7 |
+| 020 Reforma- Río Támesis | 8 / 17 | 0.00 | 0.49 | 9-17 |
+| 114 Lucerna-Abraham González | 2 / 22 | 0.45 | 0.00 | 1-8 |
+| 085 Rosas Moreno - Sullivan | 12 / 14 | 0.05 | 0.45 | 3-12 |
+| 118 Liverpool-Dinamarca | 8 / 19 | 0.00 | 0.44 | 12-19 |
 
 ### Plan recomendado del camión
 
 1. Llevar **12 bicis** de 116 (15/19) a 555 (6/30)
-2. Llevar **6 bicis** de 012 (12/12) a 041 (4/27)
-3. Llevar **10 bicis** de 010 (22/24) a 114 (1/22)
+2. Llevar **13 bicis** de 270 (26/27) a 041 (3/27)
+3. Llevar **6 bicis** de 012 (12/12) a 010 (2/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1730 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1731 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
