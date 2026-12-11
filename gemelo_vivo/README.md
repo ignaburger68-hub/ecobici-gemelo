@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 11/12/2026 12:21 (hora de Ciudad de México).
+Página actualizada automáticamente el 11/12/2026 12:36 (hora de Ciudad de México).
 
-## Último pronóstico: 11/12 12:21 a 13:21
+## Último pronóstico: 11/12 12:35 a 13:35
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 11/12/2026 12:21 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**18.2 °C** · sin lluvia · viento 3 km/h · día hábil
+**19.6 °C** · sin lluvia · viento 5 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 041 Reforma - Av. de la Repúblic | 0 / 30 | 0.99 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 0 / 13 | 0.99 | 0.00 | 0-5 |
-| 114 Lucerna-Abraham González | 21 / 21 | 0.00 | 0.99 | 18-21 |
-| 116 Londres-Roma | 19 / 19 | 0.00 | 0.98 | 12-19 |
-| 026 Reforma - Versalles | 12 / 12 | 0.00 | 0.97 | 7-12 |
-| 113 General Prim-Versalles | 15 / 15 | 0.00 | 0.97 | 11-15 |
-| 048 Independencia - Azueta | 0 / 8 | 0.97 | 0.02 | 0-4 |
-| 020 Reforma- Río Támesis | 2 / 19 | 0.60 | 0.00 | 0-5 |
-| 118 Liverpool-Dinamarca | 18 / 19 | 0.00 | 0.59 | 9-18 |
-| 260 Av. Juárez-Balderas | 1 / 20 | 0.56 | 0.00 | 0-8 |
+| 041 Reforma - Av. de la Repúblic | 0 / 30 | 1.00 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 0 / 12 | 0.99 | 0.00 | 0-5 |
+| 116 Londres-Roma | 19 / 19 | 0.00 | 0.96 | 12-19 |
+| 048 Independencia - Azueta | 1 / 8 | 0.90 | 0.01 | 0-4 |
+| 114 Lucerna-Abraham González | 20 / 21 | 0.00 | 0.82 | 16-21 |
+| 113 General Prim-Versalles | 14 / 15 | 0.00 | 0.81 | 11-15 |
+| 450 Ramos Arizpe- Av México Teno | 1 / 26 | 0.68 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 11 / 12 | 0.01 | 0.68 | 6-12 |
+| 085 Rosas Moreno - Sullivan | 3 / 15 | 0.56 | 0.00 | 0-5 |
+| 118 Liverpool-Dinamarca | 18 / 19 | 0.00 | 0.52 | 9-18 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 114 (21/21) a 041 (0/30)
-2. Llevar **8 bicis** de 116 (19/19) a 086 (0/13)
-3. Llevar **5 bicis** de 113 (15/15) a 048 (0/8)
+1. Llevar **13 bicis** de 114 (20/21) a 041 (0/30)
+2. Llevar **8 bicis** de 116 (19/19) a 086 (0/12)
+3. Llevar **5 bicis** de 113 (14/15) a 048 (1/8)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1751 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1752 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
