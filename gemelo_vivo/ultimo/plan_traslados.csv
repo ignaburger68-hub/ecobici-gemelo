@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,0,31,,5.0,15.072630659441103
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,19,19,1,19,,26.4599373548251,33.8949525837658
-Regla umbral 85/15,1,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,0,31,,5.0,15.072630659441103
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,19,19,1,19,,26.4599373548251,33.8949525837658
-Regla umbral 85/15,3,115,Roma-Dinamarca,003,Reforma - Insurgentes,12,25,26,3,30,,39.52976032605653,45.685192927455496
-Regla umbral 80/20,1,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,0,31,,5.0,15.072630659441103
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,19,19,1,19,,26.4599373548251,33.8949525837658
-Regla umbral 80/20,3,115,Roma-Dinamarca,003,Reforma - Insurgentes,12,25,26,3,30,,39.52976032605653,45.685192927455496
-Regla umbral 75/25,1,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,0,31,,5.0,15.072630659441103
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,19,19,1,19,,26.4599373548251,33.8949525837658
-Regla umbral 75/25,3,115,Roma-Dinamarca,003,Reforma - Insurgentes,12,25,26,3,30,,39.52976032605653,45.685192927455496
-Regla umbral 70/30,1,116,Londres-Roma,041,Reforma - Av. de la República,11,22,22,0,31,,5.0,15.072630659441103
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,19,19,1,19,,26.4599373548251,33.8949525837658
-Regla umbral 70/30,3,115,Roma-Dinamarca,003,Reforma - Insurgentes,12,25,26,3,30,,39.52976032605653,45.685192927455496
-Gemelo (voraz),1,116,Londres-Roma,041,Reforma - Av. de la República,12,22,22,0,31,7.44599986076355,5.0,15.072630659441103
-Gemelo (voraz),2,118,Liverpool-Dinamarca,048,Independencia - Azueta,5,19,19,1,7,5.140000104904175,26.4599373548251,38.75425275464097
-Gemelo (voraz),3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,7,21,22,2,13,4.097000002861023,48.42435835417012,57.08593494826192
+Regla umbral 90/10,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,31,,5.0,14.131225575197885
+Regla umbral 90/10,2,116,Londres-Roma,260,Av. Juárez-Balderas,10,21,21,0,20,,24.203856234638987,35.2612105378714
+Regla umbral 90/10,3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,18,19,1,13,,47.59850305030103,55.71381297109042
+Regla umbral 85/15,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,31,,5.0,14.131225575197885
+Regla umbral 85/15,2,116,Londres-Roma,260,Av. Juárez-Balderas,10,21,21,0,20,,24.203856234638987,35.2612105378714
+Regla umbral 85/15,3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,18,19,1,13,,47.59850305030103,55.71381297109042
+Regla umbral 80/20,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,31,,5.0,14.131225575197885
+Regla umbral 80/20,2,116,Londres-Roma,260,Av. Juárez-Balderas,10,21,21,0,20,,24.203856234638987,35.2612105378714
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,18,19,1,13,,47.59850305030103,55.71381297109042
+Regla umbral 75/25,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,31,,5.0,14.131225575197885
+Regla umbral 75/25,2,116,Londres-Roma,260,Av. Juárez-Balderas,10,21,21,0,20,,24.203856234638987,35.2612105378714
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,18,19,1,13,,47.59850305030103,55.71381297109042
+Regla umbral 70/30,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,21,21,0,31,,5.0,14.131225575197885
+Regla umbral 70/30,2,116,Londres-Roma,260,Av. Juárez-Balderas,10,21,21,0,20,,24.203856234638987,35.2612105378714
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,18,19,1,13,,47.59850305030103,55.71381297109042
+Gemelo (voraz),1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,14,21,21,0,31,7.601999521255493,5.0,14.131225575197885
+Gemelo (voraz),2,116,Londres-Roma,086,Sullivan-Insurgentes,8,21,21,1,13,5.669000148773193,24.203856234638987,31.659187027370095
+Gemelo (voraz),3,113,General Prim-Versalles,260,Av. Juárez-Balderas,8,14,15,0,20,4.418999671936035,39.55075364408999,49.16048765011159
