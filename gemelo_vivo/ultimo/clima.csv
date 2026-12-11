@@ -3,4 +3,4 @@ hora,tipo_dia,fuente,temperatura_c,temp_dif_c,precipitacion_mm,viento_kmh,variab
 2026-12-10 22:00,hábil,pronosticado,9.9,-2.745,0.0,8.1,lluvia previa,seco antes,0.99,1.001
 2026-12-10 22:00,hábil,pronosticado,9.9,-2.745,0.0,8.1,temperatura,más frío (−3 a −1 °C),0.841,0.872
 2026-12-10 22:00,hábil,pronosticado,9.9,-2.745,0.0,8.1,viento,5-10 km/h,0.872,0.905
-2026-12-10 22:00,hábil,pronosticado,9.9,-2.745,0.0,8.1,efecto total en la hora,,0.717,0.782
+2026-12-10 22:00,hábil,pronosticado,9.9,-2.745,0.0,8.1,efecto total en la hora,,0.717,0.779
