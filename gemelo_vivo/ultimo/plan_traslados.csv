@@ -1,18 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,14,14,0,23,,5.0,13.197149239593934
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,18,19,1,30,,20.63216446853463,32.019471163918624
-Regla umbral 85/15,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,14,14,0,23,,5.0,13.197149239593934
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,18,19,1,30,,20.63216446853463,32.019471163918624
-Regla umbral 85/15,3,115,Roma-Dinamarca,048,Independencia - Azueta,3,23,25,1,9,,43.01981295713728,55.430867540890056
-Regla umbral 80/20,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,14,14,0,23,,5.0,13.197149239593934
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,18,19,1,30,,20.63216446853463,32.019471163918624
-Regla umbral 80/20,3,115,Roma-Dinamarca,048,Independencia - Azueta,3,23,25,1,9,,43.01981295713728,55.430867540890056
-Regla umbral 75/25,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,14,14,0,23,,5.0,13.197149239593934
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,18,19,1,30,,20.63216446853463,32.019471163918624
-Regla umbral 75/25,3,115,Roma-Dinamarca,048,Independencia - Azueta,3,23,25,1,9,,43.01981295713728,55.430867540890056
-Regla umbral 70/30,1,113,General Prim-Versalles,020,Reforma- Río Támesis,7,14,14,0,23,,5.0,13.197149239593934
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,18,19,1,30,,20.63216446853463,32.019471163918624
-Regla umbral 70/30,3,115,Roma-Dinamarca,048,Independencia - Azueta,3,23,25,1,9,,43.01981295713728,55.430867540890056
-Gemelo (voraz),1,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,7,9,13,0,23,5.474999904632568,5.0,11.074455666481796
-Gemelo (voraz),2,113,General Prim-Versalles,048,Independencia - Azueta,6,14,14,1,9,4.5980000495910645,19.27160490607573,28.918900697121153
-Gemelo (voraz),3,116,Londres-Roma,012,Río Lerma - Villalongín,7,17,21,2,15,3.114000082015991,40.00435903073624,48.3324277909592
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,26,30,1,22,,5.0,16.36127775972527
+Regla umbral 85/15,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,4,29,,24.558426999319202,33.2370869863242
+Regla umbral 85/15,3,255,José Rosas Moreno-Guillermo Prieto,012,Río Lerma - Villalongín,5,29,34,2,14,,44.60824614293342,52.44022828815657
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,26,30,1,22,,5.0,16.36127775972527
+Regla umbral 80/20,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,4,29,,24.558426999319202,33.2370869863242
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,012,Río Lerma - Villalongín,5,29,34,2,14,,44.60824614293342,52.44022828815657
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,26,30,1,22,,5.0,16.36127775972527
+Regla umbral 75/25,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,4,29,,24.558426999319202,33.2370869863242
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,012,Río Lerma - Villalongín,5,29,34,2,14,,44.60824614293342,52.44022828815657
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,26,30,1,22,,5.0,16.36127775972527
+Regla umbral 70/30,2,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,4,29,,24.558426999319202,33.2370869863242
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,012,Río Lerma - Villalongín,5,29,34,2,14,,44.60824614293342,52.44022828815657
+Gemelo (voraz),1,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,6,10,13,2,14,4.138999938964844,5.0,11.340300967705922
+Gemelo (voraz),2,116,Londres-Roma,020,Reforma- Río Támesis,9,15,21,1,22,3.0020000338554382,19.668369727928884,26.920373444910275
+Gemelo (voraz),3,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,7,17,21,7,31,1.7149999737739563,39.192192260025806,47.611818084155395
