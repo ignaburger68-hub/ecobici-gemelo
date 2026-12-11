@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 10/12/2026 22:20 (hora de Ciudad de México).
+Página actualizada automáticamente el 10/12/2026 22:34 (hora de Ciudad de México).
 
-## Último pronóstico: 10/12 22:20 a 23:20
+## Último pronóstico: 10/12 22:34 a 23:34
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 10/12/2026 22:20 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**9.9 °C** · sin lluvia · viento 8 km/h · día hábil
+**9.7 °C** · sin lluvia · viento 7 km/h · día hábil
 
 El clima multiplica los **retiros por 0.72** y las **devoluciones por 0.78** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.72** y las **devoluciones por 0.78** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 555 Ribera de San Cosme - Insurg | 30 / 30 | 0.00 | 1.00 | 26-30 |
-| 026 Reforma - Versalles | 0 / 10 | 0.99 | 0.00 | 0-2 |
-| 115 Roma-Dinamarca | 0 / 22 | 0.99 | 0.00 | 0-2 |
-| 113 General Prim-Versalles | 0 / 13 | 0.99 | 0.00 | 0-2 |
-| 048 Independencia - Azueta | 8 / 8 | 0.01 | 0.99 | 5-8 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.97 | 15-20 |
-| 086 Sullivan-Insurgentes | 9 / 10 | 0.01 | 0.92 | 5-10 |
-| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.87 | 26-28 |
-| 031 Hamburgo - Insurgentes | 2 / 32 | 0.81 | 0.00 | 0-3 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.77 | 0.00 | 0-2 |
+| 026 Reforma - Versalles | 0 / 10 | 1.00 | 0.00 | 0-2 |
+| 031 Hamburgo - Insurgentes | 0 / 32 | 1.00 | 0.00 | 0-2 |
+| 450 Ramos Arizpe- Av México Teno | 28 / 28 | 0.00 | 0.99 | 26-28 |
+| 555 Ribera de San Cosme - Insurg | 31 / 31 | 0.00 | 0.99 | 26-31 |
+| 048 Independencia - Azueta | 8 / 8 | 0.01 | 0.97 | 4-8 |
+| 115 Roma-Dinamarca | 1 / 22 | 0.74 | 0.00 | 0-3 |
+| 113 General Prim-Versalles | 1 / 13 | 0.73 | 0.00 | 0-3 |
+| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.68 | 13-19 |
+| 259 Tómas Alva Edison-Ponciano A | 25 / 26 | 0.00 | 0.68 | 24-26 |
+| 118 Liverpool-Dinamarca | 1 / 19 | 0.66 | 0.00 | 0-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **20 bicis** de 555 (30/30) a 031 (2/32)
-2. Llevar **6 bicis** de 086 (9/10) a 026 (0/10)
-3. Llevar **14 bicis** de 450 (27/28) a 115 (0/22)
+1. Llevar **18 bicis** de 555 (31/31) a 031 (0/32)
+2. Llevar **8 bicis** de 450 (28/28) a 026 (0/10)
+3. Llevar **9 bicis** de 260 (18/19) a 115 (1/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1722 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1723 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
