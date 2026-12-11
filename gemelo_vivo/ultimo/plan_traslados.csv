@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,26,26,0,22,,5.0,14.961220282444417
-Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,7,27,28,0,14,,25.41204670111906,36.556644059832486
-Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,47.917921819557755,58.94206960662423
-Regla umbral 85/15,1,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,26,26,0,22,,5.0,14.961220282444417
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,7,27,28,0,14,,25.41204670111906,36.556644059832486
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,47.917921819557755,58.94206960662423
-Regla umbral 80/20,1,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,26,26,0,22,,5.0,14.961220282444417
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,7,27,28,0,14,,25.41204670111906,36.556644059832486
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,47.917921819557755,58.94206960662423
-Regla umbral 75/25,1,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,26,26,0,22,,5.0,14.961220282444417
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,7,27,28,0,14,,25.41204670111906,36.556644059832486
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,47.917921819557755,58.94206960662423
-Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,26,26,0,22,,5.0,14.961220282444417
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,7,27,28,0,14,,25.41204670111906,36.556644059832486
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,47.917921819557755,58.94206960662423
-Gemelo (voraz),1,010,Reforma - Ramírez,086,Sullivan-Insurgentes,7,12,25,0,10,3.3930001258850098,5.0,12.305117700416709
-Gemelo (voraz),2,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,12,24,26,0,22,2.803999960422516,21.15297593896522,30.650603829197237
-Gemelo (voraz),3,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,6,9,12,0,14,1.5959999561309814,40.43085505204404,46.53773484618282
+Regla umbral 90/10,1,450,Ramos Arizpe- Av México Tenochtitlan,113,General Prim-Versalles,6,27,28,0,13,,5.0,14.751929274781144
+Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,25,26,0,22,,23.805227876684118,33.76644815912854
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,41.595449942678044,52.61959772974453
+Regla umbral 85/15,1,450,Ramos Arizpe- Av México Tenochtitlan,113,General Prim-Versalles,6,27,28,0,13,,5.0,14.751929274781144
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,25,26,0,22,,23.805227876684118,33.76644815912854
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,41.595449942678044,52.61959772974453
+Regla umbral 80/20,1,450,Ramos Arizpe- Av México Tenochtitlan,113,General Prim-Versalles,6,27,28,0,13,,5.0,14.751929274781144
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,25,26,0,22,,23.805227876684118,33.76644815912854
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,41.595449942678044,52.61959772974453
+Regla umbral 75/25,1,450,Ramos Arizpe- Av México Tenochtitlan,113,General Prim-Versalles,6,27,28,0,13,,5.0,14.751929274781144
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,25,26,0,22,,23.805227876684118,33.76644815912854
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,41.595449942678044,52.61959772974453
+Regla umbral 70/30,1,450,Ramos Arizpe- Av México Tenochtitlan,113,General Prim-Versalles,6,27,28,0,13,,5.0,14.751929274781144
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,11,25,26,0,22,,23.805227876684118,33.76644815912854
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,27,29,0,22,,41.595449942678044,52.61959772974453
+Gemelo (voraz),1,012,Río Lerma - Villalongín,086,Sullivan-Insurgentes,6,10,12,1,10,3.1420000791549683,5.0,11.340300967705922
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,13,27,28,0,22,2.8070000410079956,21.45029456610142,31.90112098477606
+Gemelo (voraz),3,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,6,11,14,1,27,2.101999908685684,42.53369432973608,54.18964226115398
