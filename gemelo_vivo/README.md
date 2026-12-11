@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 11/12/2026 05:54 (hora de Ciudad de México).
+Página actualizada automáticamente el 11/12/2026 06:08 (hora de Ciudad de México).
 
-## Último pronóstico: 10/12 22:48 a 23:48
+## Último pronóstico: 11/12 06:08 a 07:08
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,35 @@ Página actualizada automáticamente el 11/12/2026 05:54 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**9.7 °C** · sin lluvia · viento 7 km/h · día hábil
+**8.7 °C** · sin lluvia · viento 2 km/h · día hábil
 
-El clima multiplica los **retiros por 0.72** y las **devoluciones por 0.78** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | más frío (−3 a −1 °C) | 0.841 | 0.872 |
-| viento | 5-10 km/h | 0.872 | 0.905 |
+| temperatura | más cálido (1 a 3 °C) | 1.019 | 1.036 |
+| viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 026 Reforma - Versalles | 0 / 10 | 1.00 | 0.00 | 0-1 |
-| 115 Roma-Dinamarca | 0 / 22 | 1.00 | 0.00 | 0-2 |
-| 450 Ramos Arizpe- Av México Teno | 28 / 28 | 0.00 | 1.00 | 26-28 |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-2 |
-| 031 Hamburgo - Insurgentes | 1 / 32 | 0.94 | 0.00 | 0-2 |
-| 113 General Prim-Versalles | 1 / 13 | 0.82 | 0.00 | 0-2 |
-| 263 Sadi Carnot - Gómez Farias | 24 / 25 | 0.00 | 0.68 | 22-25 |
-| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.59 | 13-19 |
-| 270 De la República-Ponciano Arr | 23 / 25 | 0.00 | 0.48 | 18-24 |
-| 008 Reforma - General Prim | 2 / 13 | 0.44 | 0.00 | 0-3 |
+| 114 Lucerna-Abraham González | 0 / 22 | 1.00 | 0.00 | 0-1 |
+| 086 Sullivan-Insurgentes | 0 / 10 | 0.99 | 0.00 | 0-4 |
+| 020 Reforma- Río Támesis | 0 / 14 | 0.99 | 0.00 | 0-3 |
+| 263 Sadi Carnot - Gómez Farias | 26 / 26 | 0.00 | 0.98 | 23-26 |
+| 031 Hamburgo - Insurgentes | 0 / 31 | 0.98 | 0.00 | 0-4 |
+| 115 Roma-Dinamarca | 0 / 22 | 0.98 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 1 / 19 | 0.69 | 0.00 | 1-8 |
+| 113 General Prim-Versalles | 1 / 13 | 0.59 | 0.00 | 0-3 |
+| 270 De la República-Ponciano Arr | 24 / 26 | 0.00 | 0.44 | 22-26 |
+| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.39 | 24-28 |
 
 ### Plan recomendado del camión
 
-1. Llevar **16 bicis** de 450 (28/28) a 031 (1/32)
-2. Llevar **11 bicis** de 270 (23/25) a 115 (0/22)
-3. Llevar **7 bicis** de 263 (24/25) a 026 (0/10)
+1. Llevar **7 bicis** de 010 (12/25) a 086 (0/10)
+2. Llevar **12 bicis** de 270 (24/26) a 114 (0/22)
+3. Llevar **6 bicis** de 012 (9/12) a 020 (0/14)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
