@@ -1,18 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,16,17,0,25,,5.0,11.122658575122598
-Regla umbral 90/10,2,119,Turín-Abraham González,041,Reforma - Av. de la República,10,23,25,0,29,,18.945875303259697,29.68419338925765
-Regla umbral 85/15,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,16,17,0,25,,5.0,11.122658575122598
-Regla umbral 85/15,2,119,Turín-Abraham González,041,Reforma - Av. de la República,10,23,25,0,29,,18.945875303259697,29.68419338925765
-Regla umbral 85/15,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,10,0,21,,36.90875993679761,49.501387403320855
-Regla umbral 80/20,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,16,17,0,25,,5.0,11.122658575122598
-Regla umbral 80/20,2,119,Turín-Abraham González,041,Reforma - Av. de la República,10,23,25,0,29,,18.945875303259697,29.68419338925765
-Regla umbral 80/20,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,10,0,21,,36.90875993679761,49.501387403320855
-Regla umbral 75/25,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,16,17,0,25,,5.0,11.122658575122598
-Regla umbral 75/25,2,119,Turín-Abraham González,041,Reforma - Av. de la República,10,23,25,0,29,,18.945875303259697,29.68419338925765
-Regla umbral 75/25,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,10,0,21,,36.90875993679761,49.501387403320855
-Regla umbral 70/30,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,16,17,0,25,,5.0,11.122658575122598
-Regla umbral 70/30,2,119,Turín-Abraham González,041,Reforma - Av. de la República,10,23,25,0,29,,18.945875303259697,29.68419338925765
-Regla umbral 70/30,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,10,0,21,,36.90875993679761,49.501387403320855
-Gemelo (voraz),1,119,Turín-Abraham González,041,Reforma - Av. de la República,13,23,25,0,29,4.9380000829696655,5.0,15.738318085997953
-Gemelo (voraz),2,008,Reforma - General Prim,115,Roma-Dinamarca,9,16,17,0,25,3.7890000343322754,25.642740335147266,31.765398910269866
-Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,11,28,32,0,21,3.076999992132187,43.01176883467165,53.86260070732037
+Regla umbral 90/10,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
+Regla umbral 90/10,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
+Regla umbral 85/15,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
+Regla umbral 85/15,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
+Regla umbral 80/20,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
+Regla umbral 80/20,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
+Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,27,33,0,14,,39.46339445595603,49.97818217229957
+Regla umbral 75/25,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
+Regla umbral 75/25,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
+Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,27,33,0,14,,39.46339445595603,49.97818217229957
+Regla umbral 70/30,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
+Regla umbral 70/30,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
+Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,27,33,0,14,,39.46339445595603,49.97818217229957
+Gemelo (voraz),1,119,Turín-Abraham González,115,Roma-Dinamarca,13,25,26,0,25,4.791999936103821,5.0,12.823216728137101
+Gemelo (voraz),2,008,Reforma - General Prim,041,Reforma - Av. de la República,9,16,16,1,29,4.285999894142151,18.945875303259697,28.85029755240901
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,9,27,33,0,14,2.8900000229477882,38.07727968876401,48.59206740510756
