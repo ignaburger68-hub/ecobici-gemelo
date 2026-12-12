@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 12/12/2026 13:13 (hora de Ciudad de México).
+Página actualizada automáticamente el 12/12/2026 13:27 (hora de Ciudad de México).
 
-## Último pronóstico: 12/12 13:13 a 14:13
+## Último pronóstico: 12/12 13:27 a 14:27
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **21.2 °C** · lluvia 0.2 mm/h · viento 5 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.82** y las **devoluciones por 0.85** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.85** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.82** y las **devoluciones por 0.85** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 085 Rosas Moreno - Sullivan | 1 / 15 | 0.81 | 0.00 | 0-3 |
-| 008 Reforma - General Prim | 15 / 16 | 0.00 | 0.71 | 11-16 |
-| 020 Reforma- Río Támesis | 2 / 23 | 0.64 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 7 / 8 | 0.06 | 0.64 | 2-8 |
-| 026 Reforma - Versalles | 13 / 14 | 0.00 | 0.64 | 6-14 |
-| 086 Sullivan-Insurgentes | 3 / 15 | 0.60 | 0.00 | 0-5 |
-| 450 Ramos Arizpe- Av México Teno | 2 / 30 | 0.48 | 0.00 | 0-6 |
-| 115 Roma-Dinamarca | 4 / 25 | 0.35 | 0.00 | 0-7 |
-| 256 Gómez Farías-Sadi Carnot | 3 / 19 | 0.27 | 0.00 | 0-6 |
-| 041 Reforma - Av. de la Repúblic | 7 / 30 | 0.21 | 0.00 | 1-14 |
+| 048 Independencia - Azueta | 8 / 8 | 0.03 | 0.98 | 3-8 |
+| 008 Reforma - General Prim | 15 / 16 | 0.00 | 0.72 | 11-16 |
+| 115 Roma-Dinamarca | 2 / 25 | 0.60 | 0.00 | 0-5 |
+| 085 Rosas Moreno - Sullivan | 2 / 15 | 0.51 | 0.00 | 0-5 |
+| 117 Londres-Nápoles | 2 / 31 | 0.50 | 0.00 | 0-7 |
+| 450 Ramos Arizpe- Av México Teno | 2 / 30 | 0.47 | 0.00 | 0-6 |
+| 026 Reforma - Versalles | 12 / 14 | 0.00 | 0.41 | 7-14 |
+| 112 Av. Morelos-Abraham González | 4 / 22 | 0.17 | 0.00 | 1-9 |
+| 113 General Prim-Versalles | 11 / 15 | 0.00 | 0.15 | 8-14 |
+| 118 Liverpool-Dinamarca | 5 / 18 | 0.15 | 0.00 | 1-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 008 (15/16) a 086 (3/15)
-2. Llevar **5 bicis** de 026 (13/14) a 085 (1/15)
-3. Llevar **3 bicis** de 048 (7/8) a 020 (2/23)
+1. Llevar **4 bicis** de 048 (8/8) a 115 (2/25)
+2. Llevar **7 bicis** de 008 (15/16) a 085 (2/15)
+3. Llevar **4 bicis** de 026 (12/14) a 117 (2/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1815 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1816 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
