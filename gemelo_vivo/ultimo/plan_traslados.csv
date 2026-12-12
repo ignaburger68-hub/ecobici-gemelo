@@ -1,19 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,34,34,0,13,,5.0,12.9004445055547
-Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,30,30,1,15,,20.388516899801402,30.396557801085997
-Regla umbral 90/10,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,9,2,23,,43.63181648861995,56.224443955143194
-Regla umbral 85/15,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,34,34,0,13,,5.0,12.9004445055547
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,30,30,1,15,,20.388516899801402,30.396557801085997
-Regla umbral 85/15,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,9,2,23,,43.63181648861995,56.224443955143194
-Regla umbral 80/20,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,34,34,0,13,,5.0,12.9004445055547
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,30,30,1,15,,20.388516899801402,30.396557801085997
-Regla umbral 80/20,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,9,2,23,,43.63181648861995,56.224443955143194
-Regla umbral 75/25,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,34,34,0,13,,5.0,12.9004445055547
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,30,30,1,15,,20.388516899801402,30.396557801085997
-Regla umbral 75/25,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,9,2,23,,43.63181648861995,56.224443955143194
-Regla umbral 70/30,1,029,Reforma - Bucareli,026,Reforma - Versalles,6,34,34,0,13,,5.0,12.9004445055547
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,30,30,1,15,,20.388516899801402,30.396557801085997
-Regla umbral 70/30,3,048,Independencia - Azueta,020,Reforma- Río Támesis,4,9,9,2,23,,43.63181648861995,56.224443955143194
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,026,Reforma - Versalles,9,30,30,0,13,6.365999937057495,5.0,12.488072394246704
-Gemelo (voraz),2,029,Reforma - Bucareli,020,Reforma- Río Támesis,13,34,34,2,23,5.165999889373779,20.388516899801402,31.312264188971113
-Gemelo (voraz),3,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,6,28,29,2,11,3.746999979019165,39.59772146472998,48.65102006663295
+Regla umbral 85/15,1,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,10,10,2,19,,5.0,17.29431539981587
+Regla umbral 80/20,1,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,10,10,2,19,,5.0,17.29431539981587
+Regla umbral 80/20,2,029,Reforma - Bucareli,117,Londres-Nápoles,10,33,34,5,31,,28.487056611157122,40.55336320418961
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,7,32,33,4,23,,52.116383077249786,61.99523605894311
+Regla umbral 75/25,1,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,10,10,2,19,,5.0,17.29431539981587
+Regla umbral 75/25,2,029,Reforma - Bucareli,117,Londres-Nápoles,10,33,34,5,31,,28.487056611157122,40.55336320418961
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,7,32,33,4,23,,52.116383077249786,61.99523605894311
+Regla umbral 70/30,1,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,10,10,2,19,,5.0,17.29431539981587
+Regla umbral 70/30,2,029,Reforma - Bucareli,117,Londres-Nápoles,10,33,34,5,31,,28.487056611157122,40.55336320418961
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,7,32,33,4,23,,52.116383077249786,61.99523605894311
+Gemelo (voraz),1,270,De la República-Ponciano Arriaga,118,Liverpool-Dinamarca,12,32,33,2,19,5.026000142097473,5.0,16.009976519158176
+Gemelo (voraz),2,048,Independencia - Azueta,020,Reforma- Río Támesis,8,10,10,4,23,4.010999977588654,28.304291918974045,40.89691938549729
+Gemelo (voraz),3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,13,18,21,10,29,3.9450001418590546,53.16873820061282,64.41079000529304
