@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,008,Reforma - General Prim,031,Hamburgo - Insurgentes,8,17,17,1,36,,5.0,12.561257665613214
-Regla umbral 90/10,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,23.95818703182383,31.389217591560552
-Regla umbral 85/15,1,008,Reforma - General Prim,031,Hamburgo - Insurgentes,8,17,17,1,36,,5.0,12.561257665613214
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,23.95818703182383,31.389217591560552
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,28,30,3,23,,39.21821937511006,50.57949713483533
-Regla umbral 80/20,1,008,Reforma - General Prim,031,Hamburgo - Insurgentes,8,17,17,1,36,,5.0,12.561257665613214
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,23.95818703182383,31.389217591560552
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,28,30,3,23,,39.21821937511006,50.57949713483533
-Regla umbral 75/25,1,008,Reforma - General Prim,031,Hamburgo - Insurgentes,8,17,17,1,36,,5.0,12.561257665613214
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,23.95818703182383,31.389217591560552
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,28,30,3,23,,39.21821937511006,50.57949713483533
-Regla umbral 70/30,1,008,Reforma - General Prim,031,Hamburgo - Insurgentes,8,17,17,1,36,,5.0,12.561257665613214
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,23.95818703182383,31.389217591560552
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,28,30,3,23,,39.21821937511006,50.57949713483533
-Gemelo (voraz),1,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,11,59,59,1,23,2.409999966621399,5.0,12.431030559736724
-Gemelo (voraz),2,008,Reforma - General Prim,086,Sullivan-Insurgentes,4,17,17,2,15,1.625,20.229825899026046,26.14061961215286
-Gemelo (voraz),3,048,Independencia - Azueta,031,Hamburgo - Insurgentes,5,10,11,1,36,1.461999922990799,38.035600036662395,51.66077712535535
+Regla umbral 90/10,1,008,Reforma - General Prim,048,Independencia - Azueta,4,17,17,0,9,,5.0,16.42218070795645
+Regla umbral 90/10,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,25.439627848650066,32.87065840838679
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,28,30,2,37,,40.699660191936296,52.72198126960305
+Regla umbral 85/15,1,008,Reforma - General Prim,048,Independencia - Azueta,4,17,17,0,9,,5.0,16.42218070795645
+Regla umbral 85/15,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,25.439627848650066,32.87065840838679
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,28,30,2,37,,40.699660191936296,52.72198126960305
+Regla umbral 80/20,1,008,Reforma - General Prim,048,Independencia - Azueta,4,17,17,0,9,,5.0,16.42218070795645
+Regla umbral 80/20,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,25.439627848650066,32.87065840838679
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,28,30,2,37,,40.699660191936296,52.72198126960305
+Regla umbral 75/25,1,008,Reforma - General Prim,048,Independencia - Azueta,4,17,17,0,9,,5.0,16.42218070795645
+Regla umbral 75/25,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,25.439627848650066,32.87065840838679
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,28,30,2,37,,40.699660191936296,52.72198126960305
+Regla umbral 70/30,1,008,Reforma - General Prim,048,Independencia - Azueta,4,17,17,0,9,,5.0,16.42218070795645
+Regla umbral 70/30,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,59,59,1,23,,25.439627848650066,32.87065840838679
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,28,30,2,37,,40.699660191936296,52.72198126960305
+Gemelo (voraz),1,107-108,Tolsa-Balderas,048,Independencia - Azueta,5,59,59,0,9,3.802999973297119,5.0,14.017447140693616
+Gemelo (voraz),2,008,Reforma - General Prim,086,Sullivan-Insurgentes,6,17,17,1,15,2.8580000400543213,25.43962784865007,31.350421561776884
+Gemelo (voraz),3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,11,15,4,30,0.9589999914169312,37.690722529482805,49.15964829456489
