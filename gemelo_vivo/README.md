@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 12/12/2026 14:24 (hora de Ciudad de México).
+Página actualizada automáticamente el 12/12/2026 14:38 (hora de Ciudad de México).
 
-## Último pronóstico: 12/12 14:24 a 15:24
+## Último pronóstico: 12/12 14:38 a 15:38
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 12/12/2026 14:24 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**21.7 °C** · lluvia 0.1 mm/h · viento 5 km/h · día fin de semana
+**21.9 °C** · lluvia 0.1 mm/h · viento 6 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.85** (1,00 = sin efecto).
 
@@ -19,30 +19,30 @@ El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.85** (1,
 | lluvia | ligera (<1 mm/h) | 0.901 | 0.896 |
 | lluvia previa | seco antes | 1.006 | 1.009 |
 | temperatura | normal (±1 °C) | 0.977 | 0.981 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+| viento | 5-10 km/h | 0.930 | 0.955 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
+| 118 Liverpool-Dinamarca | 0 / 18 | 0.98 | 0.00 | 0-6 |
 | 113 General Prim-Versalles | 15 / 15 | 0.00 | 0.98 | 10-15 |
-| 115 Roma-Dinamarca | 0 / 26 | 0.98 | 0.00 | 0-5 |
-| 041 Reforma - Av. de la Repúblic | 1 / 30 | 0.88 | 0.00 | 0-5 |
-| 118 Liverpool-Dinamarca | 1 / 18 | 0.81 | 0.00 | 0-5 |
-| 086 Sullivan-Insurgentes | 1 / 16 | 0.76 | 0.00 | 0-7 |
-| 085 Rosas Moreno - Sullivan | 1 / 14 | 0.68 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 8 / 10 | 0.06 | 0.57 | 2-10 |
-| 026 Reforma - Versalles | 13 / 15 | 0.00 | 0.40 | 8-15 |
-| 020 Reforma- Río Támesis | 4 / 23 | 0.34 | 0.00 | 0-7 |
-| 117 Londres-Nápoles | 3 / 31 | 0.30 | 0.00 | 0-8 |
+| 115 Roma-Dinamarca | 0 / 25 | 0.97 | 0.00 | 0-5 |
+| 085 Rosas Moreno - Sullivan | 0 / 15 | 0.97 | 0.00 | 0-5 |
+| 086 Sullivan-Insurgentes | 1 / 16 | 0.79 | 0.00 | 0-7 |
+| 450 Ramos Arizpe- Av México Teno | 3 / 31 | 0.50 | 0.00 | 0-7 |
+| 026 Reforma - Versalles | 13 / 15 | 0.00 | 0.44 | 9-15 |
+| 260 Av. Juárez-Balderas | 18 / 21 | 0.00 | 0.42 | 12-21 |
+| 012 Río Lerma - Villalongín | 3 / 15 | 0.39 | 0.00 | 0-6 |
+| 116 Londres-Roma | 4 / 22 | 0.33 | 0.00 | 0-9 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 113 (15/15) a 041 (1/30)
-2. Llevar **7 bicis** de 026 (13/15) a 115 (0/26)
-3. Llevar **4 bicis** de 048 (8/10) a 086 (1/16)
+1. Llevar **8 bicis** de 113 (15/15) a 115 (0/25)
+2. Llevar **8 bicis** de 260 (18/21) a 118 (0/18)
+3. Llevar **6 bicis** de 026 (13/15) a 085 (0/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1820 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1821 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
