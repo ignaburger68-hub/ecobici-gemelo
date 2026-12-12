@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 12/12/2026 06:32 (hora de Ciudad de México).
+Página actualizada automáticamente el 12/12/2026 06:46 (hora de Ciudad de México).
 
-## Último pronóstico: 12/12 06:32 a 07:32
+## Último pronóstico: 12/12 06:46 a 07:46
 
 ![Mapa](ultimo/mapa.png)
 
@@ -24,19 +24,19 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 008 Reforma - General Prim | 15 / 15 | 0.00 | 1.00 | 14-15 |
-| 107-108 Tolsa-Balderas | 58 / 58 | 0.00 | 0.99 | 55-58 |
-| 086 Sullivan-Insurgentes | 1 / 14 | 0.86 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 9 / 10 | 0.00 | 0.56 | 8-10 |
-| 085 Rosas Moreno - Sullivan | 12 / 14 | 0.00 | 0.33 | 10-14 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.33 | 27-30 |
+| 086 Sullivan-Insurgentes | 1 / 14 | 0.71 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 9 / 10 | 0.00 | 0.57 | 7-10 |
+| 107-108 Tolsa-Balderas | 57 / 58 | 0.00 | 0.54 | 53-58 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.29 | 27-30 |
+| 085 Rosas Moreno - Sullivan | 12 / 14 | 0.00 | 0.28 | 10-14 |
 | 026 Reforma - Versalles | 1 / 13 | 0.26 | 0.00 | 0-4 |
-| 119 Turín-Abraham González | 25 / 27 | 0.00 | 0.20 | 23-26 |
-| 020 Reforma- Río Támesis | 3 / 23 | 0.12 | 0.00 | 1-5 |
 | 115 Roma-Dinamarca | 2 / 23 | 0.10 | 0.00 | 1-5 |
+| 119 Turín-Abraham González | 25 / 27 | 0.00 | 0.10 | 22-26 |
+| 031 Hamburgo - Insurgentes | 4 / 36 | 0.04 | 0.00 | 2-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 107-108 (58/58) a 086 (1/14)
+1. Llevar **7 bicis** de 107-108 (57/58) a 086 (1/14)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
