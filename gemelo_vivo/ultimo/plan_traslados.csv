@@ -1,18 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,5.0,14.904422249149311
-Regla umbral 90/10,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,9,56,59,2,23,,24.61605985978028,32.047090419517005
-Regla umbral 85/15,1,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,5.0,14.904422249149311
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,9,56,59,2,23,,24.61605985978028,32.047090419517005
-Regla umbral 85/15,3,010,Reforma - Ramírez,020,Reforma- Río Támesis,8,24,27,3,23,,39.746604691084286,47.90767989945829
-Regla umbral 80/20,1,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,5.0,14.904422249149311
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,9,56,59,2,23,,24.61605985978028,32.047090419517005
-Regla umbral 80/20,3,010,Reforma - Ramírez,020,Reforma- Río Támesis,8,24,27,3,23,,39.746604691084286,47.90767989945829
-Regla umbral 75/25,1,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,5.0,14.904422249149311
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,9,56,59,2,23,,24.61605985978028,32.047090419517005
-Regla umbral 75/25,3,010,Reforma - Ramírez,020,Reforma- Río Támesis,8,24,27,3,23,,39.746604691084286,47.90767989945829
-Regla umbral 70/30,1,008,Reforma - General Prim,041,Reforma - Av. de la República,8,17,17,1,30,,5.0,14.904422249149311
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,9,56,59,2,23,,24.61605985978028,32.047090419517005
-Regla umbral 70/30,3,010,Reforma - Ramírez,020,Reforma- Río Támesis,8,24,27,3,23,,39.746604691084286,47.90767989945829
-Gemelo (voraz),1,010,Reforma - Ramírez,041,Reforma - Av. de la República,14,24,27,1,30,5.604999780654907,5.0,12.871306571460607
-Gemelo (voraz),2,008,Reforma - General Prim,020,Reforma- Río Támesis,9,17,17,3,23,4.230000019073486,22.77572882060992,28.94651774040263
-Gemelo (voraz),3,118,Liverpool-Dinamarca,450,Ramos Arizpe- Av México Tenochtitlan,8,15,19,4,30,1.1640000194311142,36.381532969343326,48.5819190198044
+Regla umbral 90/10,1,010,Reforma - Ramírez,020,Reforma- Río Támesis,9,26,27,2,23,,5.0,13.161075208374001
+Regla umbral 85/15,1,010,Reforma - Ramírez,020,Reforma- Río Támesis,9,26,27,2,23,,5.0,13.161075208374001
+Regla umbral 85/15,2,008,Reforma - General Prim,041,Reforma - Av. de la República,7,16,17,4,30,,19.33186412816671,29.23628637731602
+Regla umbral 85/15,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,14,15,4,29,,37.91494636432102,47.66687563910216
+Regla umbral 80/20,1,010,Reforma - Ramírez,020,Reforma- Río Támesis,9,26,27,2,23,,5.0,13.161075208374001
+Regla umbral 80/20,2,008,Reforma - General Prim,041,Reforma - Av. de la República,7,16,17,4,30,,19.33186412816671,29.23628637731602
+Regla umbral 80/20,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,14,15,4,29,,37.91494636432102,47.66687563910216
+Regla umbral 75/25,1,010,Reforma - Ramírez,020,Reforma- Río Támesis,9,26,27,2,23,,5.0,13.161075208374001
+Regla umbral 75/25,2,008,Reforma - General Prim,041,Reforma - Av. de la República,7,16,17,4,30,,19.33186412816671,29.23628637731602
+Regla umbral 75/25,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,14,15,4,29,,37.91494636432102,47.66687563910216
+Regla umbral 70/30,1,010,Reforma - Ramírez,020,Reforma- Río Támesis,9,26,27,2,23,,5.0,13.161075208374001
+Regla umbral 70/30,2,008,Reforma - General Prim,041,Reforma - Av. de la República,7,16,17,4,30,,19.33186412816671,29.23628637731602
+Regla umbral 70/30,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,14,15,4,29,,37.91494636432102,47.66687563910216
+Gemelo (voraz),1,010,Reforma - Ramírez,020,Reforma- Río Támesis,12,26,27,2,23,5.757999897003174,5.0,13.161075208374001
+Gemelo (voraz),2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,10,17,19,4,30,2.4699999690055847,20.596090437314697,31.983397132698695
+Gemelo (voraz),3,008,Reforma - General Prim,260,Av. Juárez-Balderas,5,16,17,3,21,1.3369999527931213,41.887819381848004,53.00791467018876
