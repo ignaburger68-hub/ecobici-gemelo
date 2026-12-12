@@ -3,4 +3,4 @@ hora,tipo_dia,fuente,temperatura_c,temp_dif_c,precipitacion_mm,viento_kmh,variab
 2026-12-12 17:00,fin de semana,pronosticado,20.0,0.558,0.1,7.75,lluvia previa,seco antes,1.006,1.009
 2026-12-12 17:00,fin de semana,pronosticado,20.0,0.558,0.1,7.75,temperatura,normal (±1 °C),0.977,0.981
 2026-12-12 17:00,fin de semana,pronosticado,20.0,0.558,0.1,7.75,viento,5-10 km/h,0.93,0.955
-2026-12-12 17:00,fin de semana,pronosticado,20.0,0.558,0.1,7.75,efecto total en la hora,,0.824,0.847
+2026-12-12 17:00,fin de semana,pronosticado,20.0,0.558,0.1,7.75,efecto total en la hora,,0.844,0.871
