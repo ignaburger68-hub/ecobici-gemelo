@@ -1,17 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
-Regla umbral 90/10,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
-Regla umbral 85/15,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
-Regla umbral 85/15,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
-Regla umbral 80/20,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
-Regla umbral 80/20,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,27,33,0,14,,39.46339445595603,49.97818217229957
-Regla umbral 75/25,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
-Regla umbral 75/25,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,27,33,0,14,,39.46339445595603,49.97818217229957
-Regla umbral 70/30,1,008,Reforma - General Prim,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.122658575122598
-Regla umbral 70/30,2,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,7,25,26,0,14,,18.945875303259697,29.52760572425631
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,7,27,33,0,14,,39.46339445595603,49.97818217229957
-Gemelo (voraz),1,119,Turín-Abraham González,115,Roma-Dinamarca,13,25,26,0,25,4.791999936103821,5.0,12.823216728137101
-Gemelo (voraz),2,008,Reforma - General Prim,041,Reforma - Av. de la República,9,16,16,1,29,4.285999894142151,18.945875303259697,28.85029755240901
-Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,012,Río Lerma - Villalongín,9,27,33,0,14,2.8900000229477882,38.07727968876401,48.59206740510756
+Regla umbral 90/10,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,15,16,0,24,,5.0,11.122658575122598
+Regla umbral 85/15,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,15,16,0,24,,5.0,11.122658575122598
+Regla umbral 85/15,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,10,0,29,,23.53371315887537,30.75827970641533
+Regla umbral 85/15,3,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,24,27,0,15,,41.49659779241328,50.2864362341324
+Regla umbral 80/20,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,15,16,0,24,,5.0,11.122658575122598
+Regla umbral 80/20,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,10,0,29,,23.53371315887537,30.75827970641533
+Regla umbral 80/20,3,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,24,27,0,15,,41.49659779241328,50.2864362341324
+Regla umbral 75/25,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,15,16,0,24,,5.0,11.122658575122598
+Regla umbral 75/25,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,10,0,29,,23.53371315887537,30.75827970641533
+Regla umbral 75/25,3,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,24,27,0,15,,41.49659779241328,50.2864362341324
+Regla umbral 70/30,1,008,Reforma - General Prim,115,Roma-Dinamarca,7,15,16,0,24,,5.0,11.122658575122598
+Regla umbral 70/30,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,10,0,29,,23.53371315887537,30.75827970641533
+Regla umbral 70/30,3,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,24,27,0,15,,41.49659779241328,50.2864362341324
+Gemelo (voraz),1,119,Turín-Abraham González,041,Reforma - Av. de la República,13,24,27,0,29,5.794999897480011,5.0,15.738318085997953
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,11,24,29,0,24,3.776999916881323,23.85985359900769,34.88400138607417
+Gemelo (voraz),3,008,Reforma - General Prim,012,Río Lerma - Villalongín,8,15,16,0,14,3.767000138759613,41.00665996119677,48.01262632241156
