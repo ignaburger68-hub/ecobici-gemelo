@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,010,Reforma - Ramírez,029,Reforma - Bucareli,13,27,27,0,32,,5.0,12.783949118376132
-Regla umbral 90/10,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,10,26,27,0,21,,23.292736394163928,34.78966241493694
-Regla umbral 90/10,3,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,55,59,0,9,,44.51610927659627,53.53355641728989
-Regla umbral 85/15,1,010,Reforma - Ramírez,029,Reforma - Bucareli,13,27,27,0,32,,5.0,12.783949118376132
-Regla umbral 85/15,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,10,26,27,0,21,,23.292736394163928,34.78966241493694
-Regla umbral 85/15,3,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,55,59,0,9,,44.51610927659627,53.53355641728989
-Regla umbral 80/20,1,010,Reforma - Ramírez,029,Reforma - Bucareli,13,27,27,0,32,,5.0,12.783949118376132
-Regla umbral 80/20,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,10,26,27,0,21,,23.292736394163928,34.78966241493694
-Regla umbral 80/20,3,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,55,59,0,9,,44.51610927659627,53.53355641728989
-Regla umbral 75/25,1,010,Reforma - Ramírez,029,Reforma - Bucareli,13,27,27,0,32,,5.0,12.783949118376132
-Regla umbral 75/25,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,10,26,27,0,21,,23.292736394163928,34.78966241493694
-Regla umbral 75/25,3,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,55,59,0,9,,44.51610927659627,53.53355641728989
-Regla umbral 70/30,1,010,Reforma - Ramírez,029,Reforma - Bucareli,13,27,27,0,32,,5.0,12.783949118376132
-Regla umbral 70/30,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,10,26,27,0,21,,23.292736394163928,34.78966241493694
-Regla umbral 70/30,3,107-108,Tolsa-Balderas,048,Independencia - Azueta,4,55,59,0,9,,44.51610927659627,53.53355641728989
-Gemelo (voraz),1,010,Reforma - Ramírez,029,Reforma - Bucareli,15,27,27,0,32,6.848999977111816,5.0,12.783949118376132
-Gemelo (voraz),2,119,Turín-Abraham González,041,Reforma - Av. de la República,14,26,27,2,30,4.428999841213226,23.292736394163928,34.031054480161885
-Gemelo (voraz),3,008,Reforma - General Prim,260,Av. Juárez-Balderas,8,14,17,0,21,3.362999826669693,43.9354767293112,55.055572017651954
+Regla umbral 90/10,1,010,Reforma - Ramírez,048,Independencia - Azueta,4,27,27,0,9,,5.0,14.624981443743394
+Regla umbral 90/10,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,9,25,27,1,21,,25.91672943132962,37.41365545210263
+Regla umbral 90/10,3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,13,54,59,3,32,,47.14010231376196,56.57657622129518
+Regla umbral 85/15,1,010,Reforma - Ramírez,048,Independencia - Azueta,4,27,27,0,9,,5.0,14.624981443743394
+Regla umbral 85/15,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,9,25,27,1,21,,25.91672943132962,37.41365545210263
+Regla umbral 85/15,3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,13,54,59,3,32,,47.14010231376196,56.57657622129518
+Regla umbral 80/20,1,010,Reforma - Ramírez,048,Independencia - Azueta,4,27,27,0,9,,5.0,14.624981443743394
+Regla umbral 80/20,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,9,25,27,1,21,,25.91672943132962,37.41365545210263
+Regla umbral 80/20,3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,13,54,59,3,32,,47.14010231376196,56.57657622129518
+Regla umbral 75/25,1,010,Reforma - Ramírez,048,Independencia - Azueta,4,27,27,0,9,,5.0,14.624981443743394
+Regla umbral 75/25,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,9,25,27,1,21,,25.91672943132962,37.41365545210263
+Regla umbral 75/25,3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,13,54,59,3,32,,47.14010231376196,56.57657622129518
+Regla umbral 70/30,1,010,Reforma - Ramírez,048,Independencia - Azueta,4,27,27,0,9,,5.0,14.624981443743394
+Regla umbral 70/30,2,119,Turín-Abraham González,260,Av. Juárez-Balderas,9,25,27,1,21,,25.91672943132962,37.41365545210263
+Regla umbral 70/30,3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,13,54,59,3,32,,47.14010231376196,56.57657622129518
+Gemelo (voraz),1,010,Reforma - Ramírez,041,Reforma - Av. de la República,15,27,27,4,30,6.426999568939209,5.0,12.871306571460607
+Gemelo (voraz),2,119,Turín-Abraham González,260,Av. Juárez-Balderas,11,25,27,1,21,4.021999940276146,23.60962465745856,35.10655067823157
+Gemelo (voraz),3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,16,54,59,3,32,2.6629999093711376,44.8329975398909,54.26947144742412
