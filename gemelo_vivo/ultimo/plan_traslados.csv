@@ -1,17 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,119,Turín-Abraham González,020,Reforma- Río Támesis,9,27,28,2,23,,5.0,13.427966969086992
-Regla umbral 85/15,1,119,Turín-Abraham González,020,Reforma- Río Támesis,9,27,28,2,23,,5.0,13.427966969086992
-Regla umbral 85/15,2,010,Reforma - Ramírez,041,Reforma - Av. de la República,11,26,27,4,30,,21.589042177460993,29.4603487489216
-Regla umbral 85/15,3,008,Reforma - General Prim,260,Av. Juárez-Balderas,7,16,17,3,21,,39.36477099807091,50.484866286411666
-Regla umbral 80/20,1,119,Turín-Abraham González,020,Reforma- Río Támesis,9,27,28,2,23,,5.0,13.427966969086992
-Regla umbral 80/20,2,010,Reforma - Ramírez,041,Reforma - Av. de la República,11,26,27,4,30,,21.589042177460993,29.4603487489216
-Regla umbral 80/20,3,008,Reforma - General Prim,260,Av. Juárez-Balderas,7,16,17,3,21,,39.36477099807091,50.484866286411666
-Regla umbral 75/25,1,119,Turín-Abraham González,020,Reforma- Río Támesis,9,27,28,2,23,,5.0,13.427966969086992
-Regla umbral 75/25,2,010,Reforma - Ramírez,041,Reforma - Av. de la República,11,26,27,4,30,,21.589042177460993,29.4603487489216
-Regla umbral 75/25,3,008,Reforma - General Prim,260,Av. Juárez-Balderas,7,16,17,3,21,,39.36477099807091,50.484866286411666
-Regla umbral 70/30,1,119,Turín-Abraham González,020,Reforma- Río Támesis,9,27,28,2,23,,5.0,13.427966969086992
-Regla umbral 70/30,2,010,Reforma - Ramírez,041,Reforma - Av. de la República,11,26,27,4,30,,21.589042177460993,29.4603487489216
-Regla umbral 70/30,3,008,Reforma - General Prim,260,Av. Juárez-Balderas,7,16,17,3,21,,39.36477099807091,50.484866286411666
-Gemelo (voraz),1,010,Reforma - Ramírez,020,Reforma- Río Támesis,10,26,27,2,23,4.963000059127808,5.0,13.161075208374001
-Gemelo (voraz),2,008,Reforma - General Prim,041,Reforma - Av. de la República,7,16,17,4,30,1.7170000076293945,19.33186412816671,29.23628637731602
-Gemelo (voraz),3,119,Turín-Abraham González,260,Av. Juárez-Balderas,5,27,28,3,21,1.2729999721050262,39.97460446331397,51.47153048408698
+Regla umbral 90/10,1,119,Turín-Abraham González,048,Independencia - Azueta,4,26,27,0,8,,5.0,16.291747987586227
+Regla umbral 90/10,2,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,14,2,23,,25.93904377863165,34.13619301822558
+Regla umbral 85/15,1,119,Turín-Abraham González,048,Independencia - Azueta,4,26,27,0,8,,5.0,16.291747987586227
+Regla umbral 85/15,2,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,14,2,23,,25.93904377863165,34.13619301822558
+Regla umbral 85/15,3,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,25,27,2,20,,42.297268226599584,51.453229682643226
+Regla umbral 80/20,1,119,Turín-Abraham González,048,Independencia - Azueta,4,26,27,0,8,,5.0,16.291747987586227
+Regla umbral 80/20,2,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,14,2,23,,25.93904377863165,34.13619301822558
+Regla umbral 80/20,3,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,25,27,2,20,,42.297268226599584,51.453229682643226
+Regla umbral 75/25,1,119,Turín-Abraham González,048,Independencia - Azueta,4,26,27,0,8,,5.0,16.291747987586227
+Regla umbral 75/25,2,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,14,2,23,,25.93904377863165,34.13619301822558
+Regla umbral 75/25,3,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,25,27,2,20,,42.297268226599584,51.453229682643226
+Regla umbral 70/30,1,119,Turín-Abraham González,048,Independencia - Azueta,4,26,27,0,8,,5.0,16.291747987586227
+Regla umbral 70/30,2,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,14,2,23,,25.93904377863165,34.13619301822558
+Regla umbral 70/30,3,010,Reforma - Ramírez,260,Av. Juárez-Balderas,8,25,27,2,20,,42.297268226599584,51.453229682643226
+Gemelo (voraz),1,010,Reforma - Ramírez,020,Reforma- Río Támesis,10,25,27,2,23,4.293000102043152,5.0,13.161075208374001
+Gemelo (voraz),2,119,Turín-Abraham González,041,Reforma - Av. de la República,7,26,27,3,30,2.1119998693466187,21.589042177460993,32.32736026345894
+Gemelo (voraz),3,113,General Prim-Versalles,048,Independencia - Azueta,3,13,14,0,8,1.7390000224113464,41.00602025046394,50.65331604150936
