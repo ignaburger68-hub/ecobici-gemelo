@@ -1,16 +1,13 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,25,,5.0,12.864882254792033
-Regla umbral 85/15,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,25,,5.0,12.864882254792033
-Regla umbral 85/15,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,9,10,0,15,,25.2759368385448,37.170917263054335
-Regla umbral 80/20,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,25,,5.0,12.864882254792033
-Regla umbral 80/20,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,9,10,0,15,,25.2759368385448,37.170917263054335
-Regla umbral 80/20,3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,5,14,17,0,14,,43.08171097618115,50.925489841325664
-Regla umbral 75/25,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,25,,5.0,12.864882254792033
-Regla umbral 75/25,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,9,10,0,15,,25.2759368385448,37.170917263054335
-Regla umbral 75/25,3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,5,14,17,0,14,,43.08171097618115,50.925489841325664
-Regla umbral 70/30,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,14,14,0,25,,5.0,12.864882254792033
-Regla umbral 70/30,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,9,10,0,15,,25.2759368385448,37.170917263054335
-Regla umbral 70/30,3,008,Reforma - General Prim,085,Rosas Moreno - Sullivan,5,14,17,0,14,,43.08171097618115,50.925489841325664
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,20,42,59,1,29,5.819999694824219,5.0,14.711637610630966
-Gemelo (voraz),2,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,8,14,14,1,31,5.101000010967255,23.390297597635968,33.14222687241711
-Gemelo (voraz),3,107-108,Tolsa-Balderas,115,Roma-Dinamarca,12,42,59,0,25,4.417999863624573,44.68301983128786,55.40483218002688
+Regla umbral 85/15,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,10,0,25,,5.0,17.411054583752772
+Regla umbral 80/20,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,10,0,25,,5.0,17.411054583752772
+Regla umbral 80/20,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,4,11,13,1,33,,25.275936838544805,35.90616546671529
+Regla umbral 75/25,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,10,0,25,,5.0,17.411054583752772
+Regla umbral 75/25,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,4,11,13,1,33,,25.275936838544805,35.90616546671529
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,9,24,30,1,29,,49.14669569827756,57.2682312112873
+Regla umbral 70/30,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,10,0,25,,5.0,17.411054583752772
+Regla umbral 70/30,2,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,4,11,13,1,33,,25.275936838544805,35.90616546671529
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,9,24,30,1,29,,49.14669569827756,57.2682312112873
+Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,18,43,59,1,29,5.409999847412109,5.0,14.711637610630966
+Gemelo (voraz),2,107-108,Tolsa-Balderas,115,Roma-Dinamarca,14,43,59,0,25,3.9680001456290483,24.42327522126193,35.14508757000095
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,12,24,30,4,22,3.2560002021491528,46.169235357067436,53.42292996564157
