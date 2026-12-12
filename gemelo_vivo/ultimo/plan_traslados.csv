@@ -1,14 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,10,10,2,19,,5.0,17.29431539981587
-Regla umbral 80/20,1,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,10,10,2,19,,5.0,17.29431539981587
-Regla umbral 80/20,2,029,Reforma - Bucareli,117,Londres-Nápoles,10,33,34,5,31,,28.487056611157122,40.55336320418961
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,7,32,33,4,23,,52.116383077249786,61.99523605894311
-Regla umbral 75/25,1,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,10,10,2,19,,5.0,17.29431539981587
-Regla umbral 75/25,2,029,Reforma - Bucareli,117,Londres-Nápoles,10,33,34,5,31,,28.487056611157122,40.55336320418961
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,7,32,33,4,23,,52.116383077249786,61.99523605894311
-Regla umbral 70/30,1,048,Independencia - Azueta,118,Liverpool-Dinamarca,5,10,10,2,19,,5.0,17.29431539981587
-Regla umbral 70/30,2,029,Reforma - Bucareli,117,Londres-Nápoles,10,33,34,5,31,,28.487056611157122,40.55336320418961
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,7,32,33,4,23,,52.116383077249786,61.99523605894311
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,118,Liverpool-Dinamarca,12,32,33,2,19,5.026000142097473,5.0,16.009976519158176
-Gemelo (voraz),2,048,Independencia - Azueta,020,Reforma- Río Támesis,8,10,10,4,23,4.010999977588654,28.304291918974045,40.89691938549729
-Gemelo (voraz),3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,13,18,21,10,29,3.9450001418590546,53.16873820061282,64.41079000529304
+Regla umbral 90/10,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,1,24,,5.0,17.411054583752772
+Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,28,29,1,19,,26.142685592428485,36.4090016512019
+Regla umbral 85/15,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,1,24,,5.0,17.411054583752772
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,28,29,1,19,,26.142685592428485,36.4090016512019
+Regla umbral 80/20,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,1,24,,5.0,17.411054583752772
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,28,29,1,19,,26.142685592428485,36.4090016512019
+Regla umbral 80/20,3,119,Turín-Abraham González,020,Reforma- Río Támesis,7,26,27,4,23,,42.77386271706509,51.20182968615208
+Regla umbral 75/25,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,1,24,,5.0,17.411054583752772
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,28,29,1,19,,26.142685592428485,36.4090016512019
+Regla umbral 75/25,3,119,Turín-Abraham González,020,Reforma- Río Támesis,7,26,27,4,23,,42.77386271706509,51.20182968615208
+Regla umbral 70/30,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,1,24,,5.0,17.411054583752772
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,28,29,1,19,,26.142685592428485,36.4090016512019
+Regla umbral 70/30,3,119,Turín-Abraham González,020,Reforma- Río Támesis,7,26,27,4,23,,42.77386271706509,51.20182968615208
+Gemelo (voraz),1,048,Independencia - Azueta,115,Roma-Dinamarca,8,10,10,1,24,5.447000026702881,5.0,17.411054583752772
+Gemelo (voraz),2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,11,18,21,1,19,3.7599998712539673,29.591992411832962,41.92928492426259
+Gemelo (voraz),3,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,14,16,4,13,2.7600000202655792,50.04459484505198,57.36076388809667
