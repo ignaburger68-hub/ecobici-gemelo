@@ -1,15 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 85/15,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 85/15,2,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,14,57,58,4,36,,27.967341605655246,39.364270971865864
-Regla umbral 85/15,3,008,Reforma - General Prim,115,Roma-Dinamarca,6,14,15,3,23,,46.925528637479076,53.048187212601675
-Regla umbral 80/20,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 80/20,2,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,14,57,58,4,36,,27.967341605655246,39.364270971865864
-Regla umbral 80/20,3,008,Reforma - General Prim,115,Roma-Dinamarca,6,14,15,3,23,,46.925528637479076,53.048187212601675
-Regla umbral 75/25,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 75/25,2,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,14,57,58,4,36,,27.967341605655246,39.364270971865864
-Regla umbral 75/25,3,008,Reforma - General Prim,115,Roma-Dinamarca,6,14,15,3,23,,46.925528637479076,53.048187212601675
-Regla umbral 70/30,1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,0,14,,5.0,16.894980424509534
-Regla umbral 70/30,2,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,14,57,58,4,36,,27.967341605655246,39.364270971865864
-Regla umbral 70/30,3,008,Reforma - General Prim,115,Roma-Dinamarca,6,14,15,3,23,,46.925528637479076,53.048187212601675
-Gemelo (voraz),1,048,Independencia - Azueta,086,Sullivan-Insurgentes,6,10,10,0,14,2.7320001125335693,5.0,16.894980424509534
+Regla umbral 85/15,1,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,14,58,58,4,36,,5.0,16.396929366210614
+Regla umbral 85/15,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,3,23,,30.02210645490357,42.433161038656344
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,5,29,30,2,14,,53.45730882572282,64.38971525070964
+Regla umbral 80/20,1,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,14,58,58,4,36,,5.0,16.396929366210614
+Regla umbral 80/20,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,3,23,,30.02210645490357,42.433161038656344
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,5,29,30,2,14,,53.45730882572282,64.38971525070964
+Regla umbral 75/25,1,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,14,58,58,4,36,,5.0,16.396929366210614
+Regla umbral 75/25,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,3,23,,30.02210645490357,42.433161038656344
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,5,29,30,2,14,,53.45730882572282,64.38971525070964
+Regla umbral 70/30,1,107-108,Tolsa-Balderas,031,Hamburgo - Insurgentes,14,58,58,4,36,,5.0,16.396929366210614
+Regla umbral 70/30,2,048,Independencia - Azueta,115,Roma-Dinamarca,5,10,10,3,23,,30.02210645490357,42.433161038656344
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,5,29,30,2,14,,53.45730882572282,64.38971525070964
+Gemelo (voraz),1,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,2,14,1.9989999532699585,5.0,16.894980424509534
+Gemelo (voraz),2,107-108,Tolsa-Balderas,020,Reforma- Río Támesis,7,58,58,4,23,0.9260000102221966,27.967341605655246,39.16707414141234
