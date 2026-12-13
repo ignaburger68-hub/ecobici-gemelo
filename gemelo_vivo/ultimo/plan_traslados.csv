@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,25,,5.0,12.864882254792033
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,6,15,15,1,14,,19.34328554263881,26.319356162328695
-Regla umbral 85/15,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,25,,5.0,12.864882254792033
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,6,15,15,1,14,,19.34328554263881,26.319356162328695
-Regla umbral 85/15,3,116,Londres-Roma,041,Reforma - Av. de la República,10,21,22,3,29,,35.63264555476105,45.70527621420215
-Regla umbral 80/20,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,25,,5.0,12.864882254792033
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,6,15,15,1,14,,19.34328554263881,26.319356162328695
-Regla umbral 80/20,3,116,Londres-Roma,041,Reforma - Av. de la República,10,21,22,3,29,,35.63264555476105,45.70527621420215
-Regla umbral 75/25,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,25,,5.0,12.864882254792033
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,6,15,15,1,14,,19.34328554263881,26.319356162328695
-Regla umbral 75/25,3,116,Londres-Roma,041,Reforma - Av. de la República,10,21,22,3,29,,35.63264555476105,45.70527621420215
-Regla umbral 70/30,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,25,,5.0,12.864882254792033
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,6,15,15,1,14,,19.34328554263881,26.319356162328695
-Regla umbral 70/30,3,116,Londres-Roma,041,Reforma - Av. de la República,10,21,22,3,29,,35.63264555476105,45.70527621420215
-Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,9,15,15,1,25,2.648000121116638,5.0,11.478403287846778
-Gemelo (voraz),2,113,General Prim-Versalles,041,Reforma - Av. de la República,9,15,15,3,29,1.6889999508857727,19.34328554263881,28.021945529643812
-Gemelo (voraz),3,116,Londres-Roma,026,Reforma - Versalles,5,21,22,2,14,1.2320000231266022,38.09457618908492,45.36649623398834
+Regla umbral 90/10,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,0,25,,5.0,12.864882254792033
+Regla umbral 90/10,2,116,Londres-Roma,026,Reforma - Versalles,6,21,21,1,14,,19.59473245750719,26.866652502410616
+Regla umbral 90/10,3,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,1,14,,36.453897693335904,50.05698565756958
+Regla umbral 85/15,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,0,25,,5.0,12.864882254792033
+Regla umbral 85/15,2,116,Londres-Roma,026,Reforma - Versalles,6,21,21,1,14,,19.59473245750719,26.866652502410616
+Regla umbral 85/15,3,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,1,14,,36.453897693335904,50.05698565756958
+Regla umbral 80/20,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,0,25,,5.0,12.864882254792033
+Regla umbral 80/20,2,116,Londres-Roma,026,Reforma - Versalles,6,21,21,1,14,,19.59473245750719,26.866652502410616
+Regla umbral 80/20,3,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,1,14,,36.453897693335904,50.05698565756958
+Regla umbral 75/25,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,0,25,,5.0,12.864882254792033
+Regla umbral 75/25,2,116,Londres-Roma,026,Reforma - Versalles,6,21,21,1,14,,19.59473245750719,26.866652502410616
+Regla umbral 75/25,3,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,1,14,,36.453897693335904,50.05698565756958
+Regla umbral 70/30,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,0,25,,5.0,12.864882254792033
+Regla umbral 70/30,2,116,Londres-Roma,026,Reforma - Versalles,6,21,21,1,14,,19.59473245750719,26.866652502410616
+Regla umbral 70/30,3,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,1,14,,36.453897693335904,50.05698565756958
+Gemelo (voraz),1,048,Independencia - Azueta,115,Roma-Dinamarca,6,10,10,0,25,2.583000063896179,5.0,17.411054583752772
+Gemelo (voraz),2,113,General Prim-Versalles,026,Reforma - Versalles,6,15,15,1,14,1.85999995470047,25.275936838544805,31.600807395391918
+Gemelo (voraz),3,116,Londres-Roma,041,Reforma - Av. de la República,6,21,21,4,29,1.2969999462366104,38.87272744029534,48.945358099736445
