@@ -1,19 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,11,28,28,2,26,,5.0,14.890615642392609
-Regla umbral 90/10,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,8,8,1,13,,26.479722727087044,38.37470315159658
-Regla umbral 90/10,3,010,Reforma - Ramírez,255,José Rosas Moreno-Guillermo Prieto,11,24,25,3,33,,45.679820852013286,54.919059861697534
-Regla umbral 85/15,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,11,28,28,2,26,,5.0,14.890615642392609
-Regla umbral 85/15,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,8,8,1,13,,26.479722727087044,38.37470315159658
-Regla umbral 85/15,3,010,Reforma - Ramírez,255,José Rosas Moreno-Guillermo Prieto,11,24,25,3,33,,45.679820852013286,54.919059861697534
-Regla umbral 80/20,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,11,28,28,2,26,,5.0,14.890615642392609
-Regla umbral 80/20,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,8,8,1,13,,26.479722727087044,38.37470315159658
-Regla umbral 80/20,3,010,Reforma - Ramírez,255,José Rosas Moreno-Guillermo Prieto,11,24,25,3,33,,45.679820852013286,54.919059861697534
-Regla umbral 75/25,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,11,28,28,2,26,,5.0,14.890615642392609
-Regla umbral 75/25,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,8,8,1,13,,26.479722727087044,38.37470315159658
-Regla umbral 75/25,3,010,Reforma - Ramírez,255,José Rosas Moreno-Guillermo Prieto,11,24,25,3,33,,45.679820852013286,54.919059861697534
-Regla umbral 70/30,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,11,28,28,2,26,,5.0,14.890615642392609
-Regla umbral 70/30,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,8,8,1,13,,26.479722727087044,38.37470315159658
-Regla umbral 70/30,3,010,Reforma - Ramírez,255,José Rosas Moreno-Guillermo Prieto,11,24,25,3,33,,45.679820852013286,54.919059861697534
-Gemelo (voraz),1,029,Reforma - Bucareli,003,Reforma - Insurgentes,15,28,28,2,26,7.234999895095825,5.0,14.890615642392609
-Gemelo (voraz),2,010,Reforma - Ramírez,031,Hamburgo - Insurgentes,13,24,25,4,35,4.483999788761139,22.019377833224976,31.626286039918202
-Gemelo (voraz),3,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,11,18,19,3,33,4.0510000586509705,45.11888804912029,57.86498174827099
+Regla umbral 90/10,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,13,28,28,0,26,,5.0,14.890615642392609
+Regla umbral 85/15,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,13,28,28,0,26,,5.0,14.890615642392609
+Regla umbral 85/15,2,041,Reforma - Av. de la República,031,Hamburgo - Insurgentes,12,25,25,4,35,,24.884691504831846,37.25409008130512
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,12,30,31,4,33,,48.760581944017424,58.12582968064274
+Regla umbral 80/20,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,13,28,28,0,26,,5.0,14.890615642392609
+Regla umbral 80/20,2,041,Reforma - Av. de la República,031,Hamburgo - Insurgentes,12,25,25,4,35,,24.884691504831846,37.25409008130512
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,12,30,31,4,33,,48.760581944017424,58.12582968064274
+Regla umbral 75/25,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,13,28,28,0,26,,5.0,14.890615642392609
+Regla umbral 75/25,2,041,Reforma - Av. de la República,031,Hamburgo - Insurgentes,12,25,25,4,35,,24.884691504831846,37.25409008130512
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,12,30,31,4,33,,48.760581944017424,58.12582968064274
+Regla umbral 70/30,1,029,Reforma - Bucareli,003,Reforma - Insurgentes,13,28,28,0,26,,5.0,14.890615642392609
+Regla umbral 70/30,2,041,Reforma - Av. de la República,031,Hamburgo - Insurgentes,12,25,25,4,35,,24.884691504831846,37.25409008130512
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,12,30,31,4,33,,48.760581944017424,58.12582968064274
+Gemelo (voraz),1,029,Reforma - Bucareli,003,Reforma - Insurgentes,16,28,28,0,26,7.812999725341797,5.0,14.890615642392609
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,16,30,31,4,35,5.319000035524368,23.80595002969234,35.31244189240464
+Gemelo (voraz),3,041,Reforma - Av. de la República,255,José Rosas Moreno-Guillermo Prieto,14,25,25,4,33,4.390000194311142,47.681840468877915,59.05299962548713
