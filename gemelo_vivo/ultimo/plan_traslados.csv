@@ -1,17 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,2,27,,5.0,13.678659987005002
-Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,2,27,,5.0,13.678659987005002
-Regla umbral 85/15,2,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,7,21,23,2,18,,22.809885562202886,33.18030720784682
-Regla umbral 85/15,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,3,8,9,4,33,,44.858838186426716,58.37698757133996
-Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,2,27,,5.0,13.678659987005002
-Regla umbral 80/20,2,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,7,21,23,2,18,,22.809885562202886,33.18030720784682
-Regla umbral 80/20,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,3,8,9,4,33,,44.858838186426716,58.37698757133996
-Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,2,27,,5.0,13.678659987005002
-Regla umbral 75/25,2,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,7,21,23,2,18,,22.809885562202886,33.18030720784682
-Regla umbral 75/25,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,3,8,9,4,33,,44.858838186426716,58.37698757133996
-Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,7,15,15,2,27,,5.0,13.678659987005002
-Regla umbral 70/30,2,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,7,21,23,2,18,,22.809885562202886,33.18030720784682
-Regla umbral 70/30,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,3,8,9,4,33,,44.858838186426716,58.37698757133996
-Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,8,15,15,2,27,2.1630001068115234,5.0,13.678659987005002
-Gemelo (voraz),2,048,Independencia - Azueta,115,Roma-Dinamarca,4,8,9,4,25,1.3069999366998672,20.903226534544963,33.314281118297735
-Gemelo (voraz),3,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,7,15,19,2,18,0.6270000487565994,40.04413132101289,49.84534373010979
+Regla umbral 85/15,1,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,4,33,,5.0,15.630228628170483
+Regla umbral 80/20,1,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,4,33,,5.0,15.630228628170483
+Regla umbral 80/20,2,048,Independencia - Azueta,115,Roma-Dinamarca,3,8,9,4,25,,29.14837801308373,41.5594325968365
+Regla umbral 80/20,3,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,7,17,20,5,31,,48.28928279955166,59.19960486670693
+Regla umbral 75/25,1,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,4,33,,5.0,15.630228628170483
+Regla umbral 75/25,2,048,Independencia - Azueta,115,Roma-Dinamarca,3,8,9,4,25,,29.14837801308373,41.5594325968365
+Regla umbral 75/25,3,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,7,17,20,5,31,,48.28928279955166,59.19960486670693
+Regla umbral 70/30,1,113,General Prim-Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,4,33,,5.0,15.630228628170483
+Regla umbral 70/30,2,048,Independencia - Azueta,115,Roma-Dinamarca,3,8,9,4,25,,29.14837801308373,41.5594325968365
+Regla umbral 70/30,3,116,Londres-Roma,450,Ramos Arizpe- Av México Tenochtitlan,7,17,20,5,31,,48.28928279955166,59.19960486670693
+Gemelo (voraz),1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,4,25,1.320000022649765,5.0,12.864882254792033
+Gemelo (voraz),2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,8,9,5,27,1.1909999400377274,25.2759368385448,32.50050338608476
+Gemelo (voraz),3,116,Londres-Roma,010,Reforma - Ramírez,6,17,20,5,26,0.6890000216662884,42.57313404552586,50.27052197897231
