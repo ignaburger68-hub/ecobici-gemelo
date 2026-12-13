@@ -1,19 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,9,21,23,0,26,,5.0,13.091219284422253
-Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,086,Sullivan-Insurgentes,7,29,32,0,14,,23.222444385884103,33.01403683069351
-Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,41.861895069242024,51.86993597052662
-Regla umbral 85/15,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,9,21,23,0,26,,5.0,13.091219284422253
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,086,Sullivan-Insurgentes,7,29,32,0,14,,23.222444385884103,33.01403683069351
-Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,41.861895069242024,51.86993597052662
-Regla umbral 80/20,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,9,21,23,0,26,,5.0,13.091219284422253
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,086,Sullivan-Insurgentes,7,29,32,0,14,,23.222444385884103,33.01403683069351
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,41.861895069242024,51.86993597052662
-Regla umbral 75/25,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,9,21,23,0,26,,5.0,13.091219284422253
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,086,Sullivan-Insurgentes,7,29,32,0,14,,23.222444385884103,33.01403683069351
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,41.861895069242024,51.86993597052662
-Regla umbral 70/30,1,114,Lucerna-Abraham González,003,Reforma - Insurgentes,9,21,23,0,26,,5.0,13.091219284422253
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,086,Sullivan-Insurgentes,7,29,32,0,14,,23.222444385884103,33.01403683069351
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,41.861895069242024,51.86993597052662
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,14,28,31,3,26,6.61799955368042,5.0,12.084841949680968
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,12,29,32,0,26,4.278000116348267,21.311824086035962,31.443049187497813
-Gemelo (voraz),3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,9,21,23,0,14,4.062999963760376,39.534268471920065,48.19584506601187
+Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,12,29,32,0,25,,5.0,13.96283342196559
+Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,12,29,32,0,25,,5.0,13.96283342196559
+Regla umbral 85/15,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,20,23,0,17,,21.66234769353287,29.46114303282219
+Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,12,29,32,0,25,,5.0,13.96283342196559
+Regla umbral 80/20,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,20,23,0,17,,21.66234769353287,29.46114303282219
+Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,12,29,32,0,25,,5.0,13.96283342196559
+Regla umbral 75/25,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,20,23,0,17,,21.66234769353287,29.46114303282219
+Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,12,29,32,0,25,,5.0,13.96283342196559
+Regla umbral 70/30,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,20,23,0,17,,21.66234769353287,29.46114303282219
+Regla umbral 70/30,3,107-108,Tolsa-Balderas,086,Sullivan-Insurgentes,7,40,54,0,15,,39.6872765973839,50.75963777852961
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,16,29,32,2,26,7.491999983787537,5.0,14.226982136354996
+Gemelo (voraz),2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,18,40,54,0,25,6.610000133514404,23.938619746985964,33.618479120701544
+Gemelo (voraz),3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,10,20,23,0,15,4.069000139832497,41.317993392268825,49.97956998636063
