@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 13/12/2026 10:23 (hora de Ciudad de México).
+Página actualizada automáticamente el 13/12/2026 10:37 (hora de Ciudad de México).
 
-## Último pronóstico: 13/12 10:23 a 11:23
+## Último pronóstico: 13/12 10:37 a 11:37
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,39 +10,39 @@ Página actualizada automáticamente el 13/12/2026 10:23 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**18.4 °C** · sin lluvia · viento 7 km/h · día fin de semana
+**20.8 °C** · sin lluvia · viento 7 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.95** y las **devoluciones por 1.00** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.99** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.991 | 0.996 |
 | lluvia previa | seco antes | 1.006 | 1.009 |
-| temperatura | más cálido (1 a 3 °C) | 1.039 | 1.054 |
+| temperatura | mucho más cálido (> 3 °C) | 1.000 | 1.000 |
 | viento | 5-10 km/h | 0.930 | 0.955 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 086 Sullivan-Insurgentes | 0 / 15 | 0.99 | 0.00 | 0-5 |
-| 113 General Prim-Versalles | 15 / 15 | 0.00 | 0.97 | 9-15 |
-| 116 Londres-Roma | 21 / 21 | 0.00 | 0.93 | 11-20 |
-| 112 Av. Morelos-Abraham González | 1 / 23 | 0.91 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 1 / 13 | 0.89 | 0.00 | 0-5 |
-| 020 Reforma- Río Támesis | 1 / 17 | 0.88 | 0.00 | 0-6 |
-| 041 Reforma - Av. de la Repúblic | 2 / 24 | 0.87 | 0.00 | 0-9 |
-| 010 Reforma - Ramírez | 2 / 26 | 0.73 | 0.00 | 0-6 |
-| 031 Hamburgo - Insurgentes | 2 / 35 | 0.68 | 0.00 | 0-6 |
-| 029 Reforma - Bucareli | 3 / 27 | 0.67 | 0.00 | 0-9 |
+| 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 0 / 14 | 0.98 | 0.00 | 0-5 |
+| 026 Reforma - Versalles | 0 / 13 | 0.98 | 0.00 | 0-5 |
+| 260 Av. Juárez-Balderas | 0 / 18 | 0.97 | 0.00 | 0-9 |
+| 112 Av. Morelos-Abraham González | 1 / 23 | 0.89 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.86 | 0.00 | 0-6 |
+| 115 Roma-Dinamarca | 1 / 25 | 0.83 | 0.00 | 0-5 |
+| 003 Reforma - Insurgentes | 1 / 26 | 0.79 | 0.00 | 0-5 |
+| 041 Reforma - Av. de la Repúblic | 4 / 26 | 0.74 | 0.00 | 0-11 |
+| 113 General Prim-Versalles | 14 / 15 | 0.00 | 0.63 | 8-15 |
 
 ### Plan recomendado del camión
 
-1. Llevar **11 bicis** de 116 (21/21) a 041 (2/24)
-2. Llevar **9 bicis** de 113 (15/15) a 020 (1/17)
-3. Llevar **9 bicis** de 259 (23/25) a 086 (0/15)
+1. Llevar **9 bicis** de 555 (32/33) a 260 (0/18)
+2. Llevar **7 bicis** de 113 (14/15) a 026 (0/13)
+3. Llevar **11 bicis** de 114 (22/23) a 041 (4/26)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1874 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1875 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
