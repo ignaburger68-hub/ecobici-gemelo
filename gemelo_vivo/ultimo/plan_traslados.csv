@@ -1,16 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,15,15,0,26,,5.0,12.366062645032592
-Regla umbral 85/15,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,15,15,0,26,,5.0,12.366062645032592
-Regla umbral 85/15,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,19,22,0,16,,20.457281929454844,28.256077268744164
-Regla umbral 80/20,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,15,15,0,26,,5.0,12.366062645032592
-Regla umbral 80/20,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,19,22,0,16,,20.457281929454844,28.256077268744164
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,10,26,32,0,25,,38.54872913062894,49.79509905503072
-Regla umbral 75/25,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,15,15,0,26,,5.0,12.366062645032592
-Regla umbral 75/25,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,19,22,0,16,,20.457281929454844,28.256077268744164
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,10,26,32,0,25,,38.54872913062894,49.79509905503072
-Regla umbral 70/30,1,113,General Prim-Versalles,003,Reforma - Insurgentes,7,15,15,0,26,,5.0,12.366062645032592
-Regla umbral 70/30,2,114,Lucerna-Abraham González,008,Reforma - General Prim,8,19,22,0,16,,20.457281929454844,28.256077268744164
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,10,26,32,0,25,,38.54872913062894,49.79509905503072
-Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,11,15,15,1,25,7.309000134468079,5.0,13.678659987005002
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,14,26,32,2,25,5.098999917507172,22.905642123359996,31.868475545325587
-Gemelo (voraz),3,114,Lucerna-Abraham González,003,Reforma - Insurgentes,11,19,22,0,26,4.074000224471092,39.56798981689287,47.65920910131512
+Regla umbral 90/10,1,113,General Prim-Versalles,115,Roma-Dinamarca,6,13,14,0,25,,5.0,12.864882254792033
+Regla umbral 85/15,1,113,General Prim-Versalles,115,Roma-Dinamarca,6,13,14,0,25,,5.0,12.864882254792033
+Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,11,27,31,1,26,,24.111252179193812,34.24247728065566
+Regla umbral 85/15,3,116,Londres-Roma,008,Reforma - General Prim,7,18,21,1,17,,41.09187820946386,47.64266493064028
+Regla umbral 80/20,1,113,General Prim-Versalles,115,Roma-Dinamarca,6,13,14,0,25,,5.0,12.864882254792033
+Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,11,27,31,1,26,,24.111252179193812,34.24247728065566
+Regla umbral 80/20,3,116,Londres-Roma,008,Reforma - General Prim,7,18,21,1,17,,41.09187820946386,47.64266493064028
+Regla umbral 75/25,1,113,General Prim-Versalles,115,Roma-Dinamarca,6,13,14,0,25,,5.0,12.864882254792033
+Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,11,27,31,1,26,,24.111252179193812,34.24247728065566
+Regla umbral 75/25,3,116,Londres-Roma,008,Reforma - General Prim,7,18,21,1,17,,41.09187820946386,47.64266493064028
+Regla umbral 70/30,1,113,General Prim-Versalles,115,Roma-Dinamarca,6,13,14,0,25,,5.0,12.864882254792033
+Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,11,27,31,1,26,,24.111252179193812,34.24247728065566
+Regla umbral 70/30,3,116,Londres-Roma,008,Reforma - General Prim,7,18,21,1,17,,41.09187820946386,47.64266493064028
+Gemelo (voraz),1,116,Londres-Roma,010,Reforma - Ramírez,10,18,21,2,26,4.257000088691711,5.0,12.697387933446448
+Gemelo (voraz),2,113,General Prim-Versalles,115,Roma-Dinamarca,8,13,14,0,25,3.782999873161316,19.51123928902127,27.3761215438133
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,003,Reforma - Insurgentes,13,27,31,1,26,3.2509999871253967,38.62249146821508,48.75371656967693
