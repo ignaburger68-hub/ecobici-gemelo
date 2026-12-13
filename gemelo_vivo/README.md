@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 13/12/2026 06:06 (hora de Ciudad de México).
+Página actualizada automáticamente el 13/12/2026 06:20 (hora de Ciudad de México).
 
-## Último pronóstico: 13/12 06:06 a 07:06
+## Último pronóstico: 13/12 06:20 a 07:20
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.01** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 116 Londres-Roma | 21 / 21 | 0.00 | 1.00 | 18-21 |
-| 260 Av. Juárez-Balderas | 19 / 19 | 0.00 | 0.99 | 15-19 |
-| 270 De la República-Ponciano Arr | 31 / 32 | 0.00 | 0.94 | 31-32 |
-| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.49 | 0.00 | 0-4 |
-| 256 Gómez Farías-Sadi Carnot | 17 / 18 | 0.00 | 0.48 | 14-18 |
-| 085 Rosas Moreno - Sullivan | 2 / 14 | 0.28 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 1 / 25 | 0.26 | 0.00 | 1-7 |
-| 555 Ribera de San Cosme - Insurg | 27 / 33 | 0.00 | 0.22 | 25-33 |
-| 113 General Prim-Versalles | 13 / 15 | 0.00 | 0.22 | 12-15 |
-| 086 Sullivan-Insurgentes | 7 / 15 | 0.19 | 0.00 | 0-7 |
+| 112 Av. Morelos-Abraham González | 0 / 23 | 0.99 | 0.00 | 0-3 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.98 | 0.00 | 0-5 |
+| 260 Av. Juárez-Balderas | 19 / 19 | 0.00 | 0.97 | 14-19 |
+| 270 De la República-Ponciano Arr | 30 / 32 | 0.00 | 0.76 | 29-32 |
+| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.66 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 6 / 14 | 0.41 | 0.00 | 0-6 |
+| 085 Rosas Moreno - Sullivan | 2 / 14 | 0.38 | 0.00 | 0-4 |
+| 113 General Prim-Versalles | 13 / 15 | 0.00 | 0.28 | 12-15 |
+| 555 Ribera de San Cosme - Insurg | 29 / 33 | 0.00 | 0.28 | 25-32 |
+| 256 Gómez Farías-Sadi Carnot | 16 / 18 | 0.00 | 0.16 | 12-17 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 270 (31/32) a 041 (1/28)
-2. Llevar **5 bicis** de 116 (21/21) a 086 (7/15)
-3. Llevar **6 bicis** de 260 (19/19) a 085 (2/14)
+1. Llevar **12 bicis** de 270 (30/32) a 112 (0/23)
+2. Llevar **6 bicis** de 555 (29/33) a 086 (6/14)
+3. Llevar **7 bicis** de 260 (19/19) a 041 (1/28)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
