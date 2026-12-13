@@ -1,15 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,28,28,1,14,,5.0,16.641020700424306
-Regla umbral 85/15,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,28,28,1,14,,5.0,16.641020700424306
-Regla umbral 80/20,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,28,28,1,14,,5.0,16.641020700424306
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,10,31,31,6,33,,26.570333936327785,35.9355816729531
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,003,Reforma - Insurgentes,8,24,25,5,26,,44.860304065306636,53.88999634941237
-Regla umbral 75/25,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,28,28,1,14,,5.0,16.641020700424306
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,10,31,31,6,33,,26.570333936327785,35.9355816729531
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,003,Reforma - Insurgentes,8,24,25,5,26,,44.860304065306636,53.88999634941237
-Regla umbral 70/30,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,28,28,1,14,,5.0,16.641020700424306
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,10,31,31,6,33,,26.570333936327785,35.9355816729531
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,003,Reforma - Insurgentes,8,24,25,5,26,,44.860304065306636,53.88999634941237
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,18,31,31,6,33,5.891999606508762,5.0,14.365247736625314
-Gemelo (voraz),2,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,8,28,28,1,14,5.0409996509552,25.796356018404587,37.437376718828894
-Gemelo (voraz),3,260,Av. Juárez-Balderas,003,Reforma - Insurgentes,10,17,18,5,26,2.7320001646876335,50.45968874407203,61.70174054875225
+Regla umbral 85/15,1,112,Av. Morelos-Abraham González,085,Rosas Moreno - Sullivan,5,21,21,2,14,,5.0,15.880583561176554
+Regla umbral 80/20,1,112,Av. Morelos-Abraham González,085,Rosas Moreno - Sullivan,5,21,21,2,14,,5.0,15.880583561176554
+Regla umbral 80/20,2,041,Reforma - Av. de la República,255,José Rosas Moreno-Guillermo Prieto,11,23,23,5,33,,27.53653149259445,38.907690649203666
+Regla umbral 80/20,3,029,Reforma - Bucareli,118,Liverpool-Dinamarca,5,28,28,3,17,,50.33879893098294,61.53154014232419
+Regla umbral 75/25,1,112,Av. Morelos-Abraham González,085,Rosas Moreno - Sullivan,5,21,21,2,14,,5.0,15.880583561176554
+Regla umbral 75/25,2,041,Reforma - Av. de la República,255,José Rosas Moreno-Guillermo Prieto,11,23,23,5,33,,27.53653149259445,38.907690649203666
+Regla umbral 75/25,3,029,Reforma - Bucareli,118,Liverpool-Dinamarca,5,28,28,3,17,,50.33879893098294,61.53154014232419
+Regla umbral 70/30,1,112,Av. Morelos-Abraham González,085,Rosas Moreno - Sullivan,5,21,21,2,14,,5.0,15.880583561176554
+Regla umbral 70/30,2,041,Reforma - Av. de la República,255,José Rosas Moreno-Guillermo Prieto,11,23,23,5,33,,27.53653149259445,38.907690649203666
+Regla umbral 70/30,3,029,Reforma - Bucareli,118,Liverpool-Dinamarca,5,28,28,3,17,,50.33879893098294,61.53154014232419
+Gemelo (voraz),1,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,16,28,28,5,33,4.355000285431743,5.0,16.431108281779274
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,107-108,Tolsa-Balderas,15,30,31,25,55,3.751000165939331,25.796356018404587,36.75397209640592
+Gemelo (voraz),3,112,Av. Morelos-Abraham González,085,Rosas Moreno - Sullivan,6,21,21,2,14,3.1960000693798065,45.160652247982114,56.041235809158664
