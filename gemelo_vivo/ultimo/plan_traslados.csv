@@ -1,16 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,085,Rosas Moreno - Sullivan,7,14,14,0,14,,5.0,14.86552097473595
-Regla umbral 90/10,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,20,1,19,,24.178810367168303,33.9800227762652
-Regla umbral 85/15,1,113,General Prim-Versalles,085,Rosas Moreno - Sullivan,7,14,14,0,14,,5.0,14.86552097473595
-Regla umbral 85/15,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,20,1,19,,24.178810367168303,33.9800227762652
-Regla umbral 80/20,1,113,General Prim-Versalles,085,Rosas Moreno - Sullivan,7,14,14,0,14,,5.0,14.86552097473595
-Regla umbral 80/20,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,20,1,19,,24.178810367168303,33.9800227762652
-Regla umbral 75/25,1,113,General Prim-Versalles,085,Rosas Moreno - Sullivan,7,14,14,0,14,,5.0,14.86552097473595
-Regla umbral 75/25,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,20,1,19,,24.178810367168303,33.9800227762652
-Regla umbral 75/25,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,2,7,9,2,33,,45.658553754845094,59.17670313975834
-Regla umbral 70/30,1,113,General Prim-Versalles,085,Rosas Moreno - Sullivan,7,14,14,0,14,,5.0,14.86552097473595
-Regla umbral 70/30,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,20,1,19,,24.178810367168303,33.9800227762652
-Regla umbral 70/30,3,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,2,7,9,2,33,,45.658553754845094,59.17670313975834
-Gemelo (voraz),1,113,General Prim-Versalles,029,Reforma - Bucareli,9,14,14,3,32,3.9210000038146973,5.0,13.471954030986831
-Gemelo (voraz),2,116,Londres-Roma,086,Sullivan-Insurgentes,6,19,20,1,14,2.9900001287460327,23.354789283611026,30.810120076342134
-Gemelo (voraz),3,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,4,7,9,1,19,1.63400000333786,42.70510050085167,54.38363147943157
+Regla umbral 90/10,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,14,14,0,18,,5.0,14.460769394527489
+Regla umbral 90/10,2,116,Londres-Roma,255,José Rosas Moreno-Guillermo Prieto,9,19,20,2,33,,24.26198180362439,34.759466524658485
+Regla umbral 85/15,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,14,14,0,18,,5.0,14.460769394527489
+Regla umbral 85/15,2,116,Londres-Roma,255,José Rosas Moreno-Guillermo Prieto,9,19,20,2,33,,24.26198180362439,34.759466524658485
+Regla umbral 85/15,3,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,2,28,,48.27761590957173,55.50218245711169
+Regla umbral 80/20,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,14,14,0,18,,5.0,14.460769394527489
+Regla umbral 80/20,2,116,Londres-Roma,255,José Rosas Moreno-Guillermo Prieto,9,19,20,2,33,,24.26198180362439,34.759466524658485
+Regla umbral 80/20,3,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,2,28,,48.27761590957173,55.50218245711169
+Regla umbral 75/25,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,14,14,0,18,,5.0,14.460769394527489
+Regla umbral 75/25,2,116,Londres-Roma,255,José Rosas Moreno-Guillermo Prieto,9,19,20,2,33,,24.26198180362439,34.759466524658485
+Regla umbral 75/25,3,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,2,28,,48.27761590957173,55.50218245711169
+Regla umbral 70/30,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,14,14,0,18,,5.0,14.460769394527489
+Regla umbral 70/30,2,116,Londres-Roma,255,José Rosas Moreno-Guillermo Prieto,9,19,20,2,33,,24.26198180362439,34.759466524658485
+Regla umbral 70/30,3,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,2,28,,48.27761590957173,55.50218245711169
+Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,8,14,14,0,18,3.5889999866485596,5.0,14.460769394527489
+Gemelo (voraz),2,116,Londres-Roma,041,Reforma - Av. de la República,9,19,20,2,28,3.0749999284744263,24.26198180362439,34.3346124630655
+Gemelo (voraz),3,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,8,9,3,14,1.303000032901764,41.559179010605455,53.45415943511499
