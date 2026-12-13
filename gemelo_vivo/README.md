@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 13/12/2026 13:44 (hora de Ciudad de México).
+Página actualizada automáticamente el 13/12/2026 13:58 (hora de Ciudad de México).
 
-## Último pronóstico: 13/12 13:43 a 14:43
+## Último pronóstico: 13/12 13:58 a 14:58
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **23.5 °C** · sin lluvia · viento 9 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.99** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.95** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.99** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 28 / 28 | 0.00 | 1.00 | 24-28 |
-| 041 Reforma - Av. de la Repúblic | 25 / 25 | 0.00 | 0.98 | 17-25 |
-| 086 Sullivan-Insurgentes | 0 / 14 | 0.96 | 0.03 | 1-9 |
-| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.85 | 13-19 |
-| 048 Independencia - Azueta | 7 / 8 | 0.09 | 0.83 | 2-8 |
-| 003 Reforma - Insurgentes | 1 / 26 | 0.81 | 0.00 | 0-6 |
-| 555 Ribera de San Cosme - Insurg | 27 / 30 | 0.00 | 0.61 | 20-30 |
-| 010 Reforma - Ramírez | 23 / 26 | 0.00 | 0.56 | 17-26 |
-| 012 Río Lerma - Villalongín | 3 / 13 | 0.41 | 0.02 | 1-8 |
-| 008 Reforma - General Prim | 3 / 17 | 0.36 | 0.00 | 0-7 |
+| 029 Reforma - Bucareli | 28 / 28 | 0.00 | 0.99 | 24-28 |
+| 041 Reforma - Av. de la Repúblic | 25 / 25 | 0.00 | 0.98 | 18-25 |
+| 086 Sullivan-Insurgentes | 0 / 13 | 0.97 | 0.06 | 1-10 |
+| 260 Av. Juárez-Balderas | 17 / 19 | 0.00 | 0.79 | 13-19 |
+| 003 Reforma - Insurgentes | 1 / 26 | 0.78 | 0.00 | 0-6 |
+| 012 Río Lerma - Villalongín | 1 / 13 | 0.76 | 0.01 | 0-7 |
+| 020 Reforma- Río Támesis | 14 / 16 | 0.00 | 0.70 | 9-16 |
+| 270 De la República-Ponciano Arr | 27 / 31 | 0.00 | 0.69 | 24-31 |
+| 010 Reforma - Ramírez | 23 / 26 | 0.00 | 0.62 | 18-26 |
+| 048 Independencia - Azueta | 5 / 8 | 0.12 | 0.62 | 2-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **16 bicis** de 041 (25/25) a 003 (1/26)
-2. Llevar **8 bicis** de 029 (28/28) a 086 (0/14)
-3. Llevar **8 bicis** de 260 (18/19) a 008 (3/17)
+1. Llevar **15 bicis** de 041 (25/25) a 003 (1/26)
+2. Llevar **7 bicis** de 029 (28/28) a 086 (0/13)
+3. Llevar **14 bicis** de 270 (27/31) a 031 (5/35)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1888 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1889 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
