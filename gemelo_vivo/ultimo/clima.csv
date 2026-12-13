@@ -1,6 +1,6 @@
 hora,tipo_dia,fuente,temperatura_c,temp_dif_c,precipitacion_mm,viento_kmh,variable,categoria,factor_retiros,factor_devoluciones
-2026-12-12 20:00,fin de semana,pronosticado,15.55,0.535,0.0,1.85,lluvia,sin lluvia,0.991,0.996
-2026-12-12 20:00,fin de semana,pronosticado,15.55,0.535,0.0,1.85,lluvia previa,seco antes,1.006,1.009
-2026-12-12 20:00,fin de semana,pronosticado,15.55,0.535,0.0,1.85,temperatura,normal (±1 °C),0.977,0.981
-2026-12-12 20:00,fin de semana,pronosticado,15.55,0.535,0.0,1.85,viento,< 5 km/h,0.943,0.954
-2026-12-12 20:00,fin de semana,pronosticado,15.55,0.535,0.0,1.85,efecto total en la hora,,0.918,0.941
+2026-12-12 21:00,fin de semana,pronosticado,14.05,0.273,0.0,1.85,lluvia,sin lluvia,0.991,0.996
+2026-12-12 21:00,fin de semana,pronosticado,14.05,0.273,0.0,1.85,lluvia previa,seco antes,1.006,1.009
+2026-12-12 21:00,fin de semana,pronosticado,14.05,0.273,0.0,1.85,temperatura,normal (±1 °C),0.977,0.981
+2026-12-12 21:00,fin de semana,pronosticado,14.05,0.273,0.0,1.85,viento,< 5 km/h,0.943,0.954
+2026-12-12 21:00,fin de semana,pronosticado,14.05,0.273,0.0,1.85,efecto total en la hora,,0.918,0.941
