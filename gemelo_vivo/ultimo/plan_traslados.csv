@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,116,Londres-Roma,020,Reforma- Río Támesis,9,22,22,0,18,,5.0,12.25200371698139
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,23.613281476706657,33.97807230114233
-Regla umbral 90/10,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,28,,43.14364214963531,52.196940751538285
+Regla umbral 90/10,2,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,26,,18.358883511120172,28.27300243919728
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,14,29,30,0,28,,38.63779326363296,50.01794349455406
 Regla umbral 85/15,1,116,Londres-Roma,020,Reforma- Río Támesis,9,22,22,0,18,,5.0,12.25200371698139
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,23.613281476706657,33.97807230114233
-Regla umbral 85/15,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,28,,43.14364214963531,52.196940751538285
+Regla umbral 85/15,2,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,26,,18.358883511120172,28.27300243919728
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,14,29,30,0,28,,38.63779326363296,50.01794349455406
 Regla umbral 80/20,1,116,Londres-Roma,020,Reforma- Río Támesis,9,22,22,0,18,,5.0,12.25200371698139
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,23.613281476706657,33.97807230114233
-Regla umbral 80/20,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,28,,43.14364214963531,52.196940751538285
+Regla umbral 80/20,2,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,26,,18.358883511120172,28.27300243919728
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,14,29,30,0,28,,38.63779326363296,50.01794349455406
 Regla umbral 75/25,1,116,Londres-Roma,020,Reforma- Río Támesis,9,22,22,0,18,,5.0,12.25200371698139
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,23.613281476706657,33.97807230114233
-Regla umbral 75/25,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,28,,43.14364214963531,52.196940751538285
+Regla umbral 75/25,2,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,26,,18.358883511120172,28.27300243919728
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,14,29,30,0,28,,38.63779326363296,50.01794349455406
 Regla umbral 70/30,1,116,Londres-Roma,020,Reforma- Río Támesis,9,22,22,0,18,,5.0,12.25200371698139
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,23.613281476706657,33.97807230114233
-Regla umbral 70/30,3,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,6,14,15,0,28,,43.14364214963531,52.196940751538285
-Gemelo (voraz),1,116,Londres-Roma,270,De la República-Ponciano Arriaga,15,22,22,0,31,8.160000085830688,5.0,14.745618578077686
-Gemelo (voraz),2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,9,15,17,0,28,4.697000026702881,25.75559509723586,37.14290179261986
-Gemelo (voraz),3,113,General Prim-Versalles,260,Av. Juárez-Balderas,8,14,15,0,20,4.484999895095825,45.82156177962486,55.43129578564647
+Regla umbral 70/30,2,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,26,,18.358883511120172,28.27300243919728
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,14,29,30,0,28,,38.63779326363296,50.01794349455406
+Gemelo (voraz),1,116,Londres-Roma,270,De la República-Ponciano Arriaga,13,22,22,0,31,6.620000123977661,5.0,14.745618578077686
+Gemelo (voraz),2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,7,13,13,0,28,4.187000036239624,24.75365947936228,36.22258524444436
+Gemelo (voraz),3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,9,14,15,1,30,3.942999839782715,44.90124523144936,54.6531745062305
