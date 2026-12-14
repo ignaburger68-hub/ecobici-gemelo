@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,24,,5.0,11.813851355574819
-Regla umbral 90/10,2,029,Reforma - Bucareli,008,Reforma - General Prim,8,29,30,0,17,,19.59780047395095,29.383872736601234
+Regla umbral 90/10,2,029,Reforma - Bucareli,041,Reforma - Av. de la República,12,29,29,0,24,,19.59780047395095,24.873291451362498
 Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,24,,5.0,11.813851355574819
-Regla umbral 85/15,2,029,Reforma - Bucareli,008,Reforma - General Prim,8,29,30,0,17,,19.59780047395095,29.383872736601234
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,11,26,29,0,27,,39.618816953374115,50.094282303891234
+Regla umbral 85/15,2,029,Reforma - Bucareli,041,Reforma - Av. de la República,12,29,29,0,24,,19.59780047395095,24.873291451362498
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,10,24,28,0,24,,32.99482696437224,43.35961778880791
 Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,24,,5.0,11.813851355574819
-Regla umbral 80/20,2,029,Reforma - Bucareli,008,Reforma - General Prim,8,29,30,0,17,,19.59780047395095,29.383872736601234
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,11,26,29,0,27,,39.618816953374115,50.094282303891234
+Regla umbral 80/20,2,029,Reforma - Bucareli,041,Reforma - Av. de la República,12,29,29,0,24,,19.59780047395095,24.873291451362498
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,10,24,28,0,24,,32.99482696437224,43.35961778880791
 Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,24,,5.0,11.813851355574819
-Regla umbral 75/25,2,029,Reforma - Bucareli,008,Reforma - General Prim,8,29,30,0,17,,19.59780047395095,29.383872736601234
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,11,26,29,0,27,,39.618816953374115,50.094282303891234
+Regla umbral 75/25,2,029,Reforma - Bucareli,041,Reforma - Av. de la República,12,29,29,0,24,,19.59780047395095,24.873291451362498
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,10,24,28,0,24,,32.99482696437224,43.35961778880791
 Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,24,,5.0,11.813851355574819
-Regla umbral 70/30,2,029,Reforma - Bucareli,008,Reforma - General Prim,8,29,30,0,17,,19.59780047395095,29.383872736601234
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,11,26,29,0,27,,39.618816953374115,50.094282303891234
-Gemelo (voraz),1,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,15,15,15,1,28,21.613000869750977,5.0,14.751929274781144
-Gemelo (voraz),2,029,Reforma - Bucareli,555,Ribera de San Cosme - Insurgentes Centro,20,29,30,1,30,16.30999994277954,21.97582037862054,31.396942004071576
-Gemelo (voraz),3,117,Londres-Nápoles,260,Av. Juárez-Balderas,14,16,29,1,18,10.91100001335144,44.270113054131784,57.55728511162318
+Regla umbral 70/30,2,029,Reforma - Bucareli,041,Reforma - Av. de la República,12,29,29,0,24,,19.59780047395095,24.873291451362498
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,10,24,28,0,24,,32.99482696437224,43.35961778880791
+Gemelo (voraz),1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,15,15,15,0,24,22.831000328063965,5.0,14.165569848492977
+Gemelo (voraz),2,029,Reforma - Bucareli,450,Ramos Arizpe- Av México Tenochtitlan,20,29,29,1,30,18.578999519348145,21.99762155784149,29.221512661680887
+Gemelo (voraz),3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,17,22,30,3,21,15.3919997215271,42.02637064249967,52.881354790267224
