@@ -1,12 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,3,25,,5.0,11.813851355574819
-Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,3,25,,5.0,11.813851355574819
-Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,3,25,,5.0,11.813851355574819
-Regla umbral 75/25,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,4,28,28,3,14,,19.59780047395095,29.683637488795362
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,5,22,,36.023938456501284,47.49286422158337
-Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,3,25,,5.0,11.813851355574819
-Regla umbral 70/30,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,4,28,28,3,14,,19.59780047395095,29.683637488795362
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,5,22,,36.023938456501284,47.49286422158337
-Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,13,28,28,3,25,2.9350000619888306,5.0,12.783949118376132
-Gemelo (voraz),2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,5,22,1.5470000207424164,21.4199431336519,32.88886889873398
-Gemelo (voraz),3,113,General Prim-Versalles,086,Sullivan-Insurgentes,4,15,15,3,14,1.2809999585151672,41.56752888573898,49.45909550245887
+Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,25,,5.0,11.813851355574819
+Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,25,,5.0,11.813851355574819
+Regla umbral 85/15,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,5,28,28,2,14,,19.59780047395095,29.683637488795362
+Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,25,,5.0,11.813851355574819
+Regla umbral 80/20,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,5,28,28,2,14,,19.59780047395095,29.683637488795362
+Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,25,,5.0,11.813851355574819
+Regla umbral 75/25,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,5,28,28,2,14,,19.59780047395095,29.683637488795362
+Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,2,25,,5.0,11.813851355574819
+Regla umbral 70/30,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,5,28,28,2,14,,19.59780047395095,29.683637488795362
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,13,6,22,,36.023938456501284,47.49286422158337
+Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,13,28,28,2,25,2.6910000443458557,5.0,12.783949118376132
+Gemelo (voraz),2,113,General Prim-Versalles,086,Sullivan-Insurgentes,5,15,15,2,14,1.285999983549118,19.59780047395095,27.489367090670843
+Gemelo (voraz),3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,13,6,22,1.0520000010728836,33.82966805837677,45.29859382345885
