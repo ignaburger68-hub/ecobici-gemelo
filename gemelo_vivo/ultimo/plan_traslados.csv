@@ -3,16 +3,15 @@ Regla umbral 90/10,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,
 Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,7,31,31,1,16,,24.24260262833583,33.19352040852371
 Regla umbral 85/15,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,5.0,14.313289392432353
 Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,7,31,31,1,16,,24.24260262833583,33.19352040852371
-Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,12,30,30,4,33,,43.48617227040849,52.0706418294169
 Regla umbral 80/20,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,5.0,14.313289392432353
 Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,7,31,31,1,16,,24.24260262833583,33.19352040852371
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,12,30,30,4,33,,43.48617227040849,52.0706418294169
+Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,11,24,24,5,33,,42.3057686873989,51.23049107975244
 Regla umbral 75/25,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,5.0,14.313289392432353
 Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,7,31,31,1,16,,24.24260262833583,33.19352040852371
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,12,30,30,4,33,,43.48617227040849,52.0706418294169
+Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,11,24,24,5,33,,42.3057686873989,51.23049107975244
 Regla umbral 70/30,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,5.0,14.313289392432353
 Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,7,31,31,1,16,,24.24260262833583,33.19352040852371
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,12,30,30,4,33,,43.48617227040849,52.0706418294169
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,11,30,30,0,14,6.15500009059906,5.0,14.935788731699715
-Gemelo (voraz),2,029,Reforma - Bucareli,008,Reforma - General Prim,8,27,28,1,16,4.474000334739685,26.57680943212402,36.3628816947743
-Gemelo (voraz),3,020,Reforma- Río Támesis,255,José Rosas Moreno-Guillermo Prieto,10,15,17,4,33,3.117000088095665,42.53367061456701,51.255346377413616
+Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,11,24,24,5,33,,42.3057686873989,51.23049107975244
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,11,30,30,0,14,5.404999852180481,5.0,14.935788731699715
+Gemelo (voraz),2,020,Reforma- Río Támesis,008,Reforma - General Prim,8,15,17,1,16,3.7639999985694885,22.13369514217753,28.30448406197024
+Gemelo (voraz),3,116,Londres-Roma,118,Liverpool-Dinamarca,8,20,20,3,17,2.799999937415123,34.85527078314666,41.17471218164935
