@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 06:08 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 06:22 (hora de Ciudad de México).
 
-## Último pronóstico: 14/12 06:08 a 07:08
+## Último pronóstico: 14/12 06:22 a 07:22
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 27 / 27 | 0.00 | 1.00 | 25-27 |
+| 008 Reforma - General Prim | 0 / 16 | 1.00 | 0.00 | 0-2 |
 | 003 Reforma - Insurgentes | 0 / 26 | 1.00 | 0.00 | 0-2 |
-| 086 Sullivan-Insurgentes | 0 / 14 | 0.99 | 0.00 | 0-3 |
-| 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-2 |
-| 115 Roma-Dinamarca | 0 / 25 | 0.98 | 0.00 | 0-4 |
-| 026 Reforma - Versalles | 0 / 10 | 0.96 | 0.02 | 1-6 |
-| 010 Reforma - Ramírez | 0 / 24 | 0.88 | 0.01 | 2-13 |
-| 256 Gómez Farías-Sadi Carnot | 4 / 18 | 0.66 | 0.00 | 0-6 |
-| 041 Reforma - Av. de la Repúblic | 3 / 22 | 0.55 | 0.00 | 0-5 |
-| 450 Ramos Arizpe- Av México Teno | 30 / 31 | 0.00 | 0.41 | 26-31 |
+| 020 Reforma- Río Támesis | 0 / 16 | 1.00 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 0 / 10 | 0.98 | 0.00 | 0-5 |
+| 010 Reforma - Ramírez | 0 / 24 | 0.98 | 0.00 | 0-8 |
+| 086 Sullivan-Insurgentes | 2 / 14 | 0.94 | 0.00 | 0-3 |
+| 256 Gómez Farías-Sadi Carnot | 4 / 18 | 0.75 | 0.00 | 0-4 |
+| 029 Reforma - Bucareli | 25 / 27 | 0.00 | 0.67 | 22-27 |
+| 555 Ribera de San Cosme - Insurg | 19 / 29 | 0.64 | 0.00 | 0-10 |
+| 115 Roma-Dinamarca | 1 / 25 | 0.59 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **11 bicis** de 029 (27/27) a 086 (0/14)
-2. Llevar **6 bicis** de 012 (9/13) a 008 (0/17)
-3. Llevar **9 bicis** de 450 (30/31) a 256 (4/18)
+1. Llevar **10 bicis** de 029 (25/27) a 086 (2/14)
+2. Llevar **9 bicis** de 450 (30/31) a 555 (19/29)
+3. Llevar **9 bicis** de 113 (14/15) a 256 (4/18)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
