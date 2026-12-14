@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 14:58 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 15:13 (hora de Ciudad de México).
 
-## Último pronóstico: 14/12 14:58 a 15:58
+## Último pronóstico: 14/12 15:12 a 16:12
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **22.9 °C** · sin lluvia · viento 6 km/h · día hábil
 
-El clima multiplica los **retiros por 0.90** y las **devoluciones por 0.94** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.90** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 112 Av. Morelos-Abraham González | 22 / 22 | 0.00 | 0.97 | 16-22 |
-| 020 Reforma- Río Támesis | 0 / 16 | 0.96 | 0.00 | 0-6 |
-| 026 Reforma - Versalles | 11 / 11 | 0.06 | 0.95 | 2-10 |
-| 118 Liverpool-Dinamarca | 17 / 17 | 0.00 | 0.94 | 9-17 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 22 | 0.92 | 0.00 | 0-5 |
-| 010 Reforma - Ramírez | 1 / 24 | 0.91 | 0.00 | 0-6 |
-| 008 Reforma - General Prim | 1 / 17 | 0.89 | 0.00 | 0-4 |
-| 012 Río Lerma - Villalongín | 1 / 13 | 0.85 | 0.00 | 0-5 |
-| 263 Sadi Carnot - Gómez Farias | 2 / 29 | 0.78 | 0.00 | 0-3 |
-| 029 Reforma - Bucareli | 30 / 32 | 0.00 | 0.77 | 25-32 |
+| 008 Reforma - General Prim | 0 / 17 | 1.00 | 0.00 | 0-4 |
+| 112 Av. Morelos-Abraham González | 22 / 22 | 0.00 | 0.97 | 17-22 |
+| 020 Reforma- Río Támesis | 0 / 16 | 0.97 | 0.00 | 0-6 |
+| 029 Reforma - Bucareli | 32 / 32 | 0.00 | 0.95 | 27-32 |
+| 270 De la República-Ponciano Arr | 2 / 32 | 0.84 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 1 / 13 | 0.80 | 0.00 | 0-7 |
+| 118 Liverpool-Dinamarca | 16 / 17 | 0.00 | 0.73 | 9-17 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 23 | 0.72 | 0.00 | 0-7 |
+| 113 General Prim-Versalles | 3 / 14 | 0.70 | 0.01 | 1-8 |
+| 048 Independencia - Azueta | 6 / 8 | 0.09 | 0.70 | 2-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 029 (30/32) a 256 (1/22)
-2. Llevar **10 bicis** de 260 (18/20) a 010 (1/24)
-3. Llevar **10 bicis** de 112 (22/22) a 008 (1/17)
+1. Llevar **19 bicis** de 029 (32/32) a 270 (2/32)
+2. Llevar **11 bicis** de 112 (22/22) a 008 (0/17)
+3. Llevar **8 bicis** de 260 (16/19) a 020 (0/16)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1964 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1965 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
