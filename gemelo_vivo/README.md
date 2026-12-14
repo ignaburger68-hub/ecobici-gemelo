@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 05:54 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 06:08 (hora de Ciudad de México).
 
-## Último pronóstico: 13/12 22:47 a 23:47
+## Último pronóstico: 14/12 06:08 a 07:08
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,35 @@ Página actualizada automáticamente el 14/12/2026 05:54 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**12.3 °C** · sin lluvia · viento 3 km/h · día fin de semana
+**10.4 °C** · sin lluvia · viento 3 km/h · día hábil
 
-El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
-| lluvia | sin lluvia | 0.991 | 0.996 |
-| lluvia previa | seco antes | 1.006 | 1.009 |
-| temperatura | normal (±1 °C) | 0.977 | 0.981 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+| lluvia | sin lluvia | 0.988 | 0.981 |
+| lluvia previa | seco antes | 0.990 | 1.001 |
+| temperatura | más cálido (1 a 3 °C) | 1.019 | 1.036 |
+| viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 041 Reforma - Av. de la Repúblic | 0 / 22 | 0.99 | 0.00 | 0-2 |
-| 113 General Prim-Versalles | 15 / 15 | 0.00 | 0.99 | 13-15 |
-| 020 Reforma- Río Támesis | 16 / 16 | 0.00 | 0.98 | 12-16 |
-| 026 Reforma - Versalles | 1 / 11 | 0.75 | 0.00 | 0-1 |
-| 086 Sullivan-Insurgentes | 2 / 14 | 0.44 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 2 / 24 | 0.35 | 0.00 | 0-4 |
-| 085 Rosas Moreno - Sullivan | 12 / 14 | 0.00 | 0.33 | 10-14 |
-| 450 Ramos Arizpe- Av México Teno | 28 / 30 | 0.00 | 0.32 | 26-30 |
-| 029 Reforma - Bucareli | 24 / 27 | 0.00 | 0.13 | 22-26 |
-| 116 Londres-Roma | 18 / 20 | 0.00 | 0.12 | 14-19 |
+| 029 Reforma - Bucareli | 27 / 27 | 0.00 | 1.00 | 25-27 |
+| 003 Reforma - Insurgentes | 0 / 26 | 1.00 | 0.00 | 0-2 |
+| 086 Sullivan-Insurgentes | 0 / 14 | 0.99 | 0.00 | 0-3 |
+| 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-2 |
+| 115 Roma-Dinamarca | 0 / 25 | 0.98 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 0 / 10 | 0.96 | 0.02 | 1-6 |
+| 010 Reforma - Ramírez | 0 / 24 | 0.88 | 0.01 | 2-13 |
+| 256 Gómez Farías-Sadi Carnot | 4 / 18 | 0.66 | 0.00 | 0-6 |
+| 041 Reforma - Av. de la Repúblic | 3 / 22 | 0.55 | 0.00 | 0-5 |
+| 450 Ramos Arizpe- Av México Teno | 30 / 31 | 0.00 | 0.41 | 26-31 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 113 (15/15) a 041 (0/22)
-2. Llevar **6 bicis** de 020 (16/16) a 026 (1/11)
-3. Llevar **6 bicis** de 450 (28/30) a 086 (2/14)
+1. Llevar **11 bicis** de 029 (27/27) a 086 (0/14)
+2. Llevar **6 bicis** de 012 (9/13) a 008 (0/17)
+3. Llevar **9 bicis** de 450 (30/31) a 256 (4/18)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
