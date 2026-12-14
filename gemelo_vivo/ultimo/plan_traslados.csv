@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,7,16,17,0,24,,5.0,13.9645068097754
-Regla umbral 90/10,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,30,,21.748455928151532,31.63907157054414
-Regla umbral 90/10,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,11,12,0,28,,38.38470225037064,49.85362801545272
-Regla umbral 85/15,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,7,16,17,0,24,,5.0,13.9645068097754
-Regla umbral 85/15,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,30,,21.748455928151532,31.63907157054414
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,11,12,0,28,,38.38470225037064,49.85362801545272
-Regla umbral 80/20,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,7,16,17,0,24,,5.0,13.9645068097754
-Regla umbral 80/20,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,30,,21.748455928151532,31.63907157054414
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,11,12,0,28,,38.38470225037064,49.85362801545272
-Regla umbral 75/25,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,7,16,17,0,24,,5.0,13.9645068097754
-Regla umbral 75/25,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,30,,21.748455928151532,31.63907157054414
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,11,12,0,28,,38.38470225037064,49.85362801545272
-Regla umbral 70/30,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,7,16,17,0,24,,5.0,13.9645068097754
-Regla umbral 70/30,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,14,30,32,0,30,,21.748455928151532,31.63907157054414
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,11,12,0,28,,38.38470225037064,49.85362801545272
-Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,17,30,32,0,24,10.565999984741211,5.0,12.783949118376132
-Gemelo (voraz),2,116,Londres-Roma,041,Reforma - Av. de la República,13,20,22,0,28,8.392000198364258,20.481337051822578,30.55396771126368
-Gemelo (voraz),3,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,16,17,0,29,6.43999981880188,41.94127440664768,52.20759046542109
+Regla umbral 90/10,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
+Regla umbral 90/10,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
+Regla umbral 90/10,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
+Regla umbral 85/15,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
+Regla umbral 85/15,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
+Regla umbral 85/15,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
+Regla umbral 80/20,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
+Regla umbral 80/20,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
+Regla umbral 80/20,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
+Regla umbral 75/25,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
+Regla umbral 75/25,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
+Regla umbral 75/25,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
+Regla umbral 70/30,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
+Regla umbral 70/30,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
+Regla umbral 70/30,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
+Gemelo (voraz),1,029,Reforma - Bucareli,041,Reforma - Av. de la República,17,31,32,1,27,7.468000173568726,5.0,10.275490977411547
+Gemelo (voraz),2,119,Turín-Abraham González,003,Reforma - Insurgentes,15,27,29,0,30,6.0929999351501465,21.0138090634095,29.202100588783665
+Gemelo (voraz),3,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,17,17,0,17,5.418999910354614,36.79144401014466,44.22645923908536
