@@ -1,9 +1,8 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,15,15,3,18,,5.0,14.609734006021608
-Regla umbral 75/25,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,15,15,3,18,,5.0,14.609734006021608
-Regla umbral 75/25,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,4,28,28,3,14,,20.994418120979596,31.080255135824004
-Regla umbral 70/30,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,15,15,3,18,,5.0,14.609734006021608
-Regla umbral 70/30,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,4,28,28,3,14,,20.994418120979596,31.080255135824004
-Gemelo (voraz),1,029,Reforma - Bucareli,107-108,Tolsa-Balderas,15,28,28,20,53,4.061000347137451,5.0,14.43647390753322
-Gemelo (voraz),2,270,De la República-Ponciano Arriaga,260,Av. Juárez-Balderas,6,30,31,3,18,2.0160000324249268,25.39408998553455,33.81371580966414
-Gemelo (voraz),3,026,Reforma - Versalles,086,Sullivan-Insurgentes,4,9,11,3,14,1.515999972820282,43.04695269903936,50.36312174208405
+Regla umbral 75/25,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,4,15,15,3,14,,5.0,12.891566616719892
+Regla umbral 70/30,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,4,15,15,3,14,,5.0,12.891566616719892
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,5,31,31,6,22,,21.739424855268403,28.82426680494937
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,010,Reforma - Ramírez,5,13,13,7,24,,40.29319257003145,48.92918658530722
+Gemelo (voraz),1,029,Reforma - Bucareli,107-108,Tolsa-Balderas,16,27,28,18,53,3.569999933242798,5.0,14.43647390753322
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,10,31,31,13,27,3.050000036135316,25.39408998553455,32.896573528033564
+Gemelo (voraz),3,026,Reforma - Versalles,255,José Rosas Moreno-Guillermo Prieto,6,10,11,16,33,2.1590001583099365,40.72908109925457,50.29632797345012
