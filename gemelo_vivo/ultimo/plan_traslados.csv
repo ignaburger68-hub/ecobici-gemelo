@@ -1,13 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,260,Av. Juárez-Balderas,8,28,28,0,16,,5.0,11.384684114957984
-Regla umbral 85/15,1,029,Reforma - Bucareli,260,Av. Juárez-Balderas,8,28,28,0,16,,5.0,11.384684114957984
-Regla umbral 80/20,1,029,Reforma - Bucareli,260,Av. Juárez-Balderas,8,28,28,0,16,,5.0,11.384684114957984
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,4,31,31,2,13,,19.804309939087574,28.652168177636085
-Regla umbral 75/25,1,029,Reforma - Bucareli,260,Av. Juárez-Balderas,8,28,28,0,16,,5.0,11.384684114957984
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,4,31,31,2,13,,19.804309939087574,28.652168177636085
-Regla umbral 70/30,1,029,Reforma - Bucareli,260,Av. Juárez-Balderas,8,28,28,0,16,,5.0,11.384684114957984
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,4,31,31,2,13,,19.804309939087574,28.652168177636085
-Regla umbral 70/30,3,048,Independencia - Azueta,041,Reforma - Av. de la República,4,8,8,6,22,,40.54714860214562,47.771715149685576
-Gemelo (voraz),1,029,Reforma - Bucareli,260,Av. Juárez-Balderas,8,28,28,0,16,5.800999999046326,5.0,11.384684114957984
-Gemelo (voraz),2,270,De la República-Ponciano Arriaga,107-108,Tolsa-Balderas,15,31,31,16,54,2.546999931335449,19.804309939087574,30.761926017088904
-Gemelo (voraz),3,012,Río Lerma - Villalongín,086,Sullivan-Insurgentes,5,13,13,2,13,2.4739998430013657,42.973124781299205,49.31342574900513
+Regla umbral 80/20,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,15,15,3,18,,5.0,14.609734006021608
+Regla umbral 75/25,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,15,15,3,18,,5.0,14.609734006021608
+Regla umbral 75/25,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,4,28,28,3,14,,20.994418120979596,31.080255135824004
+Regla umbral 70/30,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,15,15,3,18,,5.0,14.609734006021608
+Regla umbral 70/30,2,029,Reforma - Bucareli,086,Sullivan-Insurgentes,4,28,28,3,14,,20.994418120979596,31.080255135824004
+Gemelo (voraz),1,029,Reforma - Bucareli,107-108,Tolsa-Balderas,15,28,28,20,53,4.061000347137451,5.0,14.43647390753322
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,260,Av. Juárez-Balderas,6,30,31,3,18,2.0160000324249268,25.39408998553455,33.81371580966414
+Gemelo (voraz),3,026,Reforma - Versalles,086,Sullivan-Insurgentes,4,9,11,3,14,1.515999972820282,43.04695269903936,50.36312174208405
