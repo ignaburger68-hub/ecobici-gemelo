@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,008,Reforma - General Prim,8,33,33,0,17,,5.0,15.292651861884782
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,1,23,,26.412747150225538,35.56870860626918
-Regla umbral 90/10,3,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,2,22,,44.533215416044584,51.334335741650136
-Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,008,Reforma - General Prim,8,33,33,0,17,,5.0,15.292651861884782
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,1,23,,26.412747150225538,35.56870860626918
-Regla umbral 85/15,3,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,2,22,,44.533215416044584,51.334335741650136
-Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,008,Reforma - General Prim,8,33,33,0,17,,5.0,15.292651861884782
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,1,23,,26.412747150225538,35.56870860626918
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,2,22,,44.533215416044584,51.334335741650136
-Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,008,Reforma - General Prim,8,33,33,0,17,,5.0,15.292651861884782
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,1,23,,26.412747150225538,35.56870860626918
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,2,22,,44.533215416044584,51.334335741650136
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,008,Reforma - General Prim,8,33,33,0,17,,5.0,15.292651861884782
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,20,20,1,23,,26.412747150225538,35.56870860626918
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,2,22,,44.533215416044584,51.334335741650136
-Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,17,20,20,2,22,15.447000503540039,5.0,17.18093782808019
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,17,33,33,1,23,13.499999761581421,28.42730775248197,37.39014117444756
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,11,30,30,0,17,8.312000036239624,45.633226883527456,55.840247075514654
+Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,32,32,0,17,,5.0,13.950917780187877
+Regla umbral 90/10,2,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,32,32,0,12,,23.73699004283816,35.378010743262465
+Regla umbral 90/10,3,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,14,14,2,22,,42.35408136295235,48.83248465079913
+Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,32,32,0,17,,5.0,13.950917780187877
+Regla umbral 85/15,2,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,32,32,0,12,,23.73699004283816,35.378010743262465
+Regla umbral 85/15,3,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,14,14,2,22,,42.35408136295235,48.83248465079913
+Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,32,32,0,17,,5.0,13.950917780187877
+Regla umbral 80/20,2,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,32,32,0,12,,23.73699004283816,35.378010743262465
+Regla umbral 80/20,3,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,14,14,2,22,,42.35408136295235,48.83248465079913
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,32,32,0,17,,5.0,13.950917780187877
+Regla umbral 75/25,2,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,32,32,0,12,,23.73699004283816,35.378010743262465
+Regla umbral 75/25,3,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,14,14,2,22,,42.35408136295235,48.83248465079913
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,32,32,0,17,,5.0,13.950917780187877
+Regla umbral 70/30,2,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,32,32,0,12,,23.73699004283816,35.378010743262465
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,14,14,2,22,,42.35408136295235,48.83248465079913
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,16,33,33,2,22,15.043000221252441,5.0,16.24636992440178
+Gemelo (voraz),2,260,Av. Juárez-Balderas,008,Reforma - General Prim,13,20,20,0,17,12.134000301361084,28.42730775248197,39.54740304082273
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,14,30,30,3,23,10.210999846458435,49.75442323280993,57.997508941889826

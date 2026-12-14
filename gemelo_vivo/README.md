@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 17:35 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 17:50 (hora de Ciudad de México).
 
-## Último pronóstico: 14/12 17:35 a 18:35
+## Último pronóstico: 14/12 17:49 a 18:49
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **19.6 °C** · sin lluvia · viento 4 km/h · día hábil
 
-El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 1.00 | 17-20 |
-| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 1.00 | 28-30 |
-| 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 1.00 | 31-33 |
-| 048 Independencia - Azueta | 7 / 7 | 0.04 | 1.00 | 4-7 |
-| 029 Reforma - Bucareli | 31 / 32 | 0.00 | 0.98 | 26-32 |
-| 118 Liverpool-Dinamarca | 17 / 17 | 0.00 | 0.98 | 10-17 |
+| 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 1.00 | 30-33 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 1.00 | 19-20 |
+| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 1.00 | 29-30 |
+| 048 Independencia - Azueta | 7 / 7 | 0.06 | 0.99 | 3-7 |
+| 086 Sullivan-Insurgentes | 14 / 14 | 0.02 | 0.99 | 5-14 |
+| 270 De la República-Ponciano Arr | 32 / 32 | 0.00 | 0.99 | 28-32 |
+| 029 Reforma - Bucareli | 32 / 32 | 0.00 | 0.99 | 27-32 |
 | 008 Reforma - General Prim | 0 / 17 | 0.96 | 0.00 | 0-7 |
-| 086 Sullivan-Insurgentes | 12 / 14 | 0.01 | 0.95 | 6-13 |
-| 112 Av. Morelos-Abraham González | 20 / 21 | 0.00 | 0.93 | 16-21 |
-| 116 Londres-Roma | 20 / 23 | 0.00 | 0.89 | 17-23 |
+| 085 Rosas Moreno - Sullivan | 0 / 12 | 0.96 | 0.04 | 0-8 |
+| 259 Tómas Alva Edison-Ponciano A | 26 / 27 | 0.00 | 0.95 | 25-27 |
 
 ### Plan recomendado del camión
 
-1. Llevar **17 bicis** de 260 (20/20) a 115 (2/22)
-2. Llevar **17 bicis** de 555 (33/33) a 010 (1/23)
-3. Llevar **11 bicis** de 450 (30/30) a 008 (0/17)
+1. Llevar **16 bicis** de 555 (33/33) a 115 (2/22)
+2. Llevar **13 bicis** de 260 (20/20) a 008 (0/17)
+3. Llevar **14 bicis** de 450 (30/30) a 010 (3/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1975 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1976 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
