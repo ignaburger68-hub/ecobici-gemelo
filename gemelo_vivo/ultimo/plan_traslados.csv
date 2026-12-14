@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
-Regla umbral 90/10,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
-Regla umbral 90/10,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
-Regla umbral 85/15,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
-Regla umbral 85/15,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
-Regla umbral 85/15,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
-Regla umbral 80/20,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
-Regla umbral 80/20,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
-Regla umbral 80/20,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
-Regla umbral 75/25,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
-Regla umbral 75/25,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
-Regla umbral 75/25,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
-Regla umbral 70/30,1,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,17,0,30,,5.0,12.589343421360994
-Regla umbral 70/30,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,14,31,32,0,29,,22.479959063753604,31.97917078422968
-Regla umbral 70/30,3,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,22,23,0,17,,41.940391066674096,50.72001580589101
-Gemelo (voraz),1,029,Reforma - Bucareli,041,Reforma - Av. de la República,17,31,32,1,27,7.468000173568726,5.0,10.275490977411547
-Gemelo (voraz),2,119,Turín-Abraham González,003,Reforma - Insurgentes,15,27,29,0,30,6.0929999351501465,21.0138090634095,29.202100588783665
-Gemelo (voraz),3,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,17,17,0,17,5.418999910354614,36.79144401014466,44.22645923908536
+Regla umbral 90/10,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,8,32,32,0,17,,5.0,15.923747289169713
+Regla umbral 90/10,2,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,32,,24.70337202838663,36.20721137795313
+Regla umbral 90/10,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,7,16,17,1,30,,47.31210472191354,54.901448143274536
+Regla umbral 85/15,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,8,32,32,0,17,,5.0,15.923747289169713
+Regla umbral 85/15,2,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,32,,24.70337202838663,36.20721137795313
+Regla umbral 85/15,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,7,16,17,1,30,,47.31210472191354,54.901448143274536
+Regla umbral 80/20,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,8,32,32,0,17,,5.0,15.923747289169713
+Regla umbral 80/20,2,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,32,,24.70337202838663,36.20721137795313
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,7,16,17,1,30,,47.31210472191354,54.901448143274536
+Regla umbral 75/25,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,8,32,32,0,17,,5.0,15.923747289169713
+Regla umbral 75/25,2,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,32,,24.70337202838663,36.20721137795313
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,7,16,17,1,30,,47.31210472191354,54.901448143274536
+Regla umbral 70/30,1,029,Reforma - Bucareli,020,Reforma- Río Támesis,8,32,32,0,17,,5.0,15.923747289169713
+Regla umbral 70/30,2,114,Lucerna-Abraham González,255,José Rosas Moreno-Guillermo Prieto,10,22,23,0,32,,24.70337202838663,36.20721137795313
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,7,16,17,1,30,,47.31210472191354,54.901448143274536
+Gemelo (voraz),1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,15,32,32,2,23,8.64799976348877,5.0,14.57684738457398
+Gemelo (voraz),2,119,Turín-Abraham González,010,Reforma - Ramírez,14,27,29,2,24,7.169999837875366,25.70271593506917,34.515833953369686
+Gemelo (voraz),3,116,Londres-Roma,020,Reforma- Río Támesis,9,19,23,0,17,3.7619999647140503,42.213221886816136,49.46522560379753
