@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 17:07 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 17:21 (hora de Ciudad de México).
 
-## Último pronóstico: 14/12 17:07 a 18:07
+## Último pronóstico: 14/12 17:21 a 18:21
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **20.8 °C** · sin lluvia · viento 7 km/h · día hábil
 
-El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.90** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 32 / 32 | 0.00 | 0.99 | 29-32 |
-| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.99 | 18-20 |
-| 008 Reforma - General Prim | 0 / 17 | 0.98 | 0.00 | 0-7 |
-| 118 Liverpool-Dinamarca | 17 / 17 | 0.00 | 0.98 | 11-17 |
-| 086 Sullivan-Insurgentes | 13 / 14 | 0.00 | 0.97 | 11-14 |
-| 048 Independencia - Azueta | 6 / 7 | 0.03 | 0.93 | 3-7 |
-| 555 Ribera de San Cosme - Insurg | 30 / 33 | 0.00 | 0.90 | 28-33 |
-| 010 Reforma - Ramírez | 2 / 22 | 0.81 | 0.00 | 0-7 |
-| 098 Emilio Dondé-Av. Balderas | 27 / 29 | 0.00 | 0.72 | 24-29 |
-| 115 Roma-Dinamarca | 5 / 22 | 0.55 | 0.00 | 0-9 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 1.00 | 17-20 |
+| 029 Reforma - Bucareli | 32 / 32 | 0.00 | 1.00 | 25-32 |
+| 048 Independencia - Azueta | 7 / 7 | 0.02 | 1.00 | 3-7 |
+| 086 Sullivan-Insurgentes | 13 / 14 | 0.00 | 0.99 | 9-14 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.96 | 27-30 |
+| 555 Ribera de San Cosme - Insurg | 30 / 33 | 0.00 | 0.94 | 27-33 |
+| 010 Reforma - Ramírez | 1 / 23 | 0.90 | 0.00 | 0-6 |
+| 098 Emilio Dondé-Av. Balderas | 28 / 29 | 0.00 | 0.89 | 25-29 |
+| 112 Av. Morelos-Abraham González | 20 / 21 | 0.00 | 0.83 | 16-21 |
+| 116 Londres-Roma | 19 / 23 | 0.00 | 0.81 | 16-23 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 260 (18/20) a 010 (2/22)
-2. Llevar **13 bicis** de 029 (32/32) a 008 (0/17)
-3. Llevar **11 bicis** de 086 (13/14) a 115 (5/22)
+1. Llevar **17 bicis** de 260 (20/20) a 010 (1/23)
+2. Llevar **14 bicis** de 029 (32/32) a 115 (2/22)
+3. Llevar **20 bicis** de 555 (30/33) a 107-108 (14/53)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1973 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1974 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
