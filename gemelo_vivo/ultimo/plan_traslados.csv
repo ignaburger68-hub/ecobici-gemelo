@@ -3,13 +3,13 @@ Regla umbral 90/10,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,
 Regla umbral 85/15,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,5.0,14.313289392432353
 Regla umbral 80/20,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,5.0,14.313289392432353
 Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,4,31,31,2,13,,24.24260262833583,34.250643529620426
-Regla umbral 80/20,3,029,Reforma - Bucareli,260,Av. Juárez-Balderas,5,27,27,3,16,,45.657997748737955,52.04268186369594
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,255,José Rosas Moreno-Guillermo Prieto,11,31,31,5,32,,45.49501576561944,55.7889192047233
 Regla umbral 75/25,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,5.0,14.313289392432353
 Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,4,31,31,2,13,,24.24260262833583,34.250643529620426
-Regla umbral 75/25,3,029,Reforma - Bucareli,260,Av. Juárez-Balderas,5,27,27,3,16,,45.657997748737955,52.04268186369594
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,255,José Rosas Moreno-Guillermo Prieto,11,31,31,5,32,,45.49501576561944,55.7889192047233
 Regla umbral 70/30,1,116,Londres-Roma,085,Rosas Moreno - Sullivan,7,20,20,0,14,,5.0,14.313289392432353
 Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,4,31,31,2,13,,24.24260262833583,34.250643529620426
-Regla umbral 70/30,3,029,Reforma - Bucareli,260,Av. Juárez-Balderas,5,27,27,3,16,,45.657997748737955,52.04268186369594
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,11,30,30,0,14,5.5659995675086975,5.0,14.935788731699715
-Gemelo (voraz),2,029,Reforma - Bucareli,107-108,Tolsa-Balderas,16,27,27,17,54,4.506999969482422,26.57680943212402,36.013283339657235
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,107-108,Tolsa-Balderas,15,31,31,17,54,3.187999818706885,46.970899417658565,57.928515495659894
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,255,José Rosas Moreno-Guillermo Prieto,11,31,31,5,32,,45.49501576561944,55.7889192047233
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,10,29,30,0,14,4.997999608516693,5.0,14.935788731699715
+Gemelo (voraz),2,029,Reforma - Bucareli,107-108,Tolsa-Balderas,16,27,28,15,54,4.122000217437744,26.57680943212402,36.013283339657235
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,107-108,Tolsa-Balderas,15,31,31,15,54,3.8420000076293945,46.970899417658565,57.928515495659894
