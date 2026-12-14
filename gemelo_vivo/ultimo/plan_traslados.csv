@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,19,20,0,14,,5.0,14.609734006021608
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,15,16,0,17,,22.34207182887756,29.70420191421248
-Regla umbral 90/10,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,37.34054974577549,47.70398149637728
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,19,20,0,14,,5.0,14.609734006021608
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,15,16,0,17,,22.34207182887756,29.70420191421248
-Regla umbral 85/15,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,37.34054974577549,47.70398149637728
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,19,20,0,14,,5.0,14.609734006021608
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,15,16,0,17,,22.34207182887756,29.70420191421248
-Regla umbral 80/20,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,37.34054974577549,47.70398149637728
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,19,20,0,14,,5.0,14.609734006021608
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,15,16,0,17,,22.34207182887756,29.70420191421248
-Regla umbral 75/25,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,37.34054974577549,47.70398149637728
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,113,General Prim-Versalles,7,19,20,0,14,,5.0,14.609734006021608
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,15,16,0,17,,22.34207182887756,29.70420191421248
-Regla umbral 70/30,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,37.34054974577549,47.70398149637728
-Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,12,19,20,1,21,8.312000274658203,5.0,17.18093782808019
-Gemelo (voraz),2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,8,15,16,0,32,5.097999930381775,23.98205815368574,34.992034672843914
-Gemelo (voraz),3,119,Turín-Abraham González,010,Reforma - Ramírez,11,23,27,2,24,3.4440000653266907,45.8031816146343,54.61629963293482
+Regla umbral 90/10,1,048,Independencia - Azueta,010,Reforma - Ramírez,3,7,7,0,24,,5.0,14.624981443743394
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,20,20,0,17,,23.78094289978704,34.9010381881278
+Regla umbral 90/10,3,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,16,17,0,29,,42.26316827346272,52.52948433223613
+Regla umbral 85/15,1,048,Independencia - Azueta,010,Reforma - Ramírez,3,7,7,0,24,,5.0,14.624981443743394
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,20,20,0,17,,23.78094289978704,34.9010381881278
+Regla umbral 85/15,3,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,16,17,0,29,,42.26316827346272,52.52948433223613
+Regla umbral 80/20,1,048,Independencia - Azueta,010,Reforma - Ramírez,3,7,7,0,24,,5.0,14.624981443743394
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,20,20,0,17,,23.78094289978704,34.9010381881278
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,16,17,0,29,,42.26316827346272,52.52948433223613
+Regla umbral 75/25,1,048,Independencia - Azueta,010,Reforma - Ramírez,3,7,7,0,24,,5.0,14.624981443743394
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,20,20,0,17,,23.78094289978704,34.9010381881278
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,16,17,0,29,,42.26316827346272,52.52948433223613
+Regla umbral 70/30,1,048,Independencia - Azueta,010,Reforma - Ramírez,3,7,7,0,24,,5.0,14.624981443743394
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,20,20,0,17,,23.78094289978704,34.9010381881278
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,7,16,17,0,29,,42.26316827346272,52.52948433223613
+Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,14,20,20,0,24,10.535000324249268,5.0,14.155961456043645
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,12,27,33,2,21,6.256999969482422,23.118794878009233,34.365164802411016
+Gemelo (voraz),3,086,Sullivan-Insurgentes,008,Reforma - General Prim,7,8,13,0,17,5.288000106811523,40.8435680902578,46.75436180338461
