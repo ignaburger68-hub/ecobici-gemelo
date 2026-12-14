@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 06:22 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 06:36 (hora de Ciudad de México).
 
-## Último pronóstico: 14/12 06:22 a 07:22
+## Último pronóstico: 14/12 06:36 a 07:36
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 14/12/2026 06:22 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**10.4 °C** · sin lluvia · viento 3 km/h · día hábil
+**11.0 °C** · sin lluvia · viento 3 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 008 Reforma - General Prim | 0 / 16 | 1.00 | 0.00 | 0-2 |
+| 086 Sullivan-Insurgentes | 0 / 14 | 1.00 | 0.00 | 0-3 |
 | 003 Reforma - Insurgentes | 0 / 26 | 1.00 | 0.00 | 0-2 |
-| 020 Reforma- Río Támesis | 0 / 16 | 1.00 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 0 / 10 | 0.98 | 0.00 | 0-5 |
-| 010 Reforma - Ramírez | 0 / 24 | 0.98 | 0.00 | 0-8 |
-| 086 Sullivan-Insurgentes | 2 / 14 | 0.94 | 0.00 | 0-3 |
-| 256 Gómez Farías-Sadi Carnot | 4 / 18 | 0.75 | 0.00 | 0-4 |
-| 029 Reforma - Bucareli | 25 / 27 | 0.00 | 0.67 | 22-27 |
-| 555 Ribera de San Cosme - Insurg | 19 / 29 | 0.64 | 0.00 | 0-10 |
-| 115 Roma-Dinamarca | 1 / 25 | 0.59 | 0.00 | 0-5 |
+| 008 Reforma - General Prim | 0 / 17 | 1.00 | 0.00 | 0-3 |
+| 115 Roma-Dinamarca | 0 / 25 | 0.98 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 0 / 24 | 0.98 | 0.00 | 0-5 |
+| 020 Reforma- Río Támesis | 1 / 16 | 0.80 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 3 / 22 | 0.76 | 0.00 | 0-3 |
+| 029 Reforma - Bucareli | 25 / 27 | 0.00 | 0.73 | 21-27 |
+| 270 De la República-Ponciano Arr | 2 / 30 | 0.71 | 0.00 | 0-4 |
+| 256 Gómez Farías-Sadi Carnot | 5 / 18 | 0.66 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 029 (25/27) a 086 (2/14)
-2. Llevar **9 bicis** de 450 (30/31) a 555 (19/29)
-3. Llevar **9 bicis** de 113 (14/15) a 256 (4/18)
+1. Llevar **13 bicis** de 029 (25/27) a 086 (0/14)
+2. Llevar **8 bicis** de 113 (14/15) a 555 (19/27)
+3. Llevar **12 bicis** de 450 (28/30) a 010 (0/24)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
