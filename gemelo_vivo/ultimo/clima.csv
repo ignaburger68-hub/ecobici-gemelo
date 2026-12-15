@@ -3,4 +3,4 @@ hora,tipo_dia,fuente,temperatura_c,temp_dif_c,precipitacion_mm,viento_kmh,variab
 2026-12-15 11:00,hábil,pronosticado,18.6,0.9,0.0,5.95,lluvia previa,seco antes,0.99,1.001
 2026-12-15 11:00,hábil,pronosticado,18.6,0.9,0.0,5.95,temperatura,normal (±1 °C),0.944,0.951
 2026-12-15 11:00,hábil,pronosticado,18.6,0.9,0.0,5.95,viento,5-10 km/h,0.872,0.905
-2026-12-15 11:00,hábil,pronosticado,18.6,0.9,0.0,5.95,efecto total en la hora,,0.85,0.884
+2026-12-15 11:00,hábil,pronosticado,18.6,0.9,0.0,5.95,efecto total en la hora,,0.805,0.845

@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 15/12/2026 10:59 (hora de Ciudad de México).
+Página actualizada automáticamente el 15/12/2026 11:14 (hora de Ciudad de México).
 
-## Último pronóstico: 15/12 10:59 a 11:59
+## Último pronóstico: 15/12 11:13 a 12:13
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **18.6 °C** · sin lluvia · viento 6 km/h · día hábil
 
-El clima multiplica los **retiros por 0.85** y las **devoluciones por 0.88** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.85** y las **devoluciones por 0.88** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 118 Liverpool-Dinamarca | 18 / 18 | 0.00 | 0.99 | 14-18 |
 | 041 Reforma - Av. de la Repúblic | 0 / 27 | 0.99 | 0.00 | 0-4 |
 | 270 De la República-Ponciano Arr | 0 / 32 | 0.99 | 0.00 | 0-4 |
-| 115 Roma-Dinamarca | 25 / 25 | 0.00 | 0.97 | 18-25 |
-| 117 Londres-Nápoles | 27 / 28 | 0.00 | 0.90 | 23-28 |
-| 113 General Prim-Versalles | 12 / 13 | 0.00 | 0.83 | 8-13 |
-| 259 Tómas Alva Edison-Ponciano A | 1 / 27 | 0.71 | 0.00 | 0-4 |
-| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.67 | 0.00 | 0-3 |
-| 450 Ramos Arizpe- Av México Teno | 2 / 31 | 0.67 | 0.00 | 0-3 |
-| 260 Av. Juárez-Balderas | 2 / 21 | 0.65 | 0.00 | 1-7 |
+| 118 Liverpool-Dinamarca | 18 / 18 | 0.00 | 0.98 | 13-18 |
+| 117 Londres-Nápoles | 28 / 28 | 0.00 | 0.98 | 24-28 |
+| 115 Roma-Dinamarca | 25 / 25 | 0.00 | 0.96 | 18-25 |
+| 450 Ramos Arizpe- Av México Teno | 1 / 31 | 0.92 | 0.00 | 0-2 |
+| 113 General Prim-Versalles | 12 / 13 | 0.00 | 0.81 | 8-13 |
+| 086 Sullivan-Insurgentes | 1 / 14 | 0.80 | 0.00 | 0-5 |
+| 259 Tómas Alva Edison-Ponciano A | 1 / 27 | 0.77 | 0.00 | 0-4 |
+| 260 Av. Juárez-Balderas | 2 / 21 | 0.69 | 0.00 | 0-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 118 (18/18) a 270 (0/32)
-2. Llevar **18 bicis** de 117 (27/28) a 041 (0/27)
-3. Llevar **7 bicis** de 113 (12/13) a 260 (2/21)
+1. Llevar **18 bicis** de 117 (28/28) a 270 (0/32)
+2. Llevar **10 bicis** de 118 (18/18) a 041 (0/27)
+3. Llevar **12 bicis** de 115 (25/25) a 450 (1/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2018 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2019 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
