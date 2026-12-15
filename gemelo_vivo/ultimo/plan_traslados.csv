@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,010,Reforma - Ramírez,114,Lucerna-Abraham González,11,23,23,0,23,,5.0,12.699514271567278
-Regla umbral 90/10,2,112,Av. Morelos-Abraham González,020,Reforma- Río Támesis,8,20,20,0,16,,20.140749731334047,29.925044740371337
-Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,15,32,32,0,31,,39.80389772206466,51.31038958477696
-Regla umbral 85/15,1,010,Reforma - Ramírez,114,Lucerna-Abraham González,11,23,23,0,23,,5.0,12.699514271567278
-Regla umbral 85/15,2,112,Av. Morelos-Abraham González,020,Reforma- Río Támesis,8,20,20,0,16,,20.140749731334047,29.925044740371337
-Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,15,32,32,0,31,,39.80389772206466,51.31038958477696
-Regla umbral 80/20,1,010,Reforma - Ramírez,114,Lucerna-Abraham González,11,23,23,0,23,,5.0,12.699514271567278
-Regla umbral 80/20,2,112,Av. Morelos-Abraham González,020,Reforma- Río Támesis,8,20,20,0,16,,20.140749731334047,29.925044740371337
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,15,32,32,0,31,,39.80389772206466,51.31038958477696
-Regla umbral 75/25,1,010,Reforma - Ramírez,114,Lucerna-Abraham González,11,23,23,0,23,,5.0,12.699514271567278
-Regla umbral 75/25,2,112,Av. Morelos-Abraham González,020,Reforma- Río Támesis,8,20,20,0,16,,20.140749731334047,29.925044740371337
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,15,32,32,0,31,,39.80389772206466,51.31038958477696
-Regla umbral 70/30,1,010,Reforma - Ramírez,114,Lucerna-Abraham González,11,23,23,0,23,,5.0,12.699514271567278
-Regla umbral 70/30,2,112,Av. Morelos-Abraham González,020,Reforma- Río Támesis,8,20,20,0,16,,20.140749731334047,29.925044740371337
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,15,32,32,0,31,,39.80389772206466,51.31038958477696
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,20,33,33,0,23,18.656999588012695,5.0,16.638802872525986
-Gemelo (voraz),2,029,Reforma - Bucareli,117,Londres-Nápoles,20,29,29,1,29,16.100000143051147,25.52971997072532,37.5960265637578
-Gemelo (voraz),3,260,Av. Juárez-Balderas,115,Roma-Dinamarca,15,19,19,1,21,13.098999500274658,50.8831986212492,63.06413644932939
+Regla umbral 90/10,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,29,29,1,23,,5.0,13.890917098199335
+Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,27,27,1,21,,23.852137380643754,32.58376838931947
+Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,113,General Prim-Versalles,6,32,32,1,14,,42.64287082262955,51.35286557612227
+Regla umbral 85/15,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,29,29,1,23,,5.0,13.890917098199335
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,27,27,1,21,,23.852137380643754,32.58376838931947
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,113,General Prim-Versalles,6,32,32,1,14,,42.64287082262955,51.35286557612227
+Regla umbral 80/20,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,29,29,1,23,,5.0,13.890917098199335
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,27,27,1,21,,23.852137380643754,32.58376838931947
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,113,General Prim-Versalles,6,32,32,1,14,,42.64287082262955,51.35286557612227
+Regla umbral 75/25,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,29,29,1,23,,5.0,13.890917098199335
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,27,27,1,21,,23.852137380643754,32.58376838931947
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,113,General Prim-Versalles,6,32,32,1,14,,42.64287082262955,51.35286557612227
+Regla umbral 70/30,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,29,29,1,23,,5.0,13.890917098199335
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,9,27,27,1,21,,23.852137380643754,32.58376838931947
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,113,General Prim-Versalles,6,32,32,1,14,,42.64287082262955,51.35286557612227
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,19,33,33,1,23,14.814000606536865,5.0,16.638802872525986
+Gemelo (voraz),2,029,Reforma - Bucareli,115,Roma-Dinamarca,15,29,29,1,21,12.332000374794006,25.52971997072532,36.39940213924103
+Gemelo (voraz),3,260,Av. Juárez-Balderas,117,Londres-Nápoles,17,19,19,3,29,10.806000471115112,48.58033996732122,61.86751202481262
