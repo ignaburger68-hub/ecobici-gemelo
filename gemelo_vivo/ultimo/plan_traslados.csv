@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,026,Reforma - Versalles,6,22,22,0,13,,5.0,12.271920044903425
-Regla umbral 90/10,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,11,28,28,0,22,,21.537090194291558,32.23389661028223
-Regla umbral 90/10,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,18,0,31,,42.003087537371286,49.59243095873228
-Regla umbral 85/15,1,116,Londres-Roma,026,Reforma - Versalles,6,22,22,0,13,,5.0,12.271920044903425
-Regla umbral 85/15,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,11,28,28,0,22,,21.537090194291558,32.23389661028223
-Regla umbral 85/15,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,18,0,31,,42.003087537371286,49.59243095873228
-Regla umbral 80/20,1,116,Londres-Roma,026,Reforma - Versalles,6,22,22,0,13,,5.0,12.271920044903425
-Regla umbral 80/20,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,11,28,28,0,22,,21.537090194291558,32.23389661028223
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,18,0,31,,42.003087537371286,49.59243095873228
-Regla umbral 75/25,1,116,Londres-Roma,026,Reforma - Versalles,6,22,22,0,13,,5.0,12.271920044903425
-Regla umbral 75/25,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,11,28,28,0,22,,21.537090194291558,32.23389661028223
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,18,0,31,,42.003087537371286,49.59243095873228
-Regla umbral 70/30,1,116,Londres-Roma,026,Reforma - Versalles,6,22,22,0,13,,5.0,12.271920044903425
-Regla umbral 70/30,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,11,28,28,0,22,,21.537090194291558,32.23389661028223
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,17,18,0,31,,42.003087537371286,49.59243095873228
-Gemelo (voraz),1,116,Londres-Roma,041,Reforma - Av. de la República,15,22,22,0,27,9.46399998664856,5.0,15.072630659441103
-Gemelo (voraz),2,117,Londres-Nápoles,010,Reforma - Ramírez,16,28,28,1,25,7.973999977111816,27.308177701830537,36.891107771901446
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,15,25,29,0,58,4.616000056266785,45.89523404016691,52.68032383537573
+Regla umbral 90/10,1,117,Londres-Nápoles,026,Reforma - Versalles,6,28,28,0,13,,5.0,14.265170149388133
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,29,0,24,,22.99793142728839,32.00205769555385
+Regla umbral 90/10,3,116,Londres-Roma,112,Av. Morelos-Abraham González,10,21,22,0,22,,39.6994456290003,48.17376922735759
+Regla umbral 85/15,1,117,Londres-Nápoles,026,Reforma - Versalles,6,28,28,0,13,,5.0,14.265170149388133
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,29,0,24,,22.99793142728839,32.00205769555385
+Regla umbral 85/15,3,116,Londres-Roma,112,Av. Morelos-Abraham González,10,21,22,0,22,,39.6994456290003,48.17376922735759
+Regla umbral 80/20,1,117,Londres-Nápoles,026,Reforma - Versalles,6,28,28,0,13,,5.0,14.265170149388133
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,29,0,24,,22.99793142728839,32.00205769555385
+Regla umbral 80/20,3,116,Londres-Roma,112,Av. Morelos-Abraham González,10,21,22,0,22,,39.6994456290003,48.17376922735759
+Regla umbral 75/25,1,117,Londres-Nápoles,026,Reforma - Versalles,6,28,28,0,13,,5.0,14.265170149388133
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,29,0,24,,22.99793142728839,32.00205769555385
+Regla umbral 75/25,3,116,Londres-Roma,112,Av. Morelos-Abraham González,10,21,22,0,22,,39.6994456290003,48.17376922735759
+Regla umbral 70/30,1,117,Londres-Nápoles,026,Reforma - Versalles,6,28,28,0,13,,5.0,14.265170149388133
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,29,0,24,,22.99793142728839,32.00205769555385
+Regla umbral 70/30,3,116,Londres-Roma,112,Av. Morelos-Abraham González,10,21,22,0,22,,39.6994456290003,48.17376922735759
+Gemelo (voraz),1,116,Londres-Roma,010,Reforma - Ramírez,14,21,22,0,24,8.860000371932983,5.0,12.697387933446448
+Gemelo (voraz),2,117,Londres-Nápoles,041,Reforma - Av. de la República,15,28,28,1,27,7.601999998092651,22.28031800351735,34.515865045906786
+Gemelo (voraz),3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,8,11,13,1,32,6.0279998779296875,43.194525032911784,51.90451978640451
