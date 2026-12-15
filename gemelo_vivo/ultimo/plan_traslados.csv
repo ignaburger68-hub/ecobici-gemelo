@@ -1,18 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,14,,5.0,13.16809495217743
-Regla umbral 90/10,2,256,Gómez Farías-Sadi Carnot,114,Lucerna-Abraham González,10,21,21,0,23,,22.62886434670492,32.99928599234886
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,14,,5.0,13.16809495217743
-Regla umbral 85/15,2,256,Gómez Farías-Sadi Carnot,114,Lucerna-Abraham González,10,21,21,0,23,,22.62886434670492,32.99928599234886
-Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,10,29,31,4,28,,42.49691388258088,54.059933755641055
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,14,,5.0,13.16809495217743
-Regla umbral 80/20,2,256,Gómez Farías-Sadi Carnot,114,Lucerna-Abraham González,10,21,21,0,23,,22.62886434670492,32.99928599234886
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,10,29,31,4,28,,42.49691388258088,54.059933755641055
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,14,,5.0,13.16809495217743
-Regla umbral 75/25,2,256,Gómez Farías-Sadi Carnot,114,Lucerna-Abraham González,10,21,21,0,23,,22.62886434670492,32.99928599234886
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,10,29,31,4,28,,42.49691388258088,54.059933755641055
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,7,30,30,0,14,,5.0,13.16809495217743
-Regla umbral 70/30,2,256,Gómez Farías-Sadi Carnot,114,Lucerna-Abraham González,10,21,21,0,23,,22.62886434670492,32.99928599234886
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,10,29,31,4,28,,42.49691388258088,54.059933755641055
-Gemelo (voraz),1,010,Reforma - Ramírez,114,Lucerna-Abraham González,14,22,25,0,23,6.465000033378601,5.0,12.699514271567278
-Gemelo (voraz),2,256,Gómez Farías-Sadi Carnot,113,General Prim-Versalles,7,21,21,0,14,3.976999878883362,23.069935917211218,32.53070531173871
-Gemelo (voraz),3,118,Liverpool-Dinamarca,116,Londres-Roma,7,8,17,4,23,2.1979999393224716,40.26304313459466,46.58248453309735
+Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,9,32,32,2,23,,5.0,14.497627890232017
+Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,9,32,32,2,23,,5.0,14.497627890232017
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,11,29,30,3,28,,22.32662967378152,33.94364299549216
+Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,9,32,32,2,23,,5.0,14.497627890232017
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,11,29,30,3,28,,22.32662967378152,33.94364299549216
+Regla umbral 80/20,3,263,Sadi Carnot - Gómez Farias,086,Sullivan-Insurgentes,4,28,29,2,12,,44.30707474609395,51.56124590152178
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,9,32,32,2,23,,5.0,14.497627890232017
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,11,29,30,3,28,,22.32662967378152,33.94364299549216
+Regla umbral 75/25,3,263,Sadi Carnot - Gómez Farias,086,Sullivan-Insurgentes,4,28,29,2,12,,44.30707474609395,51.56124590152178
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,9,32,32,2,23,,5.0,14.497627890232017
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,117,Londres-Nápoles,11,29,30,3,28,,22.32662967378152,33.94364299549216
+Regla umbral 70/30,3,263,Sadi Carnot - Gómez Farias,086,Sullivan-Insurgentes,4,28,29,2,12,,44.30707474609395,51.56124590152178
+Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,6,11,18,2,12,4.13700008392334,5.0,13.11530992078939
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,13,32,32,2,23,3.6039999574422836,21.963168159337897,31.460796049569915
+Gemelo (voraz),3,012,Río Lerma - Villalongín,116,Londres-Roma,6,13,14,4,23,2.422999858856201,41.241047272416715,49.56911603263968
