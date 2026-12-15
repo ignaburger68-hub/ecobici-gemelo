@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 21:25 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 21:39 (hora de Ciudad de México).
 
-## Último pronóstico: 14/12 21:25 a 22:25
+## Último pronóstico: 14/12 21:39 a 22:39
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,39 +10,39 @@ Página actualizada automáticamente el 14/12/2026 21:25 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**17.0 °C** · sin lluvia · viento 2 km/h · día hábil
+**16.2 °C** · sin lluvia · viento 2 km/h · día hábil
 
-El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.98** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.95** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | más cálido (1 a 3 °C) | 1.019 | 1.036 |
+| temperatura | mucho más cálido (> 3 °C) | 0.925 | 0.927 |
 | viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 098 Emilio Dondé-Av. Balderas | 29 / 29 | 0.00 | 1.00 | 27-29 |
-| 260 Av. Juárez-Balderas | 19 / 19 | 0.00 | 1.00 | 16-19 |
-| 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 1.00 | 29-33 |
-| 259 Tómas Alva Edison-Ponciano A | 25 / 25 | 0.00 | 0.99 | 23-25 |
-| 263 Sadi Carnot - Gómez Farias | 27 / 27 | 0.00 | 0.99 | 24-27 |
-| 112 Av. Morelos-Abraham González | 20 / 20 | 0.00 | 0.99 | 17-20 |
-| 113 General Prim-Versalles | 0 / 14 | 0.99 | 0.00 | 0-3 |
-| 048 Independencia - Azueta | 6 / 6 | 0.01 | 0.98 | 3-6 |
-| 256 Gómez Farías-Sadi Carnot | 21 / 21 | 0.00 | 0.98 | 16-21 |
-| 255 José Rosas Moreno-Guillermo  | 29 / 30 | 0.00 | 0.93 | 27-30 |
+| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 1.00 | 28-30 |
+| 555 Ribera de San Cosme - Insurg | 34 / 34 | 0.00 | 1.00 | 33-34 |
+| 086 Sullivan-Insurgentes | 14 / 14 | 0.00 | 0.99 | 11-14 |
+| 260 Av. Juárez-Balderas | 18 / 18 | 0.00 | 0.99 | 15-18 |
+| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 0.99 | 28-30 |
+| 263 Sadi Carnot - Gómez Farias | 28 / 28 | 0.00 | 0.99 | 26-28 |
+| 048 Independencia - Azueta | 5 / 5 | 0.02 | 0.99 | 3-5 |
+| 012 Río Lerma - Villalongín | 13 / 13 | 0.00 | 0.98 | 10-13 |
+| 113 General Prim-Versalles | 0 / 14 | 0.98 | 0.00 | 0-3 |
+| 256 Gómez Farías-Sadi Carnot | 21 / 21 | 0.00 | 0.98 | 18-21 |
 
 ### Plan recomendado del camión
 
-1. Llevar **16 bicis** de 555 (33/33) a 115 (2/22)
-2. Llevar **11 bicis** de 260 (19/19) a 113 (0/14)
-3. Llevar **18 bicis** de 098 (29/29) a 117 (4/29)
+1. Llevar **17 bicis** de 555 (34/34) a 115 (2/22)
+2. Llevar **10 bicis** de 098 (30/30) a 113 (0/14)
+3. Llevar **9 bicis** de 086 (14/14) a 008 (1/14)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1991 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1992 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
