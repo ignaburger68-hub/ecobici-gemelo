@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 22:36 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 22:51 (hora de Ciudad de México).
 
-## Último pronóstico: 14/12 22:36 a 23:36
+## Último pronóstico: 14/12 22:50 a 23:50
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **15.1 °C** · sin lluvia · viento 2 km/h · día hábil
 
-El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.95** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,33 +23,33 @@ El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.95** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
+| 263 Sadi Carnot - Gómez Farias | 29 / 29 | 0.00 | 1.00 | 28-29 |
 | 450 Ramos Arizpe- Av México Teno | 29 / 29 | 0.00 | 1.00 | 28-29 |
 | 041 Reforma - Av. de la Repúblic | 28 / 28 | 0.00 | 1.00 | 26-28 |
-| 256 Gómez Farías-Sadi Carnot | 21 / 21 | 0.00 | 1.00 | 19-21 |
-| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 1.00 | 28-30 |
-| 270 De la República-Ponciano Arr | 33 / 33 | 0.00 | 1.00 | 30-33 |
-| 086 Sullivan-Insurgentes | 14 / 14 | 0.00 | 1.00 | 11-14 |
-| 260 Av. Juárez-Balderas | 18 / 18 | 0.00 | 1.00 | 15-18 |
-| 012 Río Lerma - Villalongín | 15 / 15 | 0.00 | 0.99 | 11-15 |
-| 029 Reforma - Bucareli | 29 / 29 | 0.00 | 0.99 | 26-29 |
-| 555 Ribera de San Cosme - Insurg | 32 / 33 | 0.00 | 0.97 | 30-33 |
+| 256 Gómez Farías-Sadi Carnot | 21 / 21 | 0.00 | 1.00 | 18-21 |
+| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.99 | 28-30 |
+| 026 Reforma - Versalles | 0 / 10 | 0.99 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 12 / 12 | 0.00 | 0.99 | 9-12 |
+| 260 Av. Juárez-Balderas | 17 / 17 | 0.00 | 0.99 | 13-17 |
+| 270 De la República-Ponciano Arr | 32 / 32 | 0.00 | 0.99 | 27-32 |
+| 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 0.98 | 29-33 |
 
 ### Plan recomendado del camión
 
-1. Llevar **20 bicis** de 450 (29/29) a 117 (1/28)
-2. Llevar **15 bicis** de 041 (28/28) a 114 (2/23)
-3. Llevar **11 bicis** de 086 (14/14) a 115 (2/24)
+1. Llevar **20 bicis** de 041 (28/28) a 117 (1/28)
+2. Llevar **8 bicis** de 086 (12/12) a 026 (0/10)
+3. Llevar **10 bicis** de 085 (12/13) a 113 (1/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1996 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1997 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
 | Gemelo | 0.097 | 0.048 |
 | Sin resincronizar | 0.200 | 0.100 |
-| Persistencia | 0.200 | 0.090 |
-| Persistencia 0/1 | 0.200 | 0.090 |
+| Persistencia | 0.199 | 0.090 |
+| Persistencia 0/1 | 0.199 | 0.090 |
 
 ![Brier por día](brier_vivo.png)
 
