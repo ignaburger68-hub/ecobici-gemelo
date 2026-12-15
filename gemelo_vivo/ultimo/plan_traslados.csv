@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,28,0,27,,5.0,17.235547042389435
-Regla umbral 90/10,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,9,9,0,27,,24.460113589929392,34.36839375354444
-Regla umbral 90/10,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,45.6645242488605,56.674500768018675
-Regla umbral 85/15,1,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,28,0,27,,5.0,17.235547042389435
-Regla umbral 85/15,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,9,9,0,27,,24.460113589929392,34.36839375354444
-Regla umbral 85/15,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,45.6645242488605,56.674500768018675
-Regla umbral 80/20,1,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,28,0,27,,5.0,17.235547042389435
-Regla umbral 80/20,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,9,9,0,27,,24.460113589929392,34.36839375354444
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,45.6645242488605,56.674500768018675
-Regla umbral 75/25,1,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,28,0,27,,5.0,17.235547042389435
-Regla umbral 75/25,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,9,9,0,27,,24.460113589929392,34.36839375354444
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,45.6645242488605,56.674500768018675
-Regla umbral 70/30,1,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,28,0,27,,5.0,17.235547042389435
-Regla umbral 70/30,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,9,9,0,27,,24.460113589929392,34.36839375354444
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,45.6645242488605,56.674500768018675
-Gemelo (voraz),1,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,17,28,28,0,32,7.093000173568726,5.0,16.563019873060178
-Gemelo (voraz),2,118,Liverpool-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,10,18,18,0,27,5.684000015258789,27.572996392218354,38.86912688753442
-Gemelo (voraz),3,113,General Prim-Versalles,041,Reforma - Av. de la República,7,12,13,0,27,4.692999958992004,48.0346967360274,56.713356723032405
+Regla umbral 90/10,1,117,Londres-Nápoles,003,Reforma - Insurgentes,14,29,29,0,31,,5.0,12.75044990282652
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,20.339793324187514,31.34976984334569
+Regla umbral 85/15,1,117,Londres-Nápoles,003,Reforma - Insurgentes,14,29,29,0,31,,5.0,12.75044990282652
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,20.339793324187514,31.34976984334569
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,11,26,29,0,29,,41.07449024373558,52.454640474656685
+Regla umbral 80/20,1,117,Londres-Nápoles,003,Reforma - Insurgentes,14,29,29,0,31,,5.0,12.75044990282652
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,20.339793324187514,31.34976984334569
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,11,26,29,0,29,,41.07449024373558,52.454640474656685
+Regla umbral 75/25,1,117,Londres-Nápoles,003,Reforma - Insurgentes,14,29,29,0,31,,5.0,12.75044990282652
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,20.339793324187514,31.34976984334569
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,11,26,29,0,29,,41.07449024373558,52.454640474656685
+Regla umbral 70/30,1,117,Londres-Nápoles,003,Reforma - Insurgentes,14,29,29,0,31,,5.0,12.75044990282652
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,9,18,18,0,32,,20.339793324187514,31.34976984334569
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,11,26,29,0,29,,41.07449024373558,52.454640474656685
+Gemelo (voraz),1,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,17,29,29,0,32,7.8420000076293945,5.0,16.563019873060178
+Gemelo (voraz),2,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,9,18,18,2,15,5.5819995403289795,27.572996392218354,36.085764788897194
+Gemelo (voraz),3,113,General Prim-Versalles,003,Reforma - Insurgentes,6,11,13,0,31,3.9510000944137573,45.19075634415268,52.556818989185274
