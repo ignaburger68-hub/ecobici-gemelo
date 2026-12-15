@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,30,30,0,12,,5.0,15.932406424986821
-Regla umbral 90/10,2,048,Independencia - Azueta,114,Lucerna-Abraham González,3,7,7,1,23,,27.827386849496357,37.4974924490255
-Regla umbral 90/10,3,260,Av. Juárez-Balderas,113,General Prim-Versalles,6,17,17,1,14,,47.34292756070968,56.952661566731294
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,30,30,0,12,,5.0,15.932406424986821
-Regla umbral 85/15,2,048,Independencia - Azueta,114,Lucerna-Abraham González,3,7,7,1,23,,27.827386849496357,37.4974924490255
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,113,General Prim-Versalles,6,17,17,1,14,,47.34292756070968,56.952661566731294
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,30,30,0,12,,5.0,15.932406424986821
-Regla umbral 80/20,2,048,Independencia - Azueta,114,Lucerna-Abraham González,3,7,7,1,23,,27.827386849496357,37.4974924490255
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,113,General Prim-Versalles,6,17,17,1,14,,47.34292756070968,56.952661566731294
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,30,30,0,12,,5.0,15.932406424986821
-Regla umbral 75/25,2,048,Independencia - Azueta,114,Lucerna-Abraham González,3,7,7,1,23,,27.827386849496357,37.4974924490255
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,113,General Prim-Versalles,6,17,17,1,14,,47.34292756070968,56.952661566731294
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,30,30,0,12,,5.0,15.932406424986821
-Regla umbral 70/30,2,048,Independencia - Azueta,114,Lucerna-Abraham González,3,7,7,1,23,,27.827386849496357,37.4974924490255
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,113,General Prim-Versalles,6,17,17,1,14,,47.34292756070968,56.952661566731294
-Gemelo (voraz),1,010,Reforma - Ramírez,086,Sullivan-Insurgentes,8,19,25,0,12,5.438999891281128,5.0,12.305117700416709
-Gemelo (voraz),2,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,9,31,32,1,23,1.9670000076293945,21.15297593896522,30.650603829197237
-Gemelo (voraz),3,256,Gómez Farías-Sadi Carnot,113,General Prim-Versalles,8,20,21,1,14,1.340999960899353,41.02102547484118,50.48179486936867
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,10,30,30,1,23,,5.0,12.829001783549504
+Regla umbral 90/10,2,048,Independencia - Azueta,113,General Prim-Versalles,3,7,7,1,14,,22.499107383078645,32.14640317412407
+Regla umbral 90/10,3,260,Av. Juárez-Balderas,117,Londres-Nápoles,9,18,18,2,27,,41.75613718014567,55.04330923763707
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,10,30,30,1,23,,5.0,12.829001783549504
+Regla umbral 85/15,2,048,Independencia - Azueta,113,General Prim-Versalles,3,7,7,1,14,,22.499107383078645,32.14640317412407
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,117,Londres-Nápoles,9,18,18,2,27,,41.75613718014567,55.04330923763707
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,10,30,30,1,23,,5.0,12.829001783549504
+Regla umbral 80/20,2,048,Independencia - Azueta,113,General Prim-Versalles,3,7,7,1,14,,22.499107383078645,32.14640317412407
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,117,Londres-Nápoles,9,18,18,2,27,,41.75613718014567,55.04330923763707
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,10,30,30,1,23,,5.0,12.829001783549504
+Regla umbral 75/25,2,048,Independencia - Azueta,113,General Prim-Versalles,3,7,7,1,14,,22.499107383078645,32.14640317412407
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,117,Londres-Nápoles,9,18,18,2,27,,41.75613718014567,55.04330923763707
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,10,30,30,1,23,,5.0,12.829001783549504
+Regla umbral 70/30,2,048,Independencia - Azueta,113,General Prim-Versalles,3,7,7,1,14,,22.499107383078645,32.14640317412407
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,117,Londres-Nápoles,9,18,18,2,27,,41.75613718014567,55.04330923763707
+Gemelo (voraz),1,010,Reforma - Ramírez,086,Sullivan-Insurgentes,7,19,25,1,12,4.019000053405762,5.0,12.305117700416709
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,10,31,32,1,23,2.4829999208450317,21.15297593896522,30.650603829197237
+Gemelo (voraz),3,256,Gómez Farías-Sadi Carnot,113,General Prim-Versalles,7,19,21,1,14,1.4880000352859497,41.02102547484118,50.48179486936867
