@@ -1,19 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,7,28,28,0,14,,5.0,14.053298601902974
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,14,1,14,,21.944865218622866,27.85565893174968
-Regla umbral 90/10,3,555,Ribera de San Cosme - Insurgentes Centro,119,Turín-Abraham González,11,34,34,2,26,,38.14831079363446,50.88097849524052
-Regla umbral 85/15,1,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,7,28,28,0,14,,5.0,14.053298601902974
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,14,1,14,,21.944865218622866,27.85565893174968
-Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,119,Turín-Abraham González,11,34,34,2,26,,38.14831079363446,50.88097849524052
-Regla umbral 80/20,1,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,7,28,28,0,14,,5.0,14.053298601902974
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,14,1,14,,21.944865218622866,27.85565893174968
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,119,Turín-Abraham González,11,34,34,2,26,,38.14831079363446,50.88097849524052
-Regla umbral 75/25,1,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,7,28,28,0,14,,5.0,14.053298601902974
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,14,1,14,,21.944865218622866,27.85565893174968
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,119,Turín-Abraham González,11,34,34,2,26,,38.14831079363446,50.88097849524052
-Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,7,28,28,0,14,,5.0,14.053298601902974
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,14,1,14,,21.944865218622866,27.85565893174968
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,119,Turín-Abraham González,11,34,34,2,26,,38.14831079363446,50.88097849524052
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,17,34,34,2,22,10.691999793052673,5.0,16.24636992440178
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,113,General Prim-Versalles,10,30,30,0,14,6.480000138282776,27.27051771146826,35.438612663645685
-Gemelo (voraz),3,086,Sullivan-Insurgentes,008,Reforma - General Prim,9,14,14,1,14,5.565000414848328,43.33017928036558,49.24097299349239
+Regla umbral 85/15,1,020,Reforma- Río Támesis,114,Lucerna-Abraham González,8,20,20,3,23,,5.0,13.779624739216917
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,5,29,29,2,15,,23.740845021661336,32.79414362356431
+Regla umbral 85/15,3,048,Independencia - Azueta,117,Londres-Nápoles,5,11,11,4,30,,42.44143941460973,55.77801938101919
+Regla umbral 80/20,1,020,Reforma- Río Támesis,114,Lucerna-Abraham González,8,20,20,3,23,,5.0,13.779624739216917
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,5,29,29,2,15,,23.740845021661336,32.79414362356431
+Regla umbral 80/20,3,048,Independencia - Azueta,117,Londres-Nápoles,5,11,11,4,30,,42.44143941460973,55.77801938101919
+Regla umbral 75/25,1,020,Reforma- Río Támesis,114,Lucerna-Abraham González,8,20,20,3,23,,5.0,13.779624739216917
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,5,29,29,2,15,,23.740845021661336,32.79414362356431
+Regla umbral 75/25,3,048,Independencia - Azueta,117,Londres-Nápoles,5,11,11,4,30,,42.44143941460973,55.77801938101919
+Regla umbral 70/30,1,020,Reforma- Río Támesis,114,Lucerna-Abraham González,8,20,20,3,23,,5.0,13.779624739216917
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,113,General Prim-Versalles,5,29,29,2,15,,23.740845021661336,32.79414362356431
+Regla umbral 70/30,3,048,Independencia - Azueta,117,Londres-Nápoles,5,11,11,4,30,,42.44143941460973,55.77801938101919
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,117,Londres-Nápoles,20,34,35,4,30,11.457000434398651,5.0,17.87317105006021
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,18,30,30,8,34,5.336000047624111,29.49018437177085,41.512505449437604
+Gemelo (voraz),3,256,Gómez Farías-Sadi Carnot,114,Lucerna-Abraham González,13,21,21,3,23,5.030000165104866,52.06265374174413,62.43307538738807
