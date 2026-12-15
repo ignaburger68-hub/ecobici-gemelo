@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,112,Av. Morelos-Abraham González,008,Reforma - General Prim,8,20,20,0,17,,5.0,13.614924425710136
-Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,11,32,32,0,22,,22.565842205898015,32.624944639208096
-Regla umbral 90/10,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,30,30,0,12,,43.49462680772381,55.13564750814812
-Regla umbral 85/15,1,112,Av. Morelos-Abraham González,008,Reforma - General Prim,8,20,20,0,17,,5.0,13.614924425710136
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,11,32,32,0,22,,22.565842205898015,32.624944639208096
-Regla umbral 85/15,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,30,30,0,12,,43.49462680772381,55.13564750814812
-Regla umbral 80/20,1,112,Av. Morelos-Abraham González,008,Reforma - General Prim,8,20,20,0,17,,5.0,13.614924425710136
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,11,32,32,0,22,,22.565842205898015,32.624944639208096
-Regla umbral 80/20,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,30,30,0,12,,43.49462680772381,55.13564750814812
-Regla umbral 75/25,1,112,Av. Morelos-Abraham González,008,Reforma - General Prim,8,20,20,0,17,,5.0,13.614924425710136
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,11,32,32,0,22,,22.565842205898015,32.624944639208096
-Regla umbral 75/25,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,30,30,0,12,,43.49462680772381,55.13564750814812
-Regla umbral 70/30,1,112,Av. Morelos-Abraham González,008,Reforma - General Prim,8,20,20,0,17,,5.0,13.614924425710136
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,11,32,32,0,22,,22.565842205898015,32.624944639208096
-Regla umbral 70/30,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,6,30,30,0,12,,43.49462680772381,55.13564750814812
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,031,Hamburgo - Insurgentes,20,33,33,2,30,22.83799982070923,5.0,17.628641696340626
-Gemelo (voraz),2,029,Reforma - Bucareli,115,Roma-Dinamarca,18,30,30,0,22,18.62199878692627,29.84948749274816,40.71916966126388
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,114,Lucerna-Abraham González,16,30,30,1,21,14.341999530792236,52.03883041425314,62.48965683292778
+Regla umbral 90/10,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
+Regla umbral 90/10,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
+Regla umbral 90/10,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
+Regla umbral 85/15,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
+Regla umbral 85/15,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
+Regla umbral 85/15,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
+Regla umbral 80/20,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
+Regla umbral 80/20,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
+Regla umbral 80/20,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
+Regla umbral 75/25,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
+Regla umbral 75/25,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
+Regla umbral 75/25,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
+Regla umbral 70/30,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
+Regla umbral 70/30,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
+Regla umbral 70/30,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,19,33,33,0,22,19.092000722885132,5.0,16.24636992440178
+Gemelo (voraz),2,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,20,30,30,3,32,18.43899941444397,27.116052092917496,39.33689788932503
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,18,32,32,2,23,14.820999145507812,50.84338975203733,60.34101764226935
