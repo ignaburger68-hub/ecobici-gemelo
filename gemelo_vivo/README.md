@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 14/12/2026 18:47 (hora de Ciudad de México).
+Página actualizada automáticamente el 14/12/2026 19:01 (hora de Ciudad de México).
 
-## Último pronóstico: 14/12 18:46 a 19:46
+## Último pronóstico: 14/12 19:01 a 20:01
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,33 +23,33 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 010 Reforma - Ramírez | 23 / 23 | 0.00 | 1.00 | 18-23 |
-| 270 De la República-Ponciano Arr | 32 / 32 | 0.00 | 1.00 | 29-32 |
-| 048 Independencia - Azueta | 6 / 6 | 0.02 | 1.00 | 3-6 |
+| 029 Reforma - Bucareli | 29 / 29 | 0.00 | 1.00 | 26-29 |
+| 048 Independencia - Azueta | 6 / 6 | 0.03 | 1.00 | 2-6 |
+| 260 Av. Juárez-Balderas | 19 / 19 | 0.00 | 1.00 | 16-19 |
 | 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 1.00 | 29-33 |
 | 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 1.00 | 27-30 |
+| 270 De la República-Ponciano Arr | 32 / 32 | 0.00 | 1.00 | 28-32 |
 | 041 Reforma - Av. de la Repúblic | 28 / 28 | 0.00 | 1.00 | 23-28 |
-| 029 Reforma - Bucareli | 30 / 30 | 0.00 | 1.00 | 27-30 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 29 | 0.00 | 1.00 | 26-29 |
-| 260 Av. Juárez-Balderas | 19 / 19 | 0.00 | 0.99 | 14-19 |
 | 086 Sullivan-Insurgentes | 14 / 14 | 0.00 | 0.99 | 8-14 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 29 | 0.00 | 0.99 | 25-29 |
+| 263 Sadi Carnot - Gómez Farias | 27 / 27 | 0.00 | 0.99 | 25-27 |
 
 ### Plan recomendado del camión
 
-1. Llevar **18 bicis** de 555 (33/33) a 115 (1/21)
-2. Llevar **19 bicis** de 029 (30/30) a 114 (1/23)
-3. Llevar **19 bicis** de 270 (32/32) a 117 (4/29)
+1. Llevar **20 bicis** de 555 (33/33) a 114 (0/23)
+2. Llevar **20 bicis** de 029 (29/29) a 117 (1/29)
+3. Llevar **15 bicis** de 260 (19/19) a 115 (1/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-1980 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+1981 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
 | Gemelo | 0.098 | 0.048 |
 | Sin resincronizar | 0.201 | 0.097 |
-| Persistencia | 0.200 | 0.089 |
-| Persistencia 0/1 | 0.200 | 0.089 |
+| Persistencia | 0.201 | 0.089 |
+| Persistencia 0/1 | 0.201 | 0.089 |
 
 ![Brier por día](brier_vivo.png)
 
