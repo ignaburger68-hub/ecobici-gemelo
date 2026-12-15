@@ -1,17 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,6,13,14,0,13,,5.0,13.654773141053685
-Regla umbral 90/10,2,116,Londres-Roma,008,Reforma - General Prim,8,19,21,0,17,,20.92669318595711,27.477479907133528
-Regla umbral 85/15,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,6,13,14,0,13,,5.0,13.654773141053685
-Regla umbral 85/15,2,116,Londres-Roma,008,Reforma - General Prim,8,19,21,0,17,,20.92669318595711,27.477479907133528
-Regla umbral 80/20,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,6,13,14,0,13,,5.0,13.654773141053685
-Regla umbral 80/20,2,116,Londres-Roma,008,Reforma - General Prim,8,19,21,0,17,,20.92669318595711,27.477479907133528
-Regla umbral 80/20,3,117,Londres-Nápoles,003,Reforma - Insurgentes,9,23,28,0,31,,35.11382773869654,42.86427764152306
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,6,13,14,0,13,,5.0,13.654773141053685
-Regla umbral 75/25,2,116,Londres-Roma,008,Reforma - General Prim,8,19,21,0,17,,20.92669318595711,27.477479907133528
-Regla umbral 75/25,3,117,Londres-Nápoles,003,Reforma - Insurgentes,9,23,28,0,31,,35.11382773869654,42.86427764152306
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,6,13,14,0,13,,5.0,13.654773141053685
-Regla umbral 70/30,2,116,Londres-Roma,008,Reforma - General Prim,8,19,21,0,17,,20.92669318595711,27.477479907133528
-Regla umbral 70/30,3,117,Londres-Nápoles,003,Reforma - Insurgentes,9,23,28,0,31,,35.11382773869654,42.86427764152306
-Gemelo (voraz),1,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,12,19,21,1,30,7.013000011444092,5.0,16.49900210354682
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,026,Reforma - Versalles,10,21,26,0,13,5.700999975204468,28.575405349333423,37.308166627233675
-Gemelo (voraz),3,117,Londres-Nápoles,010,Reforma - Ramírez,12,23,28,2,23,4.966000348329544,46.57333677662181,56.156266846692716
+Regla umbral 90/10,1,116,Londres-Roma,026,Reforma - Versalles,6,20,21,0,13,,5.0,12.271920044903425
+Regla umbral 85/15,1,116,Londres-Roma,026,Reforma - Versalles,6,20,21,0,13,,5.0,12.271920044903425
+Regla umbral 85/15,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,12,14,0,17,,20.92669318595711,27.9326595471719
+Regla umbral 80/20,1,116,Londres-Roma,026,Reforma - Versalles,6,20,21,0,13,,5.0,12.271920044903425
+Regla umbral 80/20,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,12,14,0,17,,20.92669318595711,27.9326595471719
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,9,22,26,0,31,,38.16760376394478,48.64306911446191
+Regla umbral 75/25,1,116,Londres-Roma,026,Reforma - Versalles,6,20,21,0,13,,5.0,12.271920044903425
+Regla umbral 75/25,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,12,14,0,17,,20.92669318595711,27.9326595471719
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,9,22,26,0,31,,38.16760376394478,48.64306911446191
+Regla umbral 70/30,1,116,Londres-Roma,026,Reforma - Versalles,6,20,21,0,13,,5.0,12.271920044903425
+Regla umbral 70/30,2,012,Río Lerma - Villalongín,008,Reforma - General Prim,5,12,14,0,17,,20.92669318595711,27.9326595471719
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,9,22,26,0,31,,38.16760376394478,48.64306911446191
+Gemelo (voraz),1,116,Londres-Roma,010,Reforma - Ramírez,11,20,21,1,23,6.019000053405762,5.0,12.697387933446448
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,026,Reforma - Versalles,9,22,26,0,13,4.489000201225281,21.701514201711912,30.434275479612168
+Gemelo (voraz),3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,7,12,14,0,31,3.704000025987625,39.08904862066586,45.834679300492354
