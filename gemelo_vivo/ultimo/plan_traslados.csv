@@ -1,17 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,24,,5.0,12.697387933446448
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,12,27,29,0,30,,21.701514201711912,32.176979552229035
-Regla umbral 85/15,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,24,,5.0,12.697387933446448
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,12,27,29,0,30,,21.701514201711912,32.176979552229035
-Regla umbral 80/20,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,24,,5.0,12.697387933446448
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,12,27,29,0,30,,21.701514201711912,32.176979552229035
-Regla umbral 80/20,3,119,Turín-Abraham González,041,Reforma - Av. de la República,9,23,28,0,27,,40.3652710776032,51.10358916360115
-Regla umbral 75/25,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,24,,5.0,12.697387933446448
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,12,27,29,0,30,,21.701514201711912,32.176979552229035
-Regla umbral 75/25,3,119,Turín-Abraham González,041,Reforma - Av. de la República,9,23,28,0,27,,40.3652710776032,51.10358916360115
-Regla umbral 70/30,1,116,Londres-Roma,010,Reforma - Ramírez,9,20,21,0,24,,5.0,12.697387933446448
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,12,27,29,0,30,,21.701514201711912,32.176979552229035
-Regla umbral 70/30,3,119,Turín-Abraham González,041,Reforma - Av. de la República,9,23,28,0,27,,40.3652710776032,51.10358916360115
-Gemelo (voraz),1,116,Londres-Roma,010,Reforma - Ramírez,13,20,21,0,24,8.472000122070312,5.0,12.697387933446448
-Gemelo (voraz),2,119,Turín-Abraham González,041,Reforma - Av. de la República,14,23,28,0,27,5.7179999351501465,21.510505951746968,32.248824037744924
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,15,27,29,0,32,4.462999999523163,40.37035955075466,50.095079951144555
+Regla umbral 90/10,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,24,,5.0,12.697387933446448
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,13,27,28,0,30,,21.701514201711912,32.176979552229035
+Regla umbral 85/15,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,24,,5.0,12.697387933446448
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,13,27,28,0,30,,21.701514201711912,32.176979552229035
+Regla umbral 85/15,3,119,Turín-Abraham González,020,Reforma- Río Támesis,9,24,28,0,18,,40.3652710776032,48.79323804669019
+Regla umbral 80/20,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,24,,5.0,12.697387933446448
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,13,27,28,0,30,,21.701514201711912,32.176979552229035
+Regla umbral 80/20,3,119,Turín-Abraham González,020,Reforma- Río Támesis,9,24,28,0,18,,40.3652710776032,48.79323804669019
+Regla umbral 75/25,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,24,,5.0,12.697387933446448
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,13,27,28,0,30,,21.701514201711912,32.176979552229035
+Regla umbral 75/25,3,119,Turín-Abraham González,020,Reforma- Río Támesis,9,24,28,0,18,,40.3652710776032,48.79323804669019
+Regla umbral 70/30,1,116,Londres-Roma,010,Reforma - Ramírez,10,21,21,0,24,,5.0,12.697387933446448
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,13,27,28,0,30,,21.701514201711912,32.176979552229035
+Regla umbral 70/30,3,119,Turín-Abraham González,020,Reforma- Río Támesis,9,24,28,0,18,,40.3652710776032,48.79323804669019
+Gemelo (voraz),1,116,Londres-Roma,010,Reforma - Ramírez,14,21,21,0,24,9.502000331878662,5.0,12.697387933446448
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,10,27,28,0,13,6.490000247955322,21.701514201711912,34.554063384282
+Gemelo (voraz),3,119,Turín-Abraham González,270,De la República-Ponciano Arriaga,12,24,28,2,32,5.19700014591217,45.13579380527862,55.94694074706901
