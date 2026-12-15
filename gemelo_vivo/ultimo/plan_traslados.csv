@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
-Regla umbral 90/10,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
-Regla umbral 90/10,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
-Regla umbral 85/15,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
-Regla umbral 85/15,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
-Regla umbral 85/15,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
-Regla umbral 80/20,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
-Regla umbral 80/20,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
-Regla umbral 80/20,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
-Regla umbral 75/25,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
-Regla umbral 75/25,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
-Regla umbral 75/25,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
-Regla umbral 70/30,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,10,20,20,0,22,,5.0,14.630377265069955
-Regla umbral 70/30,2,041,Reforma - Av. de la República,020,Reforma- Río Támesis,8,28,28,0,16,,25.630719058288616,36.65862266694372
-Regla umbral 70/30,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,30,30,0,12,,47.58236995611343,58.98972417523096
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,19,33,33,0,22,19.092000722885132,5.0,16.24636992440178
-Gemelo (voraz),2,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,20,30,30,3,32,18.43899941444397,27.116052092917496,39.33689788932503
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,18,32,32,2,23,14.820999145507812,50.84338975203733,60.34101764226935
+Regla umbral 90/10,1,010,Reforma - Ramírez,026,Reforma - Versalles,5,23,23,0,10,,5.0,10.489987189525941
+Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,27,27,0,16,,18.32249476074695,26.60795203650581
+Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,32,32,1,31,,36.486805018199135,45.85205275482445
+Regla umbral 85/15,1,010,Reforma - Ramírez,026,Reforma - Versalles,5,23,23,0,10,,5.0,10.489987189525941
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,27,27,0,16,,18.32249476074695,26.60795203650581
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,32,32,1,31,,36.486805018199135,45.85205275482445
+Regla umbral 80/20,1,010,Reforma - Ramírez,026,Reforma - Versalles,5,23,23,0,10,,5.0,10.489987189525941
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,27,27,0,16,,18.32249476074695,26.60795203650581
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,32,32,1,31,,36.486805018199135,45.85205275482445
+Regla umbral 75/25,1,010,Reforma - Ramírez,026,Reforma - Versalles,5,23,23,0,10,,5.0,10.489987189525941
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,27,27,0,16,,18.32249476074695,26.60795203650581
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,32,32,1,31,,36.486805018199135,45.85205275482445
+Regla umbral 70/30,1,010,Reforma - Ramírez,026,Reforma - Versalles,5,23,23,0,10,,5.0,10.489987189525941
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,27,27,0,16,,18.32249476074695,26.60795203650581
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,32,32,1,31,,36.486805018199135,45.85205275482445
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,18,33,33,1,21,18.836999893188477,5.0,16.24636992440178
+Gemelo (voraz),2,029,Reforma - Bucareli,114,Lucerna-Abraham González,19,30,30,1,23,16.987999200820923,27.116052092917496,36.00696919111683
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,19,32,32,4,29,12.445000529289246,45.50459708134885,57.067616954409026
