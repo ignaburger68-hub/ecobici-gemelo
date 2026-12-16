@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 15/12/2026 21:27 (hora de Ciudad de México).
+Página actualizada automáticamente el 15/12/2026 21:42 (hora de Ciudad de México).
 
-## Último pronóstico: 15/12 21:27 a 22:27
+## Último pronóstico: 15/12 21:42 a 22:42
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,39 +10,39 @@ Página actualizada automáticamente el 15/12/2026 21:27 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**14.8 °C** · sin lluvia · viento 7 km/h · día hábil
+**13.7 °C** · sin lluvia · viento 3 km/h · día hábil
 
-El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.86** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.86** y las **devoluciones por 0.88** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
 | temperatura | normal (±1 °C) | 0.944 | 0.951 |
-| viento | 5-10 km/h | 0.872 | 0.905 |
+| viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 263 Sadi Carnot - Gómez Farias | 29 / 29 | 0.00 | 1.00 | 26-29 |
-| 029 Reforma - Bucareli | 32 / 32 | 0.00 | 1.00 | 28-32 |
-| 255 José Rosas Moreno-Guillermo  | 33 / 33 | 0.00 | 1.00 | 31-33 |
-| 555 Ribera de San Cosme - Insurg | 32 / 33 | 0.00 | 1.00 | 30-33 |
-| 260 Av. Juárez-Balderas | 19 / 20 | 0.00 | 1.00 | 17-20 |
 | 048 Independencia - Azueta | 11 / 11 | 0.00 | 1.00 | 8-11 |
-| 450 Ramos Arizpe- Av México Teno | 28 / 29 | 0.00 | 1.00 | 27-29 |
+| 263 Sadi Carnot - Gómez Farias | 29 / 29 | 0.00 | 1.00 | 25-29 |
+| 255 José Rosas Moreno-Guillermo  | 33 / 33 | 0.00 | 1.00 | 30-33 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 29 | 0.00 | 0.99 | 26-29 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.99 | 16-20 |
+| 555 Ribera de San Cosme - Insurg | 32 / 33 | 0.00 | 0.99 | 32-33 |
+| 118 Liverpool-Dinamarca | 0 / 18 | 0.99 | 0.00 | 0-3 |
 | 098 Emilio Dondé-Av. Balderas | 29 / 30 | 0.00 | 0.99 | 28-30 |
-| 026 Reforma - Versalles | 14 / 14 | 0.00 | 0.99 | 8-14 |
-| 012 Río Lerma - Villalongín | 13 / 13 | 0.00 | 0.98 | 9-13 |
+| 026 Reforma - Versalles | 14 / 14 | 0.04 | 0.98 | 3-12 |
+| 008 Reforma - General Prim | 0 / 17 | 0.96 | 0.00 | 1-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **20 bicis** de 555 (32/33) a 117 (3/30)
-2. Llevar **15 bicis** de 260 (19/20) a 118 (0/18)
-3. Llevar **18 bicis** de 450 (28/29) a 031 (2/33)
+1. Llevar **20 bicis** de 555 (32/33) a 031 (0/34)
+2. Llevar **14 bicis** de 098 (29/30) a 118 (0/18)
+3. Llevar **14 bicis** de 260 (20/20) a 115 (2/25)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2062 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2063 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
