@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,20,20,0,27,,5.0,14.131225575197885
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,31,31,0,13,,22.25276108820762,33.18516751319444
-Regla umbral 90/10,3,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,13,32,33,1,29,,42.97675995800386,50.567119237923045
-Regla umbral 85/15,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,20,20,0,27,,5.0,14.131225575197885
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,31,31,0,13,,22.25276108820762,33.18516751319444
-Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,13,32,33,1,29,,42.97675995800386,50.567119237923045
-Regla umbral 80/20,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,20,20,0,27,,5.0,14.131225575197885
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,31,31,0,13,,22.25276108820762,33.18516751319444
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,13,32,33,1,29,,42.97675995800386,50.567119237923045
-Regla umbral 75/25,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,20,20,0,27,,5.0,14.131225575197885
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,31,31,0,13,,22.25276108820762,33.18516751319444
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,13,32,33,1,29,,42.97675995800386,50.567119237923045
-Regla umbral 70/30,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,10,20,20,0,27,,5.0,14.131225575197885
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,31,31,0,13,,22.25276108820762,33.18516751319444
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,13,32,33,1,29,,42.97675995800386,50.567119237923045
-Gemelo (voraz),1,117,Londres-Nápoles,041,Reforma - Av. de la República,17,28,30,0,27,6.432000160217285,5.0,17.235547042389435
-Gemelo (voraz),2,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,8,20,20,0,13,5.59000039100647,26.36677261758732,35.02834921167912
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,10,31,31,3,23,3.569000005722046,45.960755636665944,54.96488190493141
+Regla umbral 90/10,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,30,30,1,29,,5.0,15.363431750601787
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,31,31,1,27,,26.743581981522894,34.865117494532626
+Regla umbral 90/10,3,555,Ribera de San Cosme - Insurgentes Centro,112,Av. Morelos-Abraham González,8,32,33,1,19,,44.092099630887624,54.00511031596781
+Regla umbral 85/15,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,30,30,1,29,,5.0,15.363431750601787
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,31,31,1,27,,26.743581981522894,34.865117494532626
+Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,112,Av. Morelos-Abraham González,8,32,33,1,19,,44.092099630887624,54.00511031596781
+Regla umbral 80/20,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,30,30,1,29,,5.0,15.363431750601787
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,31,31,1,27,,26.743581981522894,34.865117494532626
+Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,112,Av. Morelos-Abraham González,8,32,33,1,19,,44.092099630887624,54.00511031596781
+Regla umbral 75/25,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,30,30,1,29,,5.0,15.363431750601787
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,31,31,1,27,,26.743581981522894,34.865117494532626
+Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,112,Av. Morelos-Abraham González,8,32,33,1,19,,44.092099630887624,54.00511031596781
+Regla umbral 70/30,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,30,30,1,29,,5.0,15.363431750601787
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,31,31,1,27,,26.743581981522894,34.865117494532626
+Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,112,Av. Morelos-Abraham González,8,32,33,1,19,,44.092099630887624,54.00511031596781
+Gemelo (voraz),1,117,Londres-Nápoles,041,Reforma - Av. de la República,17,30,30,1,27,7.0879998207092285,5.0,17.235547042389435
+Gemelo (voraz),2,114,Lucerna-Abraham González,003,Reforma - Insurgentes,14,19,20,2,30,4.9339998960494995,26.36677261758732,34.457991902009574
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,6,31,31,1,13,3.3289999961853027,44.93345725252669,55.86586367751352
