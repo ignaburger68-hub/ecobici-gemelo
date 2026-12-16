@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,10,10,0,29,,5.0,14.053298601902974
-Regla umbral 90/10,2,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,27,,24.01451888434739,34.009273812201215
-Regla umbral 85/15,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,10,10,0,29,,5.0,14.053298601902974
-Regla umbral 85/15,2,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,27,,24.01451888434739,34.009273812201215
-Regla umbral 85/15,3,115,Roma-Dinamarca,270,De la República-Ponciano Arriaga,9,22,25,0,30,,44.19439655096065,54.25349898427072
-Regla umbral 80/20,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,10,10,0,29,,5.0,14.053298601902974
-Regla umbral 80/20,2,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,27,,24.01451888434739,34.009273812201215
-Regla umbral 80/20,3,115,Roma-Dinamarca,270,De la República-Ponciano Arriaga,9,22,25,0,30,,44.19439655096065,54.25349898427072
-Regla umbral 75/25,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,10,10,0,29,,5.0,14.053298601902974
-Regla umbral 75/25,2,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,27,,24.01451888434739,34.009273812201215
-Regla umbral 75/25,3,115,Roma-Dinamarca,270,De la República-Ponciano Arriaga,9,22,25,0,30,,44.19439655096065,54.25349898427072
-Regla umbral 70/30,1,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,5,10,10,0,29,,5.0,14.053298601902974
-Regla umbral 70/30,2,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,9,19,20,0,27,,24.01451888434739,34.009273812201215
-Regla umbral 70/30,3,115,Roma-Dinamarca,270,De la República-Ponciano Arriaga,9,22,25,0,30,,44.19439655096065,54.25349898427072
-Gemelo (voraz),1,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,13,19,20,0,21,7.738000154495239,5.0,15.37042164564394
-Gemelo (voraz),2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,7,10,10,0,30,6.888000011444092,24.83119104017143,33.541185793664155
-Gemelo (voraz),3,115,Roma-Dinamarca,086,Sullivan-Insurgentes,9,22,25,1,13,4.412000089883804,43.600288226974236,50.07869151482102
+Regla umbral 90/10,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,5,10,10,0,30,,5.0,13.709994753492722
+Regla umbral 90/10,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,24,25,0,29,,23.7690971868028,32.500728195478516
+Regla umbral 90/10,3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,6,19,20,0,13,,42.46194847792293,51.12352507201473
+Regla umbral 85/15,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,5,10,10,0,30,,5.0,13.709994753492722
+Regla umbral 85/15,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,24,25,0,29,,23.7690971868028,32.500728195478516
+Regla umbral 85/15,3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,6,19,20,0,13,,42.46194847792293,51.12352507201473
+Regla umbral 80/20,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,5,10,10,0,30,,5.0,13.709994753492722
+Regla umbral 80/20,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,24,25,0,29,,23.7690971868028,32.500728195478516
+Regla umbral 80/20,3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,6,19,20,0,13,,42.46194847792293,51.12352507201473
+Regla umbral 75/25,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,5,10,10,0,30,,5.0,13.709994753492722
+Regla umbral 75/25,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,24,25,0,29,,23.7690971868028,32.500728195478516
+Regla umbral 75/25,3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,6,19,20,0,13,,42.46194847792293,51.12352507201473
+Regla umbral 70/30,1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,5,10,10,0,30,,5.0,13.709994753492722
+Regla umbral 70/30,2,115,Roma-Dinamarca,263,Sadi Carnot - Gómez Farias,11,24,25,0,29,,23.7690971868028,32.500728195478516
+Regla umbral 70/30,3,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,6,19,20,0,13,,42.46194847792293,51.12352507201473
+Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,8,10,10,0,21,7.0950000286102295,5.0,14.460769394527489
+Gemelo (voraz),2,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,13,19,20,0,30,5.937000036239624,24.83119104017143,34.32881893040344
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,086,Sullivan-Insurgentes,8,31,34,0,13,4.541000008583069,41.686887045233114,51.47847949004253
