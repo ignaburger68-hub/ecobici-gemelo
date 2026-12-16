@@ -1,6 +1,6 @@
-Simulación de una hora — martes 15/12/2026 22:40 a 23:40 (en vivo)
+Simulación de una hora — martes 15/12/2026 22:54 a 23:54 (en vivo)
 Réplicas: 1000 · phi = 0.15 · ventana: 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14
-Factor del día: retiros 1.16, devoluciones 1.31
+Factor del día: retiros 1.09, devoluciones 1.28
 Estaciones con dato: 30 de 30
 
 Clima pronosticado de 23:00 a 00:00 (día hábil): 12.9 °C (+0.3 °C respecto de lo normal a esa hora), sin lluvia, viento 2 km/h
@@ -11,34 +11,34 @@ Efecto del clima en la hora: retiros ×0.91 (-9 %), devoluciones ×0.92 (-8 %)  
   viento         < 5 km/h                       retiros ×0.988  devoluciones ×0.985
 
 Estaciones con más riesgo:
+       263 Sadi Carnot - Gómez Farias B=29/29  p vacía 0.00  p llena 1.00  B(t+60) 28-29
        450 Ramos Arizpe- Av México Te B=29/29  p vacía 0.00  p llena 1.00  B(t+60) 27-29
        117 Londres-Nápoles            B=0/30  p vacía 1.00  p llena 0.00  B(t+60) 0-2
-       098 Emilio Dondé-Av. Balderas  B=30/30  p vacía 0.00  p llena 1.00  B(t+60) 27-30
-       263 Sadi Carnot - Gómez Farias B=29/29  p vacía 0.00  p llena 0.99  B(t+60) 27-29
+       041 Reforma - Av. de la Repúbl B=27/27  p vacía 0.00  p llena 0.99  B(t+60) 24-27
+       098 Emilio Dondé-Av. Balderas  B=30/30  p vacía 0.00  p llena 0.99  B(t+60) 27-30
        118 Liverpool-Dinamarca        B=0/18  p vacía 0.99  p llena 0.00  B(t+60) 0-3
        255 José Rosas Moreno-Guillerm B=33/33  p vacía 0.00  p llena 0.99  B(t+60) 31-33
-       008 Reforma - General Prim     B=0/17  p vacía 0.99  p llena 0.00  B(t+60) 0-4
-       086 Sullivan-Insurgentes       B=13/13  p vacía 0.00  p llena 0.97  B(t+60) 8-13
+       031 Hamburgo - Insurgentes     B=0/34  p vacía 0.99  p llena 0.00  B(t+60) 0-3
 
 Plan Regla umbral 90/10 (la mejor de las 5 reglas umbral en esta hora):
-  1. llevar 8 bicis de 010 (27/27) a 008 (0/17)
-  2. llevar 9 bicis de 263 (29/29) a 118 (0/18)
+  1. llevar 8 bicis de 010 (26/26) a 008 (0/17)
+  2. llevar 14 bicis de 263 (29/29) a 031 (0/34)
   3. llevar 15 bicis de 270 (30/30) a 117 (0/30)
 Plan Gemelo (voraz):
-  1. llevar 17 bicis de 450 (29/29) a 117 (0/30)
-  2. llevar 10 bicis de 263 (29/29) a 020 (1/15)
-  3. llevar 12 bicis de 555 (32/33) a 118 (0/18)
+  1. llevar 18 bicis de 555 (33/33) a 031 (0/34)
+  2. llevar 13 bicis de 263 (29/29) a 117 (0/30)
+  3. llevar 13 bicis de 450 (29/29) a 118 (0/18)
 
 Demanda no atendida esperada en la hora (30 estaciones, réplicas nuevas y comunes a los planes):
-  Sin acción                               43.0  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
-★ Regla umbral 90/10                       30.9  (atiende +12.1 vs sin acción, IC95 +11.8 a +12.5)
-  Regla umbral 85/15                       30.9  (atiende +12.1 vs sin acción, IC95 +11.8 a +12.5)
-  Regla umbral 80/20                       30.9  (atiende +12.1 vs sin acción, IC95 +11.8 a +12.5)
-  Regla umbral 75/25                       30.9  (atiende +12.1 vs sin acción, IC95 +11.8 a +12.5)
-  Regla umbral 70/30                       30.9  (atiende +12.1 vs sin acción, IC95 +11.8 a +12.5)
-  Gemelo (voraz)                           25.9  (atiende +17.2 vs sin acción, IC95 +16.6 a +17.7)
-  Gemelo (voraz) con tiempos de viaje      34.5  (atiende +8.5 vs sin acción, IC95 +8.2 a +8.8)
+  Sin acción                               42.1  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
+★ Regla umbral 90/10                       29.1  (atiende +13.0 vs sin acción, IC95 +12.6 a +13.4)
+  Regla umbral 85/15                       29.1  (atiende +13.0 vs sin acción, IC95 +12.6 a +13.4)
+  Regla umbral 80/20                       29.1  (atiende +13.0 vs sin acción, IC95 +12.6 a +13.4)
+  Regla umbral 75/25                       29.1  (atiende +13.0 vs sin acción, IC95 +12.6 a +13.4)
+  Regla umbral 70/30                       29.1  (atiende +13.0 vs sin acción, IC95 +12.6 a +13.4)
+  Gemelo (voraz)                           26.3  (atiende +15.9 vs sin acción, IC95 +15.4 a +16.3)
+  Gemelo (voraz) con tiempos de viaje      36.0  (atiende +6.2 vs sin acción, IC95 +5.9 a +6.4)
 
-Validación: |simulada − exacta| máx 0.029, media 0.003 (error de Monte Carlo ≈ 0.016)
+Validación: |simulada − exacta| máx 0.025, media 0.002 (error de Monte Carlo ≈ 0.016)
 
-Tiempo de cálculo: 1.2 s
+Tiempo de cálculo: 1.0 s

@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,27,27,0,17,,5.0,12.06813541955165
-Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,9,29,29,0,18,,19.973399532832275,30.239715591605687
-Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.24969211076386,52.81271198382404
-Regla umbral 85/15,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,27,27,0,17,,5.0,12.06813541955165
-Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,9,29,29,0,18,,19.973399532832275,30.239715591605687
-Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.24969211076386,52.81271198382404
-Regla umbral 80/20,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,27,27,0,17,,5.0,12.06813541955165
-Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,9,29,29,0,18,,19.973399532832275,30.239715591605687
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.24969211076386,52.81271198382404
-Regla umbral 75/25,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,27,27,0,17,,5.0,12.06813541955165
-Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,9,29,29,0,18,,19.973399532832275,30.239715591605687
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.24969211076386,52.81271198382404
-Regla umbral 70/30,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,27,27,0,17,,5.0,12.06813541955165
-Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,9,29,29,0,18,,19.973399532832275,30.239715591605687
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.24969211076386,52.81271198382404
-Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,117,Londres-Nápoles,17,29,29,0,30,7.371000289916992,5.0,17.80485798081878
-Gemelo (voraz),2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,10,29,29,1,15,4.966000080108643,28.16828973142057,36.45374700717943
-Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,12,32,33,0,18,4.531000137329102,47.30457887982815,59.921188776310856
+Regla umbral 90/10,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,26,26,0,17,,5.0,12.06813541955165
+Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,031,Hamburgo - Insurgentes,14,29,29,0,34,,19.973399532832275,30.041538697107267
+Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.548030559819566,53.11105043287974
+Regla umbral 85/15,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,26,26,0,17,,5.0,12.06813541955165
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,031,Hamburgo - Insurgentes,14,29,29,0,34,,19.973399532832275,30.041538697107267
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.548030559819566,53.11105043287974
+Regla umbral 80/20,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,26,26,0,17,,5.0,12.06813541955165
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,031,Hamburgo - Insurgentes,14,29,29,0,34,,19.973399532832275,30.041538697107267
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.548030559819566,53.11105043287974
+Regla umbral 75/25,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,26,26,0,17,,5.0,12.06813541955165
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,031,Hamburgo - Insurgentes,14,29,29,0,34,,19.973399532832275,30.041538697107267
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.548030559819566,53.11105043287974
+Regla umbral 70/30,1,010,Reforma - Ramírez,008,Reforma - General Prim,8,26,26,0,17,,5.0,12.06813541955165
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,031,Hamburgo - Insurgentes,14,29,29,0,34,,19.973399532832275,30.041538697107267
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,117,Londres-Nápoles,15,30,30,0,30,,41.548030559819566,53.11105043287974
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,031,Hamburgo - Insurgentes,18,33,33,0,34,6.198999881744385,5.0,17.628641696340626
+Gemelo (voraz),2,263,Sadi Carnot - Gómez Farias,117,Londres-Nápoles,13,29,29,0,30,5.065000057220459,27.69678086061562,38.06021261121741
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,13,29,29,0,18,4.791999936103821,50.86507059203619,63.06545664249727
