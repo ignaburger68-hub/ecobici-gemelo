@@ -1,16 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,029,Reforma - Bucareli,5,10,10,0,31,,5.0,13.471954030986831
-Regla umbral 85/15,1,113,General Prim-Versalles,029,Reforma - Bucareli,5,10,10,0,31,,5.0,13.471954030986831
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,27,31,0,27,,21.32807684071619,31.692867665151866
-Regla umbral 80/20,1,113,General Prim-Versalles,029,Reforma - Bucareli,5,10,10,0,31,,5.0,13.471954030986831
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,27,31,0,27,,21.32807684071619,31.692867665151866
-Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,263,Sadi Carnot - Gómez Farias,11,28,33,0,28,,40.6175900575054,47.55415026753505
-Regla umbral 75/25,1,113,General Prim-Versalles,029,Reforma - Bucareli,5,10,10,0,31,,5.0,13.471954030986831
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,27,31,0,27,,21.32807684071619,31.692867665151866
-Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,263,Sadi Carnot - Gómez Farias,11,28,33,0,28,,40.6175900575054,47.55415026753505
-Regla umbral 70/30,1,113,General Prim-Versalles,029,Reforma - Bucareli,5,10,10,0,31,,5.0,13.471954030986831
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,27,31,0,27,,21.32807684071619,31.692867665151866
-Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,263,Sadi Carnot - Gómez Farias,11,28,33,0,28,,40.6175900575054,47.55415026753505
-Gemelo (voraz),1,113,General Prim-Versalles,107-108,Tolsa-Balderas,10,10,10,2,57,12.836000442504883,5.0,13.199545280891883
-Gemelo (voraz),2,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,12,14,20,0,13,11.710000276565552,20.63057584062861,29.29215243472041
-Gemelo (voraz),3,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,12,31,0,34,8.73499983549118,37.40152436917833,50.27469541923854
+Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,5,10,10,0,23,,5.0,11.813851355574819
+Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,5,10,10,0,23,,5.0,11.813851355574819
+Regla umbral 85/15,2,115,Roma-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,9,22,25,0,27,,20.000877499766776,30.18600023852621
+Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,5,10,10,0,23,,5.0,11.813851355574819
+Regla umbral 80/20,2,115,Roma-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,9,22,25,0,27,,20.000877499766776,30.18600023852621
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,270,De la República-Ponciano Arriaga,11,28,33,0,30,,39.11072263087974,48.475970367505056
+Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,5,10,10,0,23,,5.0,11.813851355574819
+Regla umbral 75/25,2,115,Roma-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,9,22,25,0,27,,20.000877499766776,30.18600023852621
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,270,De la República-Ponciano Arriaga,11,28,33,0,30,,39.11072263087974,48.475970367505056
+Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,5,10,10,0,23,,5.0,11.813851355574819
+Regla umbral 70/30,2,115,Roma-Dinamarca,259,Tómas Alva Edison-Ponciano Arriaga,9,22,25,0,27,,20.000877499766776,30.18600023852621
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,270,De la República-Ponciano Arriaga,11,28,33,0,30,,39.11072263087974,48.475970367505056
+Gemelo (voraz),1,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,13,16,19,1,57,10.931999683380127,5.0,12.431030559736724
+Gemelo (voraz),2,113,General Prim-Versalles,086,Sullivan-Insurgentes,9,10,10,0,13,10.327000617980957,20.63057584062861,28.5221424573485
+Gemelo (voraz),3,115,Roma-Dinamarca,270,De la República-Ponciano Arriaga,14,22,25,0,30,7.269999861717224,35.00054574519528,45.059648178505356
