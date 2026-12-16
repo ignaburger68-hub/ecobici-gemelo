@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 16/12/2026 13:36 (hora de Ciudad de México).
+Página actualizada automáticamente el 16/12/2026 13:50 (hora de Ciudad de México).
 
-## Último pronóstico: 16/12 13:36 a 14:36
+## Último pronóstico: 16/12 13:50 a 14:50
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **23.5 °C** · sin lluvia · viento 4 km/h · día hábil
 
-El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 041 Reforma - Av. de la Repúblic | 0 / 26 | 1.00 | 0.00 | 0-3 |
-| 116 Londres-Roma | 22 / 22 | 0.00 | 0.97 | 16-22 |
-| 010 Reforma - Ramírez | 1 / 23 | 0.84 | 0.00 | 0-5 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 20 | 0.80 | 0.00 | 1-8 |
-| 118 Liverpool-Dinamarca | 18 / 19 | 0.00 | 0.79 | 13-19 |
-| 450 Ramos Arizpe- Av México Teno | 1 / 29 | 0.69 | 0.00 | 1-7 |
-| 263 Sadi Carnot - Gómez Farias | 2 / 29 | 0.60 | 0.00 | 0-4 |
-| 113 General Prim-Versalles | 7 / 10 | 0.09 | 0.58 | 2-9 |
-| 117 Londres-Nápoles | 26 / 28 | 0.00 | 0.56 | 20-28 |
-| 086 Sullivan-Insurgentes | 3 / 13 | 0.55 | 0.02 | 0-8 |
+| 118 Liverpool-Dinamarca | 19 / 19 | 0.00 | 0.98 | 14-19 |
+| 116 Londres-Roma | 21 / 22 | 0.00 | 0.87 | 16-22 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.83 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 3 / 24 | 0.75 | 0.00 | 0-6 |
+| 086 Sullivan-Insurgentes | 1 / 13 | 0.74 | 0.05 | 1-10 |
+| 026 Reforma - Versalles | 2 / 12 | 0.70 | 0.01 | 0-6 |
+| 117 Londres-Nápoles | 27 / 28 | 0.00 | 0.65 | 19-27 |
+| 010 Reforma - Ramírez | 4 / 23 | 0.63 | 0.00 | 0-6 |
+| 003 Reforma - Insurgentes | 3 / 30 | 0.58 | 0.00 | 0-6 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 21 | 0.58 | 0.00 | 0-9 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 116 (22/22) a 041 (0/26)
-2. Llevar **10 bicis** de 118 (18/19) a 010 (1/23)
-3. Llevar **8 bicis** de 117 (26/28) a 256 (1/20)
+1. Llevar **11 bicis** de 118 (19/19) a 041 (3/24)
+2. Llevar **11 bicis** de 116 (21/22) a 010 (4/23)
+3. Llevar **11 bicis** de 117 (27/28) a 263 (1/29)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2100 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2101 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
