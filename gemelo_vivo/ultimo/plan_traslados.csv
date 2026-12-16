@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,0,29,,5.0,16.468925765082084
-Regla umbral 90/10,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,37,1,27,,28.838324341555357,38.44523254824858
-Regla umbral 90/10,3,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,33,1,21,,46.22918166662471,52.613865781582696
-Regla umbral 85/15,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,0,29,,5.0,16.468925765082084
-Regla umbral 85/15,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,37,1,27,,28.838324341555357,38.44523254824858
-Regla umbral 85/15,3,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,33,1,21,,46.22918166662471,52.613865781582696
-Regla umbral 80/20,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,0,29,,5.0,16.468925765082084
-Regla umbral 80/20,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,37,1,27,,28.838324341555357,38.44523254824858
-Regla umbral 80/20,3,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,33,1,21,,46.22918166662471,52.613865781582696
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,0,29,,5.0,16.468925765082084
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,37,1,27,,28.838324341555357,38.44523254824858
-Regla umbral 75/25,3,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,33,1,21,,46.22918166662471,52.613865781582696
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,12,0,29,,5.0,16.468925765082084
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,37,1,27,,28.838324341555357,38.44523254824858
-Regla umbral 70/30,3,029,Reforma - Bucareli,260,Av. Juárez-Balderas,9,31,33,1,21,,46.22918166662471,52.613865781582696
-Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,10,11,17,0,29,7.394999742507935,5.0,15.15923502818148
-Gemelo (voraz),2,113,General Prim-Versalles,115,Roma-Dinamarca,9,12,13,3,23,6.784999847412109,23.83789501518648,31.70277726997851
-Gemelo (voraz),3,029,Reforma - Bucareli,010,Reforma - Ramírez,15,31,33,1,27,5.579999923706055,42.57245943849423,50.356408556870356
+Regla umbral 90/10,1,113,General Prim-Versalles,026,Reforma - Versalles,6,13,13,0,15,,5.0,11.324870556847111
+Regla umbral 90/10,2,031,Hamburgo - Insurgentes,008,Reforma - General Prim,8,36,37,0,16,,20.674347058013232,28.235604723626444
+Regla umbral 90/10,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,29,31,0,30,,35.87195255518946,48.107499597578894
+Regla umbral 85/15,1,113,General Prim-Versalles,026,Reforma - Versalles,6,13,13,0,15,,5.0,11.324870556847111
+Regla umbral 85/15,2,031,Hamburgo - Insurgentes,008,Reforma - General Prim,8,36,37,0,16,,20.674347058013232,28.235604723626444
+Regla umbral 85/15,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,29,31,0,30,,35.87195255518946,48.107499597578894
+Regla umbral 80/20,1,113,General Prim-Versalles,026,Reforma - Versalles,6,13,13,0,15,,5.0,11.324870556847111
+Regla umbral 80/20,2,031,Hamburgo - Insurgentes,008,Reforma - General Prim,8,36,37,0,16,,20.674347058013232,28.235604723626444
+Regla umbral 80/20,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,29,31,0,30,,35.87195255518946,48.107499597578894
+Regla umbral 75/25,1,113,General Prim-Versalles,026,Reforma - Versalles,6,13,13,0,15,,5.0,11.324870556847111
+Regla umbral 75/25,2,031,Hamburgo - Insurgentes,008,Reforma - General Prim,8,36,37,0,16,,20.674347058013232,28.235604723626444
+Regla umbral 75/25,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,29,31,0,30,,35.87195255518946,48.107499597578894
+Regla umbral 70/30,1,113,General Prim-Versalles,026,Reforma - Versalles,6,13,13,0,15,,5.0,11.324870556847111
+Regla umbral 70/30,2,031,Hamburgo - Insurgentes,008,Reforma - General Prim,8,36,37,0,16,,20.674347058013232,28.235604723626444
+Regla umbral 70/30,3,117,Londres-Nápoles,041,Reforma - Av. de la República,13,29,31,0,30,,35.87195255518946,48.107499597578894
+Gemelo (voraz),1,113,General Prim-Versalles,115,Roma-Dinamarca,11,13,13,1,23,9.118999481201172,5.0,12.864882254792033
+Gemelo (voraz),2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,9,10,16,0,30,7.029999732971191,19.34328554263881,29.502520570820288
+Gemelo (voraz),3,031,Hamburgo - Insurgentes,008,Reforma - General Prim,8,36,37,0,16,4.117000102996826,41.87191914729356,49.43317681290677
