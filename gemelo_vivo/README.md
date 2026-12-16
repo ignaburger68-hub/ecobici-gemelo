@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 16/12/2026 08:35 (hora de Ciudad de México).
+Página actualizada automáticamente el 16/12/2026 08:51 (hora de Ciudad de México).
 
-## Último pronóstico: 16/12 08:35 a 09:35
+## Último pronóstico: 16/12 08:51 a 09:51
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **14.9 °C** · sin lluvia · viento 3 km/h · día hábil
 
-El clima multiplica los **retiros por 0.95** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.97** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,33 +23,33 @@ El clima multiplica los **retiros por 0.95** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 259 Tómas Alva Edison-Ponciano A | 0 / 26 | 1.00 | 0.00 | 0-2 |
+| 555 Ribera de San Cosme - Insurg | 0 / 34 | 1.00 | 0.00 | 1-8 |
+| 113 General Prim-Versalles | 11 / 11 | 0.00 | 1.00 | 8-11 |
+| 085 Rosas Moreno - Sullivan | 0 / 11 | 1.00 | 0.01 | 0-5 |
+| 086 Sullivan-Insurgentes | 0 / 15 | 1.00 | 0.00 | 0-2 |
 | 256 Gómez Farías-Sadi Carnot | 0 / 21 | 1.00 | 0.00 | 0-3 |
-| 450 Ramos Arizpe- Av México Teno | 1 / 30 | 1.00 | 0.00 | 0-3 |
-| 003 Reforma - Insurgentes | 0 / 30 | 0.99 | 0.00 | 1-8 |
-| 086 Sullivan-Insurgentes | 0 / 14 | 0.99 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 0 / 17 | 0.99 | 0.00 | 0-7 |
-| 085 Rosas Moreno - Sullivan | 0 / 10 | 0.99 | 0.01 | 0-5 |
-| 041 Reforma - Av. de la Repúblic | 0 / 29 | 0.99 | 0.00 | 0-4 |
-| 270 De la República-Ponciano Arr | 1 / 30 | 0.99 | 0.00 | 0-3 |
-| 555 Ribera de San Cosme - Insurg | 4 / 34 | 0.99 | 0.00 | 0-2 |
+| 107-108 Tolsa-Balderas | 4 / 57 | 0.99 | 0.00 | 0-2 |
+| 012 Río Lerma - Villalongín | 0 / 13 | 0.99 | 0.01 | 0-7 |
+| 259 Tómas Alva Edison-Ponciano A | 1 / 27 | 0.99 | 0.00 | 0-2 |
+| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.98 | 0.00 | 0-2 |
+| 029 Reforma - Bucareli | 0 / 32 | 0.98 | 0.00 | 0-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 113 (10/12) a 555 (4/34)
-2. Llevar **16 bicis** de 115 (18/25) a 107-108 (7/56)
-3. Llevar **20 bicis** de 098 (31/31) a 259 (0/26)
+1. Llevar **11 bicis** de 113 (11/11) a 107-108 (4/57)
+2. Llevar **14 bicis** de 117 (17/31) a 555 (0/34)
+3. Llevar **13 bicis** de 115 (19/25) a 086 (0/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2079 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2080 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
 | Gemelo | 0.096 | 0.049 |
 | Sin resincronizar | 0.199 | 0.103 |
-| Persistencia | 0.197 | 0.093 |
-| Persistencia 0/1 | 0.197 | 0.093 |
+| Persistencia | 0.198 | 0.093 |
+| Persistencia 0/1 | 0.198 | 0.093 |
 
 ![Brier por día](brier_vivo.png)
 

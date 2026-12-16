@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,255,José Rosas Moreno-Guillermo Prieto,003,Reforma - Insurgentes,15,33,33,0,30,,5.0,13.651948072432909
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,31,31,0,29,,24.12741342295003,32.24894893595977
-Regla umbral 90/10,3,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,0,26,,39.473515483499725,49.38179564711477
-Regla umbral 85/15,1,255,José Rosas Moreno-Guillermo Prieto,003,Reforma - Insurgentes,15,33,33,0,30,,5.0,13.651948072432909
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,31,31,0,29,,24.12741342295003,32.24894893595977
-Regla umbral 85/15,3,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,0,26,,39.473515483499725,49.38179564711477
-Regla umbral 80/20,1,255,José Rosas Moreno-Guillermo Prieto,003,Reforma - Insurgentes,15,33,33,0,30,,5.0,13.651948072432909
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,31,31,0,29,,24.12741342295003,32.24894893595977
-Regla umbral 80/20,3,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,0,26,,39.473515483499725,49.38179564711477
-Regla umbral 75/25,1,255,José Rosas Moreno-Guillermo Prieto,003,Reforma - Insurgentes,15,33,33,0,30,,5.0,13.651948072432909
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,31,31,0,29,,24.12741342295003,32.24894893595977
-Regla umbral 75/25,3,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,0,26,,39.473515483499725,49.38179564711477
-Regla umbral 70/30,1,255,José Rosas Moreno-Guillermo Prieto,003,Reforma - Insurgentes,15,33,33,0,30,,5.0,13.651948072432909
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,14,31,31,0,29,,24.12741342295003,32.24894893595977
-Regla umbral 70/30,3,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,0,26,,39.473515483499725,49.38179564711477
-Gemelo (voraz),1,113,General Prim-Versalles,555,Ribera de San Cosme - Insurgentes Centro,10,10,12,4,34,13.89799976348877,5.0,15.772950117080928
-Gemelo (voraz),2,115,Roma-Dinamarca,107-108,Tolsa-Balderas,16,18,25,7,56,12.738999843597412,27.019320041482707,37.74113239022173
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,20,31,31,0,26,11.286000788211823,44.52622218543055,54.89101300986622
+Regla umbral 90/10,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,30,,5.0,12.366062645032592
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,29,31,0,15,,22.841527995549715,33.773934420536534
+Regla umbral 85/15,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,30,,5.0,12.366062645032592
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,29,31,0,15,,22.841527995549715,33.773934420536534
+Regla umbral 85/15,3,255,José Rosas Moreno-Guillermo Prieto,029,Reforma - Bucareli,12,29,33,0,32,,41.827280646188605,53.25838892796788
+Regla umbral 80/20,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,30,,5.0,12.366062645032592
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,29,31,0,15,,22.841527995549715,33.773934420536534
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,029,Reforma - Bucareli,12,29,33,0,32,,41.827280646188605,53.25838892796788
+Regla umbral 75/25,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,30,,5.0,12.366062645032592
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,29,31,0,15,,22.841527995549715,33.773934420536534
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,029,Reforma - Bucareli,12,29,33,0,32,,41.827280646188605,53.25838892796788
+Regla umbral 70/30,1,113,General Prim-Versalles,003,Reforma - Insurgentes,5,11,11,0,30,,5.0,12.366062645032592
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,29,31,0,15,,22.841527995549715,33.773934420536534
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,029,Reforma - Bucareli,12,29,33,0,32,,41.827280646188605,53.25838892796788
+Gemelo (voraz),1,113,General Prim-Versalles,107-108,Tolsa-Balderas,11,11,11,4,57,14.402998924255371,5.0,13.199545280891883
+Gemelo (voraz),2,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,14,17,31,0,34,12.730000734329224,24.066388611604463,36.939559661664674
+Gemelo (voraz),3,115,Roma-Dinamarca,086,Sullivan-Insurgentes,13,19,25,0,15,9.966000318527222,48.18592958606646,54.66433287391324
