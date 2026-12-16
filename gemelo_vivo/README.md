@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 16/12/2026 16:58 (hora de Ciudad de México).
+Página actualizada automáticamente el 16/12/2026 17:12 (hora de Ciudad de México).
 
-## Último pronóstico: 16/12 16:57 a 17:57
+## Último pronóstico: 16/12 17:12 a 18:12
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **21.9 °C** · sin lluvia · viento 11 km/h · día hábil
 
-El clima multiplica los **retiros por 0.86** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.86** y las **devoluciones por 0.91** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.86** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 086 Sullivan-Insurgentes | 16 / 16 | 0.00 | 1.00 | 11-16 |
-| 010 Reforma - Ramírez | 0 / 26 | 0.99 | 0.00 | 0-4 |
-| 115 Roma-Dinamarca | 1 / 23 | 0.97 | 0.00 | 0-3 |
-| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 0.97 | 0.00 | 1-10 |
-| 116 Londres-Roma | 22 / 22 | 0.00 | 0.94 | 16-22 |
-| 031 Hamburgo - Insurgentes | 37 / 37 | 0.00 | 0.90 | 22-36 |
-| 041 Reforma - Av. de la Repúblic | 3 / 30 | 0.70 | 0.00 | 0-9 |
-| 118 Liverpool-Dinamarca | 15 / 18 | 0.00 | 0.66 | 11-18 |
-| 008 Reforma - General Prim | 3 / 17 | 0.65 | 0.00 | 0-6 |
-| 029 Reforma - Bucareli | 26 / 32 | 0.00 | 0.63 | 25-32 |
+| 086 Sullivan-Insurgentes | 16 / 16 | 0.00 | 1.00 | 13-16 |
+| 041 Reforma - Av. de la Repúblic | 0 / 30 | 0.98 | 0.00 | 1-10 |
+| 048 Independencia - Azueta | 0 / 10 | 0.97 | 0.06 | 0-7 |
+| 115 Roma-Dinamarca | 1 / 22 | 0.96 | 0.00 | 0-5 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 0.96 | 0.00 | 0-9 |
+| 010 Reforma - Ramírez | 2 / 26 | 0.95 | 0.00 | 0-5 |
+| 031 Hamburgo - Insurgentes | 37 / 37 | 0.00 | 0.84 | 25-36 |
+| 085 Rosas Moreno - Sullivan | 2 / 12 | 0.81 | 0.01 | 0-6 |
+| 008 Reforma - General Prim | 2 / 17 | 0.80 | 0.00 | 0-6 |
+| 113 General Prim-Versalles | 10 / 12 | 0.01 | 0.71 | 6-12 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 086 (16/16) a 115 (1/23)
-2. Llevar **18 bicis** de 029 (26/32) a 010 (0/26)
-3. Llevar **11 bicis** de 116 (22/22) a 041 (3/30)
+1. Llevar **14 bicis** de 086 (16/16) a 010 (2/26)
+2. Llevar **15 bicis** de 029 (25/33) a 115 (1/22)
+3. Llevar **13 bicis** de 031 (37/37) a 041 (0/30)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2114 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2115 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
