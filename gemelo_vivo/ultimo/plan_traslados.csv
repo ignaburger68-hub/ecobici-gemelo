@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,21,21,0,15,,5.0,12.216114426586161
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,16,16,0,27,,19.53228346963085,26.83740117004756
-Regla umbral 90/10,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,34.62135028842369,44.19819767299767
-Regla umbral 85/15,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,21,21,0,15,,5.0,12.216114426586161
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,16,16,0,27,,19.53228346963085,26.83740117004756
-Regla umbral 85/15,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,34.62135028842369,44.19819767299767
-Regla umbral 80/20,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,21,21,0,15,,5.0,12.216114426586161
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,16,16,0,27,,19.53228346963085,26.83740117004756
-Regla umbral 80/20,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,34.62135028842369,44.19819767299767
-Regla umbral 75/25,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,21,21,0,15,,5.0,12.216114426586161
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,16,16,0,27,,19.53228346963085,26.83740117004756
-Regla umbral 75/25,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,34.62135028842369,44.19819767299767
-Regla umbral 70/30,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,21,21,0,15,,5.0,12.216114426586161
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,16,16,0,27,,19.53228346963085,26.83740117004756
-Regla umbral 70/30,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,34.62135028842369,44.19819767299767
-Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,20,32,32,0,27,14.159000396728516,5.0,12.783949118376132
-Gemelo (voraz),2,086,Sullivan-Insurgentes,026,Reforma - Versalles,12,16,16,0,15,11.567000389099121,20.08906681879284,27.405235861837532
-Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,13,21,31,4,25,4.588000059127808,36.857944008686275,48.10431393308805
+Regla umbral 90/10,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,5,11,11,0,15,,5.0,13.654773141053685
+Regla umbral 90/10,2,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,31,32,1,32,,21.555217646608387,32.98632592838766
+Regla umbral 85/15,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,5,11,11,0,15,,5.0,13.654773141053685
+Regla umbral 85/15,2,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,31,32,1,32,,21.555217646608387,32.98632592838766
+Regla umbral 85/15,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,27,30,2,22,,43.80377550762581,54.65875965539336
+Regla umbral 80/20,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,5,11,11,0,15,,5.0,13.654773141053685
+Regla umbral 80/20,2,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,31,32,1,32,,21.555217646608387,32.98632592838766
+Regla umbral 80/20,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,27,30,2,22,,43.80377550762581,54.65875965539336
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,5,11,11,0,15,,5.0,13.654773141053685
+Regla umbral 75/25,2,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,31,32,1,32,,21.555217646608387,32.98632592838766
+Regla umbral 75/25,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,27,30,2,22,,43.80377550762581,54.65875965539336
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,026,Reforma - Versalles,5,11,11,0,15,,5.0,13.654773141053685
+Regla umbral 70/30,2,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,31,32,1,32,,21.555217646608387,32.98632592838766
+Regla umbral 70/30,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,27,30,2,22,,43.80377550762581,54.65875965539336
+Gemelo (voraz),1,029,Reforma - Bucareli,026,Reforma - Versalles,11,31,32,0,15,8.953999757766724,5.0,12.9004445055547
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,15,23,31,4,25,8.368000030517578,22.35315265240344,33.59952257680522
+Gemelo (voraz),3,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,9,14,16,4,17,6.1489996910095215,40.077925864652,46.1523815311338
