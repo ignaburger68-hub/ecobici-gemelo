@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,25,,5.0,14.165569848492977
-Regla umbral 90/10,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,34,0,22,,21.99762155784149,31.57446894241547
-Regla umbral 85/15,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,25,,5.0,14.165569848492977
-Regla umbral 85/15,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,34,0,22,,21.99762155784149,31.57446894241547
-Regla umbral 85/15,3,117,Londres-Nápoles,012,Río Lerma - Villalongín,6,26,29,0,12,,42.429453090183024,50.450461540266396
-Regla umbral 80/20,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,25,,5.0,14.165569848492977
-Regla umbral 80/20,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,34,0,22,,21.99762155784149,31.57446894241547
-Regla umbral 80/20,3,117,Londres-Nápoles,012,Río Lerma - Villalongín,6,26,29,0,12,,42.429453090183024,50.450461540266396
-Regla umbral 75/25,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,25,,5.0,14.165569848492977
-Regla umbral 75/25,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,34,0,22,,21.99762155784149,31.57446894241547
-Regla umbral 75/25,3,117,Londres-Nápoles,012,Río Lerma - Villalongín,6,26,29,0,12,,42.429453090183024,50.450461540266396
-Regla umbral 70/30,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,6,13,13,0,25,,5.0,14.165569848492977
-Regla umbral 70/30,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,34,0,22,,21.99762155784149,31.57446894241547
-Regla umbral 70/30,3,117,Londres-Nápoles,012,Río Lerma - Villalongín,6,26,29,0,12,,42.429453090183024,50.450461540266396
-Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,9,13,13,0,22,6.520999908447266,5.0,14.460769394527489
-Gemelo (voraz),2,029,Reforma - Bucareli,010,Reforma - Ramírez,15,33,34,2,26,4.2499998807907104,24.03761677910147,31.8215658974776
-Gemelo (voraz),3,116,Londres-Roma,012,Río Lerma - Villalongín,7,17,20,0,12,3.590000033378601,39.51895383092405,47.84702259114701
+Regla umbral 90/10,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,15,33,33,0,31,,5.0,12.21283952748481
+Regla umbral 90/10,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,27,29,0,16,,23.775859400544988,31.885231335002914
+Regla umbral 90/10,3,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,6,13,14,0,22,,39.776797951722806,49.237567346250295
+Regla umbral 85/15,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,15,33,33,0,31,,5.0,12.21283952748481
+Regla umbral 85/15,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,27,29,0,16,,23.775859400544988,31.885231335002914
+Regla umbral 85/15,3,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,6,13,14,0,22,,39.776797951722806,49.237567346250295
+Regla umbral 80/20,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,15,33,33,0,31,,5.0,12.21283952748481
+Regla umbral 80/20,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,27,29,0,16,,23.775859400544988,31.885231335002914
+Regla umbral 80/20,3,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,6,13,14,0,22,,39.776797951722806,49.237567346250295
+Regla umbral 75/25,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,15,33,33,0,31,,5.0,12.21283952748481
+Regla umbral 75/25,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,27,29,0,16,,23.775859400544988,31.885231335002914
+Regla umbral 75/25,3,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,6,13,14,0,22,,39.776797951722806,49.237567346250295
+Regla umbral 70/30,1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,15,33,33,0,31,,5.0,12.21283952748481
+Regla umbral 70/30,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,27,29,0,16,,23.775859400544988,31.885231335002914
+Regla umbral 70/30,3,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,6,13,14,0,22,,39.776797951722806,49.237567346250295
+Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,17,33,33,2,26,6.607000112533569,5.0,12.783949118376132
+Gemelo (voraz),2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,8,13,14,0,31,5.1099995374679565,19.59780047395095,28.307795227443673
+Gemelo (voraz),3,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,12,23,27,0,22,4.404000103473663,39.11894216923406,50.244810719729244
