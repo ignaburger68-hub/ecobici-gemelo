@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 17/12/2026 06:30 (hora de Ciudad de México).
+Página actualizada automáticamente el 17/12/2026 06:44 (hora de Ciudad de México).
 
-## Último pronóstico: 17/12 06:30 a 07:30
+## Último pronóstico: 17/12 06:44 a 07:44
 
 ![Mapa](ultimo/mapa.png)
 
@@ -24,21 +24,21 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 008 Reforma - General Prim | 0 / 16 | 0.99 | 0.00 | 0-4 |
-| 270 De la República-Ponciano Arr | 30 / 30 | 0.00 | 0.98 | 25-30 |
-| 118 Liverpool-Dinamarca | 0 / 17 | 0.98 | 0.02 | 2-12 |
-| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.96 | 25-30 |
-| 048 Independencia - Azueta | 8 / 9 | 0.00 | 0.66 | 5-9 |
-| 259 Tómas Alva Edison-Ponciano A | 23 / 24 | 0.00 | 0.47 | 18-24 |
-| 115 Roma-Dinamarca | 1 / 22 | 0.40 | 0.00 | 1-7 |
-| 255 José Rosas Moreno-Guillermo  | 31 / 33 | 0.00 | 0.36 | 26-33 |
-| 116 Londres-Roma | 2 / 21 | 0.33 | 0.00 | 0-7 |
-| 113 General Prim-Versalles | 2 / 12 | 0.29 | 0.00 | 1-7 |
+| 270 De la República-Ponciano Arr | 29 / 30 | 0.00 | 0.75 | 25-30 |
+| 048 Independencia - Azueta | 8 / 9 | 0.00 | 0.65 | 5-9 |
+| 259 Tómas Alva Edison-Ponciano A | 24 / 25 | 0.00 | 0.49 | 19-25 |
+| 114 Lucerna-Abraham González | 2 / 19 | 0.48 | 0.00 | 0-4 |
+| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.47 | 13-20 |
+| 115 Roma-Dinamarca | 1 / 22 | 0.39 | 0.00 | 1-8 |
+| 107-108 Tolsa-Balderas | 55 / 57 | 0.00 | 0.36 | 44-55 |
+| 116 Londres-Roma | 2 / 21 | 0.35 | 0.00 | 0-6 |
+| 255 José Rosas Moreno-Guillermo  | 31 / 33 | 0.00 | 0.34 | 26-32 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 270 (30/30) a 008 (0/16)
-2. Llevar **4 bicis** de 048 (8/9) a 116 (2/21)
-3. Llevar **6 bicis** de 010 (12/23) a 115 (1/22)
+1. Llevar **9 bicis** de 270 (29/30) a 008 (0/16)
+2. Llevar **4 bicis** de 048 (8/9) a 114 (2/19)
+3. Llevar **6 bicis** de 260 (20/21) a 116 (2/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
