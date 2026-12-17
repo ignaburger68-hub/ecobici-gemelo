@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,008,Reforma - General Prim,7,14,14,0,16,,5.0,12.099680277735938
-Regla umbral 90/10,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,31,31,1,29,,21.88575254038622,31.384964260862297
-Regla umbral 90/10,3,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,13,33,34,2,30,,41.453103425137286,52.95959528784959
-Regla umbral 85/15,1,113,General Prim-Versalles,008,Reforma - General Prim,7,14,14,0,16,,5.0,12.099680277735938
-Regla umbral 85/15,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,31,31,1,29,,21.88575254038622,31.384964260862297
-Regla umbral 85/15,3,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,13,33,34,2,30,,41.453103425137286,52.95959528784959
-Regla umbral 80/20,1,113,General Prim-Versalles,008,Reforma - General Prim,7,14,14,0,16,,5.0,12.099680277735938
-Regla umbral 80/20,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,31,31,1,29,,21.88575254038622,31.384964260862297
-Regla umbral 80/20,3,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,13,33,34,2,30,,41.453103425137286,52.95959528784959
-Regla umbral 75/25,1,113,General Prim-Versalles,008,Reforma - General Prim,7,14,14,0,16,,5.0,12.099680277735938
-Regla umbral 75/25,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,31,31,1,29,,21.88575254038622,31.384964260862297
-Regla umbral 75/25,3,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,13,33,34,2,30,,41.453103425137286,52.95959528784959
-Regla umbral 70/30,1,113,General Prim-Versalles,008,Reforma - General Prim,7,14,14,0,16,,5.0,12.099680277735938
-Regla umbral 70/30,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,31,31,1,29,,21.88575254038622,31.384964260862297
-Regla umbral 70/30,3,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,13,33,34,2,30,,41.453103425137286,52.95959528784959
-Gemelo (voraz),1,029,Reforma - Bucareli,008,Reforma - General Prim,13,31,31,0,16,8.68999981880188,5.0,14.786072262650283
-Gemelo (voraz),2,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,18,33,34,2,30,6.664000034332275,22.3473299282635,33.8538217909758
-Gemelo (voraz),3,113,General Prim-Versalles,010,Reforma - Ramírez,8,14,14,3,27,4.4969998598098755,42.56381654446852,49.37766790004334
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,15,32,33,0,30,,5.0,16.506491862712302
+Regla umbral 90/10,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,30,31,1,29,,23.719331390197112,33.21854311067319
+Regla umbral 90/10,3,114,Lucerna-Abraham González,008,Reforma - General Prim,7,20,21,1,16,,43.179763393117604,50.978558732406924
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,15,32,33,0,30,,5.0,16.506491862712302
+Regla umbral 85/15,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,30,31,1,29,,23.719331390197112,33.21854311067319
+Regla umbral 85/15,3,114,Lucerna-Abraham González,008,Reforma - General Prim,7,20,21,1,16,,43.179763393117604,50.978558732406924
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,15,32,33,0,30,,5.0,16.506491862712302
+Regla umbral 80/20,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,30,31,1,29,,23.719331390197112,33.21854311067319
+Regla umbral 80/20,3,114,Lucerna-Abraham González,008,Reforma - General Prim,7,20,21,1,16,,43.179763393117604,50.978558732406924
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,15,32,33,0,30,,5.0,16.506491862712302
+Regla umbral 75/25,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,30,31,1,29,,23.719331390197112,33.21854311067319
+Regla umbral 75/25,3,114,Lucerna-Abraham González,008,Reforma - General Prim,7,20,21,1,16,,43.179763393117604,50.978558732406924
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,270,De la República-Ponciano Arriaga,15,32,33,0,30,,5.0,16.506491862712302
+Regla umbral 70/30,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,13,30,31,1,29,,23.719331390197112,33.21854311067319
+Regla umbral 70/30,3,114,Lucerna-Abraham González,008,Reforma - General Prim,7,20,21,1,16,,43.179763393117604,50.978558732406924
+Gemelo (voraz),1,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,20,30,31,0,30,11.016000270843506,5.0,12.21283952748481
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,008,Reforma - General Prim,11,32,33,1,16,6.8480000495910645,23.719331390197112,31.280589055810324
+Gemelo (voraz),3,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,20,21,4,27,3.650999963283539,39.079384395099645,46.778898666666926
