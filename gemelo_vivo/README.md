@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 16/12/2026 21:16 (hora de Ciudad de México).
+Página actualizada automáticamente el 16/12/2026 21:30 (hora de Ciudad de México).
 
-## Último pronóstico: 16/12 21:16 a 22:16
+## Último pronóstico: 16/12 21:30 a 22:30
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 16/12/2026 21:16 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**15.3 °C** · sin lluvia · viento 2 km/h · día hábil
+**14.1 °C** · sin lluvia · viento 3 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 263 Sadi Carnot - Gómez Farias | 29 / 29 | 0.00 | 0.99 | 26-29 |
+| 048 Independencia - Azueta | 9 / 9 | 0.00 | 1.00 | 6-9 |
+| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 1.00 | 28-30 |
 | 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.99 | 17-21 |
-| 098 Emilio Dondé-Av. Balderas | 31 / 31 | 0.00 | 0.99 | 29-31 |
-| 112 Av. Morelos-Abraham González | 0 / 21 | 0.99 | 0.00 | 0-4 |
-| 115 Roma-Dinamarca | 2 / 23 | 0.88 | 0.00 | 0-3 |
-| 117 Londres-Nápoles | 2 / 29 | 0.81 | 0.00 | 0-2 |
-| 029 Reforma - Bucareli | 33 / 34 | 0.00 | 0.74 | 27-34 |
-| 026 Reforma - Versalles | 2 / 15 | 0.70 | 0.00 | 0-4 |
-| 270 De la República-Ponciano Arr | 31 / 32 | 0.00 | 0.69 | 24-32 |
-| 255 José Rosas Moreno-Guillermo  | 33 / 35 | 0.00 | 0.65 | 31-35 |
+| 112 Av. Morelos-Abraham González | 0 / 22 | 0.97 | 0.00 | 0-5 |
+| 115 Roma-Dinamarca | 1 / 23 | 0.93 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 1 / 15 | 0.84 | 0.00 | 0-2 |
+| 029 Reforma - Bucareli | 32 / 33 | 0.00 | 0.82 | 27-33 |
+| 086 Sullivan-Insurgentes | 14 / 16 | 0.00 | 0.81 | 11-16 |
+| 270 De la República-Ponciano Arr | 29 / 31 | 0.00 | 0.68 | 26-31 |
+| 255 José Rosas Moreno-Guillermo  | 33 / 35 | 0.00 | 0.66 | 31-35 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 260 (21/21) a 115 (2/23)
-2. Llevar **19 bicis** de 098 (31/31) a 117 (2/29)
-3. Llevar **12 bicis** de 029 (33/34) a 112 (0/21)
+1. Llevar **17 bicis** de 098 (30/30) a 115 (1/23)
+2. Llevar **10 bicis** de 260 (21/21) a 026 (1/15)
+3. Llevar **9 bicis** de 086 (14/16) a 112 (0/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2132 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2133 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
