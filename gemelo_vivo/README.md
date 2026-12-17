@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 17/12/2026 06:02 (hora de Ciudad de México).
+Página actualizada automáticamente el 17/12/2026 06:16 (hora de Ciudad de México).
 
-## Último pronóstico: 17/12 06:02 a 07:02
+## Último pronóstico: 17/12 06:16 a 07:16
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 270 De la República-Ponciano Arr | 30 / 30 | 0.00 | 1.00 | 28-30 |
+| 270 De la República-Ponciano Arr | 30 / 30 | 0.00 | 1.00 | 27-30 |
+| 008 Reforma - General Prim | 0 / 16 | 0.99 | 0.00 | 0-3 |
 | 048 Independencia - Azueta | 9 / 9 | 0.00 | 0.99 | 6-9 |
-| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.99 | 17-21 |
-| 008 Reforma - General Prim | 0 / 16 | 0.99 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 0 / 17 | 0.97 | 0.00 | 1-7 |
-| 026 Reforma - Versalles | 0 / 15 | 0.95 | 0.00 | 1-8 |
-| 450 Ramos Arizpe- Av México Teno | 27 / 28 | 0.00 | 0.57 | 25-28 |
-| 256 Gómez Farías-Sadi Carnot | 19 / 21 | 0.00 | 0.54 | 16-21 |
-| 010 Reforma - Ramírez | 13 / 23 | 0.00 | 0.46 | 16-23 |
-| 263 Sadi Carnot - Gómez Farias | 28 / 29 | 0.00 | 0.45 | 26-29 |
+| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.99 | 26-30 |
+| 118 Liverpool-Dinamarca | 0 / 17 | 0.98 | 0.00 | 2-9 |
+| 255 José Rosas Moreno-Guillermo  | 32 / 33 | 0.00 | 0.49 | 28-33 |
+| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.48 | 15-21 |
+| 259 Tómas Alva Edison-Ponciano A | 23 / 24 | 0.00 | 0.48 | 19-24 |
+| 113 General Prim-Versalles | 2 / 12 | 0.28 | 0.00 | 1-6 |
+| 116 Londres-Roma | 2 / 21 | 0.28 | 0.00 | 1-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 270 (30/30) a 008 (0/16)
-2. Llevar **8 bicis** de 010 (13/23) a 118 (0/17)
-3. Llevar **10 bicis** de 260 (21/21) a 114 (3/19)
+1. Llevar **9 bicis** de 270 (30/30) a 008 (0/16)
+2. Llevar **4 bicis** de 048 (9/9) a 118 (0/17)
+3. Llevar **9 bicis** de 010 (12/23) a 116 (2/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
