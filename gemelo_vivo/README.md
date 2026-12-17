@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 16/12/2026 20:05 (hora de Ciudad de México).
+Página actualizada automáticamente el 16/12/2026 20:19 (hora de Ciudad de México).
 
-## Último pronóstico: 16/12 20:04 a 21:04
+## Último pronóstico: 16/12 20:19 a 21:19
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **16.6 °C** · sin lluvia · viento 1 km/h · día hábil
 
-El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.97** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 270 De la República-Ponciano Arr | 29 / 29 | 0.00 | 1.00 | 23-29 |
-| 555 Ribera de San Cosme - Insurg | 34 / 34 | 0.00 | 1.00 | 29-34 |
-| 041 Reforma - Av. de la Repúblic | 29 / 29 | 0.00 | 0.99 | 22-29 |
-| 008 Reforma - General Prim | 0 / 14 | 0.99 | 0.00 | 0-3 |
-| 450 Ramos Arizpe- Av México Teno | 27 / 27 | 0.00 | 0.99 | 23-27 |
-| 115 Roma-Dinamarca | 0 / 21 | 0.98 | 0.00 | 0-6 |
-| 029 Reforma - Bucareli | 31 / 31 | 0.00 | 0.98 | 26-31 |
-| 048 Independencia - Azueta | 9 / 10 | 0.00 | 0.92 | 8-10 |
-| 112 Av. Morelos-Abraham González | 1 / 21 | 0.91 | 0.00 | 0-6 |
-| 260 Av. Juárez-Balderas | 19 / 21 | 0.00 | 0.91 | 17-21 |
+| 112 Av. Morelos-Abraham González | 0 / 22 | 0.99 | 0.00 | 0-5 |
+| 450 Ramos Arizpe- Av México Teno | 27 / 27 | 0.00 | 0.98 | 22-27 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.98 | 14-20 |
+| 041 Reforma - Av. de la Repúblic | 29 / 29 | 0.00 | 0.97 | 19-28 |
+| 115 Roma-Dinamarca | 1 / 21 | 0.92 | 0.00 | 0-3 |
+| 029 Reforma - Bucareli | 30 / 31 | 0.00 | 0.87 | 27-31 |
+| 098 Emilio Dondé-Av. Balderas | 28 / 30 | 0.00 | 0.79 | 26-30 |
+| 008 Reforma - General Prim | 1 / 14 | 0.79 | 0.00 | 0-4 |
+| 555 Ribera de San Cosme - Insurg | 29 / 34 | 0.00 | 0.75 | 26-34 |
+| 048 Independencia - Azueta | 7 / 10 | 0.01 | 0.70 | 6-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **17 bicis** de 555 (34/34) a 115 (0/21)
-2. Llevar **15 bicis** de 041 (29/29) a 112 (1/21)
-3. Llevar **11 bicis** de 270 (29/29) a 008 (0/14)
+1. Llevar **13 bicis** de 260 (20/20) a 115 (1/21)
+2. Llevar **15 bicis** de 555 (29/34) a 112 (0/22)
+3. Llevar **9 bicis** de 029 (30/31) a 026 (3/14)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2127 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2128 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
