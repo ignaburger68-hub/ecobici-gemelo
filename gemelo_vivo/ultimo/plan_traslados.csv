@@ -1,17 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,21,21,0,17,,5.0,13.779624739216917
-Regla umbral 85/15,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,21,21,0,17,,5.0,13.779624739216917
-Regla umbral 85/15,2,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,9,32,32,3,25,,24.70337202838663,32.535423737735144
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,29,29,2,16,,38.937070167260316,49.144090359247514
-Regla umbral 80/20,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,21,21,0,17,,5.0,13.779624739216917
-Regla umbral 80/20,2,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,9,32,32,3,25,,24.70337202838663,32.535423737735144
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,29,29,2,16,,38.937070167260316,49.144090359247514
-Regla umbral 75/25,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,21,21,0,17,,5.0,13.779624739216917
-Regla umbral 75/25,2,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,9,32,32,3,25,,24.70337202838663,32.535423737735144
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,29,29,2,16,,38.937070167260316,49.144090359247514
-Regla umbral 70/30,1,114,Lucerna-Abraham González,020,Reforma- Río Támesis,8,21,21,0,17,,5.0,13.779624739216917
-Regla umbral 70/30,2,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,9,32,32,3,25,,24.70337202838663,32.535423737735144
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,29,29,2,16,,38.937070167260316,49.144090359247514
-Gemelo (voraz),1,029,Reforma - Bucareli,020,Reforma- Río Támesis,14,32,32,0,17,12.153000116348267,5.0,15.923747289169713
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,17,29,29,4,27,9.577000141143799,27.06834464788314,35.311430356963044
-Gemelo (voraz),3,086,Sullivan-Insurgentes,008,Reforma - General Prim,10,12,16,2,16,7.061999797821045,42.61654805737975,48.52734177050657
+Regla umbral 90/10,1,116,Londres-Roma,010,Reforma - Ramírez,11,22,22,1,27,,5.0,12.697387933446448
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,25,,20.00250563386316,28.867254591065542
+Regla umbral 85/15,1,116,Londres-Roma,010,Reforma - Ramírez,11,22,22,1,27,,5.0,12.697387933446448
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,25,,20.00250563386316,28.867254591065542
+Regla umbral 85/15,3,029,Reforma - Bucareli,020,Reforma- Río Támesis,6,31,31,2,17,,36.69930630041405,47.62305358958376
+Regla umbral 80/20,1,116,Londres-Roma,010,Reforma - Ramírez,11,22,22,1,27,,5.0,12.697387933446448
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,25,,20.00250563386316,28.867254591065542
+Regla umbral 80/20,3,029,Reforma - Bucareli,020,Reforma- Río Támesis,6,31,31,2,17,,36.69930630041405,47.62305358958376
+Regla umbral 75/25,1,116,Londres-Roma,010,Reforma - Ramírez,11,22,22,1,27,,5.0,12.697387933446448
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,25,,20.00250563386316,28.867254591065542
+Regla umbral 75/25,3,029,Reforma - Bucareli,020,Reforma- Río Támesis,6,31,31,2,17,,36.69930630041405,47.62305358958376
+Regla umbral 70/30,1,116,Londres-Roma,010,Reforma - Ramírez,11,22,22,1,27,,5.0,12.697387933446448
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,16,2,25,,20.00250563386316,28.867254591065542
+Regla umbral 70/30,3,029,Reforma - Bucareli,020,Reforma- Río Támesis,6,31,31,2,17,,36.69930630041405,47.62305358958376
+Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,14,16,16,1,27,14.062000274658203,5.0,12.305117700416709
+Gemelo (voraz),2,029,Reforma - Bucareli,115,Roma-Dinamarca,16,31,31,5,25,10.983999729156494,20.08906681879284,30.958748987308557
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,12,27,27,2,17,8.62500011920929,42.27840974029782,53.423007099011244
