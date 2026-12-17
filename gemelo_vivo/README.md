@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 17/12/2026 11:31 (hora de Ciudad de México).
+Página actualizada automáticamente el 17/12/2026 11:45 (hora de Ciudad de México).
 
-## Último pronóstico: 17/12 11:30 a 12:30
+## Último pronóstico: 17/12 11:45 a 12:45
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **20.5 °C** · sin lluvia · viento 1 km/h · día hábil
 
-El clima multiplica los **retiros por 0.95** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.95** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 003 Reforma - Insurgentes | 0 / 29 | 0.99 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 19 / 19 | 0.00 | 0.99 | 13-19 |
-| 010 Reforma - Ramírez | 0 / 26 | 0.98 | 0.00 | 0-4 |
-| 114 Lucerna-Abraham González | 22 / 22 | 0.00 | 0.98 | 18-22 |
-| 263 Sadi Carnot - Gómez Farias | 0 / 29 | 0.98 | 0.00 | 0-3 |
-| 113 General Prim-Versalles | 14 / 14 | 0.00 | 0.97 | 10-14 |
-| 029 Reforma - Bucareli | 34 / 34 | 0.00 | 0.97 | 28-34 |
-| 116 Londres-Roma | 19 / 20 | 0.00 | 0.91 | 16-20 |
-| 117 Londres-Nápoles | 29 / 30 | 0.00 | 0.90 | 27-30 |
-| 270 De la República-Ponciano Arr | 1 / 31 | 0.82 | 0.00 | 0-5 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 21 | 1.00 | 0.00 | 0-2 |
+| 010 Reforma - Ramírez | 0 / 26 | 0.99 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 0 / 12 | 0.99 | 0.00 | 0-4 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 29 | 0.99 | 0.00 | 0-2 |
+| 113 General Prim-Versalles | 13 / 13 | 0.00 | 0.99 | 8-13 |
+| 270 De la República-Ponciano Arr | 0 / 31 | 0.98 | 0.00 | 0-4 |
+| 029 Reforma - Bucareli | 34 / 34 | 0.00 | 0.97 | 27-34 |
+| 116 Londres-Roma | 19 / 20 | 0.00 | 0.92 | 17-20 |
+| 086 Sullivan-Insurgentes | 1 / 16 | 0.90 | 0.00 | 0-5 |
+| 117 Londres-Nápoles | 29 / 30 | 0.00 | 0.90 | 22-29 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 117 (29/30) a 010 (0/26)
-2. Llevar **13 bicis** de 116 (19/20) a 003 (0/29)
-3. Llevar **10 bicis** de 118 (19/19) a 270 (1/31)
+1. Llevar **14 bicis** de 116 (19/20) a 010 (0/26)
+2. Llevar **14 bicis** de 117 (29/30) a 256 (0/21)
+3. Llevar **15 bicis** de 029 (34/34) a 270 (0/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2163 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2164 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
