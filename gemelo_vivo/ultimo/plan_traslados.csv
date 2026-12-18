@@ -1,7 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,048,Independencia - Azueta,5,21,28,0,11,,5.0,16.582140776542488
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,22,30,0,14,,25.88810229083424,35.896143192118835
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,22,30,1,17,,48.11535855036844,59.047764975355264
-Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,9,10,14,1,17,7.663000106811523,5.0,12.891566616719892
-Gemelo (voraz),2,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,10,13,23,0,14,6.122000157833099,21.553143210811694,31.33339443365849
-Gemelo (voraz),3,118,Liverpool-Dinamarca,048,Independencia - Azueta,9,13,18,0,11,5.498000055551529,39.84616283033733,52.14047823015319
+Regla umbral 85/15,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,13,15,0,23,,5.0,14.460769394527489
+Regla umbral 80/20,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,13,15,0,23,,5.0,14.460769394527489
+Regla umbral 75/25,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,13,15,0,23,,5.0,14.460769394527489
+Regla umbral 70/30,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,13,15,0,23,,5.0,14.460769394527489
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,7,23,31,1,31,,26.095489161651734,34.217024674661474
+Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,11,13,15,0,23,9.714999675750732,5.0,14.460769394527489
+Gemelo (voraz),2,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,12,15,23,1,16,8.252000093460083,24.83119104017143,33.49276763426323
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,17,23,31,7,34,5.508999768644571,44.425174059250054,56.501577305036655
