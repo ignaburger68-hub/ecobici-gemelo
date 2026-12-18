@@ -1,9 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,048,Independencia - Azueta,5,27,32,0,11,,5.0,14.305961514291754
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,048,Independencia - Azueta,5,27,32,0,11,,5.0,14.305961514291754
-Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,012,Río Lerma - Villalongín,6,23,29,0,12,,25.888102290834244,33.828900541358294
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,048,Independencia - Azueta,5,27,32,0,11,,5.0,14.305961514291754
-Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,012,Río Lerma - Villalongín,6,23,29,0,12,,25.888102290834244,33.828900541358294
-Gemelo (voraz),1,113,General Prim-Versalles,012,Río Lerma - Villalongín,9,10,15,0,12,7.213999629020691,5.0,14.10499155525549
-Gemelo (voraz),2,114,Lucerna-Abraham González,048,Independencia - Azueta,9,15,23,0,11,5.647000193595886,23.88524277810229,33.55534837763143
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,12,17,26,7,22,4.573000207543373,40.80846513910954,52.44318490623379
+Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,048,Independencia - Azueta,5,21,28,0,11,,5.0,16.582140776542488
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,22,30,0,14,,25.88810229083424,35.896143192118835
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,7,22,30,1,17,,48.11535855036844,59.047764975355264
+Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,9,10,14,1,17,7.663000106811523,5.0,12.891566616719892
+Gemelo (voraz),2,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,10,13,23,0,14,6.122000157833099,21.553143210811694,31.33339443365849
+Gemelo (voraz),3,118,Liverpool-Dinamarca,048,Independencia - Azueta,9,13,18,0,11,5.498000055551529,39.84616283033733,52.14047823015319
