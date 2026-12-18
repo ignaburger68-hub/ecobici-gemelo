@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,13,0,18,,5.0,13.197149239593934
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,29,30,0,16,,24.558426999319202,35.490833424306025
-Regla umbral 85/15,1,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,13,0,18,,5.0,13.197149239593934
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,29,30,0,16,,24.558426999319202,35.490833424306025
-Regla umbral 85/15,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,7,18,21,1,30,,44.15241001839783,53.28363559359572
-Regla umbral 80/20,1,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,13,0,18,,5.0,13.197149239593934
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,29,30,0,16,,24.558426999319202,35.490833424306025
-Regla umbral 80/20,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,7,18,21,1,30,,44.15241001839783,53.28363559359572
-Regla umbral 75/25,1,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,13,0,18,,5.0,13.197149239593934
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,29,30,0,16,,24.558426999319202,35.490833424306025
-Regla umbral 75/25,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,7,18,21,1,30,,44.15241001839783,53.28363559359572
-Regla umbral 70/30,1,113,General Prim-Versalles,020,Reforma- Río Támesis,6,13,13,0,18,,5.0,13.197149239593934
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,29,30,0,16,,24.558426999319202,35.490833424306025
-Regla umbral 70/30,3,114,Lucerna-Abraham González,041,Reforma - Av. de la República,7,18,21,1,30,,44.15241001839783,53.28363559359572
-Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,13,13,0,16,4.503000020980835,5.0,12.891566616719892
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,11,29,30,1,30,2.965000033378601,23.823973041706715,31.94550855471645
-Gemelo (voraz),3,116,Londres-Roma,020,Reforma- Río Támesis,9,18,23,0,18,2.278999984264374,42.01813921415756,49.27014293113895
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,30,30,0,18,,5.0,16.36127775972527
+Regla umbral 90/10,2,113,General Prim-Versalles,029,Reforma - Bucareli,5,11,12,1,31,,24.558426999319202,33.03038103030603
+Regla umbral 90/10,3,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,8,19,21,1,30,,41.92129812850536,52.37212454718001
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,30,30,0,18,,5.0,16.36127775972527
+Regla umbral 85/15,2,113,General Prim-Versalles,029,Reforma - Bucareli,5,11,12,1,31,,24.558426999319202,33.03038103030603
+Regla umbral 85/15,3,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,8,19,21,1,30,,41.92129812850536,52.37212454718001
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,30,30,0,18,,5.0,16.36127775972527
+Regla umbral 80/20,2,113,General Prim-Versalles,029,Reforma - Bucareli,5,11,12,1,31,,24.558426999319202,33.03038103030603
+Regla umbral 80/20,3,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,8,19,21,1,30,,41.92129812850536,52.37212454718001
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,30,30,0,18,,5.0,16.36127775972527
+Regla umbral 75/25,2,113,General Prim-Versalles,029,Reforma - Bucareli,5,11,12,1,31,,24.558426999319202,33.03038103030603
+Regla umbral 75/25,3,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,8,19,21,1,30,,41.92129812850536,52.37212454718001
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,30,30,0,18,,5.0,16.36127775972527
+Regla umbral 70/30,2,113,General Prim-Versalles,029,Reforma - Bucareli,5,11,12,1,31,,24.558426999319202,33.03038103030603
+Regla umbral 70/30,3,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,8,19,21,1,30,,41.92129812850536,52.37212454718001
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,029,Reforma - Bucareli,13,30,30,1,31,4.5290000438690186,5.0,12.856122809729358
+Gemelo (voraz),2,114,Lucerna-Abraham González,020,Reforma- Río Támesis,9,19,21,0,18,2.8380000591278076,21.74703990792869,30.52666464714561
+Gemelo (voraz),3,113,General Prim-Versalles,012,Río Lerma - Villalongín,5,11,12,1,14,2.6339999437332153,38.72381388673954,47.82880544199503
