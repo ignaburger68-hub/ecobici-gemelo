@@ -1,19 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,1,25,,5.0,12.823216728137101
-Regla umbral 90/10,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,25,27,1,18,,21.554847736812818,29.84030501257168
-Regla umbral 90/10,3,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,7,25,27,1,17,,39.76937295221213,48.88162123108732
-Regla umbral 85/15,1,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,1,25,,5.0,12.823216728137101
-Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,25,27,1,18,,21.554847736812818,29.84030501257168
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,7,25,27,1,17,,39.76937295221213,48.88162123108732
-Regla umbral 80/20,1,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,1,25,,5.0,12.823216728137101
-Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,25,27,1,18,,21.554847736812818,29.84030501257168
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,7,25,27,1,17,,39.76937295221213,48.88162123108732
-Regla umbral 75/25,1,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,1,25,,5.0,12.823216728137101
-Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,25,27,1,18,,21.554847736812818,29.84030501257168
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,7,25,27,1,17,,39.76937295221213,48.88162123108732
-Regla umbral 70/30,1,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,1,25,,5.0,12.823216728137101
-Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,8,25,27,1,18,,21.554847736812818,29.84030501257168
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,7,25,27,1,17,,39.76937295221213,48.88162123108732
-Gemelo (voraz),1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,10,13,18,4,27,2.3000000715255737,5.0,13.9645068097754
-Gemelo (voraz),2,270,De la República-Ponciano Arriaga,116,Londres-Roma,8,27,31,2,22,0.7919999957084656,21.013625357980985,30.75924393605867
-Gemelo (voraz),3,119,Turín-Abraham González,020,Reforma- Río Támesis,5,26,28,1,18,0.5769999772310257,37.110261858221286,45.538228827308274
+Regla umbral 90/10,1,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,11,25,27,0,25,,5.0,13.731631008675715
+Regla umbral 85/15,1,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,11,25,27,0,25,,5.0,13.731631008675715
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,27,30,0,18,,25.051291761664977,36.1958891203784
+Regla umbral 85/15,3,119,Turín-Abraham González,008,Reforma - General Prim,7,25,28,1,17,,44.6238560894654,52.5185720403812
+Regla umbral 80/20,1,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,11,25,27,0,25,,5.0,13.731631008675715
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,27,30,0,18,,25.051291761664977,36.1958891203784
+Regla umbral 80/20,3,119,Turín-Abraham González,008,Reforma - General Prim,7,25,28,1,17,,44.6238560894654,52.5185720403812
+Regla umbral 75/25,1,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,11,25,27,0,25,,5.0,13.731631008675715
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,27,30,0,18,,25.051291761664977,36.1958891203784
+Regla umbral 75/25,3,119,Turín-Abraham González,008,Reforma - General Prim,7,25,28,1,17,,44.6238560894654,52.5185720403812
+Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,115,Roma-Dinamarca,11,25,27,0,25,,5.0,13.731631008675715
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,9,27,30,0,18,,25.051291761664977,36.1958891203784
+Regla umbral 70/30,3,119,Turín-Abraham González,008,Reforma - General Prim,7,25,28,1,17,,44.6238560894654,52.5185720403812
+Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,8,12,18,4,15,4.0060001611709595,5.0,13.11530992078939
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,12,27,31,6,27,2.3319999054074287,21.963168159337897,29.01228670754348
+Gemelo (voraz),3,113,General Prim-Versalles,115,Roma-Dinamarca,5,7,14,0,25,1.5160000696778297,35.8261380631183,43.69102031791033
