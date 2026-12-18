@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 18/12/2026 07:14 (hora de Ciudad de México).
+Página actualizada automáticamente el 18/12/2026 07:29 (hora de Ciudad de México).
 
-## Último pronóstico: 18/12 07:14 a 08:14
+## Último pronóstico: 18/12 07:29 a 08:29
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 086 Sullivan-Insurgentes | 3 / 15 | 0.81 | 0.00 | 0-3 |
-| 048 Independencia - Azueta | 1 / 9 | 0.75 | 0.00 | 0-4 |
-| 008 Reforma - General Prim | 1 / 17 | 0.58 | 0.00 | 0-5 |
-| 012 Río Lerma - Villalongín | 11 / 13 | 0.05 | 0.51 | 3-12 |
-| 041 Reforma - Av. de la Repúblic | 8 / 30 | 0.34 | 0.00 | 0-8 |
-| 020 Reforma- Río Támesis | 2 / 19 | 0.33 | 0.00 | 0-9 |
-| 270 De la República-Ponciano Arr | 27 / 30 | 0.00 | 0.25 | 17-27 |
-| 116 Londres-Roma | 4 / 22 | 0.24 | 0.00 | 1-8 |
-| 113 General Prim-Versalles | 7 / 13 | 0.00 | 0.19 | 7-13 |
-| 010 Reforma - Ramírez | 12 / 27 | 0.18 | 0.00 | 1-13 |
+| 086 Sullivan-Insurgentes | 0 / 16 | 0.99 | 0.00 | 0-3 |
+| 048 Independencia - Azueta | 1 / 9 | 0.73 | 0.00 | 0-4 |
+| 008 Reforma - General Prim | 1 / 17 | 0.53 | 0.00 | 1-7 |
+| 012 Río Lerma - Villalongín | 11 / 13 | 0.06 | 0.42 | 2-12 |
+| 113 General Prim-Versalles | 9 / 15 | 0.00 | 0.39 | 9-15 |
+| 270 De la República-Ponciano Arr | 29 / 31 | 0.00 | 0.36 | 16-27 |
+| 020 Reforma- Río Támesis | 4 / 21 | 0.28 | 0.00 | 0-9 |
+| 041 Reforma - Av. de la Repúblic | 9 / 31 | 0.23 | 0.00 | 0-10 |
+| 010 Reforma - Ramírez | 12 / 26 | 0.15 | 0.00 | 1-13 |
+| 256 Gómez Farías-Sadi Carnot | 14 / 22 | 0.13 | 0.00 | 0-12 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 270 (27/30) a 086 (3/15)
-2. Llevar **4 bicis** de 113 (7/13) a 048 (1/9)
-3. Llevar **13 bicis** de 098 (23/26) a 041 (8/30)
+1. Llevar **12 bicis** de 270 (29/31) a 086 (0/16)
+2. Llevar **4 bicis** de 113 (9/15) a 048 (1/9)
+3. Llevar **2 bicis** de 012 (11/13) a 008 (1/17)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2217 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2218 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
