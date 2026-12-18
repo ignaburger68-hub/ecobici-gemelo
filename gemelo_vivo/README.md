@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 17/12/2026 19:09 (hora de Ciudad de México).
+Página actualizada automáticamente el 17/12/2026 19:23 (hora de Ciudad de México).
 
-## Último pronóstico: 17/12 19:09 a 20:09
+## Último pronóstico: 17/12 19:23 a 20:23
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.72** y las **devoluciones por 0.78** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
+| 029 Reforma - Bucareli | 34 / 34 | 0.00 | 1.00 | 31-34 |
 | 270 De la República-Ponciano Arr | 29 / 29 | 0.00 | 1.00 | 26-29 |
+| 260 Av. Juárez-Balderas | 19 / 19 | 0.00 | 1.00 | 17-19 |
 | 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 1.00 | 30-33 |
 | 048 Independencia - Azueta | 8 / 8 | 0.00 | 1.00 | 5-8 |
-| 450 Ramos Arizpe- Av México Teno | 29 / 29 | 0.00 | 1.00 | 27-29 |
-| 029 Reforma - Bucareli | 33 / 34 | 0.00 | 1.00 | 32-34 |
-| 260 Av. Juárez-Balderas | 16 / 19 | 0.00 | 0.98 | 16-19 |
-| 086 Sullivan-Insurgentes | 15 / 16 | 0.00 | 0.97 | 10-16 |
-| 031 Hamburgo - Insurgentes | 30 / 31 | 0.00 | 0.93 | 22-31 |
-| 259 Tómas Alva Edison-Ponciano A | 24 / 25 | 0.00 | 0.90 | 21-25 |
-| 118 Liverpool-Dinamarca | 3 / 16 | 0.63 | 0.00 | 0-6 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 29 | 0.00 | 1.00 | 26-29 |
+| 086 Sullivan-Insurgentes | 16 / 16 | 0.00 | 0.99 | 11-16 |
+| 256 Gómez Farías-Sadi Carnot | 20 / 21 | 0.00 | 0.88 | 15-21 |
+| 259 Tómas Alva Edison-Ponciano A | 24 / 25 | 0.00 | 0.88 | 21-25 |
+| 012 Río Lerma - Villalongín | 7 / 9 | 0.03 | 0.66 | 4-9 |
 
 ### Plan recomendado del camión
 
-1. Llevar **20 bicis** de 555 (33/33) a 107-108 (19/55)
-2. Llevar **12 bicis** de 270 (29/29) a 118 (3/16)
-3. Llevar **15 bicis** de 029 (33/34) a 098 (10/28)
+1. Llevar **20 bicis** de 555 (33/33) a 107-108 (20/54)
+2. Llevar **12 bicis** de 029 (34/34) a 118 (2/16)
+3. Llevar **13 bicis** de 270 (29/29) a 112 (6/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2195 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2196 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
