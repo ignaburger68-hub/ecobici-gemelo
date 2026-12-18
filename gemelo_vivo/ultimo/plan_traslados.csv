@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.891566616719892
 Regla umbral 90/10,2,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,11,22,22,1,30,,21.553143210811694,32.003969629486335
-Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,30,1,23,,42.06614386513832,53.70086363226257
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,29,30,1,18,,42.06614386513832,53.42742162486359
 Regla umbral 85/15,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.891566616719892
 Regla umbral 85/15,2,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,11,22,22,1,30,,21.553143210811694,32.003969629486335
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,30,1,23,,42.06614386513832,53.70086363226257
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,29,30,1,18,,42.06614386513832,53.42742162486359
 Regla umbral 80/20,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.891566616719892
 Regla umbral 80/20,2,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,11,22,22,1,30,,21.553143210811694,32.003969629486335
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,30,1,23,,42.06614386513832,53.70086363226257
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,29,30,1,18,,42.06614386513832,53.42742162486359
 Regla umbral 75/25,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.891566616719892
 Regla umbral 75/25,2,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,11,22,22,1,30,,21.553143210811694,32.003969629486335
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,30,1,23,,42.06614386513832,53.70086363226257
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,29,30,1,18,,42.06614386513832,53.42742162486359
 Regla umbral 70/30,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.891566616719892
 Regla umbral 70/30,2,114,Lucerna-Abraham González,450,Ramos Arizpe- Av México Tenochtitlan,11,22,22,1,30,,21.553143210811694,32.003969629486335
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,30,1,23,,42.06614386513832,53.70086363226257
-Gemelo (voraz),1,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,12,22,22,0,16,8.437999963760376,5.0,13.661576594091802
-Gemelo (voraz),2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,10,13,13,1,23,6.621000289916992,21.553143210811694,31.013912605339183
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,29,30,2,31,3.1190000772476196,42.64863237246343,50.77016788547317
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,29,30,1,18,,42.06614386513832,53.42742162486359
+Gemelo (voraz),1,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,11,22,22,0,16,7.16100001335144,5.0,13.661576594091802
+Gemelo (voraz),2,113,General Prim-Versalles,041,Reforma - Av. de la República,9,13,13,2,31,4.944000005722046,21.553143210811694,30.231803197816696
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,29,30,1,18,2.76200008392334,38.35333871082643,49.7146164705517
