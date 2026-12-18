@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 18/12/2026 06:03 (hora de Ciudad de México).
+Página actualizada automáticamente el 18/12/2026 06:17 (hora de Ciudad de México).
 
-## Último pronóstico: 18/12 06:03 a 07:03
+## Último pronóstico: 18/12 06:17 a 07:17
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,21 +23,22 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 020 Reforma- Río Támesis | 0 / 18 | 1.00 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 0 / 25 | 0.98 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.41 | 12-19 |
-| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.39 | 25-30 |
-| 012 Río Lerma - Villalongín | 10 / 13 | 0.00 | 0.35 | 9-13 |
-| 256 Gómez Farías-Sadi Carnot | 20 / 22 | 0.00 | 0.25 | 14-21 |
-| 118 Liverpool-Dinamarca | 13 / 17 | 0.00 | 0.19 | 12-17 |
-| 085 Rosas Moreno - Sullivan | 11 / 14 | 0.00 | 0.18 | 8-13 |
-| 008 Reforma - General Prim | 2 / 17 | 0.17 | 0.00 | 1-4 |
-| 116 Londres-Roma | 3 / 22 | 0.15 | 0.00 | 0-6 |
+| 115 Roma-Dinamarca | 0 / 25 | 1.00 | 0.00 | 0-4 |
+| 020 Reforma- Río Támesis | 0 / 18 | 0.99 | 0.00 | 0-5 |
+| 116 Londres-Roma | 2 / 22 | 0.44 | 0.00 | 0-5 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.41 | 22-29 |
+| 118 Liverpool-Dinamarca | 12 / 16 | 0.00 | 0.39 | 11-16 |
+| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.35 | 9-18 |
+| 012 Río Lerma - Villalongín | 10 / 13 | 0.00 | 0.27 | 7-13 |
+| 008 Reforma - General Prim | 2 / 17 | 0.25 | 0.00 | 0-4 |
+| 270 De la República-Ponciano Arr | 27 / 31 | 0.00 | 0.12 | 23-30 |
+| 259 Tómas Alva Edison-Ponciano A | 25 / 27 | 0.00 | 0.12 | 19-25 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 260 (18/19) a 020 (0/18)
+1. Llevar **8 bicis** de 118 (12/16) a 020 (0/18)
 2. Llevar **5 bicis** de 012 (10/13) a 115 (0/25)
+3. Llevar **7 bicis** de 450 (29/30) a 116 (2/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 

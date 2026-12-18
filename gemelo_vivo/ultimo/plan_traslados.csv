@@ -1,17 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,29,30,0,25,,5.0,16.319660752989265
 Regla umbral 90/10,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,8,18,19,0,18,,28.500598581069454,40.77241739618499
+Regla umbral 90/10,3,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,9,25,27,2,22,,49.05787467194386,58.38340216639155
 Regla umbral 85/15,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,29,30,0,25,,5.0,16.319660752989265
 Regla umbral 85/15,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,8,18,19,0,18,,28.500598581069454,40.77241739618499
-Regla umbral 85/15,3,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,25,27,2,17,,49.05787467194386,56.96313878522449
+Regla umbral 85/15,3,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,9,25,27,2,22,,49.05787467194386,58.38340216639155
 Regla umbral 80/20,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,29,30,0,25,,5.0,16.319660752989265
 Regla umbral 80/20,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,8,18,19,0,18,,28.500598581069454,40.77241739618499
-Regla umbral 80/20,3,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,25,27,2,17,,49.05787467194386,56.96313878522449
+Regla umbral 80/20,3,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,9,25,27,2,22,,49.05787467194386,58.38340216639155
 Regla umbral 75/25,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,29,30,0,25,,5.0,16.319660752989265
 Regla umbral 75/25,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,8,18,19,0,18,,28.500598581069454,40.77241739618499
-Regla umbral 75/25,3,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,25,27,2,17,,49.05787467194386,56.96313878522449
+Regla umbral 75/25,3,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,9,25,27,2,22,,49.05787467194386,58.38340216639155
 Regla umbral 70/30,1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,12,29,30,0,25,,5.0,16.319660752989265
 Regla umbral 70/30,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,8,18,19,0,18,,28.500598581069454,40.77241739618499
-Regla umbral 70/30,3,263,Sadi Carnot - Gómez Farias,008,Reforma - General Prim,6,25,27,2,17,,49.05787467194386,56.96313878522449
-Gemelo (voraz),1,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,8,18,19,0,18,2.601000040769577,5.0,17.271818815115534
-Gemelo (voraz),2,012,Río Lerma - Villalongín,115,Roma-Dinamarca,5,10,13,0,25,0.7560000121593475,23.378698609254315,30.10964863263674
+Regla umbral 70/30,3,263,Sadi Carnot - Gómez Farias,116,Londres-Roma,9,25,27,2,22,,49.05787467194386,58.38340216639155
+Gemelo (voraz),1,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,12,16,0,18,1.9129999876022339,5.0,12.435015228940696
+Gemelo (voraz),2,012,Río Lerma - Villalongín,115,Roma-Dinamarca,5,10,13,0,25,1.1859999895095825,18.541895023079476,25.272845046461903
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,7,29,30,2,22,0.7500000298023224,36.59250579945117,47.50282786660644
