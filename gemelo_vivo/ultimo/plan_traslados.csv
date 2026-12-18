@@ -1,19 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,0,12,,5.0,18.603087964233673
-Regla umbral 90/10,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,10,28,29,1,23,,27.756967816528018,38.61195196429557
-Regla umbral 90/10,3,118,Liverpool-Dinamarca,112,Av. Morelos-Abraham González,8,17,18,2,23,,49.37090378184358,59.14009470893264
-Regla umbral 85/15,1,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,0,12,,5.0,18.603087964233673
-Regla umbral 85/15,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,10,28,29,1,23,,27.756967816528018,38.61195196429557
-Regla umbral 85/15,3,118,Liverpool-Dinamarca,112,Av. Morelos-Abraham González,8,17,18,2,23,,49.37090378184358,59.14009470893264
-Regla umbral 80/20,1,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,0,12,,5.0,18.603087964233673
-Regla umbral 80/20,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,10,28,29,1,23,,27.756967816528018,38.61195196429557
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,112,Av. Morelos-Abraham González,8,17,18,2,23,,49.37090378184358,59.14009470893264
-Regla umbral 75/25,1,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,0,12,,5.0,18.603087964233673
-Regla umbral 75/25,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,10,28,29,1,23,,27.756967816528018,38.61195196429557
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,112,Av. Morelos-Abraham González,8,17,18,2,23,,49.37090378184358,59.14009470893264
-Regla umbral 70/30,1,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,0,12,,5.0,18.603087964233673
-Regla umbral 70/30,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,10,28,29,1,23,,27.756967816528018,38.61195196429557
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,112,Av. Morelos-Abraham González,8,17,18,2,23,,49.37090378184358,59.14009470893264
-Gemelo (voraz),1,117,Londres-Nápoles,115,Roma-Dinamarca,16,28,29,3,23,9.154000043869019,5.0,11.632494903962732
-Gemelo (voraz),2,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,6,10,10,0,12,4.9079999923706055,24.043549487715502,37.646637451949175
-Gemelo (voraz),3,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,7,17,18,4,30,2.9730000495910645,47.27684137068297,58.286817889841146
+Regla umbral 90/10,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
+Regla umbral 90/10,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
+Regla umbral 85/15,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
+Regla umbral 85/15,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
+Regla umbral 80/20,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
+Regla umbral 80/20,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
+Regla umbral 75/25,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
+Regla umbral 75/25,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,8,25,33,3,30,,47.04550688019235,59.41490545666562
+Regla umbral 70/30,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
+Regla umbral 70/30,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,8,25,33,3,30,,47.04550688019235,59.41490545666562
+Gemelo (voraz),1,117,Londres-Nápoles,115,Roma-Dinamarca,12,28,29,4,23,4.9619996547698975,5.0,11.632494903962732
+Gemelo (voraz),2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,7,18,18,1,23,3.9680001735687256,18.433615229568282,29.19256704711629
+Gemelo (voraz),3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,7,19,30,2,13,2.6359997987747192,38.76941443169027,50.41043513211458
