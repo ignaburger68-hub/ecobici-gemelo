@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,28,28,1,29,,5.0,16.380150230921107
-Regla umbral 90/10,2,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,28,,26.4482893951961,38.81768797166937
-Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,28,28,1,15,,45.79754138843605,56.00456158042326
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,28,28,1,29,,5.0,16.380150230921107
-Regla umbral 85/15,2,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,28,,26.4482893951961,38.81768797166937
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,28,28,1,15,,45.79754138843605,56.00456158042326
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,28,28,1,29,,5.0,16.380150230921107
-Regla umbral 80/20,2,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,28,,26.4482893951961,38.81768797166937
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,28,28,1,15,,45.79754138843605,56.00456158042326
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,28,28,1,29,,5.0,16.380150230921107
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,28,,26.4482893951961,38.81768797166937
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,28,28,1,15,,45.79754138843605,56.00456158042326
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,28,28,1,29,,5.0,16.380150230921107
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,28,,26.4482893951961,38.81768797166937
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,6,28,28,1,15,,45.79754138843605,56.00456158042326
-Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,16,18,20,1,28,12.370999813079834,5.0,11.381712792691989
-Gemelo (voraz),2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,12,13,16,2,23,10.647000789642334,21.54094782087347,28.019351108720247
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,13,28,28,2,21,8.480999946594238,39.33901186170951,47.58209757078941
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,28,28,0,13,,5.0,17.852549182570094
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,10,20,20,1,29,,30.874861207813233,41.702783094599795
+Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,10,27,28,1,22,,50.27889626193589,58.52198197101579
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,28,28,0,13,,5.0,17.852549182570094
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,10,20,20,1,29,,30.874861207813233,41.702783094599795
+Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,10,27,28,1,22,,50.27889626193589,58.52198197101579
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,28,28,0,13,,5.0,17.852549182570094
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,10,20,20,1,29,,30.874861207813233,41.702783094599795
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,10,27,28,1,22,,50.27889626193589,58.52198197101579
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,28,28,0,13,,5.0,17.852549182570094
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,10,20,20,1,29,,30.874861207813233,41.702783094599795
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,10,27,28,1,22,,50.27889626193589,58.52198197101579
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,28,28,0,13,,5.0,17.852549182570094
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,10,20,20,1,29,,30.874861207813233,41.702783094599795
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,10,27,28,1,22,,50.27889626193589,58.52198197101579
+Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,17,20,20,1,22,13.590999960899353,5.0,14.155961456043645
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,085,Rosas Moreno - Sullivan,8,27,28,0,13,6.9709999561309814,22.399047165123545,33.48344102102956
+Gemelo (voraz),3,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,9,11,16,3,29,5.3450000286102295,40.45951164071945,50.618746668900926
