@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 18/12/2026 06:17 (hora de Ciudad de México).
+Página actualizada automáticamente el 18/12/2026 06:32 (hora de Ciudad de México).
 
-## Último pronóstico: 18/12 06:17 a 07:17
+## Último pronóstico: 18/12 06:32 a 07:32
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 18/12/2026 06:17 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**8.5 °C** · sin lluvia · viento 1 km/h · día hábil
+**8.9 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 115 Roma-Dinamarca | 0 / 25 | 1.00 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 0 / 18 | 0.99 | 0.00 | 0-5 |
-| 116 Londres-Roma | 2 / 22 | 0.44 | 0.00 | 0-5 |
-| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.41 | 22-29 |
-| 118 Liverpool-Dinamarca | 12 / 16 | 0.00 | 0.39 | 11-16 |
-| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.35 | 9-18 |
-| 012 Río Lerma - Villalongín | 10 / 13 | 0.00 | 0.27 | 7-13 |
-| 008 Reforma - General Prim | 2 / 17 | 0.25 | 0.00 | 0-4 |
-| 270 De la República-Ponciano Arr | 27 / 31 | 0.00 | 0.12 | 23-30 |
-| 259 Tómas Alva Edison-Ponciano A | 25 / 27 | 0.00 | 0.12 | 19-25 |
+| 115 Roma-Dinamarca | 0 / 25 | 0.99 | 0.00 | 0-5 |
+| 020 Reforma- Río Támesis | 1 / 18 | 0.60 | 0.00 | 0-7 |
+| 116 Londres-Roma | 2 / 22 | 0.46 | 0.00 | 0-5 |
+| 118 Liverpool-Dinamarca | 12 / 17 | 0.00 | 0.43 | 12-17 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 30 | 0.00 | 0.31 | 20-28 |
+| 012 Río Lerma - Villalongín | 10 / 13 | 0.00 | 0.29 | 7-13 |
+| 008 Reforma - General Prim | 2 / 17 | 0.23 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 4 / 27 | 0.22 | 0.00 | 0-10 |
+| 086 Sullivan-Insurgentes | 8 / 16 | 0.18 | 0.01 | 1-10 |
+| 260 Av. Juárez-Balderas | 17 / 19 | 0.00 | 0.18 | 9-17 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 118 (12/16) a 020 (0/18)
-2. Llevar **5 bicis** de 012 (10/13) a 115 (0/25)
-3. Llevar **7 bicis** de 450 (29/30) a 116 (2/22)
+1. Llevar **8 bicis** de 118 (12/17) a 115 (0/25)
+2. Llevar **4 bicis** de 012 (10/13) a 020 (1/18)
+3. Llevar **6 bicis** de 450 (29/30) a 116 (2/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
