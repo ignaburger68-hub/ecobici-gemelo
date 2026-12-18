@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 18/12/2026 15:22 (hora de Ciudad de México).
+Página actualizada automáticamente el 18/12/2026 15:36 (hora de Ciudad de México).
 
-## Último pronóstico: 18/12 15:21 a 16:21
+## Último pronóstico: 18/12 15:36 a 16:36
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 18/12/2026 15:22 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**23.9 °C** · sin lluvia · viento 2 km/h · día hábil
+**23.8 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 118 Liverpool-Dinamarca | 18 / 18 | 0.00 | 0.97 | 9-17 |
-| 117 Londres-Nápoles | 28 / 29 | 0.00 | 0.86 | 21-28 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.80 | 0.00 | 0-7 |
-| 012 Río Lerma - Villalongín | 2 / 14 | 0.72 | 0.00 | 0-7 |
-| 085 Rosas Moreno - Sullivan | 2 / 13 | 0.71 | 0.00 | 0-6 |
-| 115 Roma-Dinamarca | 4 / 23 | 0.68 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 7 / 10 | 0.02 | 0.56 | 4-10 |
-| 041 Reforma - Av. de la Repúblic | 3 / 30 | 0.43 | 0.00 | 1-12 |
-| 010 Reforma - Ramírez | 5 / 22 | 0.43 | 0.00 | 0-8 |
-| 026 Reforma - Versalles | 6 / 13 | 0.38 | 0.02 | 0-8 |
+| 117 Londres-Nápoles | 28 / 29 | 0.00 | 0.89 | 21-29 |
+| 029 Reforma - Bucareli | 26 / 31 | 0.00 | 0.83 | 25-31 |
+| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.80 | 0.00 | 0-7 |
+| 020 Reforma- Río Támesis | 1 / 18 | 0.75 | 0.00 | 0-7 |
+| 118 Liverpool-Dinamarca | 17 / 18 | 0.00 | 0.71 | 9-18 |
+| 010 Reforma - Ramírez | 3 / 22 | 0.67 | 0.00 | 0-7 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.67 | 0.00 | 1-11 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.64 | 0.00 | 0-5 |
+| 012 Río Lerma - Villalongín | 2 / 15 | 0.61 | 0.01 | 1-9 |
+| 026 Reforma - Versalles | 4 / 13 | 0.53 | 0.01 | 0-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 117 (28/29) a 115 (4/23)
-2. Llevar **7 bicis** de 118 (18/18) a 256 (1/23)
-3. Llevar **7 bicis** de 029 (19/30) a 085 (2/13)
+1. Llevar **13 bicis** de 029 (26/31) a 010 (3/22)
+2. Llevar **7 bicis** de 117 (28/29) a 085 (1/13)
+3. Llevar **9 bicis** de 031 (27/33) a 020 (1/18)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2251 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2252 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |

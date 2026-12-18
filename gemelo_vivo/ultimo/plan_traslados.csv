@@ -1,16 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
-Regla umbral 90/10,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
-Regla umbral 85/15,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
-Regla umbral 85/15,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
-Regla umbral 80/20,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
-Regla umbral 80/20,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
-Regla umbral 75/25,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
-Regla umbral 75/25,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
-Regla umbral 75/25,3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,8,25,33,3,30,,47.04550688019235,59.41490545666562
-Regla umbral 70/30,1,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,9,18,18,1,23,,5.0,15.75895181754801
-Regla umbral 70/30,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,28,29,2,29,,26.613935965315562,36.97736771591735
-Regla umbral 70/30,3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,8,25,33,3,30,,47.04550688019235,59.41490545666562
-Gemelo (voraz),1,117,Londres-Nápoles,115,Roma-Dinamarca,12,28,29,4,23,4.9619996547698975,5.0,11.632494903962732
-Gemelo (voraz),2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,7,18,18,1,23,3.9680001735687256,18.433615229568282,29.19256704711629
-Gemelo (voraz),3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,7,19,30,2,13,2.6359997987747192,38.76941443169027,50.41043513211458
+Regla umbral 90/10,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,28,29,1,29,,5.0,15.363431750601787
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,18,1,23,,25.629747809375196,36.388699626923206
+Regla umbral 85/15,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,28,29,1,29,,5.0,15.363431750601787
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,18,1,23,,25.629747809375196,36.388699626923206
+Regla umbral 80/20,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,28,29,1,29,,5.0,15.363431750601787
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,18,1,23,,25.629747809375196,36.388699626923206
+Regla umbral 80/20,3,029,Reforma - Bucareli,020,Reforma- Río Támesis,8,26,31,1,18,,45.965547011497186,56.8892943006669
+Regla umbral 75/25,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,28,29,1,29,,5.0,15.363431750601787
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,18,1,23,,25.629747809375196,36.388699626923206
+Regla umbral 75/25,3,029,Reforma - Bucareli,020,Reforma- Río Támesis,8,26,31,1,18,,45.965547011497186,56.8892943006669
+Regla umbral 70/30,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,13,28,29,1,29,,5.0,15.363431750601787
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,18,1,23,,25.629747809375196,36.388699626923206
+Regla umbral 70/30,3,029,Reforma - Bucareli,020,Reforma- Río Támesis,8,26,31,1,18,,45.965547011497186,56.8892943006669
+Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,13,26,31,3,22,6.591000080108643,5.0,12.783949118376132
+Gemelo (voraz),2,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,7,28,29,1,13,4.18999981880188,22.366879188447037,31.520759040741382
+Gemelo (voraz),3,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,9,27,33,1,18,2.864000082015991,40.12834408936694,46.911029913553875
