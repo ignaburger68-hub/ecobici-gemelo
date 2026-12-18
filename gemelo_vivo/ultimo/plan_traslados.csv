@@ -1,19 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.216114426586161
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,255,José Rosas Moreno-Guillermo Prieto,8,16,16,1,32,,19.53228346963085,27.58562969528292
-Regla umbral 90/10,3,012,Río Lerma - Villalongín,256,Gómez Farías-Sadi Carnot,5,10,10,1,22,,35.41761184050607,43.783135584242316
-Regla umbral 85/15,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.216114426586161
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,255,José Rosas Moreno-Guillermo Prieto,8,16,16,1,32,,19.53228346963085,27.58562969528292
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,256,Gómez Farías-Sadi Carnot,5,10,10,1,22,,35.41761184050607,43.783135584242316
-Regla umbral 80/20,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.216114426586161
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,255,José Rosas Moreno-Guillermo Prieto,8,16,16,1,32,,19.53228346963085,27.58562969528292
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,256,Gómez Farías-Sadi Carnot,5,10,10,1,22,,35.41761184050607,43.783135584242316
-Regla umbral 75/25,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.216114426586161
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,255,José Rosas Moreno-Guillermo Prieto,8,16,16,1,32,,19.53228346963085,27.58562969528292
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,256,Gómez Farías-Sadi Carnot,5,10,10,1,22,,35.41761184050607,43.783135584242316
-Regla umbral 70/30,1,114,Lucerna-Abraham González,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.216114426586161
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,255,José Rosas Moreno-Guillermo Prieto,8,16,16,1,32,,19.53228346963085,27.58562969528292
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,256,Gómez Farías-Sadi Carnot,5,10,10,1,22,,35.41761184050607,43.783135584242316
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,13,27,33,0,15,12.610999822616577,5.0,14.452708146848739
-Gemelo (voraz),2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,16,18,19,1,32,10.440999746322632,23.68594503622396,36.43203873537466
-Gemelo (voraz),3,086,Sullivan-Insurgentes,008,Reforma - General Prim,10,16,16,1,15,8.529000043869019,44.48538496102673,50.396178674153546
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,8,17,18,1,32,,5.0,17.746093699150705
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,8,17,18,1,32,,5.0,17.746093699150705
+Regla umbral 85/15,2,117,Londres-Nápoles,118,Liverpool-Dinamarca,6,28,30,2,16,,28.563543278388853,34.75395796775305
+Regla umbral 85/15,3,012,Río Lerma - Villalongín,026,Reforma - Versalles,4,10,11,2,15,,43.26672636443189,51.92149950548557
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,8,17,18,1,32,,5.0,17.746093699150705
+Regla umbral 80/20,2,117,Londres-Nápoles,118,Liverpool-Dinamarca,6,28,30,2,16,,28.563543278388853,34.75395796775305
+Regla umbral 80/20,3,012,Río Lerma - Villalongín,026,Reforma - Versalles,4,10,11,2,15,,43.26672636443189,51.92149950548557
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,8,17,18,1,32,,5.0,17.746093699150705
+Regla umbral 75/25,2,117,Londres-Nápoles,118,Liverpool-Dinamarca,6,28,30,2,16,,28.563543278388853,34.75395796775305
+Regla umbral 75/25,3,012,Río Lerma - Villalongín,026,Reforma - Versalles,4,10,11,2,15,,43.26672636443189,51.92149950548557
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,8,17,18,1,32,,5.0,17.746093699150705
+Regla umbral 70/30,2,117,Londres-Nápoles,118,Liverpool-Dinamarca,6,28,30,2,16,,28.563543278388853,34.75395796775305
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,026,Reforma - Versalles,4,10,11,2,15,,43.26672636443189,51.92149950548557
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,20,27,32,1,32,15.539000034332275,5.0,13.584469559008408
+Gemelo (voraz),2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,11,17,18,2,16,9.008999824523926,26.330563258159113,38.667855770588744
+Gemelo (voraz),3,048,Independencia - Azueta,026,Reforma - Versalles,6,7,8,2,15,4.981000065803528,50.962171170404616,60.549416361329904
