@@ -1,14 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,30,30,0,13,,5.0,17.852549182570094
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,30,30,0,13,,5.0,17.852549182570094
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,30,30,0,13,,5.0,17.852549182570094
-Regla umbral 80/20,2,113,General Prim-Versalles,041,Reforma - Av. de la República,4,11,13,2,30,,27.718070157306045,36.39673014431105
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,30,30,0,13,,5.0,17.852549182570094
-Regla umbral 75/25,2,113,General Prim-Versalles,041,Reforma - Av. de la República,4,11,13,2,30,,27.718070157306045,36.39673014431105
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,112,Av. Morelos-Abraham González,5,14,18,2,23,,47.78403683969505,57.553227766784104
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,6,30,30,0,13,,5.0,17.852549182570094
-Regla umbral 70/30,2,113,General Prim-Versalles,041,Reforma - Av. de la República,4,11,13,2,30,,27.718070157306045,36.39673014431105
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,112,Av. Morelos-Abraham González,5,14,18,2,23,,47.78403683969505,57.553227766784104
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,085,Rosas Moreno - Sullivan,8,30,30,0,13,5.929999828338623,5.0,17.852549182570094
-Gemelo (voraz),2,113,General Prim-Versalles,041,Reforma - Av. de la República,8,11,13,2,30,4.882999897003174,27.718070157306045,36.39673014431105
-Gemelo (voraz),3,116,Londres-Roma,260,Av. Juárez-Balderas,8,17,23,3,21,1.8709999918937683,46.46936080375215,57.52671510698456
+Regla umbral 90/10,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,2,30,,5.0,13.678659987005002
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,9,30,30,2,23,,21.800195500014738,29.053890108588874
+Regla umbral 85/15,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,2,30,,5.0,13.678659987005002
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,9,30,30,2,23,,21.800195500014738,29.053890108588874
+Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,2,30,,5.0,13.678659987005002
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,9,30,30,2,23,,21.800195500014738,29.053890108588874
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,260,Av. Juárez-Balderas,6,15,18,3,21,,38.82308103567793,51.16037354810756
+Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,2,30,,5.0,13.678659987005002
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,9,30,30,2,23,,21.800195500014738,29.053890108588874
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,260,Av. Juárez-Balderas,6,15,18,3,21,,38.82308103567793,51.16037354810756
+Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,6,13,13,2,30,,5.0,13.678659987005002
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,9,30,30,2,23,,21.800195500014738,29.053890108588874
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,260,Av. Juárez-Balderas,6,15,18,3,21,,38.82308103567793,51.16037354810756
+Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,10,13,13,2,30,7.2820000648498535,5.0,13.678659987005002
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,7,30,30,4,15,4.128000020980835,21.800195500014738,34.01941085826434
+Gemelo (voraz),3,118,Liverpool-Dinamarca,085,Rosas Moreno - Sullivan,5,15,18,3,13,2.0190000534057617,42.53217925494317,52.16238317367697
