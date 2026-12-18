@@ -1,17 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,117,Londres-Nápoles,115,Roma-Dinamarca,10,28,29,1,23,,5.0,11.632494903962732
-Regla umbral 85/15,1,117,Londres-Nápoles,115,Roma-Dinamarca,10,28,29,1,23,,5.0,11.632494903962732
-Regla umbral 85/15,2,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,28,32,1,18,,18.080373367747377,24.863059191934315
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,6,24,28,1,15,,36.22433695165958,48.44355230990918
-Regla umbral 80/20,1,117,Londres-Nápoles,115,Roma-Dinamarca,10,28,29,1,23,,5.0,11.632494903962732
-Regla umbral 80/20,2,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,28,32,1,18,,18.080373367747377,24.863059191934315
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,6,24,28,1,15,,36.22433695165958,48.44355230990918
-Regla umbral 75/25,1,117,Londres-Nápoles,115,Roma-Dinamarca,10,28,29,1,23,,5.0,11.632494903962732
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,28,32,1,18,,18.080373367747377,24.863059191934315
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,6,24,28,1,15,,36.22433695165958,48.44355230990918
-Regla umbral 70/30,1,117,Londres-Nápoles,115,Roma-Dinamarca,10,28,29,1,23,,5.0,11.632494903962732
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,28,32,1,18,,18.080373367747377,24.863059191934315
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,6,24,28,1,15,,36.22433695165958,48.44355230990918
-Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,10,13,16,1,23,8.371000289916992,5.0,11.478403287846778
-Gemelo (voraz),2,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,9,28,32,1,18,2.659999966621399,17.926281751631425,24.708967575818363
-Gemelo (voraz),3,117,Londres-Nápoles,010,Reforma - Ramírez,10,28,29,3,23,2.4829999804496765,31.84550077445483,41.428430844525735
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,31,32,0,22,,5.0,14.606908206693227
+Regla umbral 90/10,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,24.18983827676413,34.55327002736592
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,31,32,0,22,,5.0,14.606908206693227
+Regla umbral 85/15,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,24.18983827676413,34.55327002736592
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,24,28,1,18,,45.93342025828703,57.2946980180123
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,31,32,0,22,,5.0,14.606908206693227
+Regla umbral 80/20,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,24.18983827676413,34.55327002736592
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,24,28,1,18,,45.93342025828703,57.2946980180123
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,31,32,0,22,,5.0,14.606908206693227
+Regla umbral 75/25,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,24.18983827676413,34.55327002736592
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,24,28,1,18,,45.93342025828703,57.2946980180123
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,31,32,0,22,,5.0,14.606908206693227
+Regla umbral 70/30,2,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,29,,24.18983827676413,34.55327002736592
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,8,24,28,1,18,,45.93342025828703,57.2946980180123
+Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,10,12,16,0,22,9.473999977111816,5.0,12.305117700416709
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,115,Roma-Dinamarca,11,31,32,2,23,4.833999872207642,21.912025907109935,28.359904370894583
+Gemelo (voraz),3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,27,29,2,29,3.1250001192092896,34.99239927485732,47.227946317246754
