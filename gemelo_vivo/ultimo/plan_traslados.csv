@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.271920044903425
-Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,30,30,0,16,,19.75999243915013,28.710910219338004
-Regla umbral 90/10,3,029,Reforma - Bucareli,010,Reforma - Ramírez,11,33,33,2,27,,38.49698248198828,46.28093160036441
-Regla umbral 85/15,1,116,Londres-Roma,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.271920044903425
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,30,30,0,16,,19.75999243915013,28.710910219338004
-Regla umbral 85/15,3,029,Reforma - Bucareli,010,Reforma - Ramírez,11,33,33,2,27,,38.49698248198828,46.28093160036441
-Regla umbral 80/20,1,116,Londres-Roma,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.271920044903425
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,30,30,0,16,,19.75999243915013,28.710910219338004
-Regla umbral 80/20,3,029,Reforma - Bucareli,010,Reforma - Ramírez,11,33,33,2,27,,38.49698248198828,46.28093160036441
-Regla umbral 75/25,1,116,Londres-Roma,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.271920044903425
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,30,30,0,16,,19.75999243915013,28.710910219338004
-Regla umbral 75/25,3,029,Reforma - Bucareli,010,Reforma - Ramírez,11,33,33,2,27,,38.49698248198828,46.28093160036441
-Regla umbral 70/30,1,116,Londres-Roma,026,Reforma - Versalles,7,23,23,0,15,,5.0,12.271920044903425
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,8,30,30,0,16,,19.75999243915013,28.710910219338004
-Regla umbral 70/30,3,029,Reforma - Bucareli,010,Reforma - Ramírez,11,33,33,2,27,,38.49698248198828,46.28093160036441
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,17,30,30,3,24,8.819000005722046,5.0,15.059102433310077
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,008,Reforma - General Prim,11,31,31,0,16,7.485999822616577,26.37876318629934,36.58578337828654
-Gemelo (voraz),3,260,Av. Juárez-Balderas,026,Reforma - Versalles,10,19,19,0,15,6.836999893188477,47.7058786666273,56.93911555600252
+Regla umbral 90/10,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
+Regla umbral 90/10,2,041,Reforma - Av. de la República,008,Reforma - General Prim,7,32,32,1,17,,26.87002396173438,36.77444621088369
+Regla umbral 90/10,3,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,42.6852399240105,50.00140896705519
+Regla umbral 85/15,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
+Regla umbral 85/15,2,041,Reforma - Av. de la República,008,Reforma - General Prim,7,32,32,1,17,,26.87002396173438,36.77444621088369
+Regla umbral 85/15,3,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,42.6852399240105,50.00140896705519
+Regla umbral 80/20,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
+Regla umbral 80/20,2,041,Reforma - Av. de la República,008,Reforma - General Prim,7,32,32,1,17,,26.87002396173438,36.77444621088369
+Regla umbral 80/20,3,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,42.6852399240105,50.00140896705519
+Regla umbral 75/25,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
+Regla umbral 75/25,2,041,Reforma - Av. de la República,008,Reforma - General Prim,7,32,32,1,17,,26.87002396173438,36.77444621088369
+Regla umbral 75/25,3,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,42.6852399240105,50.00140896705519
+Regla umbral 70/30,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
+Regla umbral 70/30,2,041,Reforma - Av. de la República,008,Reforma - General Prim,7,32,32,1,17,,26.87002396173438,36.77444621088369
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,42.6852399240105,50.00140896705519
+Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,14,17,17,0,24,9.439000010490417,5.0,11.478403287846778
+Gemelo (voraz),2,041,Reforma - Av. de la República,026,Reforma - Versalles,11,32,32,1,15,7.50600004196167,22.47874508106544,30.50770788968183
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,18,29,35,3,27,6.21999979019165,39.96041603653057,48.92324945849616
