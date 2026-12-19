@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 18/12/2026 19:25 (hora de Ciudad de México).
+Página actualizada automáticamente el 18/12/2026 19:39 (hora de Ciudad de México).
 
-## Último pronóstico: 18/12 19:25 a 20:25
+## Último pronóstico: 18/12 19:39 a 20:39
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 18/12/2026 19:25 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**19.6 °C** · sin lluvia · viento 14 km/h · día hábil
+**17.7 °C** · sin lluvia · viento 13 km/h · día hábil
 
 El clima multiplica los **retiros por 0.86** y las **devoluciones por 0.91** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.86** y las **devoluciones por 0.91** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 1.00 | 17-20 |
-| 450 Ramos Arizpe- Av México Teno | 28 / 28 | 0.00 | 1.00 | 24-28 |
-| 029 Reforma - Bucareli | 31 / 31 | 0.00 | 1.00 | 27-31 |
+| 115 Roma-Dinamarca | 0 / 22 | 1.00 | 0.00 | 0-4 |
 | 048 Independencia - Azueta | 10 / 10 | 0.00 | 0.99 | 6-10 |
-| 115 Roma-Dinamarca | 0 / 22 | 0.99 | 0.00 | 0-5 |
-| 270 De la República-Ponciano Arr | 28 / 30 | 0.00 | 0.98 | 27-30 |
-| 113 General Prim-Versalles | 0 / 10 | 0.98 | 0.03 | 0-6 |
-| 020 Reforma- Río Támesis | 17 / 17 | 0.00 | 0.96 | 9-17 |
-| 086 Sullivan-Insurgentes | 11 / 13 | 0.01 | 0.80 | 7-13 |
-| 118 Liverpool-Dinamarca | 2 / 18 | 0.76 | 0.00 | 0-4 |
+| 270 De la República-Ponciano Arr | 30 / 30 | 0.00 | 0.99 | 25-30 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.98 | 16-20 |
+| 029 Reforma - Bucareli | 30 / 31 | 0.00 | 0.97 | 25-31 |
+| 114 Lucerna-Abraham González | 19 / 19 | 0.00 | 0.95 | 13-19 |
+| 010 Reforma - Ramírez | 0 / 21 | 0.93 | 0.00 | 0-8 |
+| 031 Hamburgo - Insurgentes | 31 / 31 | 0.00 | 0.89 | 18-30 |
+| 098 Emilio Dondé-Av. Balderas | 25 / 26 | 0.00 | 0.79 | 23-26 |
+| 086 Sullivan-Insurgentes | 11 / 13 | 0.01 | 0.71 | 6-13 |
 
 ### Plan recomendado del camión
 
-1. Llevar **18 bicis** de 029 (31/31) a 115 (0/22)
-2. Llevar **14 bicis** de 270 (28/30) a 118 (2/18)
-3. Llevar **8 bicis** de 260 (20/20) a 113 (0/10)
+1. Llevar **15 bicis** de 029 (30/31) a 115 (0/22)
+2. Llevar **11 bicis** de 270 (30/30) a 010 (0/21)
+3. Llevar **9 bicis** de 260 (20/20) a 008 (4/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2268 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2269 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
