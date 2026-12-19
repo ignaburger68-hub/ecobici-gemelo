@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,25,,5.0,11.813851355574819
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,11,30,30,0,23,,20.817977623840285,28.07167223241442
-Regla umbral 90/10,3,119,Turín-Abraham González,107-108,Tolsa-Balderas,13,27,28,3,57,,37.12273895150366,45.45655955068361
-Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,25,,5.0,11.813851355574819
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,11,30,30,0,23,,20.817977623840285,28.07167223241442
-Regla umbral 85/15,3,119,Turín-Abraham González,107-108,Tolsa-Balderas,13,27,28,3,57,,37.12273895150366,45.45655955068361
-Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,25,,5.0,11.813851355574819
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,11,30,30,0,23,,20.817977623840285,28.07167223241442
-Regla umbral 80/20,3,119,Turín-Abraham González,107-108,Tolsa-Balderas,13,27,28,3,57,,37.12273895150366,45.45655955068361
-Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,25,,5.0,11.813851355574819
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,11,30,30,0,23,,20.817977623840285,28.07167223241442
-Regla umbral 75/25,3,119,Turín-Abraham González,107-108,Tolsa-Balderas,13,27,28,3,57,,37.12273895150366,45.45655955068361
-Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,25,,5.0,11.813851355574819
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,11,30,30,0,23,,20.817977623840285,28.07167223241442
-Regla umbral 70/30,3,119,Turín-Abraham González,107-108,Tolsa-Balderas,13,27,28,3,57,,37.12273895150366,45.45655955068361
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,25,5.5340001583099365,5.0,14.004126268265464
-Gemelo (voraz),2,113,General Prim-Versalles,112,Av. Morelos-Abraham González,9,14,14,0,23,3.6549999713897705,20.817977623840285,27.855213119483793
-Gemelo (voraz),3,119,Turín-Abraham González,107-108,Tolsa-Balderas,12,27,28,3,57,2.8660001158714294,36.90627983857304,45.240100437752986
+Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,26,,5.0,11.813851355574819
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,10,20,20,1,23,,20.969812811618464,28.560575224305467
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,15,30,30,3,57,,35.8142698328796,42.59935962808842
+Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,26,,5.0,11.813851355574819
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,10,20,20,1,23,,20.969812811618464,28.560575224305467
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,15,30,30,3,57,,35.8142698328796,42.59935962808842
+Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,26,,5.0,11.813851355574819
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,10,20,20,1,23,,20.969812811618464,28.560575224305467
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,15,30,30,3,57,,35.8142698328796,42.59935962808842
+Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,26,,5.0,11.813851355574819
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,10,20,20,1,23,,20.969812811618464,28.560575224305467
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,15,30,30,3,57,,35.8142698328796,42.59935962808842
+Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,14,14,0,26,,5.0,11.813851355574819
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,10,20,20,1,23,,20.969812811618464,28.560575224305467
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,15,30,30,3,57,,35.8142698328796,42.59935962808842
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,30,30,0,26,6.054000020027161,5.0,14.004126268265464
+Gemelo (voraz),2,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,12,20,20,3,57,4.369000136852264,23.16008772430911,32.886534585968434
+Gemelo (voraz),3,119,Turín-Abraham González,112,Av. Morelos-Abraham González,11,27,28,1,23,3.534999907016754,41.22035518514838,50.27142190423763
