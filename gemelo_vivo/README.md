@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 18/12/2026 22:30 (hora de Ciudad de México).
+Página actualizada automáticamente el 18/12/2026 22:44 (hora de Ciudad de México).
 
-## Último pronóstico: 18/12 22:30 a 23:30
+## Último pronóstico: 18/12 22:44 a 23:44
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 098 Emilio Dondé-Av. Balderas | 27 / 27 | 0.00 | 0.99 | 24-27 |
+| 026 Reforma - Versalles | 0 / 12 | 1.00 | 0.00 | 0-2 |
+| 098 Emilio Dondé-Av. Balderas | 27 / 27 | 0.00 | 1.00 | 24-27 |
 | 115 Roma-Dinamarca | 0 / 22 | 0.99 | 0.00 | 0-2 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.99 | 15-20 |
-| 085 Rosas Moreno - Sullivan | 0 / 13 | 0.98 | 0.00 | 0-4 |
-| 026 Reforma - Versalles | 1 / 12 | 0.82 | 0.00 | 0-2 |
-| 041 Reforma - Av. de la Repúblic | 29 / 30 | 0.00 | 0.76 | 23-30 |
-| 029 Reforma - Bucareli | 30 / 31 | 0.00 | 0.68 | 23-30 |
-| 119 Turín-Abraham González | 26 / 28 | 0.00 | 0.52 | 23-28 |
-| 010 Reforma - Ramírez | 3 / 22 | 0.38 | 0.00 | 0-5 |
-| 086 Sullivan-Insurgentes | 9 / 13 | 0.01 | 0.23 | 5-13 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.98 | 15-20 |
+| 048 Independencia - Azueta | 10 / 10 | 0.00 | 0.98 | 6-10 |
+| 041 Reforma - Av. de la Repúblic | 30 / 30 | 0.00 | 0.97 | 24-30 |
+| 029 Reforma - Bucareli | 30 / 31 | 0.00 | 0.66 | 23-30 |
+| 119 Turín-Abraham González | 26 / 28 | 0.00 | 0.53 | 23-28 |
+| 010 Reforma - Ramírez | 4 / 22 | 0.24 | 0.00 | 0-5 |
+| 012 Río Lerma - Villalongín | 13 / 15 | 0.00 | 0.22 | 9-15 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 260 (20/20) a 115 (0/22)
-2. Llevar **7 bicis** de 098 (27/27) a 026 (1/12)
-3. Llevar **7 bicis** de 041 (29/30) a 085 (0/13)
+1. Llevar **8 bicis** de 041 (30/30) a 026 (0/12)
+2. Llevar **10 bicis** de 260 (20/20) a 115 (0/22)
+3. Llevar **9 bicis** de 098 (27/27) a 010 (4/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2281 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2282 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
