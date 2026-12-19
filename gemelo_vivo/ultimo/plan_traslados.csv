@@ -1,17 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,12,12,1,23,,5.0,12.037235495643506
-Regla umbral 85/15,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,12,12,1,23,,5.0,12.037235495643506
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,28,28,6,59,,19.290930104217644,26.076019899426463
-Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,029,Reforma - Bucareli,11,28,31,4,31,,37.03363597742779,44.2464755049126
-Regla umbral 80/20,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,12,12,1,23,,5.0,12.037235495643506
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,28,28,6,59,,19.290930104217644,26.076019899426463
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,029,Reforma - Bucareli,11,28,31,4,31,,37.03363597742779,44.2464755049126
-Regla umbral 75/25,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,12,12,1,23,,5.0,12.037235495643506
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,28,28,6,59,,19.290930104217644,26.076019899426463
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,029,Reforma - Bucareli,11,28,31,4,31,,37.03363597742779,44.2464755049126
-Regla umbral 70/30,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,12,12,1,23,,5.0,12.037235495643506
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,107-108,Tolsa-Balderas,14,28,28,6,59,,19.290930104217644,26.076019899426463
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,029,Reforma - Bucareli,11,28,31,4,31,,37.03363597742779,44.2464755049126
-Gemelo (voraz),1,041,Reforma - Av. de la República,112,Av. Morelos-Abraham González,15,26,29,1,23,6.05299973487854,5.0,11.690798633759007
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,029,Reforma - Bucareli,10,28,28,4,31,3.743000030517578,18.944493242333145,26.8006160520625
-Gemelo (voraz),3,113,General Prim-Versalles,086,Sullivan-Insurgentes,5,12,12,3,16,1.9270000457763672,35.27257008304933,43.16413669976922
+Regla umbral 90/10,1,026,Reforma - Versalles,112,Av. Morelos-Abraham González,6,13,13,0,23,,5.0,11.782850894024618
+Regla umbral 90/10,2,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,5,59,,18.820086389668123,27.019631670560006
+Regla umbral 85/15,1,026,Reforma - Versalles,112,Av. Morelos-Abraham González,6,13,13,0,23,,5.0,11.782850894024618
+Regla umbral 85/15,2,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,5,59,,18.820086389668123,27.019631670560006
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,5,29,31,2,15,,37.97724774856134,46.82510598710985
+Regla umbral 80/20,1,026,Reforma - Versalles,112,Av. Morelos-Abraham González,6,13,13,0,23,,5.0,11.782850894024618
+Regla umbral 80/20,2,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,5,59,,18.820086389668123,27.019631670560006
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,5,29,31,2,15,,37.97724774856134,46.82510598710985
+Regla umbral 75/25,1,026,Reforma - Versalles,112,Av. Morelos-Abraham González,6,13,13,0,23,,5.0,11.782850894024618
+Regla umbral 75/25,2,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,5,59,,18.820086389668123,27.019631670560006
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,5,29,31,2,15,,37.97724774856134,46.82510598710985
+Regla umbral 70/30,1,026,Reforma - Versalles,112,Av. Morelos-Abraham González,6,13,13,0,23,,5.0,11.782850894024618
+Regla umbral 70/30,2,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,5,59,,18.820086389668123,27.019631670560006
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,5,29,31,2,15,,37.97724774856134,46.82510598710985
+Gemelo (voraz),1,041,Reforma - Av. de la República,112,Av. Morelos-Abraham González,15,27,29,0,23,6.885999917984009,5.0,11.690798633759007
+Gemelo (voraz),2,026,Reforma - Versalles,086,Sullivan-Insurgentes,6,13,13,2,15,3.100000023841858,18.473649527783625,25.789818570828317
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,10,29,31,4,25,2.440999984741211,34.63767680937683,41.68679535758241
