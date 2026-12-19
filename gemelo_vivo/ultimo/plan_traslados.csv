@@ -1,9 +1,10 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,6,20,20,5,22,,5.0,12.699514271567278
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,7,30,30,7,29,,19.748632819772862,26.83347476945383
-Regla umbral 70/30,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,6,20,20,5,22,,5.0,12.699514271567278
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,7,30,30,7,29,,19.748632819772862,26.83347476945383
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,4,20,20,5,18,,33.215187562145815,45.55248007457544
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,17,30,30,10,34,12.846999645233154,5.0,14.365247736625314
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,13,29,32,8,23,9.901000380516052,22.94971729563372,34.1960872200355
-Gemelo (voraz),3,029,Reforma - Bucareli,117,Londres-Nápoles,12,29,31,15,29,8.516000270843506,45.06576938855122,57.132075981583704
+Regla umbral 80/20,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,7,20,20,4,22,,5.0,12.699514271567278
+Regla umbral 75/25,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,7,20,20,4,22,,5.0,12.699514271567278
+Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,9,26,26,8,34,,20.105387111367484,29.030109503721018
+Regla umbral 70/30,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,7,20,20,4,22,,5.0,12.699514271567278
+Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,9,26,26,8,34,,20.105387111367484,29.030109503721018
+Regla umbral 70/30,3,029,Reforma - Bucareli,118,Liverpool-Dinamarca,4,31,31,5,18,,40.461217785500295,51.65395899684155
+Gemelo (voraz),1,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,17,31,31,8,34,11.646000146865845,5.0,16.431108281779274
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,14,29,32,6,21,10.737000226974487,25.01557784078768,36.26194776518946
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,118,Liverpool-Dinamarca,11,27,30,5,18,8.68999969959259,46.32105019849954,57.33102671765772
