@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,029,Reforma - Bucareli,113,General Prim-Versalles,5,31,31,0,10,,5.0,13.471954030986831
-Regla umbral 90/10,2,048,Independencia - Azueta,010,Reforma - Ramírez,5,10,10,2,22,,23.119249822032252,32.744231265775646
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,10,27,27,1,22,,21.64004898316426,30.644175251429722
 Regla umbral 85/15,1,029,Reforma - Bucareli,113,General Prim-Versalles,5,31,31,0,10,,5.0,13.471954030986831
-Regla umbral 85/15,2,048,Independencia - Azueta,010,Reforma - Ramírez,5,10,10,2,22,,23.119249822032252,32.744231265775646
-Regla umbral 85/15,3,041,Reforma - Av. de la República,008,Reforma - General Prim,5,28,29,2,15,,40.61553783723625,50.51996008638557
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,10,27,27,1,22,,21.64004898316426,30.644175251429722
+Regla umbral 85/15,3,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,15,,40.269156695173116,51.691337403129566
 Regla umbral 80/20,1,029,Reforma - Bucareli,113,General Prim-Versalles,5,31,31,0,10,,5.0,13.471954030986831
-Regla umbral 80/20,2,048,Independencia - Azueta,010,Reforma - Ramírez,5,10,10,2,22,,23.119249822032252,32.744231265775646
-Regla umbral 80/20,3,041,Reforma - Av. de la República,008,Reforma - General Prim,5,28,29,2,15,,40.61553783723625,50.51996008638557
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,10,27,27,1,22,,21.64004898316426,30.644175251429722
+Regla umbral 80/20,3,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,15,,40.269156695173116,51.691337403129566
 Regla umbral 75/25,1,029,Reforma - Bucareli,113,General Prim-Versalles,5,31,31,0,10,,5.0,13.471954030986831
-Regla umbral 75/25,2,048,Independencia - Azueta,010,Reforma - Ramírez,5,10,10,2,22,,23.119249822032252,32.744231265775646
-Regla umbral 75/25,3,041,Reforma - Av. de la República,008,Reforma - General Prim,5,28,29,2,15,,40.61553783723625,50.51996008638557
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,10,27,27,1,22,,21.64004898316426,30.644175251429722
+Regla umbral 75/25,3,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,15,,40.269156695173116,51.691337403129566
 Regla umbral 70/30,1,029,Reforma - Bucareli,113,General Prim-Versalles,5,31,31,0,10,,5.0,13.471954030986831
-Regla umbral 70/30,2,048,Independencia - Azueta,010,Reforma - Ramírez,5,10,10,2,22,,23.119249822032252,32.744231265775646
-Regla umbral 70/30,3,041,Reforma - Av. de la República,008,Reforma - General Prim,5,28,29,2,15,,40.61553783723625,50.51996008638557
-Gemelo (voraz),1,029,Reforma - Bucareli,113,General Prim-Versalles,5,31,31,0,10,2.315000057220459,5.0,13.471954030986831
-Gemelo (voraz),2,041,Reforma - Av. de la República,010,Reforma - Ramírez,10,28,29,2,22,1.641000047326088,22.15061401799183,30.02192058945244
-Gemelo (voraz),3,048,Independencia - Azueta,086,Sullivan-Insurgentes,5,10,10,3,14,1.5899999290704727,39.64690203319583,51.54188245770536
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,10,27,27,1,22,,21.64004898316426,30.644175251429722
+Regla umbral 70/30,3,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,15,,40.269156695173116,51.691337403129566
+Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,11,31,31,1,22,2.6670000553131104,5.0,12.783949118376132
+Gemelo (voraz),2,048,Independencia - Azueta,113,General Prim-Versalles,4,10,10,0,10,1.931999921798706,22.408930562119526,32.056226353164945
+Gemelo (voraz),3,041,Reforma - Av. de la República,116,Londres-Roma,8,28,29,4,21,1.3949999883770943,40.73488634016994,50.807516999611046
