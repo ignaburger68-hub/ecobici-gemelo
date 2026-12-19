@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,27,,5.0,11.813851355574819
-Regla umbral 90/10,2,119,Turín-Abraham González,112,Av. Morelos-Abraham González,11,27,28,0,22,,20.62696937387534,29.678036092964586
-Regla umbral 90/10,3,259,Tómas Alva Edison-Ponciano Arriaga,086,Sullivan-Insurgentes,8,26,27,0,16,,37.85981483704259,46.72456379424497
-Regla umbral 85/15,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,27,,5.0,11.813851355574819
-Regla umbral 85/15,2,119,Turín-Abraham González,112,Av. Morelos-Abraham González,11,27,28,0,22,,20.62696937387534,29.678036092964586
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,086,Sullivan-Insurgentes,8,26,27,0,16,,37.85981483704259,46.72456379424497
-Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,27,,5.0,11.813851355574819
-Regla umbral 80/20,2,119,Turín-Abraham González,112,Av. Morelos-Abraham González,11,27,28,0,22,,20.62696937387534,29.678036092964586
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,086,Sullivan-Insurgentes,8,26,27,0,16,,37.85981483704259,46.72456379424497
-Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,27,,5.0,11.813851355574819
-Regla umbral 75/25,2,119,Turín-Abraham González,112,Av. Morelos-Abraham González,11,27,28,0,22,,20.62696937387534,29.678036092964586
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,086,Sullivan-Insurgentes,8,26,27,0,16,,37.85981483704259,46.72456379424497
-Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,7,15,15,0,27,,5.0,11.813851355574819
-Regla umbral 70/30,2,119,Turín-Abraham González,112,Av. Morelos-Abraham González,11,27,28,0,22,,20.62696937387534,29.678036092964586
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,086,Sullivan-Insurgentes,8,26,27,0,16,,37.85981483704259,46.72456379424497
-Gemelo (voraz),1,119,Turín-Abraham González,010,Reforma - Ramírez,13,27,28,0,27,5.836000204086304,5.0,13.81311801830052
-Gemelo (voraz),2,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,16,5.049999952316284,20.62696937387534,28.518535990595232
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,112,Av. Morelos-Abraham González,11,34,36,0,22,4.126999855041504,36.356904085510585,47.266074937322145
+Regla umbral 90/10,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,16,,5.0,12.891566616719892
+Regla umbral 90/10,2,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,20,20,1,59,,21.553143210811694,28.984173770548416
+Regla umbral 90/10,3,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,36,1,27,,40.38110313675903,49.98801134345226
+Regla umbral 85/15,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,16,,5.0,12.891566616719892
+Regla umbral 85/15,2,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,20,20,1,59,,21.553143210811694,28.984173770548416
+Regla umbral 85/15,3,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,36,1,27,,40.38110313675903,49.98801134345226
+Regla umbral 80/20,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,16,,5.0,12.891566616719892
+Regla umbral 80/20,2,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,20,20,1,59,,21.553143210811694,28.984173770548416
+Regla umbral 80/20,3,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,36,1,27,,40.38110313675903,49.98801134345226
+Regla umbral 75/25,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,16,,5.0,12.891566616719892
+Regla umbral 75/25,2,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,20,20,1,59,,21.553143210811694,28.984173770548416
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,36,1,27,,40.38110313675903,49.98801134345226
+Regla umbral 70/30,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,16,,5.0,12.891566616719892
+Regla umbral 70/30,2,114,Lucerna-Abraham González,107-108,Tolsa-Balderas,10,20,20,1,59,,21.553143210811694,28.984173770548416
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,36,36,1,27,,40.38110313675903,49.98801134345226
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,107-108,Tolsa-Balderas,19,36,36,1,59,6.269000291824341,5.0,16.396929366210614
+Gemelo (voraz),2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,11,20,20,1,27,4.965999960899353,26.12337622786994,35.27933768391358
+Gemelo (voraz),3,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,16,4.721999883651733,42.0931890394884,49.98475565620829
