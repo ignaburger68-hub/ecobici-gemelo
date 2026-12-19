@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,11,27,28,0,22,,5.0,16.634719767124245
-Regla umbral 90/10,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,11,25,27,1,56,,23.65903244633699,35.22396135907839
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,11,27,28,0,22,,5.0,16.634719767124245
-Regla umbral 85/15,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,11,25,27,1,56,,23.65903244633699,35.22396135907839
-Regla umbral 85/15,3,117,Londres-Nápoles,010,Reforma - Ramírez,10,24,27,1,25,,46.09080468979097,55.67373475986187
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,11,27,28,0,22,,5.0,16.634719767124245
-Regla umbral 80/20,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,11,25,27,1,56,,23.65903244633699,35.22396135907839
-Regla umbral 80/20,3,117,Londres-Nápoles,010,Reforma - Ramírez,10,24,27,1,25,,46.09080468979097,55.67373475986187
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,11,27,28,0,22,,5.0,16.634719767124245
-Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,11,25,27,1,56,,23.65903244633699,35.22396135907839
-Regla umbral 75/25,3,117,Londres-Nápoles,010,Reforma - Ramírez,10,24,27,1,25,,46.09080468979097,55.67373475986187
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,11,27,28,0,22,,5.0,16.634719767124245
-Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,11,25,27,1,56,,23.65903244633699,35.22396135907839
-Regla umbral 70/30,3,117,Londres-Nápoles,010,Reforma - Ramírez,10,24,27,1,25,,46.09080468979097,55.67373475986187
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,16,27,28,1,25,5.743000030517578,5.0,14.004126268265464
-Gemelo (voraz),2,259,Tómas Alva Edison-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,12,25,27,0,22,2.5759998857975006,21.409999108065673,28.434311787278418
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,107-108,Tolsa-Balderas,11,26,31,1,56,2.035999983549118,38.98446007958494,50.381389445795556
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,28,0,25,,5.0,14.004126268265464
+Regla umbral 90/10,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,12,26,27,2,57,,21.409999108065673,32.97492802080707
+Regla umbral 90/10,3,031,Hamburgo - Insurgentes,112,Av. Morelos-Abraham González,10,28,30,1,23,,44.371857387017684,55.28102823882925
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,28,0,25,,5.0,14.004126268265464
+Regla umbral 85/15,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,12,26,27,2,57,,21.409999108065673,32.97492802080707
+Regla umbral 85/15,3,031,Hamburgo - Insurgentes,112,Av. Morelos-Abraham González,10,28,30,1,23,,44.371857387017684,55.28102823882925
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,28,0,25,,5.0,14.004126268265464
+Regla umbral 80/20,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,12,26,27,2,57,,21.409999108065673,32.97492802080707
+Regla umbral 80/20,3,031,Hamburgo - Insurgentes,112,Av. Morelos-Abraham González,10,28,30,1,23,,44.371857387017684,55.28102823882925
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,28,0,25,,5.0,14.004126268265464
+Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,12,26,27,2,57,,21.409999108065673,32.97492802080707
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,112,Av. Morelos-Abraham González,10,28,30,1,23,,44.371857387017684,55.28102823882925
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,28,0,25,,5.0,14.004126268265464
+Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,107-108,Tolsa-Balderas,12,26,27,2,57,,21.409999108065673,32.97492802080707
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,112,Av. Morelos-Abraham González,10,28,30,1,23,,44.371857387017684,55.28102823882925
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,12,28,28,0,25,6.43500018119812,5.0,14.004126268265464
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,107-108,Tolsa-Balderas,12,28,30,2,57,2.652000069618225,23.611034474958693,35.00796384116931
+Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,8,26,27,2,22,1.465999960899353,46.5728927539107,53.59720543312345

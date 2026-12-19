@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 19/12/2026 12:17 (hora de Ciudad de México).
+Página actualizada automáticamente el 19/12/2026 12:32 (hora de Ciudad de México).
 
-## Último pronóstico: 19/12 12:17 a 13:17
+## Último pronóstico: 19/12 12:31 a 13:31
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,39 +10,39 @@ Página actualizada automáticamente el 19/12/2026 12:17 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**19.6 °C** · sin lluvia · viento 3 km/h · día fin de semana
+**21.1 °C** · sin lluvia · viento 5 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.991 | 0.996 |
 | lluvia previa | seco antes | 1.006 | 1.009 |
 | temperatura | normal (±1 °C) | 0.977 | 0.981 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+| viento | 5-10 km/h | 0.930 | 0.955 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 0.99 | 0.00 | 0-3 |
-| 010 Reforma - Ramírez | 1 / 25 | 0.94 | 0.00 | 0-4 |
-| 107-108 Tolsa-Balderas | 1 / 56 | 0.79 | 0.00 | 0-5 |
-| 098 Emilio Dondé-Av. Balderas | 27 / 28 | 0.00 | 0.74 | 23-28 |
-| 008 Reforma - General Prim | 2 / 14 | 0.68 | 0.00 | 0-5 |
-| 112 Av. Morelos-Abraham González | 1 / 23 | 0.59 | 0.00 | 0-6 |
-| 026 Reforma - Versalles | 11 / 13 | 0.02 | 0.45 | 4-13 |
-| 048 Independencia - Azueta | 3 / 10 | 0.33 | 0.03 | 0-7 |
-| 259 Tómas Alva Edison-Ponciano A | 25 / 27 | 0.00 | 0.33 | 21-27 |
-| 113 General Prim-Versalles | 11 / 13 | 0.00 | 0.30 | 7-13 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-6 |
+| 098 Emilio Dondé-Av. Balderas | 28 / 28 | 0.00 | 0.99 | 25-28 |
+| 259 Tómas Alva Edison-Ponciano A | 26 / 27 | 0.00 | 0.68 | 23-27 |
+| 113 General Prim-Versalles | 12 / 13 | 0.00 | 0.67 | 9-13 |
+| 031 Hamburgo - Insurgentes | 28 / 30 | 0.00 | 0.66 | 24-30 |
+| 112 Av. Morelos-Abraham González | 1 / 23 | 0.54 | 0.00 | 0-7 |
+| 107-108 Tolsa-Balderas | 2 / 57 | 0.47 | 0.00 | 0-7 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 22 | 0.43 | 0.00 | 0-5 |
+| 008 Reforma - General Prim | 3 / 14 | 0.35 | 0.00 | 1-7 |
+| 119 Turín-Abraham González | 24 / 28 | 0.00 | 0.34 | 21-28 |
 
 ### Plan recomendado del camión
 
-1. Llevar **16 bicis** de 098 (27/28) a 010 (1/25)
-2. Llevar **12 bicis** de 259 (25/27) a 256 (0/22)
-3. Llevar **11 bicis** de 031 (26/31) a 107-108 (1/56)
+1. Llevar **12 bicis** de 098 (28/28) a 010 (0/25)
+2. Llevar **12 bicis** de 031 (28/30) a 107-108 (2/57)
+3. Llevar **8 bicis** de 259 (26/27) a 256 (2/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2310 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2311 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
