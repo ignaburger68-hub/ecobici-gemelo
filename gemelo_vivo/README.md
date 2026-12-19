@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 19/12/2026 05:51 (hora de Ciudad de México).
+Página actualizada automáticamente el 19/12/2026 06:05 (hora de Ciudad de México).
 
-## Último pronóstico: 18/12 22:59 a 23:59
+## Último pronóstico: 19/12 06:05 a 07:05
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,35 @@ Página actualizada automáticamente el 19/12/2026 05:51 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**14.1 °C** · sin lluvia · viento 7 km/h · día hábil
+**11.2 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.01** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
-| lluvia | sin lluvia | 0.988 | 0.981 |
-| lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | más cálido (1 a 3 °C) | 1.019 | 1.036 |
-| viento | 5-10 km/h | 0.872 | 0.905 |
+| lluvia | sin lluvia | 0.991 | 0.996 |
+| lluvia previa | seco antes | 1.006 | 1.009 |
+| temperatura | más cálido (1 a 3 °C) | 1.039 | 1.054 |
+| viento | < 5 km/h | 0.943 | 0.954 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 041 Reforma - Av. de la Repúblic | 30 / 30 | 0.00 | 1.00 | 26-30 |
-| 008 Reforma - General Prim | 0 / 14 | 0.99 | 0.00 | 0-3 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.98 | 16-20 |
-| 029 Reforma - Bucareli | 31 / 31 | 0.00 | 0.97 | 25-31 |
-| 098 Emilio Dondé-Av. Balderas | 26 / 27 | 0.00 | 0.73 | 24-27 |
-| 115 Roma-Dinamarca | 1 / 22 | 0.67 | 0.00 | 0-3 |
-| 119 Turín-Abraham González | 26 / 28 | 0.00 | 0.64 | 24-28 |
-| 026 Reforma - Versalles | 1 / 12 | 0.59 | 0.00 | 0-3 |
-| 085 Rosas Moreno - Sullivan | 1 / 13 | 0.41 | 0.00 | 1-7 |
-| 048 Independencia - Azueta | 9 / 10 | 0.00 | 0.38 | 5-10 |
+| 029 Reforma - Bucareli | 31 / 31 | 0.00 | 1.00 | 30-31 |
+| 048 Independencia - Azueta | 10 / 10 | 0.00 | 0.99 | 8-10 |
+| 113 General Prim-Versalles | 0 / 11 | 0.99 | 0.00 | 0-2 |
+| 098 Emilio Dondé-Av. Balderas | 27 / 27 | 0.00 | 0.99 | 25-27 |
+| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.99 | 17-20 |
+| 010 Reforma - Ramírez | 0 / 22 | 0.97 | 0.00 | 1-7 |
+| 112 Av. Morelos-Abraham González | 21 / 22 | 0.00 | 0.65 | 20-22 |
+| 270 De la República-Ponciano Arr | 25 / 30 | 0.00 | 0.49 | 26-30 |
+| 041 Reforma - Av. de la Repúblic | 27 / 29 | 0.00 | 0.48 | 26-29 |
+| 026 Reforma - Versalles | 1 / 12 | 0.21 | 0.00 | 1-4 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 041 (30/30) a 115 (1/22)
-2. Llevar **8 bicis** de 260 (20/20) a 008 (0/14)
-3. Llevar **6 bicis** de 029 (31/31) a 026 (1/12)
+1. Llevar **9 bicis** de 029 (31/31) a 010 (0/22)
+2. Llevar **7 bicis** de 270 (25/30) a 113 (0/11)
+3. Llevar **5 bicis** de 112 (21/22) a 026 (1/12)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
