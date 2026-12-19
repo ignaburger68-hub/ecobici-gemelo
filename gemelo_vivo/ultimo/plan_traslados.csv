@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,3,59,,5.0,13.199545280891883
-Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,112,Av. Morelos-Abraham González,9,31,31,2,23,,24.157161358893212,31.71711528515793
-Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,029,Reforma - Bucareli,12,26,27,3,32,,38.97080989373207,46.826932703461424
-Regla umbral 85/15,1,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,3,59,,5.0,13.199545280891883
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,112,Av. Morelos-Abraham González,9,31,31,2,23,,24.157161358893212,31.71711528515793
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,029,Reforma - Bucareli,12,26,27,3,32,,38.97080989373207,46.826932703461424
-Regla umbral 80/20,1,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,3,59,,5.0,13.199545280891883
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,112,Av. Morelos-Abraham González,9,31,31,2,23,,24.157161358893212,31.71711528515793
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,029,Reforma - Bucareli,12,26,27,3,32,,38.97080989373207,46.826932703461424
-Regla umbral 75/25,1,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,3,59,,5.0,13.199545280891883
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,112,Av. Morelos-Abraham González,9,31,31,2,23,,24.157161358893212,31.71711528515793
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,029,Reforma - Bucareli,12,26,27,3,32,,38.97080989373207,46.826932703461424
-Regla umbral 70/30,1,113,General Prim-Versalles,107-108,Tolsa-Balderas,6,12,12,3,59,,5.0,13.199545280891883
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,112,Av. Morelos-Abraham González,9,31,31,2,23,,24.157161358893212,31.71711528515793
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,029,Reforma - Bucareli,12,26,27,3,32,,38.97080989373207,46.826932703461424
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,112,Av. Morelos-Abraham González,13,31,31,2,23,3.693000018596649,5.0,12.559953926264718
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,029,Reforma - Bucareli,8,26,27,3,32,2.0019999742507935,19.813648534838855,27.66977134456821
-Gemelo (voraz),3,113,General Prim-Versalles,086,Sullivan-Insurgentes,5,12,12,2,13,1.8669999837875366,36.14172537555504,44.03329199227493
+Regla umbral 90/10,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,12,12,0,13,,5.0,12.891566616719892
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,27,27,1,23,,23.823973041706715,31.07766765028085
+Regla umbral 90/10,3,048,Independencia - Azueta,260,Av. Juárez-Balderas,5,10,10,1,20,,38.888729993241974,45.00053171841989
+Regla umbral 85/15,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,12,12,0,13,,5.0,12.891566616719892
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,27,27,1,23,,23.823973041706715,31.07766765028085
+Regla umbral 85/15,3,048,Independencia - Azueta,260,Av. Juárez-Balderas,5,10,10,1,20,,38.888729993241974,45.00053171841989
+Regla umbral 80/20,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,12,12,0,13,,5.0,12.891566616719892
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,27,27,1,23,,23.823973041706715,31.07766765028085
+Regla umbral 80/20,3,048,Independencia - Azueta,260,Av. Juárez-Balderas,5,10,10,1,20,,38.888729993241974,45.00053171841989
+Regla umbral 75/25,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,12,12,0,13,,5.0,12.891566616719892
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,27,27,1,23,,23.823973041706715,31.07766765028085
+Regla umbral 75/25,3,048,Independencia - Azueta,260,Av. Juárez-Balderas,5,10,10,1,20,,38.888729993241974,45.00053171841989
+Regla umbral 70/30,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,12,12,0,13,,5.0,12.891566616719892
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,27,27,1,23,,23.823973041706715,31.07766765028085
+Regla umbral 70/30,3,048,Independencia - Azueta,260,Av. Juárez-Balderas,5,10,10,1,20,,38.888729993241974,45.00053171841989
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,27,27,1,20,4.758999824523926,5.0,12.951177497741423
+Gemelo (voraz),2,041,Reforma - Av. de la República,112,Av. Morelos-Abraham González,12,26,29,1,23,4.25600004196167,19.33289029043341,26.02368892419242
+Gemelo (voraz),3,048,Independencia - Azueta,086,Sullivan-Insurgentes,6,10,10,0,13,4.222999811172485,33.83475126715355,45.72973169166308
