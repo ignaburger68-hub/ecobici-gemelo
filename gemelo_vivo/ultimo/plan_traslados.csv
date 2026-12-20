@@ -1,6 +1,10 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 70/30,1,008,Reforma - General Prim,114,Lucerna-Abraham González,3,10,14,0,19,,5.0,12.79879533928932
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,003,Reforma - Insurgentes,6,20,28,0,31,,23.24962175796396,33.428790573840416
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,18,30,58,2,29,5.600000236416236,5.0,14.711637610630966
-Gemelo (voraz),2,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,11,18,31,1,32,3.1179999709129333,26.9471846530204,39.82035570308061
-Gemelo (voraz),3,263,Sadi Carnot - Gómez Farias,085,Rosas Moreno - Sullivan,8,17,28,1,13,2.4989999999525025,47.41071498299979,54.946115309436024
+Regla umbral 75/25,1,008,Reforma - General Prim,114,Lucerna-Abraham González,4,11,14,0,19,,5.0,12.79879533928932
+Regla umbral 75/25,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,9,25,32,0,31,,21.689712437488655,31.580328079881262
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,555,Ribera de San Cosme - Insurgentes Centro,8,23,30,0,32,,40.49566246718099,47.85373058201066
+Regla umbral 70/30,1,008,Reforma - General Prim,114,Lucerna-Abraham González,4,11,14,0,19,,5.0,12.79879533928932
+Regla umbral 70/30,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,9,25,32,0,31,,21.689712437488655,31.580328079881262
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,555,Ribera de San Cosme - Insurgentes Centro,8,23,30,0,32,,40.49566246718099,47.85373058201066
+Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,16,29,58,2,28,5.442999839782715,5.0,14.711637610630966
+Gemelo (voraz),2,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,14,21,31,0,32,5.2150000892579556,26.9471846530204,39.82035570308061
+Gemelo (voraz),3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,25,32,0,23,3.1119999438524246,49.241477328531644,58.818324713105625
