@@ -1,10 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,6,14,16,0,24,,5.0,13.9645068097754
-Regla umbral 80/20,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,6,14,16,0,24,,5.0,13.9645068097754
-Regla umbral 75/25,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,6,14,16,0,24,,5.0,13.9645068097754
-Regla umbral 75/25,2,119,Turín-Abraham González,003,Reforma - Insurgentes,8,23,29,0,29,,22.77762482807592,30.965916353450083
-Regla umbral 70/30,1,118,Liverpool-Dinamarca,010,Reforma - Ramírez,6,14,16,0,24,,5.0,13.9645068097754
-Regla umbral 70/30,2,119,Turín-Abraham González,003,Reforma - Insurgentes,8,23,29,0,29,,22.77762482807592,30.965916353450083
-Gemelo (voraz),1,119,Turín-Abraham González,010,Reforma - Ramírez,14,23,29,0,24,3.9230000227689743,5.0,13.81311801830052
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,14,20,29,1,29,3.84000001847744,22.056203727380417,29.036057144147094
-Gemelo (voraz),3,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,10,14,16,0,29,3.3459999710321426,40.42336383953109,48.012707260892086
+Regla umbral 80/20,1,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,5,14,17,0,28,,5.0,16.387306695383998
+Regla umbral 75/25,1,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,5,14,17,0,28,,5.0,16.387306695383998
+Regla umbral 75/25,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,8,23,29,0,16,,27.12562478138195,35.91546322310107
+Regla umbral 70/30,1,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,5,14,17,0,28,,5.0,16.387306695383998
+Regla umbral 70/30,2,119,Turín-Abraham González,086,Sullivan-Insurgentes,8,23,29,0,16,,27.12562478138195,35.91546322310107
+Gemelo (voraz),1,119,Turín-Abraham González,041,Reforma - Av. de la República,16,23,29,0,28,4.639999885112047,5.0,15.738318085997953
+Gemelo (voraz),2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,8,14,17,0,16,2.215999860316515,27.12562478138195,35.240934702171344
+Gemelo (voraz),3,255,José Rosas Moreno-Guillermo Prieto,031,Hamburgo - Insurgentes,12,23,34,2,34,1.975999998045154,43.294280927823415,53.621973660346214
