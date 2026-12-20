@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,10,10,0,22,,5.0,16.678530978579897
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,12,31,31,1,27,,28.313250745704146,39.693400976625256
-Regla umbral 90/10,3,118,Liverpool-Dinamarca,255,José Rosas Moreno-Guillermo Prieto,7,16,17,2,33,,49.95971703539867,61.06461037935908
-Regla umbral 85/15,1,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,10,10,0,22,,5.0,16.678530978579897
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,12,31,31,1,27,,28.313250745704146,39.693400976625256
-Regla umbral 85/15,3,118,Liverpool-Dinamarca,255,José Rosas Moreno-Guillermo Prieto,7,16,17,2,33,,49.95971703539867,61.06461037935908
-Regla umbral 80/20,1,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,10,10,0,22,,5.0,16.678530978579897
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,12,31,31,1,27,,28.313250745704146,39.693400976625256
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,255,José Rosas Moreno-Guillermo Prieto,7,16,17,2,33,,49.95971703539867,61.06461037935908
-Regla umbral 75/25,1,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,10,10,0,22,,5.0,16.678530978579897
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,12,31,31,1,27,,28.313250745704146,39.693400976625256
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,255,José Rosas Moreno-Guillermo Prieto,7,16,17,2,33,,49.95971703539867,61.06461037935908
-Regla umbral 70/30,1,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,10,10,0,22,,5.0,16.678530978579897
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,12,31,31,1,27,,28.313250745704146,39.693400976625256
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,255,José Rosas Moreno-Guillermo Prieto,7,16,17,2,33,,49.95971703539867,61.06461037935908
-Gemelo (voraz),1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,13,31,33,0,22,4.306999921798706,5.0,14.57684738457398
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,026,Reforma - Versalles,8,31,31,1,15,3.8190001249313354,26.211567151698226,34.944328429598485
-Gemelo (voraz),3,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,10,10,1,14,3.022000014781952,44.53157362052377,58.134661584757445
+Regla umbral 90/10,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,33,0,22,,5.0,14.57684738457398
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,010,Reforma - Ramírez,8,17,17,2,25,,25.33579920212199,34.30030601189739
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,255,José Rosas Moreno-Guillermo Prieto,13,31,31,3,33,,43.30443228016286,56.54496251172513
+Regla umbral 85/15,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,33,0,22,,5.0,14.57684738457398
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,010,Reforma - Ramírez,8,17,17,2,25,,25.33579920212199,34.30030601189739
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,255,José Rosas Moreno-Guillermo Prieto,13,31,31,3,33,,43.30443228016286,56.54496251172513
+Regla umbral 80/20,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,33,0,22,,5.0,14.57684738457398
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,010,Reforma - Ramírez,8,17,17,2,25,,25.33579920212199,34.30030601189739
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,255,José Rosas Moreno-Guillermo Prieto,13,31,31,3,33,,43.30443228016286,56.54496251172513
+Regla umbral 75/25,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,33,0,22,,5.0,14.57684738457398
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,010,Reforma - Ramírez,8,17,17,2,25,,25.33579920212199,34.30030601189739
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,255,José Rosas Moreno-Guillermo Prieto,13,31,31,3,33,,43.30443228016286,56.54496251172513
+Regla umbral 70/30,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,11,33,33,0,22,,5.0,14.57684738457398
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,010,Reforma - Ramírez,8,17,17,2,25,,25.33579920212199,34.30030601189739
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,255,José Rosas Moreno-Guillermo Prieto,13,31,31,3,33,,43.30443228016286,56.54496251172513
+Gemelo (voraz),1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,14,33,33,0,22,6.32800018787384,5.0,14.57684738457398
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,14,27,29,2,25,4.5420001745224,22.038442117224804,29.087560665430388
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,6,31,31,3,13,2.980000078678131,38.091686933695854,50.31090229194545
