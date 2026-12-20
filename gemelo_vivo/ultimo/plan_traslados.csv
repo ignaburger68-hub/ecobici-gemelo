@@ -1,9 +1,10 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,9,24,30,0,31,,5.0,13.915334387299733
-Regla umbral 75/25,2,048,Independencia - Azueta,555,Ribera de San Cosme - Insurgentes Centro,3,8,10,1,33,,25.50444147199417,36.90921541702467
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,9,24,30,0,31,,5.0,13.915334387299733
-Regla umbral 70/30,2,048,Independencia - Azueta,555,Ribera de San Cosme - Insurgentes Centro,3,8,10,1,33,,25.50444147199417,36.90921541702467
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,7,21,28,1,24,,44.314672531139244,55.63433328412851
-Gemelo (voraz),1,107-108,Tolsa-Balderas,020,Reforma- Río Támesis,13,32,58,1,20,5.0410003662109375,5.0,16.1997325357571
-Gemelo (voraz),2,255,José Rosas Moreno-Guillermo Prieto,041,Reforma - Av. de la República,15,25,34,2,29,4.914000056684017,24.921408298603705,36.29256745521292
-Gemelo (voraz),3,263,Sadi Carnot - Gómez Farias,555,Ribera de San Cosme - Insurgentes Centro,12,18,28,1,33,2.5290000648237765,45.7410584958579,53.33141777577708
+Regla umbral 75/25,1,048,Independencia - Azueta,003,Reforma - Insurgentes,3,8,10,0,31,,5.0,16.589107084694437
+Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,555,Ribera de San Cosme - Insurgentes Centro,8,23,30,0,32,,25.50444147199417,32.86250958682384
+Regla umbral 75/25,3,029,Reforma - Bucareli,115,Roma-Dinamarca,8,25,33,1,24,,42.28363121227488,53.15331338079059
+Regla umbral 70/30,1,048,Independencia - Azueta,003,Reforma - Insurgentes,3,8,10,0,31,,5.0,16.589107084694437
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,555,Ribera de San Cosme - Insurgentes Centro,8,23,30,0,32,,25.50444147199417,32.86250958682384
+Regla umbral 70/30,3,029,Reforma - Bucareli,115,Roma-Dinamarca,8,25,33,1,24,,42.28363121227488,53.15331338079059
+Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,17,30,58,3,29,4.988999812863767,5.0,14.711637610630966
+Gemelo (voraz),2,263,Sadi Carnot - Gómez Farias,555,Ribera de San Cosme - Insurgentes Centro,12,18,28,0,32,4.162000242620707,24.160128651275947,31.75048793119513
+Gemelo (voraz),3,117,Londres-Nápoles,020,Reforma- Río Támesis,11,17,31,3,20,3.40499996393919,44.62365898125534,51.7601921798918
