@@ -1,10 +1,8 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,008,Reforma - General Prim,114,Lucerna-Abraham González,4,11,14,0,19,,5.0,12.79879533928932
-Regla umbral 75/25,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,9,25,32,0,31,,21.689712437488655,31.580328079881262
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,555,Ribera de San Cosme - Insurgentes Centro,8,23,30,0,32,,40.49566246718099,47.85373058201066
-Regla umbral 70/30,1,008,Reforma - General Prim,114,Lucerna-Abraham González,4,11,14,0,19,,5.0,12.79879533928932
-Regla umbral 70/30,2,029,Reforma - Bucareli,003,Reforma - Insurgentes,9,25,32,0,31,,21.689712437488655,31.580328079881262
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,555,Ribera de San Cosme - Insurgentes Centro,8,23,30,0,32,,40.49566246718099,47.85373058201066
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,16,29,58,2,28,5.442999839782715,5.0,14.711637610630966
-Gemelo (voraz),2,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,14,21,31,0,32,5.2150000892579556,26.9471846530204,39.82035570308061
-Gemelo (voraz),3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,25,32,0,23,3.1119999438524246,49.241477328531644,58.818324713105625
+Regla umbral 80/20,1,029,Reforma - Bucareli,041,Reforma - Av. de la República,11,28,33,0,29,,5.0,10.275490977411547
+Regla umbral 75/25,1,029,Reforma - Bucareli,041,Reforma - Av. de la República,11,28,33,0,29,,5.0,10.275490977411547
+Regla umbral 70/30,1,029,Reforma - Bucareli,041,Reforma - Av. de la República,11,28,33,0,29,,5.0,10.275490977411547
+Regla umbral 70/30,2,008,Reforma - General Prim,086,Sullivan-Insurgentes,3,11,15,0,13,,20.179913226560856,26.09070693968767
+Gemelo (voraz),1,029,Reforma - Bucareli,041,Reforma - Av. de la República,15,28,33,0,29,6.628999769687653,5.0,10.275490977411547
+Gemelo (voraz),2,107-108,Tolsa-Balderas,555,Ribera de San Cosme - Insurgentes Centro,16,27,58,0,32,4.236000320408493,19.987128588042513,33.28284418462962
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,7,21,30,0,13,2.516999989748001,40.64091229945929,49.4887705380078
