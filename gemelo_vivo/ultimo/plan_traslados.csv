@@ -1,14 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,9,23,27,0,29,,5.0,11.979853416766678
-Regla umbral 80/20,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,9,23,27,0,29,,5.0,11.979853416766678
-Regla umbral 80/20,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,27,32,1,24,,17.255344394178223,28.12502656269394
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,8,24,29,1,19,,38.18412899600402,47.68175688623604
-Regla umbral 75/25,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,9,23,27,0,29,,5.0,11.979853416766678
-Regla umbral 75/25,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,27,32,1,24,,17.255344394178223,28.12502656269394
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,8,24,29,1,19,,38.18412899600402,47.68175688623604
-Regla umbral 70/30,1,450,Ramos Arizpe- Av México Tenochtitlan,041,Reforma - Av. de la República,9,23,27,0,29,,5.0,11.979853416766678
-Regla umbral 70/30,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,27,32,1,24,,17.255344394178223,28.12502656269394
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,8,24,29,1,19,,38.18412899600402,47.68175688623604
-Gemelo (voraz),1,029,Reforma - Bucareli,041,Reforma - Av. de la República,15,27,32,0,29,4.831000030040741,5.0,10.275490977411547
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,11,23,27,1,19,3.818999984767288,17.255344394178223,28.39994175289165
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,9,24,29,1,24,1.899000070989132,38.27879473458497,48.33789716789505
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,9,24,30,0,31,,5.0,13.915334387299733
+Regla umbral 75/25,2,048,Independencia - Azueta,555,Ribera de San Cosme - Insurgentes Centro,3,8,10,1,33,,25.50444147199417,36.90921541702467
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,003,Reforma - Insurgentes,9,24,30,0,31,,5.0,13.915334387299733
+Regla umbral 70/30,2,048,Independencia - Azueta,555,Ribera de San Cosme - Insurgentes Centro,3,8,10,1,33,,25.50444147199417,36.90921541702467
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,7,21,28,1,24,,44.314672531139244,55.63433328412851
+Gemelo (voraz),1,107-108,Tolsa-Balderas,020,Reforma- Río Támesis,13,32,58,1,20,5.0410003662109375,5.0,16.1997325357571
+Gemelo (voraz),2,255,José Rosas Moreno-Guillermo Prieto,041,Reforma - Av. de la República,15,25,34,2,29,4.914000056684017,24.921408298603705,36.29256745521292
+Gemelo (voraz),3,263,Sadi Carnot - Gómez Farias,555,Ribera de San Cosme - Insurgentes Centro,12,18,28,1,33,2.5290000648237765,45.7410584958579,53.33141777577708
