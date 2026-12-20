@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 20/12/2026 06:35 (hora de Ciudad de México).
+Página actualizada automáticamente el 20/12/2026 06:49 (hora de Ciudad de México).
 
-## Último pronóstico: 20/12 06:35 a 07:35
+## Último pronóstico: 20/12 06:49 a 07:49
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,21 +23,20 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 270 De la República-Ponciano Arr | 31 / 31 | 0.00 | 1.00 | 29-31 |
-| 003 Reforma - Insurgentes | 0 / 19 | 0.99 | 0.00 | 0-2 |
-| 113 General Prim-Versalles | 0 / 13 | 0.99 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 1 / 15 | 0.89 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 17 / 18 | 0.00 | 0.42 | 14-18 |
-| 555 Ribera de San Cosme - Insurg | 29 / 33 | 0.00 | 0.41 | 27-33 |
-| 114 Lucerna-Abraham González | 2 / 19 | 0.27 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 2 / 24 | 0.10 | 0.00 | 1-5 |
-| 085 Rosas Moreno - Sullivan | 3 / 13 | 0.10 | 0.00 | 1-5 |
-| 256 Gómez Farías-Sadi Carnot | 5 / 23 | 0.04 | 0.00 | 2-7 |
+| 086 Sullivan-Insurgentes | 0 / 15 | 0.99 | 0.00 | 0-3 |
+| 270 De la República-Ponciano Arr | 31 / 31 | 0.00 | 0.99 | 28-31 |
+| 003 Reforma - Insurgentes | 0 / 19 | 0.98 | 0.00 | 0-2 |
+| 113 General Prim-Versalles | 1 / 13 | 0.41 | 0.00 | 0-3 |
+| 114 Lucerna-Abraham González | 2 / 19 | 0.37 | 0.00 | 0-3 |
+| 085 Rosas Moreno - Sullivan | 3 / 13 | 0.14 | 0.00 | 1-5 |
+| 256 Gómez Farías-Sadi Carnot | 5 / 23 | 0.09 | 0.00 | 1-6 |
+| 010 Reforma - Ramírez | 3 / 26 | 0.07 | 0.00 | 1-6 |
+| 115 Roma-Dinamarca | 3 / 24 | 0.05 | 0.00 | 2-6 |
+| 020 Reforma- Río Támesis | 4 / 19 | 0.04 | 0.00 | 2-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 270 (31/31) a 086 (1/15)
-2. Llevar **8 bicis** de 555 (29/33) a 113 (0/13)
+1. Llevar **10 bicis** de 270 (31/31) a 086 (0/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
