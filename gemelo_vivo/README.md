@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 20/12/2026 11:22 (hora de Ciudad de México).
+Página actualizada automáticamente el 20/12/2026 11:37 (hora de Ciudad de México).
 
-## Último pronóstico: 20/12 11:22 a 12:22
+## Último pronóstico: 20/12 11:36 a 12:36
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,39 +10,39 @@ Página actualizada automáticamente el 20/12/2026 11:22 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**18.4 °C** · sin lluvia · viento 4 km/h · día fin de semana
+**20.1 °C** · sin lluvia · viento 5 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.991 | 0.996 |
 | lluvia previa | seco antes | 1.006 | 1.009 |
 | temperatura | normal (±1 °C) | 0.977 | 0.981 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+| viento | 5-10 km/h | 0.930 | 0.955 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 0 / 13 | 0.99 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 0 / 13 | 0.99 | 0.00 | 0-6 |
 | 256 Gómez Farías-Sadi Carnot | 0 / 23 | 0.99 | 0.00 | 0-3 |
-| 020 Reforma- Río Támesis | 0 / 20 | 0.98 | 0.00 | 0-7 |
-| 010 Reforma - Ramírez | 0 / 23 | 0.98 | 0.00 | 0-6 |
-| 003 Reforma - Insurgentes | 0 / 31 | 0.98 | 0.00 | 0-5 |
-| 270 De la República-Ponciano Arr | 29 / 30 | 0.00 | 0.90 | 23-30 |
-| 555 Ribera de San Cosme - Insurg | 1 / 31 | 0.81 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 9 / 10 | 0.01 | 0.80 | 5-10 |
-| 026 Reforma - Versalles | 2 / 13 | 0.74 | 0.01 | 0-6 |
-| 041 Reforma - Av. de la Repúblic | 3 / 28 | 0.70 | 0.01 | 1-13 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.98 | 0.00 | 0-5 |
+| 260 Av. Juárez-Balderas | 17 / 18 | 0.00 | 0.89 | 10-18 |
+| 041 Reforma - Av. de la Repúblic | 2 / 29 | 0.82 | 0.00 | 0-12 |
+| 003 Reforma - Insurgentes | 1 / 31 | 0.82 | 0.00 | 0-6 |
+| 020 Reforma- Río Támesis | 2 / 20 | 0.80 | 0.00 | 0-8 |
+| 048 Independencia - Azueta | 9 / 10 | 0.01 | 0.77 | 5-10 |
+| 086 Sullivan-Insurgentes | 2 / 13 | 0.66 | 0.01 | 0-7 |
+| 012 Río Lerma - Villalongín | 2 / 14 | 0.64 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 270 (29/30) a 010 (0/23)
-2. Llevar **12 bicis** de 029 (28/32) a 020 (0/20)
-3. Llevar **6 bicis** de 048 (9/10) a 003 (0/31)
+1. Llevar **11 bicis** de 260 (17/18) a 010 (0/25)
+2. Llevar **14 bicis** de 270 (27/30) a 041 (2/29)
+3. Llevar **8 bicis** de 029 (26/32) a 026 (0/13)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2377 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2378 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
