@@ -1,16 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,20,,5.0,17.592627466523247
-Regla umbral 85/15,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,20,,5.0,17.592627466523247
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,7,16,18,0,29,,29.86444628163878,36.24615907433077
-Regla umbral 80/20,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,20,,5.0,17.592627466523247
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,7,16,18,0,29,,29.86444628163878,36.24615907433077
-Regla umbral 80/20,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,10,26,31,0,27,,48.481706116720204,58.845137867321995
-Regla umbral 75/25,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,20,,5.0,17.592627466523247
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,7,16,18,0,29,,29.86444628163878,36.24615907433077
-Regla umbral 75/25,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,10,26,31,0,27,,48.481706116720204,58.845137867321995
-Regla umbral 70/30,1,048,Independencia - Azueta,020,Reforma- Río Támesis,5,10,10,0,20,,5.0,17.592627466523247
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,7,16,18,0,29,,29.86444628163878,36.24615907433077
-Regla umbral 70/30,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,10,26,31,0,27,,48.481706116720204,58.845137867321995
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,18,27,58,0,29,8.39399977773428,5.0,14.711637610630966
-Gemelo (voraz),2,048,Independencia - Azueta,020,Reforma- Río Támesis,7,10,10,0,20,6.110999941825867,21.936204158170924,34.52883162469417
-Gemelo (voraz),3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,8,16,18,2,25,5.001999855041504,46.8006504398097,55.95661189585334
+Regla umbral 90/10,1,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,15,,5.0,16.42218070795645
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,9,18,18,0,20,,27.542275996297207,39.814094811412744
+Regla umbral 85/15,1,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,15,,5.0,16.42218070795645
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,9,18,18,0,20,,27.542275996297207,39.814094811412744
+Regla umbral 85/15,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,11,27,31,0,27,,46.95062801004921,57.31405976065099
+Regla umbral 80/20,1,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,15,,5.0,16.42218070795645
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,9,18,18,0,20,,27.542275996297207,39.814094811412744
+Regla umbral 80/20,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,11,27,31,0,27,,46.95062801004921,57.31405976065099
+Regla umbral 75/25,1,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,15,,5.0,16.42218070795645
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,9,18,18,0,20,,27.542275996297207,39.814094811412744
+Regla umbral 75/25,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,11,27,31,0,27,,46.95062801004921,57.31405976065099
+Regla umbral 70/30,1,048,Independencia - Azueta,008,Reforma - General Prim,4,9,9,0,15,,5.0,16.42218070795645
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,9,18,18,0,20,,27.542275996297207,39.814094811412744
+Regla umbral 70/30,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,11,27,31,0,27,,46.95062801004921,57.31405976065099
+Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,11,18,18,1,29,8.440000295639038,5.0,11.381712792691989
+Gemelo (voraz),2,117,Londres-Nápoles,020,Reforma- Río Támesis,14,27,31,0,20,5.576000079512596,23.617259835081423,30.75379303371789
+Gemelo (voraz),3,048,Independencia - Azueta,086,Sullivan-Insurgentes,6,9,9,0,13,4.3769999742507935,43.34642050024114,55.24140092475067
