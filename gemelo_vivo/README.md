@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 20/12/2026 05:52 (hora de Ciudad de México).
+Página actualizada automáticamente el 20/12/2026 06:07 (hora de Ciudad de México).
 
-## Último pronóstico: 19/12 22:48 a 23:48
+## Último pronóstico: 20/12 06:07 a 07:07
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 20/12/2026 05:52 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**13.2 °C** · sin lluvia · viento 2 km/h · día fin de semana
+**9.0 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 270 De la República-Ponciano Arr | 31 / 31 | 0.00 | 0.99 | 27-31 |
-| 008 Reforma - General Prim | 15 / 15 | 0.00 | 0.98 | 12-15 |
-| 260 Av. Juárez-Balderas | 18 / 19 | 0.00 | 0.72 | 15-19 |
-| 010 Reforma - Ramírez | 1 / 27 | 0.58 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 9 / 10 | 0.00 | 0.58 | 7-10 |
-| 026 Reforma - Versalles | 2 / 15 | 0.40 | 0.00 | 0-3 |
-| 118 Liverpool-Dinamarca | 15 / 17 | 0.00 | 0.32 | 13-17 |
-| 020 Reforma- Río Támesis | 4 / 19 | 0.12 | 0.00 | 1-6 |
-| 031 Hamburgo - Insurgentes | 4 / 36 | 0.10 | 0.00 | 2-9 |
-| 107-108 Tolsa-Balderas | 4 / 58 | 0.07 | 0.00 | 3-11 |
+| 113 General Prim-Versalles | 0 / 13 | 0.99 | 0.00 | 0-2 |
+| 003 Reforma - Insurgentes | 0 / 19 | 0.99 | 0.00 | 0-2 |
+| 260 Av. Juárez-Balderas | 18 / 18 | 0.00 | 0.99 | 15-18 |
+| 270 De la República-Ponciano Arr | 28 / 31 | 0.00 | 0.76 | 29-31 |
+| 555 Ribera de San Cosme - Insurg | 30 / 33 | 0.00 | 0.69 | 29-33 |
+| 086 Sullivan-Insurgentes | 5 / 15 | 0.27 | 0.00 | 0-6 |
+| 114 Lucerna-Abraham González | 2 / 19 | 0.14 | 0.00 | 0-3 |
+| 085 Rosas Moreno - Sullivan | 3 / 14 | 0.07 | 0.00 | 1-5 |
+| 115 Roma-Dinamarca | 2 / 24 | 0.04 | 0.00 | 1-6 |
+| 031 Hamburgo - Insurgentes | 5 / 36 | 0.02 | 0.00 | 2-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **11 bicis** de 270 (31/31) a 010 (1/27)
-2. Llevar **8 bicis** de 260 (18/19) a 026 (2/15)
-3. Llevar **8 bicis** de 008 (15/15) a 020 (4/19)
+1. Llevar **7 bicis** de 270 (28/31) a 086 (5/15)
+2. Llevar **10 bicis** de 555 (30/33) a 113 (0/13)
+3. Llevar **5 bicis** de 260 (18/18) a 114 (2/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
