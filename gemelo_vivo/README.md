@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 20/12/2026 16:37 (hora de Ciudad de México).
+Página actualizada automáticamente el 20/12/2026 16:51 (hora de Ciudad de México).
 
-## Último pronóstico: 20/12 16:37 a 17:37
+## Último pronóstico: 20/12 16:51 a 17:51
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 33 / 33 | 0.00 | 0.99 | 27-33 |
-| 270 De la República-Ponciano Arr | 29 / 29 | 0.00 | 0.98 | 21-29 |
-| 260 Av. Juárez-Balderas | 16 / 17 | 0.00 | 0.81 | 11-17 |
-| 048 Independencia - Azueta | 8 / 9 | 0.02 | 0.77 | 4-9 |
+| 029 Reforma - Bucareli | 33 / 33 | 0.00 | 0.99 | 26-33 |
+| 270 De la República-Ponciano Arr | 28 / 28 | 0.00 | 0.98 | 18-28 |
+| 048 Independencia - Azueta | 9 / 10 | 0.01 | 0.80 | 5-10 |
 | 012 Río Lerma - Villalongín | 1 / 12 | 0.77 | 0.00 | 0-5 |
-| 255 José Rosas Moreno-Guillermo  | 1 / 33 | 0.66 | 0.00 | 0-5 |
-| 118 Liverpool-Dinamarca | 16 / 17 | 0.00 | 0.65 | 13-17 |
-| 117 Londres-Nápoles | 29 / 31 | 0.00 | 0.62 | 25-31 |
-| 031 Hamburgo - Insurgentes | 31 / 35 | 0.00 | 0.57 | 27-35 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 22 | 0.47 | 0.00 | 0-6 |
+| 260 Av. Juárez-Balderas | 16 / 18 | 0.00 | 0.63 | 11-18 |
+| 118 Liverpool-Dinamarca | 16 / 17 | 0.00 | 0.62 | 13-17 |
+| 117 Londres-Nápoles | 29 / 31 | 0.00 | 0.59 | 25-31 |
+| 010 Reforma - Ramírez | 2 / 25 | 0.57 | 0.00 | 0-5 |
+| 026 Reforma - Versalles | 13 / 15 | 0.00 | 0.51 | 9-15 |
+| 031 Hamburgo - Insurgentes | 30 / 35 | 0.00 | 0.44 | 26-35 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 270 (29/29) a 255 (1/33)
+1. Llevar **13 bicis** de 270 (28/28) a 010 (2/25)
 2. Llevar **7 bicis** de 029 (33/33) a 012 (1/12)
-3. Llevar **9 bicis** de 260 (16/17) a 256 (2/22)
+3. Llevar **5 bicis** de 048 (9/10) a 555 (5/32)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2399 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2400 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |

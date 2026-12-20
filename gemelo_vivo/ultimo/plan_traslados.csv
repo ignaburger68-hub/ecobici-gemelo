@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,33,33,1,33,,5.0,16.431108281779274
-Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,29,1,12,,25.796356018404587,35.80439691968918
-Regla umbral 90/10,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,2,22,,48.591404868667894,59.45373497125894
-Regla umbral 85/15,1,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,33,33,1,33,,5.0,16.431108281779274
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,29,1,12,,25.796356018404587,35.80439691968918
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,2,22,,48.591404868667894,59.45373497125894
-Regla umbral 80/20,1,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,33,33,1,33,,5.0,16.431108281779274
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,29,1,12,,25.796356018404587,35.80439691968918
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,2,22,,48.591404868667894,59.45373497125894
-Regla umbral 75/25,1,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,33,33,1,33,,5.0,16.431108281779274
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,29,1,12,,25.796356018404587,35.80439691968918
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,2,22,,48.591404868667894,59.45373497125894
-Regla umbral 70/30,1,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,15,33,33,1,33,,5.0,16.431108281779274
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,5,29,29,1,12,,25.796356018404587,35.80439691968918
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,7,16,17,2,22,,48.591404868667894,59.45373497125894
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,15,29,29,1,33,5.320000171661377,5.0,14.365247736625314
-Gemelo (voraz),2,029,Reforma - Bucareli,012,Río Lerma - Villalongín,7,33,33,1,12,5.0980002880096436,25.796356018404587,37.20371023752212
-Gemelo (voraz),3,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,9,16,17,2,22,2.724999964237213,49.99071818650083,60.85304828909187
+Regla umbral 90/10,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,11,33,33,2,26,,5.0,14.499211720476076
+Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,10,28,28,2,25,,22.00169526297509,29.050813811180674
+Regla umbral 90/10,3,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,5,16,17,1,12,,38.015320620956075,46.52808901763491
+Regla umbral 85/15,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,11,33,33,2,26,,5.0,14.499211720476076
+Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,10,28,28,2,25,,22.00169526297509,29.050813811180674
+Regla umbral 85/15,3,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,5,16,17,1,12,,38.015320620956075,46.52808901763491
+Regla umbral 80/20,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,11,33,33,2,26,,5.0,14.499211720476076
+Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,10,28,28,2,25,,22.00169526297509,29.050813811180674
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,5,16,17,1,12,,38.015320620956075,46.52808901763491
+Regla umbral 75/25,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,11,33,33,2,26,,5.0,14.499211720476076
+Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,10,28,28,2,25,,22.00169526297509,29.050813811180674
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,5,16,17,1,12,,38.015320620956075,46.52808901763491
+Regla umbral 70/30,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,11,33,33,2,26,,5.0,14.499211720476076
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,10,28,28,2,25,,22.00169526297509,29.050813811180674
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,5,16,17,1,12,,38.015320620956075,46.52808901763491
+Gemelo (voraz),1,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,13,28,28,2,25,4.688999891281128,5.0,12.049118548205584
+Gemelo (voraz),2,029,Reforma - Bucareli,012,Río Lerma - Villalongín,7,33,33,1,12,4.302999973297119,19.833067666581716,31.24042188569924
+Gemelo (voraz),3,048,Independencia - Azueta,555,Ribera de San Cosme - Insurgentes Centro,5,9,10,5,32,2.0290000438690186,44.47568057323319,55.88045451826369
