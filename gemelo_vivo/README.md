@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 19/12/2026 21:22 (hora de Ciudad de México).
+Página actualizada automáticamente el 19/12/2026 21:36 (hora de Ciudad de México).
 
-## Último pronóstico: 19/12 21:22 a 22:22
+## Último pronóstico: 19/12 21:36 a 22:36
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 19/12/2026 21:22 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**14.9 °C** · sin lluvia · viento 5 km/h · día fin de semana
+**13.9 °C** · sin lluvia · viento 2 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -19,30 +19,30 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.94** (1,
 | lluvia | sin lluvia | 0.991 | 0.996 |
 | lluvia previa | seco antes | 1.006 | 1.009 |
 | temperatura | normal (±1 °C) | 0.977 | 0.981 |
-| viento | 5-10 km/h | 0.930 | 0.955 |
+| viento | < 5 km/h | 0.943 | 0.954 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 003 Reforma - Insurgentes | 0 / 30 | 0.96 | 0.00 | 0-8 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.74 | 0.00 | 0-4 |
-| 041 Reforma - Av. de la Repúblic | 2 / 29 | 0.65 | 0.00 | 1-11 |
-| 086 Sullivan-Insurgentes | 2 / 17 | 0.43 | 0.00 | 1-9 |
-| 031 Hamburgo - Insurgentes | 4 / 37 | 0.28 | 0.00 | 1-11 |
-| 026 Reforma - Versalles | 11 / 15 | 0.00 | 0.27 | 7-15 |
-| 048 Independencia - Azueta | 3 / 11 | 0.24 | 0.02 | 1-8 |
-| 115 Roma-Dinamarca | 5 / 25 | 0.16 | 0.00 | 1-9 |
-| 260 Av. Juárez-Balderas | 15 / 21 | 0.00 | 0.15 | 11-20 |
-| 113 General Prim-Versalles | 3 / 15 | 0.14 | 0.00 | 1-7 |
+| 003 Reforma - Insurgentes | 0 / 31 | 0.94 | 0.00 | 0-8 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.76 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 2 / 10 | 0.41 | 0.03 | 0-7 |
+| 118 Liverpool-Dinamarca | 17 / 19 | 0.00 | 0.36 | 14-19 |
+| 010 Reforma - Ramírez | 3 / 27 | 0.31 | 0.00 | 0-9 |
+| 086 Sullivan-Insurgentes | 3 / 16 | 0.25 | 0.01 | 1-10 |
+| 115 Roma-Dinamarca | 4 / 24 | 0.23 | 0.00 | 1-9 |
+| 008 Reforma - General Prim | 11 / 17 | 0.01 | 0.17 | 6-16 |
+| 119 Turín-Abraham González | 25 / 29 | 0.00 | 0.15 | 22-28 |
+| 113 General Prim-Versalles | 3 / 14 | 0.13 | 0.00 | 1-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **6 bicis** de 026 (11/15) a 003 (0/30)
-2. Llevar **8 bicis** de 260 (15/21) a 041 (2/29)
-3. Llevar **10 bicis** de 119 (24/29) a 256 (1/23)
+1. Llevar **11 bicis** de 118 (17/19) a 003 (0/31)
+2. Llevar **11 bicis** de 119 (25/29) a 256 (1/23)
+3. Llevar **4 bicis** de 008 (11/17) a 010 (3/27)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2348 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2349 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
