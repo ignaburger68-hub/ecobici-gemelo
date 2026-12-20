@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 19/12/2026 21:36 (hora de Ciudad de México).
+Página actualizada automáticamente el 19/12/2026 21:51 (hora de Ciudad de México).
 
-## Último pronóstico: 19/12 21:36 a 22:36
+## Último pronóstico: 19/12 21:51 a 22:51
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **13.9 °C** · sin lluvia · viento 2 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.94** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 003 Reforma - Insurgentes | 0 / 31 | 0.94 | 0.00 | 0-8 |
+| 118 Liverpool-Dinamarca | 19 / 19 | 0.00 | 0.99 | 15-19 |
+| 026 Reforma - Versalles | 0 / 14 | 0.95 | 0.00 | 0-6 |
 | 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.76 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 2 / 10 | 0.41 | 0.03 | 0-7 |
-| 118 Liverpool-Dinamarca | 17 / 19 | 0.00 | 0.36 | 14-19 |
-| 010 Reforma - Ramírez | 3 / 27 | 0.31 | 0.00 | 0-9 |
-| 086 Sullivan-Insurgentes | 3 / 16 | 0.25 | 0.01 | 1-10 |
-| 115 Roma-Dinamarca | 4 / 24 | 0.23 | 0.00 | 1-9 |
-| 008 Reforma - General Prim | 11 / 17 | 0.01 | 0.17 | 6-16 |
-| 119 Turín-Abraham González | 25 / 29 | 0.00 | 0.15 | 22-28 |
-| 113 General Prim-Versalles | 3 / 14 | 0.13 | 0.00 | 1-7 |
+| 010 Reforma - Ramírez | 1 / 26 | 0.67 | 0.00 | 0-7 |
+| 031 Hamburgo - Insurgentes | 2 / 36 | 0.48 | 0.00 | 0-9 |
+| 003 Reforma - Insurgentes | 2 / 31 | 0.39 | 0.00 | 0-9 |
+| 048 Independencia - Azueta | 5 / 10 | 0.02 | 0.20 | 3-10 |
+| 086 Sullivan-Insurgentes | 3 / 16 | 0.17 | 0.02 | 1-11 |
+| 115 Roma-Dinamarca | 4 / 24 | 0.17 | 0.00 | 1-8 |
+| 119 Turín-Abraham González | 25 / 29 | 0.00 | 0.16 | 21-28 |
 
 ### Plan recomendado del camión
 
-1. Llevar **11 bicis** de 118 (17/19) a 003 (0/31)
-2. Llevar **11 bicis** de 119 (25/29) a 256 (1/23)
-3. Llevar **4 bicis** de 008 (11/17) a 010 (3/27)
+1. Llevar **7 bicis** de 118 (19/19) a 026 (0/14)
+2. Llevar **10 bicis** de 119 (25/29) a 256 (1/23)
+3. Llevar **10 bicis** de 450 (23/30) a 010 (1/26)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2349 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2350 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
