@@ -1,10 +1,6 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,048,Independencia - Azueta,003,Reforma - Insurgentes,3,8,10,0,31,,5.0,16.589107084694437
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,555,Ribera de San Cosme - Insurgentes Centro,8,23,30,0,32,,25.50444147199417,32.86250958682384
-Regla umbral 75/25,3,029,Reforma - Bucareli,115,Roma-Dinamarca,8,25,33,1,24,,42.28363121227488,53.15331338079059
-Regla umbral 70/30,1,048,Independencia - Azueta,003,Reforma - Insurgentes,3,8,10,0,31,,5.0,16.589107084694437
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,555,Ribera de San Cosme - Insurgentes Centro,8,23,30,0,32,,25.50444147199417,32.86250958682384
-Regla umbral 70/30,3,029,Reforma - Bucareli,115,Roma-Dinamarca,8,25,33,1,24,,42.28363121227488,53.15331338079059
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,17,30,58,3,29,4.988999812863767,5.0,14.711637610630966
-Gemelo (voraz),2,263,Sadi Carnot - Gómez Farias,555,Ribera de San Cosme - Insurgentes Centro,12,18,28,0,32,4.162000242620707,24.160128651275947,31.75048793119513
-Gemelo (voraz),3,117,Londres-Nápoles,020,Reforma- Río Támesis,11,17,31,3,20,3.40499996393919,44.62365898125534,51.7601921798918
+Regla umbral 70/30,1,008,Reforma - General Prim,114,Lucerna-Abraham González,3,10,14,0,19,,5.0,12.79879533928932
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,003,Reforma - Insurgentes,6,20,28,0,31,,23.24962175796396,33.428790573840416
+Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,18,30,58,2,29,5.600000236416236,5.0,14.711637610630966
+Gemelo (voraz),2,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,11,18,31,1,32,3.1179999709129333,26.9471846530204,39.82035570308061
+Gemelo (voraz),3,263,Sadi Carnot - Gómez Farias,085,Rosas Moreno - Sullivan,8,17,28,1,13,2.4989999999525025,47.41071498299979,54.946115309436024
