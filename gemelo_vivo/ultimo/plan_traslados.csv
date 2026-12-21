@@ -1,4 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,14,25,57,0,31,3.93400002643466,5.0,14.711637610630966
-Gemelo (voraz),2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,23,34,0,26,3.5619999542832375,27.08103618710424,36.687944393797466
-Gemelo (voraz),3,113,General Prim-Versalles,555,Ribera de San Cosme - Insurgentes Centro,5,8,13,4,30,2.339000105857849,43.501795749372285,54.274745866453216
+Regla umbral 80/20,1,113,General Prim-Versalles,041,Reforma - Av. de la República,4,10,12,0,31,,5.0,13.678659987005002
+Regla umbral 75/25,1,113,General Prim-Versalles,041,Reforma - Av. de la República,4,10,12,0,31,,5.0,13.678659987005002
+Regla umbral 70/30,1,113,General Prim-Versalles,041,Reforma - Av. de la República,4,10,12,0,31,,5.0,13.678659987005002
+Gemelo (voraz),1,113,General Prim-Versalles,041,Reforma - Av. de la República,8,10,12,0,31,5.9450002908706665,5.0,13.678659987005002
+Gemelo (voraz),2,107-108,Tolsa-Balderas,555,Ribera de San Cosme - Insurgentes Centro,13,26,57,1,30,2.9299999428912997,23.390297597635968,36.68601319422307
+Gemelo (voraz),3,116,Londres-Roma,086,Sullivan-Insurgentes,7,15,23,0,15,2.7340000346302986,48.185015297769894,55.640346090501
