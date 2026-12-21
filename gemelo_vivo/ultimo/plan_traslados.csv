@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,041,Reforma - Av. de la República,14,29,29,0,31,,5.0,10.275490977411547
-Regla umbral 90/10,2,020,Reforma- Río Támesis,255,José Rosas Moreno-Guillermo Prieto,9,18,18,2,34,,21.303394586066652,30.025070348913257
-Regla umbral 90/10,3,086,Sullivan-Insurgentes,008,Reforma - General Prim,7,15,15,1,16,,38.078416574565324,43.98921028769214
-Regla umbral 85/15,1,029,Reforma - Bucareli,041,Reforma - Av. de la República,14,29,29,0,31,,5.0,10.275490977411547
-Regla umbral 85/15,2,020,Reforma- Río Támesis,255,José Rosas Moreno-Guillermo Prieto,9,18,18,2,34,,21.303394586066652,30.025070348913257
-Regla umbral 85/15,3,086,Sullivan-Insurgentes,008,Reforma - General Prim,7,15,15,1,16,,38.078416574565324,43.98921028769214
-Regla umbral 80/20,1,029,Reforma - Bucareli,041,Reforma - Av. de la República,14,29,29,0,31,,5.0,10.275490977411547
-Regla umbral 80/20,2,020,Reforma- Río Támesis,255,José Rosas Moreno-Guillermo Prieto,9,18,18,2,34,,21.303394586066652,30.025070348913257
-Regla umbral 80/20,3,086,Sullivan-Insurgentes,008,Reforma - General Prim,7,15,15,1,16,,38.078416574565324,43.98921028769214
-Regla umbral 75/25,1,029,Reforma - Bucareli,041,Reforma - Av. de la República,14,29,29,0,31,,5.0,10.275490977411547
-Regla umbral 75/25,2,020,Reforma- Río Támesis,255,José Rosas Moreno-Guillermo Prieto,9,18,18,2,34,,21.303394586066652,30.025070348913257
-Regla umbral 75/25,3,086,Sullivan-Insurgentes,008,Reforma - General Prim,7,15,15,1,16,,38.078416574565324,43.98921028769214
-Regla umbral 70/30,1,029,Reforma - Bucareli,041,Reforma - Av. de la República,14,29,29,0,31,,5.0,10.275490977411547
-Regla umbral 70/30,2,020,Reforma- Río Támesis,255,José Rosas Moreno-Guillermo Prieto,9,18,18,2,34,,21.303394586066652,30.025070348913257
-Regla umbral 70/30,3,086,Sullivan-Insurgentes,008,Reforma - General Prim,7,15,15,1,16,,38.078416574565324,43.98921028769214
-Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,15,16,18,0,31,11.571000337600708,5.0,11.381712792691989
-Gemelo (voraz),2,086,Sullivan-Insurgentes,118,Liverpool-Dinamarca,11,15,15,2,18,8.723000049591064,21.54094782087347,29.65625774166286
-Gemelo (voraz),3,029,Reforma - Bucareli,114,Lucerna-Abraham González,11,29,29,3,19,7.7779998779296875,40.84899895300411,49.73991605120345
+Regla umbral 90/10,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,18,18,0,16,,5.0,11.17078891979271
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,15,15,2,26,,17.08158263291952,24.38670033333623
+Regla umbral 85/15,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,18,18,0,16,,5.0,11.17078891979271
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,15,15,2,26,,17.08158263291952,24.38670033333623
+Regla umbral 85/15,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,13,27,28,4,34,,32.170649451712364,43.60175773349164
+Regla umbral 80/20,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,18,18,0,16,,5.0,11.17078891979271
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,15,15,2,26,,17.08158263291952,24.38670033333623
+Regla umbral 80/20,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,13,27,28,4,34,,32.170649451712364,43.60175773349164
+Regla umbral 75/25,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,18,18,0,16,,5.0,11.17078891979271
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,15,15,2,26,,17.08158263291952,24.38670033333623
+Regla umbral 75/25,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,13,27,28,4,34,,32.170649451712364,43.60175773349164
+Regla umbral 70/30,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,18,18,0,16,,5.0,11.17078891979271
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,15,15,2,26,,17.08158263291952,24.38670033333623
+Regla umbral 70/30,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,13,27,28,4,34,,32.170649451712364,43.60175773349164
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,20,25,29,2,26,13.811000168323517,5.0,13.96283342196559
+Gemelo (voraz),2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,13,17,18,3,18,10.829000353813171,23.118794878009236,35.45608739043887
+Gemelo (voraz),3,086,Sullivan-Insurgentes,008,Reforma - General Prim,11,15,15,0,16,8.371000051498413,43.57139731122826,49.482191024355075
