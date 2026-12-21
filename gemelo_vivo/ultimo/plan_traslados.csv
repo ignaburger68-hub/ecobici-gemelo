@@ -1,4 +1,4 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,14,24,57,0,31,5.619000241160393,5.0,14.711637610630966
-Gemelo (voraz),2,117,Londres-Nápoles,555,Ribera de San Cosme - Insurgentes Centro,12,21,31,4,30,2.8739999793469906,26.9471846530204,39.82035570308061
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,10,22,34,1,26,2.6559999845921993,52.44899739942123,62.05590560611446
+Gemelo (voraz),1,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,14,25,57,0,31,3.93400002643466,5.0,14.711637610630966
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,23,34,0,26,3.5619999542832375,27.08103618710424,36.687944393797466
+Gemelo (voraz),3,113,General Prim-Versalles,555,Ribera de San Cosme - Insurgentes Centro,5,8,13,4,30,2.339000105857849,43.501795749372285,54.274745866453216
