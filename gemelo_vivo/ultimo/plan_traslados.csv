@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,026,Reforma - Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,32,,5.0,14.567246874195549
-Regla umbral 90/10,2,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,1,12,,25.99835515597482,37.40570937509235
-Regla umbral 90/10,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,30,31,2,22,,45.42671782517572,56.281701972943274
+Regla umbral 90/10,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,25.99835515597482,35.5752025405488
+Regla umbral 90/10,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,5,30,31,1,12,,46.430186688316354,54.53955862277428
 Regla umbral 85/15,1,026,Reforma - Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,32,,5.0,14.567246874195549
-Regla umbral 85/15,2,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,1,12,,25.99835515597482,37.40570937509235
-Regla umbral 85/15,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,30,31,2,22,,45.42671782517572,56.281701972943274
+Regla umbral 85/15,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,25.99835515597482,35.5752025405488
+Regla umbral 85/15,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,5,30,31,1,12,,46.430186688316354,54.53955862277428
 Regla umbral 80/20,1,026,Reforma - Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,32,,5.0,14.567246874195549
-Regla umbral 80/20,2,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,1,12,,25.99835515597482,37.40570937509235
-Regla umbral 80/20,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,30,31,2,22,,45.42671782517572,56.281701972943274
+Regla umbral 80/20,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,25.99835515597482,35.5752025405488
+Regla umbral 80/20,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,5,30,31,1,12,,46.430186688316354,54.53955862277428
 Regla umbral 75/25,1,026,Reforma - Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,32,,5.0,14.567246874195549
-Regla umbral 75/25,2,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,1,12,,25.99835515597482,37.40570937509235
-Regla umbral 75/25,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,30,31,2,22,,45.42671782517572,56.281701972943274
+Regla umbral 75/25,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,25.99835515597482,35.5752025405488
+Regla umbral 75/25,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,5,30,31,1,12,,46.430186688316354,54.53955862277428
 Regla umbral 70/30,1,026,Reforma - Versalles,255,José Rosas Moreno-Guillermo Prieto,7,15,15,0,32,,5.0,14.567246874195549
-Regla umbral 70/30,2,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,1,12,,25.99835515597482,37.40570937509235
-Regla umbral 70/30,3,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,30,31,2,22,,45.42671782517572,56.281701972943274
-Gemelo (voraz),1,026,Reforma - Versalles,256,Gómez Farías-Sadi Carnot,10,15,15,2,22,4.88700008392334,5.0,13.200382525702185
-Gemelo (voraz),2,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,17,33,33,0,32,4.593000173568726,22.777229910276166,34.208338192055436
-Gemelo (voraz),3,041,Reforma - Av. de la República,263,Sadi Carnot - Gómez Farias,12,20,29,3,26,2.6839999556541443,45.57949734866465,55.027988389309634
+Regla umbral 70/30,2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,25.99835515597482,35.5752025405488
+Regla umbral 70/30,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,5,30,31,1,12,,46.430186688316354,54.53955862277428
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,17,30,35,1,22,5.858999848365784,5.0,15.550148292306528
+Gemelo (voraz),2,041,Reforma - Av. de la República,255,José Rosas Moreno-Guillermo Prieto,13,21,27,0,32,4.633999824523926,25.047113618451124,36.41827277506034
+Gemelo (voraz),3,026,Reforma - Versalles,086,Sullivan-Insurgentes,7,15,15,1,12,4.52099996805191,45.985519649255885,53.30168869230057
