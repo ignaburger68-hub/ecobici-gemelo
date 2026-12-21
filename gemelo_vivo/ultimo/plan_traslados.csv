@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
-Regla umbral 85/15,3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,11,50,57,0,22,,45.28190904749507,57.727862654495965
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
-Regla umbral 80/20,3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,11,50,57,0,22,,45.28190904749507,57.727862654495965
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
-Regla umbral 75/25,3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,11,50,57,0,22,,45.28190904749507,57.727862654495965
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
-Regla umbral 70/30,3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,11,50,57,0,22,,45.28190904749507,57.727862654495965
-Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,8,16,17,0,11,5.060000061988831,5.0,13.11530992078939
-Gemelo (voraz),2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,9,18,18,0,22,4.034999907016754,24.5761842489326,35.43851435152364
-Gemelo (voraz),3,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,8,11,1,18,1.7829999327659607,43.804038095259884,49.91091788939867
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.827921886786559
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,17,1,28,,26.094237945559968,37.481544640943966
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.827921886786559
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,17,1,28,,26.094237945559968,37.481544640943966
+Regla umbral 85/15,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,51,57,1,11,,47.19318225157493,55.392727532466814
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.827921886786559
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,17,1,28,,26.094237945559968,37.481544640943966
+Regla umbral 80/20,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,51,57,1,11,,47.19318225157493,55.392727532466814
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.827921886786559
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,17,1,28,,26.094237945559968,37.481544640943966
+Regla umbral 75/25,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,51,57,1,11,,47.19318225157493,55.392727532466814
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,8,17,18,0,25,,5.0,15.827921886786559
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,17,1,28,,26.094237945559968,37.481544640943966
+Regla umbral 70/30,3,107-108,Tolsa-Balderas,113,General Prim-Versalles,4,51,57,1,11,,47.19318225157493,55.392727532466814
+Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,16,17,1,11,4.437999844551086,5.0,13.11530992078939
+Gemelo (voraz),2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,6,17,18,0,25,2.108000010251999,24.5761842489326,35.40410613571916
+Gemelo (voraz),3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,8,11,1,28,1.519999921321869,43.344904386243215,54.8138301513253
