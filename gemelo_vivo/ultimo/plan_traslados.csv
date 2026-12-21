@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,1,25,,5.0,12.254171155427827
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,1,23,,22.52048721420124,29.32160753980679
-Regla umbral 90/10,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,31,32,1,22,,40.19128970832251,49.76813709289649
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,1,25,,5.0,12.254171155427827
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,1,23,,22.52048721420124,29.32160753980679
-Regla umbral 85/15,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,31,32,1,22,,40.19128970832251,49.76813709289649
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,1,25,,5.0,12.254171155427827
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,1,23,,22.52048721420124,29.32160753980679
-Regla umbral 80/20,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,31,32,1,22,,40.19128970832251,49.76813709289649
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,1,25,,5.0,12.254171155427827
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,1,23,,22.52048721420124,29.32160753980679
-Regla umbral 75/25,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,31,32,1,22,,40.19128970832251,49.76813709289649
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,1,25,,5.0,12.254171155427827
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,115,Roma-Dinamarca,8,17,17,1,23,,22.52048721420124,29.32160753980679
-Regla umbral 70/30,3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,31,32,1,22,,40.19128970832251,49.76813709289649
-Gemelo (voraz),1,041,Reforma - Av. de la República,115,Roma-Dinamarca,14,28,29,1,23,3.2450000643730164,5.0,16.000341793218663
-Gemelo (voraz),2,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,15,31,32,1,22,3.1070001125335693,26.87002396173438,36.446871346308356
-Gemelo (voraz),3,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,8,12,12,1,25,2.7900000363588333,44.19256139991801,51.44673255534584
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,0,25,,5.0,12.254171155427827
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,17,2,22,,22.52048721420124,33.27943903174925
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,0,25,,5.0,12.254171155427827
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,17,2,22,,22.52048721420124,33.27943903174925
+Regla umbral 85/15,3,029,Reforma - Bucareli,115,Roma-Dinamarca,9,31,32,3,24,,42.85628641632323,53.725968584838945
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,0,25,,5.0,12.254171155427827
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,17,2,22,,22.52048721420124,33.27943903174925
+Regla umbral 80/20,3,029,Reforma - Bucareli,115,Roma-Dinamarca,9,31,32,3,24,,42.85628641632323,53.725968584838945
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,0,25,,5.0,12.254171155427827
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,17,2,22,,22.52048721420124,33.27943903174925
+Regla umbral 75/25,3,029,Reforma - Bucareli,115,Roma-Dinamarca,9,31,32,3,24,,42.85628641632323,53.725968584838945
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,6,12,12,0,25,,5.0,12.254171155427827
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,17,17,2,22,,22.52048721420124,33.27943903174925
+Regla umbral 70/30,3,029,Reforma - Bucareli,115,Roma-Dinamarca,9,31,32,3,24,,42.85628641632323,53.725968584838945
+Gemelo (voraz),1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,8,12,12,0,25,3.101000100374222,5.0,12.254171155427827
+Gemelo (voraz),2,041,Reforma - Av. de la República,256,Gómez Farías-Sadi Carnot,14,28,29,2,22,2.460999831557274,21.702662196072808,31.199627522217405
+Gemelo (voraz),3,029,Reforma - Bucareli,115,Roma-Dinamarca,11,31,32,3,24,1.9670000597834587,40.776474906791385,51.6461570753071
