@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 21/12/2026 06:22 (hora de Ciudad de México).
+Página actualizada automáticamente el 21/12/2026 06:36 (hora de Ciudad de México).
 
-## Último pronóstico: 21/12 06:22 a 07:22
+## Último pronóstico: 21/12 06:36 a 07:36
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 21/12/2026 06:22 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**10.1 °C** · sin lluvia · viento 1 km/h · día hábil
+**10.7 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -24,21 +24,21 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 263 Sadi Carnot - Gómez Farias | 0 / 25 | 1.00 | 0.00 | 0-1 |
-| 086 Sullivan-Insurgentes | 1 / 11 | 0.89 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 16 / 17 | 0.00 | 0.87 | 15-17 |
-| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.79 | 0.00 | 0-4 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 22 | 0.64 | 0.00 | 0-6 |
-| 113 General Prim-Versalles | 1 / 11 | 0.63 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 17 / 18 | 0.00 | 0.44 | 10-17 |
-| 012 Río Lerma - Villalongín | 8 / 11 | 0.00 | 0.28 | 6-11 |
-| 020 Reforma- Río Támesis | 2 / 18 | 0.27 | 0.00 | 1-6 |
-| 008 Reforma - General Prim | 2 / 12 | 0.21 | 0.00 | 0-4 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 1.00 | 0.00 | 0-5 |
+| 118 Liverpool-Dinamarca | 16 / 17 | 0.00 | 0.94 | 16-17 |
+| 086 Sullivan-Insurgentes | 1 / 11 | 0.88 | 0.01 | 0-6 |
+| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.73 | 0.00 | 0-6 |
+| 113 General Prim-Versalles | 1 / 11 | 0.56 | 0.01 | 1-6 |
+| 012 Río Lerma - Villalongín | 8 / 11 | 0.00 | 0.41 | 6-11 |
+| 008 Reforma - General Prim | 2 / 12 | 0.16 | 0.00 | 1-5 |
+| 085 Rosas Moreno - Sullivan | 4 / 13 | 0.14 | 0.01 | 1-8 |
+| 010 Reforma - Ramírez | 11 / 23 | 0.00 | 0.10 | 8-19 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 118 (16/17) a 086 (1/11)
-2. Llevar **6 bicis** de 260 (17/18) a 263 (0/25)
-3. Llevar **5 bicis** de 012 (8/11) a 041 (1/28)
+1. Llevar **12 bicis** de 118 (16/17) a 256 (0/22)
+2. Llevar **5 bicis** de 012 (8/11) a 086 (1/11)
+3. Llevar **6 bicis** de 010 (11/23) a 263 (0/25)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
