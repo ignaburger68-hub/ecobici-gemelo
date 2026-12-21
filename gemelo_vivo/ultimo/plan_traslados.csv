@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,5.0,14.57684738457398
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,085,Rosas Moreno - Sullivan,6,17,17,1,14,,25.33579920212199,34.96600312085579
-Regla umbral 90/10,3,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,10,25,26,2,25,,46.0503969767618,54.6265101440979
-Regla umbral 85/15,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,5.0,14.57684738457398
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,085,Rosas Moreno - Sullivan,6,17,17,1,14,,25.33579920212199,34.96600312085579
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,10,25,26,2,25,,46.0503969767618,54.6265101440979
-Regla umbral 80/20,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,5.0,14.57684738457398
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,085,Rosas Moreno - Sullivan,6,17,17,1,14,,25.33579920212199,34.96600312085579
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,10,25,26,2,25,,46.0503969767618,54.6265101440979
-Regla umbral 75/25,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,5.0,14.57684738457398
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,085,Rosas Moreno - Sullivan,6,17,17,1,14,,25.33579920212199,34.96600312085579
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,10,25,26,2,25,,46.0503969767618,54.6265101440979
-Regla umbral 70/30,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,,5.0,14.57684738457398
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,085,Rosas Moreno - Sullivan,6,17,17,1,14,,25.33579920212199,34.96600312085579
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,10,25,26,2,25,,46.0503969767618,54.6265101440979
-Gemelo (voraz),1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,32,32,1,22,1.9449999928474426,5.0,14.57684738457398
-Gemelo (voraz),2,118,Liverpool-Dinamarca,085,Rosas Moreno - Sullivan,6,17,17,1,14,0.8629999905824661,25.33579920212199,34.96600312085579
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,263,Sadi Carnot - Gómez Farias,7,25,26,2,25,0.6929999813437462,46.0503969767618,54.6265101440979
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
+Regla umbral 85/15,3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,11,50,57,0,22,,45.28190904749507,57.727862654495965
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
+Regla umbral 80/20,3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,11,50,57,0,22,,45.28190904749507,57.727862654495965
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
+Regla umbral 75/25,3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,11,50,57,0,22,,45.28190904749507,57.727862654495965
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,18,18,0,25,,5.0,15.827921886786559
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,5,16,17,0,11,,26.094237945559968,34.209547866349354
+Regla umbral 70/30,3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,11,50,57,0,22,,45.28190904749507,57.727862654495965
+Gemelo (voraz),1,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,8,16,17,0,11,5.060000061988831,5.0,13.11530992078939
+Gemelo (voraz),2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,9,18,18,0,22,4.034999907016754,24.5761842489326,35.43851435152364
+Gemelo (voraz),3,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,8,11,1,18,1.7829999327659607,43.804038095259884,49.91091788939867

@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 21/12/2026 05:54 (hora de Ciudad de México).
+Página actualizada automáticamente el 21/12/2026 06:08 (hora de Ciudad de México).
 
-## Último pronóstico: 20/12 22:49 a 23:49
+## Último pronóstico: 21/12 06:08 a 07:08
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,35 @@ Página actualizada automáticamente el 21/12/2026 05:54 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**15.6 °C** · sin lluvia · viento 2 km/h · día fin de semana
+**10.1 °C** · sin lluvia · viento 1 km/h · día hábil
 
-El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.01** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
-| lluvia | sin lluvia | 0.991 | 0.996 |
-| lluvia previa | seco antes | 1.006 | 1.009 |
-| temperatura | más cálido (1 a 3 °C) | 1.039 | 1.054 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+| lluvia | sin lluvia | 0.988 | 0.981 |
+| lluvia previa | seco antes | 0.990 | 1.001 |
+| temperatura | más cálido (1 a 3 °C) | 1.019 | 1.036 |
+| viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 32 / 32 | 0.00 | 0.98 | 30-32 |
-| 118 Liverpool-Dinamarca | 17 / 17 | 0.00 | 0.98 | 15-17 |
-| 450 Ramos Arizpe- Av México Teno | 25 / 26 | 0.00 | 0.66 | 23-26 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 22 | 0.58 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 10 / 12 | 0.00 | 0.39 | 8-12 |
-| 085 Rosas Moreno - Sullivan | 1 / 14 | 0.33 | 0.00 | 0-4 |
-| 098 Emilio Dondé-Av. Balderas | 28 / 31 | 0.00 | 0.26 | 27-31 |
-| 041 Reforma - Av. de la Repúblic | 27 / 29 | 0.00 | 0.22 | 23-29 |
-| 263 Sadi Carnot - Gómez Farias | 2 / 25 | 0.12 | 0.00 | 1-4 |
-| 115 Roma-Dinamarca | 3 / 24 | 0.09 | 0.00 | 1-5 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 1.00 | 0.00 | 0-5 |
+| 263 Sadi Carnot - Gómez Farias | 0 / 25 | 1.00 | 0.00 | 0-1 |
+| 086 Sullivan-Insurgentes | 0 / 11 | 0.99 | 0.00 | 0-4 |
+| 260 Av. Juárez-Balderas | 18 / 18 | 0.00 | 0.98 | 12-18 |
+| 020 Reforma- Río Támesis | 1 / 18 | 0.86 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 16 / 17 | 0.00 | 0.83 | 15-17 |
+| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.66 | 0.00 | 0-5 |
+| 113 General Prim-Versalles | 1 / 11 | 0.61 | 0.00 | 0-3 |
+| 008 Reforma - General Prim | 1 / 12 | 0.44 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 8 / 11 | 0.00 | 0.33 | 7-11 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 029 (32/32) a 256 (1/22)
-2. Llevar **6 bicis** de 118 (17/17) a 085 (1/14)
-3. Llevar **7 bicis** de 450 (25/26) a 263 (2/25)
+1. Llevar **8 bicis** de 118 (16/17) a 086 (0/11)
+2. Llevar **9 bicis** de 260 (18/18) a 256 (0/22)
+3. Llevar **5 bicis** de 012 (8/11) a 020 (1/18)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
