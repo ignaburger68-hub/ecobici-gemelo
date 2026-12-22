@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,17,,5.0,14.786072262650283
-Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,29,30,1,14,,23.736990042838162,33.74503094412276
-Regla umbral 90/10,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,3,31,,40.08533191182868,48.19470384628661
-Regla umbral 85/15,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,17,,5.0,14.786072262650283
-Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,29,30,1,14,,23.736990042838162,33.74503094412276
-Regla umbral 85/15,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,3,31,,40.08533191182868,48.19470384628661
-Regla umbral 80/20,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,17,,5.0,14.786072262650283
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,29,30,1,14,,23.736990042838162,33.74503094412276
-Regla umbral 80/20,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,3,31,,40.08533191182868,48.19470384628661
-Regla umbral 75/25,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,17,,5.0,14.786072262650283
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,29,30,1,14,,23.736990042838162,33.74503094412276
-Regla umbral 75/25,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,3,31,,40.08533191182868,48.19470384628661
-Regla umbral 70/30,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,17,,5.0,14.786072262650283
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,6,29,30,1,14,,23.736990042838162,33.74503094412276
-Regla umbral 70/30,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,3,31,,40.08533191182868,48.19470384628661
-Gemelo (voraz),1,029,Reforma - Bucareli,117,Londres-Nápoles,20,33,33,3,31,6.625999927520752,5.0,17.066306593032486
-Gemelo (voraz),2,086,Sullivan-Insurgentes,008,Reforma - General Prim,9,15,16,1,17,4.4070000648498535,25.175678527490412,31.086472240617226
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,14,29,30,4,25,3.8849998116493225,40.037390020805105,50.09649245411518
+Regla umbral 90/10,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,32,32,1,17,,5.0,14.786072262650283
+Regla umbral 90/10,2,041,Reforma - Av. de la República,012,Río Lerma - Villalongín,6,30,31,1,14,,24.690494511799592,36.159420276881676
+Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,10,29,30,2,25,,46.16746117816627,56.22656361147635
+Regla umbral 85/15,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,32,32,1,17,,5.0,14.786072262650283
+Regla umbral 85/15,2,041,Reforma - Av. de la República,012,Río Lerma - Villalongín,6,30,31,1,14,,24.690494511799592,36.159420276881676
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,10,29,30,2,25,,46.16746117816627,56.22656361147635
+Regla umbral 80/20,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,32,32,1,17,,5.0,14.786072262650283
+Regla umbral 80/20,2,041,Reforma - Av. de la República,012,Río Lerma - Villalongín,6,30,31,1,14,,24.690494511799592,36.159420276881676
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,10,29,30,2,25,,46.16746117816627,56.22656361147635
+Regla umbral 75/25,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,32,32,1,17,,5.0,14.786072262650283
+Regla umbral 75/25,2,041,Reforma - Av. de la República,012,Río Lerma - Villalongín,6,30,31,1,14,,24.690494511799592,36.159420276881676
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,10,29,30,2,25,,46.16746117816627,56.22656361147635
+Regla umbral 70/30,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,32,32,1,17,,5.0,14.786072262650283
+Regla umbral 70/30,2,041,Reforma - Av. de la República,012,Río Lerma - Villalongín,6,30,31,1,14,,24.690494511799592,36.159420276881676
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,10,29,30,2,25,,46.16746117816627,56.22656361147635
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,19,29,30,2,25,9.139000296592712,5.0,16.24636992440178
+Gemelo (voraz),2,029,Reforma - Bucareli,117,Londres-Nápoles,20,32,32,3,30,5.869999945163727,27.116052092917496,39.18235868594998
+Gemelo (voraz),3,041,Reforma - Av. de la República,008,Reforma - General Prim,11,30,31,1,17,5.331999897956848,51.41790572833941,61.322327977488726
