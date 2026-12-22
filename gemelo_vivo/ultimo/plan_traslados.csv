@@ -1,12 +1,12 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,048,Independencia - Azueta,020,Reforma- Río Támesis,3,9,11,1,22,,5.0,17.592627466523247
-Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,10,26,32,2,34,,27.471480448216568,38.97797231092887
-Regla umbral 75/25,1,048,Independencia - Azueta,020,Reforma- Río Támesis,3,9,11,1,22,,5.0,17.592627466523247
-Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,10,26,32,2,34,,27.471480448216568,38.97797231092887
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,8,24,31,3,23,,51.00029338859562,58.82929517214512
-Regla umbral 70/30,1,048,Independencia - Azueta,020,Reforma- Río Támesis,3,9,11,1,22,,5.0,17.592627466523247
-Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,031,Hamburgo - Insurgentes,10,26,32,2,34,,27.471480448216568,38.97797231092887
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,8,24,31,3,23,,51.00029338859562,58.82929517214512
-Gemelo (voraz),1,116,Londres-Roma,020,Reforma- Río Támesis,11,16,23,1,22,4.702000141143799,5.0,12.25200371698139
-Gemelo (voraz),2,026,Reforma - Versalles,260,Av. Juárez-Balderas,7,9,15,4,20,3.0219998359680176,20.292313558433474,29.525550447808694
-Gemelo (voraz),3,113,General Prim-Versalles,086,Sullivan-Insurgentes,4,5,13,3,14,2.2170000076293945,39.1352844538303,47.026851070550194
+Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,10,26,32,1,23,,5.0,14.497627890232017
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,22.32662967378152,30.277807171522944
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,10,26,32,1,23,,5.0,14.497627890232017
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,22.32662967378152,30.277807171522944
+Regla umbral 75/25,3,116,Londres-Roma,086,Sullivan-Insurgentes,6,18,23,1,16,,41.33516147475535,48.79049226748646
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,10,26,32,1,23,,5.0,14.497627890232017
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,22.32662967378152,30.277807171522944
+Regla umbral 70/30,3,116,Londres-Roma,086,Sullivan-Insurgentes,6,18,23,1,16,,41.33516147475535,48.79049226748646
+Gemelo (voraz),1,113,General Prim-Versalles,260,Av. Juárez-Balderas,8,9,15,1,21,6.258999586105347,5.0,14.609734006021608
+Gemelo (voraz),2,116,Londres-Roma,020,Reforma- Río Támesis,11,18,23,2,22,4.807000160217285,25.66708830925402,32.91909202623541
+Gemelo (voraz),3,026,Reforma - Versalles,086,Sullivan-Insurgentes,7,11,15,1,16,3.4130001068115234,40.9594018676875,48.275570910732185
