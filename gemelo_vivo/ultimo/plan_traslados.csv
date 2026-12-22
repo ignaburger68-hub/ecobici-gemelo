@@ -1,12 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,10,26,32,1,23,,5.0,14.497627890232017
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,22.32662967378152,30.277807171522944
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,10,26,32,1,23,,5.0,14.497627890232017
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,22.32662967378152,30.277807171522944
-Regla umbral 75/25,3,116,Londres-Roma,086,Sullivan-Insurgentes,6,18,23,1,16,,41.33516147475535,48.79049226748646
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,10,26,32,1,23,,5.0,14.497627890232017
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,22.32662967378152,30.277807171522944
-Regla umbral 70/30,3,116,Londres-Roma,086,Sullivan-Insurgentes,6,18,23,1,16,,41.33516147475535,48.79049226748646
-Gemelo (voraz),1,113,General Prim-Versalles,260,Av. Juárez-Balderas,8,9,15,1,21,6.258999586105347,5.0,14.609734006021608
-Gemelo (voraz),2,116,Londres-Roma,020,Reforma- Río Támesis,11,18,23,2,22,4.807000160217285,25.66708830925402,32.91909202623541
-Gemelo (voraz),3,026,Reforma - Versalles,086,Sullivan-Insurgentes,7,11,15,1,16,3.4130001068115234,40.9594018676875,48.275570910732185
+Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,5.0,15.008040901284595
+Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,5.0,15.008040901284595
+Regla umbral 85/15,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,52,59,1,22,,27.219239665494893,34.650270225231615
+Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,5.0,15.008040901284595
+Regla umbral 80/20,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,52,59,1,22,,27.219239665494893,34.650270225231615
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,42.47927200878112,50.43044950652255
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,5.0,15.008040901284595
+Regla umbral 75/25,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,52,59,1,22,,27.219239665494893,34.650270225231615
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,42.47927200878112,50.43044950652255
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,012,Río Lerma - Villalongín,7,28,31,0,14,,5.0,15.008040901284595
+Regla umbral 70/30,2,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,10,52,59,1,22,,27.219239665494893,34.650270225231615
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,25,31,1,21,,42.47927200878112,50.43044950652255
+Gemelo (voraz),1,113,General Prim-Versalles,012,Río Lerma - Villalongín,6,7,14,0,14,4.551999926567078,5.0,14.10499155525549
+Gemelo (voraz),2,116,Londres-Roma,086,Sullivan-Insurgentes,8,18,23,2,16,3.3530001640319824,22.43306031547845,29.888391108209557
+Gemelo (voraz),3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,8,12,19,3,22,2.8320000767707825,38.00370102899895,48.762652846546956
