@@ -1,17 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,031,Hamburgo - Insurgentes,003,Reforma - Insurgentes,15,33,35,0,30,,5.0,12.600380279511283
-Regla umbral 85/15,1,031,Hamburgo - Insurgentes,003,Reforma - Insurgentes,15,33,35,0,30,,5.0,12.600380279511283
-Regla umbral 85/15,2,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,10,25,28,0,21,,20.788671804885446,31.914540355380634
-Regla umbral 85/15,3,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,18,1,32,,42.67349217292865,54.060798868312645
-Regla umbral 80/20,1,031,Hamburgo - Insurgentes,003,Reforma - Insurgentes,15,33,35,0,30,,5.0,12.600380279511283
-Regla umbral 80/20,2,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,10,25,28,0,21,,20.788671804885446,31.914540355380634
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,18,1,32,,42.67349217292865,54.060798868312645
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,003,Reforma - Insurgentes,15,33,35,0,30,,5.0,12.600380279511283
-Regla umbral 75/25,2,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,10,25,28,0,21,,20.788671804885446,31.914540355380634
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,18,1,32,,42.67349217292865,54.060798868312645
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,003,Reforma - Insurgentes,15,33,35,0,30,,5.0,12.600380279511283
-Regla umbral 70/30,2,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,10,25,28,0,21,,20.788671804885446,31.914540355380634
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,7,16,18,1,32,,42.67349217292865,54.060798868312645
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,115,Roma-Dinamarca,15,33,35,1,22,8.748000144958496,5.0,11.447878463784647
-Gemelo (voraz),2,119,Turín-Abraham González,010,Reforma - Ramírez,12,25,28,2,24,4.191999793052673,19.27109519192175,28.084213210222266
-Gemelo (voraz),3,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,8,9,0,21,3.4460002183914185,37.70919465396566,49.38772563254555
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,003,Reforma - Insurgentes,8,16,16,0,30,,5.0,10.607200904672744
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,6,18,18,0,13,,18.196544326033738,25.558674411368656
+Regla umbral 90/10,3,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,0,22,,33.453390362284466,41.276607090421564
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,003,Reforma - Insurgentes,8,16,16,0,30,,5.0,10.607200904672744
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,6,18,18,0,13,,18.196544326033738,25.558674411368656
+Regla umbral 85/15,3,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,0,22,,33.453390362284466,41.276607090421564
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,003,Reforma - Insurgentes,8,16,16,0,30,,5.0,10.607200904672744
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,6,18,18,0,13,,18.196544326033738,25.558674411368656
+Regla umbral 80/20,3,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,0,22,,33.453390362284466,41.276607090421564
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,003,Reforma - Insurgentes,8,16,16,0,30,,5.0,10.607200904672744
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,6,18,18,0,13,,18.196544326033738,25.558674411368656
+Regla umbral 75/25,3,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,0,22,,33.453390362284466,41.276607090421564
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,003,Reforma - Insurgentes,8,16,16,0,30,,5.0,10.607200904672744
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,008,Reforma - General Prim,6,18,18,0,13,,18.196544326033738,25.558674411368656
+Regla umbral 70/30,3,119,Turín-Abraham González,115,Roma-Dinamarca,11,26,28,0,22,,33.453390362284466,41.276607090421564
+Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,12,16,16,0,22,9.993000507354736,5.0,11.478403287846778
+Gemelo (voraz),2,260,Av. Juárez-Balderas,008,Reforma - General Prim,8,15,18,0,13,5.306999683380127,23.659341115926967,34.77943640426773
+Gemelo (voraz),3,119,Turín-Abraham González,003,Reforma - Insurgentes,13,26,28,0,30,4.335000038146973,42.67415235518354,50.862443880557706
