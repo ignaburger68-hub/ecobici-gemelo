@@ -1,15 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,10,27,31,1,22,,5.0,14.87885298169332
-Regla umbral 85/15,2,003,Reforma - Insurgentes,086,Sullivan-Insurgentes,6,26,30,1,15,,20.912723935412778,26.519924840085523
-Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,10,27,31,1,22,,5.0,14.87885298169332
-Regla umbral 80/20,2,003,Reforma - Insurgentes,086,Sullivan-Insurgentes,6,26,30,1,15,,20.912723935412778,26.519924840085523
-Regla umbral 80/20,3,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,9,23,28,2,23,,33.77409599551335,43.735316277957764
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,10,27,31,1,22,,5.0,14.87885298169332
-Regla umbral 75/25,2,003,Reforma - Insurgentes,086,Sullivan-Insurgentes,6,26,30,1,15,,20.912723935412778,26.519924840085523
-Regla umbral 75/25,3,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,9,23,28,2,23,,33.77409599551335,43.735316277957764
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,020,Reforma- Río Támesis,10,27,31,1,22,,5.0,14.87885298169332
-Regla umbral 70/30,2,003,Reforma - Insurgentes,086,Sullivan-Insurgentes,6,26,30,1,15,,20.912723935412778,26.519924840085523
-Regla umbral 70/30,3,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,9,23,28,2,23,,33.77409599551335,43.735316277957764
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,086,Sullivan-Insurgentes,11,27,31,1,15,5.057000234723091,5.0,13.84785823854851
-Gemelo (voraz),2,003,Reforma - Insurgentes,260,Av. Juárez-Balderas,11,26,30,7,21,1.6349999886006117,19.455059143221252,30.697110947901468
-Gemelo (voraz),3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,4,9,11,3,21,1.2169999778270721,36.808912673079384,44.61997501604051
+Regla umbral 85/15,1,003,Reforma - Insurgentes,020,Reforma- Río Támesis,10,25,29,0,22,,5.0,11.03387095371946
+Regla umbral 80/20,1,003,Reforma - Insurgentes,020,Reforma- Río Támesis,10,25,29,0,22,,5.0,11.03387095371946
+Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,118,Liverpool-Dinamarca,8,25,30,1,19,,20.91272393541278,31.922700454570958
+Regla umbral 80/20,3,048,Independencia - Azueta,086,Sullivan-Insurgentes,3,9,11,1,14,,44.21701585438683,56.11199627889636
+Regla umbral 75/25,1,003,Reforma - Insurgentes,020,Reforma- Río Támesis,10,25,29,0,22,,5.0,11.03387095371946
+Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,118,Liverpool-Dinamarca,8,25,30,1,19,,20.91272393541278,31.922700454570958
+Regla umbral 75/25,3,048,Independencia - Azueta,086,Sullivan-Insurgentes,3,9,11,1,14,,44.21701585438683,56.11199627889636
+Regla umbral 70/30,1,003,Reforma - Insurgentes,020,Reforma- Río Támesis,10,25,29,0,22,,5.0,11.03387095371946
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,118,Liverpool-Dinamarca,8,25,30,1,19,,20.91272393541278,31.922700454570958
+Regla umbral 70/30,3,048,Independencia - Azueta,086,Sullivan-Insurgentes,3,9,11,1,14,,44.21701585438683,56.11199627889636
+Gemelo (voraz),1,116,Londres-Roma,086,Sullivan-Insurgentes,9,14,22,1,14,4.051999971270561,5.0,12.455330792731107
+Gemelo (voraz),2,003,Reforma - Insurgentes,260,Av. Juárez-Balderas,12,25,29,6,21,2.650999963283539,18.062531697403852,29.304583502084068
+Gemelo (voraz),3,048,Independencia - Azueta,020,Reforma- Río Támesis,5,9,11,0,22,2.412999987602234,35.41638522726198,48.00901269378523
