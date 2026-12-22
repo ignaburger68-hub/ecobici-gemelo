@@ -1,16 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,9,25,28,0,18,,5.0,16.192741211341254
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,117,Londres-Nápoles,5,13,15,1,30,,24.308051132130643,32.41742306658857
-Regla umbral 85/15,3,041,Reforma - Av. de la República,259,Tómas Alva Edison-Ponciano Arriaga,11,26,30,1,24,,44.652970108978,52.33691109175179
-Regla umbral 80/20,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,9,25,28,0,18,,5.0,16.192741211341254
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,117,Londres-Nápoles,5,13,15,1,30,,24.308051132130643,32.41742306658857
-Regla umbral 80/20,3,041,Reforma - Av. de la República,259,Tómas Alva Edison-Ponciano Arriaga,11,26,30,1,24,,44.652970108978,52.33691109175179
-Regla umbral 75/25,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,9,25,28,0,18,,5.0,16.192741211341254
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,117,Londres-Nápoles,5,13,15,1,30,,24.308051132130643,32.41742306658857
-Regla umbral 75/25,3,041,Reforma - Av. de la República,259,Tómas Alva Edison-Ponciano Arriaga,11,26,30,1,24,,44.652970108978,52.33691109175179
-Regla umbral 70/30,1,029,Reforma - Bucareli,118,Liverpool-Dinamarca,9,25,28,0,18,,5.0,16.192741211341254
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,117,Londres-Nápoles,5,13,15,1,30,,24.308051132130643,32.41742306658857
-Regla umbral 70/30,3,041,Reforma - Av. de la República,259,Tómas Alva Edison-Ponciano Arriaga,11,26,30,1,24,,44.652970108978,52.33691109175179
-Gemelo (voraz),1,029,Reforma - Bucareli,117,Londres-Nápoles,16,25,28,1,30,6.551999807357788,5.0,17.066306593032486
-Gemelo (voraz),2,041,Reforma - Av. de la República,115,Roma-Dinamarca,13,26,30,1,23,4.191999971866608,29.30185363542192,40.30219542864059
-Gemelo (voraz),3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,10,18,4,24,2.9179999232292175,52.48313325672078,61.63909471276442
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
+Regla umbral 85/15,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,26,30,0,23,,20.696865975777094,31.56654814429281
+Regla umbral 85/15,3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,7,25,29,0,14,,37.72198074569177,45.26657350199622
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
+Regla umbral 80/20,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,26,30,0,23,,20.696865975777094,31.56654814429281
+Regla umbral 80/20,3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,7,25,29,0,14,,37.72198074569177,45.26657350199622
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
+Regla umbral 75/25,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,26,30,0,23,,20.696865975777094,31.56654814429281
+Regla umbral 75/25,3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,7,25,29,0,14,,37.72198074569177,45.26657350199622
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
+Regla umbral 70/30,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,26,30,0,23,,20.696865975777094,31.56654814429281
+Regla umbral 70/30,3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,7,25,29,0,14,,37.72198074569177,45.26657350199622
+Gemelo (voraz),1,029,Reforma - Bucareli,115,Roma-Dinamarca,17,26,30,0,23,6.367999792098999,5.0,15.869682168515716
+Gemelo (voraz),2,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,14,15,1,30,4.047999978065491,22.348085456362494,30.45745739082042
+Gemelo (voraz),3,041,Reforma - Av. de la República,010,Reforma - Ramírez,13,26,31,3,25,2.7400000765919685,42.69300443320985,50.56431100467046
