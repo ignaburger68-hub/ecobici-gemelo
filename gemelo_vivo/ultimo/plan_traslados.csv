@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,026,Reforma - Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.31616904304469
-Regla umbral 90/10,2,113,General Prim-Versalles,012,Río Lerma - Villalongín,6,13,14,0,14,,20.20773565976458,29.312727215020068
-Regla umbral 85/15,1,026,Reforma - Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.31616904304469
-Regla umbral 85/15,2,113,General Prim-Versalles,012,Río Lerma - Villalongín,6,13,14,0,14,,20.20773565976458,29.312727215020068
-Regla umbral 85/15,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,27,30,1,32,,37.33373566510344,49.569282707492874
-Regla umbral 80/20,1,026,Reforma - Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.31616904304469
-Regla umbral 80/20,2,113,General Prim-Versalles,012,Río Lerma - Villalongín,6,13,14,0,14,,20.20773565976458,29.312727215020068
-Regla umbral 80/20,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,27,30,1,32,,37.33373566510344,49.569282707492874
-Regla umbral 75/25,1,026,Reforma - Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.31616904304469
-Regla umbral 75/25,2,113,General Prim-Versalles,012,Río Lerma - Villalongín,6,13,14,0,14,,20.20773565976458,29.312727215020068
-Regla umbral 75/25,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,27,30,1,32,,37.33373566510344,49.569282707492874
-Regla umbral 70/30,1,026,Reforma - Versalles,086,Sullivan-Insurgentes,6,13,13,0,16,,5.0,12.31616904304469
-Regla umbral 70/30,2,113,General Prim-Versalles,012,Río Lerma - Villalongín,6,13,14,0,14,,20.20773565976458,29.312727215020068
-Regla umbral 70/30,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,27,30,1,32,,37.33373566510344,49.569282707492874
-Gemelo (voraz),1,026,Reforma - Versalles,041,Reforma - Av. de la República,8,13,13,1,32,3.9820001125335693,5.0,13.028962808616388
-Gemelo (voraz),2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,8,16,19,0,16,3.281000018119812,24.416269504000386,32.531579424789776
-Gemelo (voraz),3,113,General Prim-Versalles,012,Río Lerma - Villalongín,7,13,14,0,14,3.2020000219345093,40.42314604150967,49.528137596765156
+Regla umbral 90/10,1,026,Reforma - Versalles,041,Reforma - Av. de la República,6,13,13,0,32,,5.0,13.028962808616388
+Regla umbral 90/10,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,30,30,0,16,,25.264509851005823,33.37388178546375
+Regla umbral 90/10,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,13,14,1,31,,41.265448402183644,51.017377676964784
+Regla umbral 85/15,1,026,Reforma - Versalles,041,Reforma - Av. de la República,6,13,13,0,32,,5.0,13.028962808616388
+Regla umbral 85/15,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,30,30,0,16,,25.264509851005823,33.37388178546375
+Regla umbral 85/15,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,13,14,1,31,,41.265448402183644,51.017377676964784
+Regla umbral 80/20,1,026,Reforma - Versalles,041,Reforma - Av. de la República,6,13,13,0,32,,5.0,13.028962808616388
+Regla umbral 80/20,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,30,30,0,16,,25.264509851005823,33.37388178546375
+Regla umbral 80/20,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,13,14,1,31,,41.265448402183644,51.017377676964784
+Regla umbral 75/25,1,026,Reforma - Versalles,041,Reforma - Av. de la República,6,13,13,0,32,,5.0,13.028962808616388
+Regla umbral 75/25,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,30,30,0,16,,25.264509851005823,33.37388178546375
+Regla umbral 75/25,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,13,14,1,31,,41.265448402183644,51.017377676964784
+Regla umbral 70/30,1,026,Reforma - Versalles,041,Reforma - Av. de la República,6,13,13,0,32,,5.0,13.028962808616388
+Regla umbral 70/30,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,30,30,0,16,,25.264509851005823,33.37388178546375
+Regla umbral 70/30,3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,13,14,1,31,,41.265448402183644,51.017377676964784
+Gemelo (voraz),1,117,Londres-Nápoles,041,Reforma - Av. de la República,11,30,30,0,32,4.884000062942505,5.0,17.235547042389435
+Gemelo (voraz),2,026,Reforma - Versalles,086,Sullivan-Insurgentes,7,13,13,0,16,3.2909998893737793,25.264509851005823,32.580678894050514
+Gemelo (voraz),3,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,6,13,14,1,31,1.9799998998641968,40.472245510770406,50.224174785551554

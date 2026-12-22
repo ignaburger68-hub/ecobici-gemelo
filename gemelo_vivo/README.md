@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 22/12/2026 10:31 (hora de Ciudad de México).
+Página actualizada automáticamente el 22/12/2026 10:45 (hora de Ciudad de México).
 
-## Último pronóstico: 22/12 10:31 a 11:31
+## Último pronóstico: 22/12 10:45 a 11:45
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **21.7 °C** · sin lluvia · viento 7 km/h · día hábil
 
-El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.87** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.85** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.87** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 026 Reforma - Versalles | 13 / 13 | 0.00 | 0.99 | 9-13 |
-| 012 Río Lerma - Villalongín | 0 / 14 | 0.98 | 0.00 | 0-5 |
-| 086 Sullivan-Insurgentes | 0 / 16 | 0.97 | 0.00 | 0-5 |
-| 041 Reforma - Av. de la Repúblic | 1 / 32 | 0.84 | 0.00 | 0-4 |
-| 113 General Prim-Versalles | 13 / 14 | 0.00 | 0.83 | 10-14 |
-| 118 Liverpool-Dinamarca | 16 / 19 | 0.00 | 0.70 | 16-19 |
-| 117 Londres-Nápoles | 27 / 30 | 0.00 | 0.67 | 26-30 |
-| 450 Ramos Arizpe- Av México Teno | 1 / 31 | 0.61 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 2 / 20 | 0.42 | 0.00 | 0-6 |
-| 555 Ribera de San Cosme - Insurg | 3 / 30 | 0.37 | 0.00 | 0-7 |
+| 117 Londres-Nápoles | 30 / 30 | 0.00 | 0.99 | 27-30 |
+| 041 Reforma - Av. de la Repúblic | 0 / 32 | 0.99 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 13 / 13 | 0.00 | 0.98 | 9-13 |
+| 086 Sullivan-Insurgentes | 0 / 16 | 0.98 | 0.00 | 0-4 |
+| 113 General Prim-Versalles | 13 / 14 | 0.00 | 0.72 | 9-14 |
+| 450 Ramos Arizpe- Av México Teno | 1 / 31 | 0.68 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 1 / 14 | 0.62 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 8 / 9 | 0.02 | 0.62 | 3-9 |
+| 555 Ribera de San Cosme - Insurg | 2 / 31 | 0.51 | 0.00 | 0-6 |
+| 260 Av. Juárez-Balderas | 2 / 20 | 0.36 | 0.00 | 0-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 026 (13/13) a 041 (1/32)
-2. Llevar **8 bicis** de 118 (16/19) a 086 (0/16)
-3. Llevar **7 bicis** de 113 (13/14) a 012 (0/14)
+1. Llevar **11 bicis** de 117 (30/30) a 041 (0/32)
+2. Llevar **7 bicis** de 026 (13/13) a 086 (0/16)
+3. Llevar **6 bicis** de 113 (13/14) a 450 (1/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2515 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2516 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
