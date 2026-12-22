@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 22/12/2026 09:48 (hora de Ciudad de México).
+Página actualizada automáticamente el 22/12/2026 10:02 (hora de Ciudad de México).
 
-## Último pronóstico: 22/12 09:48 a 10:48
+## Último pronóstico: 22/12 10:02 a 11:02
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **19.1 °C** · sin lluvia · viento 6 km/h · día hábil
 
-El clima multiplica los **retiros por 0.90** y las **devoluciones por 0.94** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.90** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
+| 041 Reforma - Av. de la Repúblic | 0 / 32 | 1.00 | 0.00 | 0-2 |
 | 113 General Prim-Versalles | 14 / 14 | 0.00 | 0.99 | 11-14 |
-| 012 Río Lerma - Villalongín | 0 / 15 | 0.98 | 0.00 | 0-4 |
-| 041 Reforma - Av. de la Repúblic | 1 / 32 | 0.91 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 2 / 16 | 0.83 | 0.00 | 0-4 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 21 | 0.82 | 0.00 | 0-4 |
-| 116 Londres-Roma | 22 / 23 | 0.00 | 0.80 | 18-23 |
-| 555 Ribera de San Cosme - Insurg | 1 / 31 | 0.79 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 7 / 9 | 0.01 | 0.63 | 4-9 |
-| 098 Emilio Dondé-Av. Balderas | 29 / 31 | 0.00 | 0.48 | 26-31 |
-| 117 Londres-Nápoles | 27 / 30 | 0.00 | 0.43 | 24-30 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 21 | 0.99 | 0.00 | 0-4 |
+| 555 Ribera de San Cosme - Insurg | 1 / 32 | 0.86 | 0.00 | 0-4 |
+| 117 Londres-Nápoles | 28 / 30 | 0.00 | 0.76 | 26-30 |
+| 012 Río Lerma - Villalongín | 1 / 15 | 0.69 | 0.00 | 0-4 |
+| 260 Av. Juárez-Balderas | 2 / 20 | 0.59 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 2 / 15 | 0.59 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 8 / 10 | 0.01 | 0.56 | 4-10 |
+| 115 Roma-Dinamarca | 22 / 24 | 0.00 | 0.51 | 19-24 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 113 (14/14) a 041 (1/32)
-2. Llevar **10 bicis** de 116 (22/23) a 086 (2/16)
-3. Llevar **14 bicis** de 117 (27/30) a 555 (1/31)
+1. Llevar **9 bicis** de 113 (14/14) a 041 (0/32)
+2. Llevar **15 bicis** de 117 (28/30) a 555 (1/32)
+3. Llevar **10 bicis** de 116 (20/23) a 256 (0/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2512 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2513 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
