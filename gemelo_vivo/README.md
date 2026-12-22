@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 22/12/2026 06:28 (hora de Ciudad de México).
+Página actualizada automáticamente el 22/12/2026 06:42 (hora de Ciudad de México).
 
-## Último pronóstico: 22/12 06:28 a 07:28
+## Último pronóstico: 22/12 06:42 a 07:42
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 22/12/2026 06:28 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**10.7 °C** · sin lluvia · viento 2 km/h · día hábil
+**11.2 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,21 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 086 Sullivan-Insurgentes | 3 / 14 | 0.55 | 0.00 | 0-6 |
-| 020 Reforma- Río Támesis | 1 / 22 | 0.52 | 0.00 | 0-5 |
-| 114 Lucerna-Abraham González | 2 / 22 | 0.51 | 0.00 | 0-3 |
-| 008 Reforma - General Prim | 1 / 17 | 0.48 | 0.00 | 0-4 |
-| 117 Londres-Nápoles | 1 / 29 | 0.40 | 0.00 | 1-7 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.38 | 0.00 | 1-7 |
-| 085 Rosas Moreno - Sullivan | 12 / 15 | 0.00 | 0.34 | 10-15 |
-| 048 Independencia - Azueta | 9 / 11 | 0.00 | 0.18 | 6-11 |
-| 112 Av. Morelos-Abraham González | 2 / 21 | 0.18 | 0.00 | 1-6 |
-| 003 Reforma - Insurgentes | 26 / 29 | 0.00 | 0.15 | 24-28 |
+| 114 Lucerna-Abraham González | 1 / 22 | 0.79 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 3 / 15 | 0.62 | 0.00 | 0-6 |
+| 008 Reforma - General Prim | 1 / 17 | 0.53 | 0.00 | 0-4 |
+| 020 Reforma- Río Támesis | 1 / 22 | 0.50 | 0.00 | 1-9 |
+| 048 Independencia - Azueta | 9 / 11 | 0.00 | 0.38 | 6-11 |
+| 003 Reforma - Insurgentes | 25 / 28 | 0.00 | 0.22 | 22-28 |
+| 085 Rosas Moreno - Sullivan | 11 / 15 | 0.00 | 0.20 | 7-14 |
+| 112 Av. Morelos-Abraham González | 2 / 21 | 0.19 | 0.00 | 1-7 |
+| 117 Londres-Nápoles | 2 / 29 | 0.18 | 0.00 | 1-9 |
+| 010 Reforma - Ramírez | 3 / 26 | 0.15 | 0.00 | 1-11 |
 
 ### Plan recomendado del camión
 
-1. Llevar **5 bicis** de 085 (12/15) a 086 (3/14)
-2. Llevar **7 bicis** de 270 (24/29) a 114 (2/22)
+1. Llevar **7 bicis** de 003 (25/28) a 086 (3/15)
+2. Llevar **9 bicis** de 270 (24/29) a 114 (1/22)
+3. Llevar **3 bicis** de 048 (9/11) a 008 (1/17)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 

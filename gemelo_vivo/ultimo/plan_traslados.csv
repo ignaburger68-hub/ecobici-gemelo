@@ -1,15 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,003,Reforma - Insurgentes,117,Londres-Nápoles,11,26,29,1,29,,5.0,12.75044990282652
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,10,26,29,1,22,,25.555307883645305,36.69990524235873
-Regla umbral 85/15,3,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,25,28,1,19,,44.9853625181176,55.25167857689101
-Regla umbral 80/20,1,003,Reforma - Insurgentes,117,Londres-Nápoles,11,26,29,1,29,,5.0,12.75044990282652
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,10,26,29,1,22,,25.555307883645305,36.69990524235873
-Regla umbral 80/20,3,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,25,28,1,19,,44.9853625181176,55.25167857689101
-Regla umbral 75/25,1,003,Reforma - Insurgentes,117,Londres-Nápoles,11,26,29,1,29,,5.0,12.75044990282652
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,10,26,29,1,22,,25.555307883645305,36.69990524235873
-Regla umbral 75/25,3,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,25,28,1,19,,44.9853625181176,55.25167857689101
-Regla umbral 70/30,1,003,Reforma - Insurgentes,117,Londres-Nápoles,11,26,29,1,29,,5.0,12.75044990282652
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,020,Reforma- Río Támesis,10,26,29,1,22,,25.555307883645305,36.69990524235873
-Regla umbral 70/30,3,263,Sadi Carnot - Gómez Farias,118,Liverpool-Dinamarca,8,25,28,1,19,,44.9853625181176,55.25167857689101
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,086,Sullivan-Insurgentes,5,12,15,3,14,1.3950000405311584,5.0,11.976070619689887
-Gemelo (voraz),2,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,7,24,29,2,22,0.6190000176429749,20.823928858238396,30.321556748470414
+Regla umbral 85/15,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,10,25,28,1,22,,5.0,13.091219284422253
+Regla umbral 85/15,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,10,25,28,1,22,,23.05243956686667,31.337896842625533
+Regla umbral 80/20,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,10,25,28,1,22,,5.0,13.091219284422253
+Regla umbral 80/20,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,10,25,28,1,22,,23.05243956686667,31.337896842625533
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,7,24,29,1,17,,41.21674982431885,50.16766760450673
+Regla umbral 75/25,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,10,25,28,1,22,,5.0,13.091219284422253
+Regla umbral 75/25,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,10,25,28,1,22,,23.05243956686667,31.337896842625533
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,7,24,29,1,17,,41.21674982431885,50.16766760450673
+Regla umbral 70/30,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,10,25,28,1,22,,5.0,13.091219284422253
+Regla umbral 70/30,2,263,Sadi Carnot - Gómez Farias,020,Reforma- Río Támesis,10,25,28,1,22,,23.05243956686667,31.337896842625533
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,7,24,29,1,17,,41.21674982431885,50.16766760450673
+Gemelo (voraz),1,003,Reforma - Insurgentes,086,Sullivan-Insurgentes,7,25,28,3,15,1.7640000879764557,5.0,10.607200904672744
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,9,24,29,1,22,1.3830000311136246,19.455059143221256,28.952687033453273
+Gemelo (voraz),3,048,Independencia - Azueta,008,Reforma - General Prim,3,9,11,1,17,0.6730000078678131,38.62279263298242,50.04497334093887
