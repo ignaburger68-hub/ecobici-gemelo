@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
-Regla umbral 90/10,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
-Regla umbral 85/15,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
-Regla umbral 80/20,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
-Regla umbral 75/25,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
-Regla umbral 70/30,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,19,27,30,0,25,4.462000012397766,5.0,16.24636992440178
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,10,29,29,0,19,3.4520000219345093,27.566030677391044,39.766416727852125
-Gemelo (voraz),3,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,8,16,16,1,14,2.890999972820282,47.88172664864152,54.22202761634744
+Regla umbral 90/10,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,32,32,0,25,,5.0,15.869682168515716
+Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,28,29,0,19,,27.18934292150498,39.38972897196606
+Regla umbral 90/10,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,1,29,,47.50503889275545,55.614410827213376
+Regla umbral 85/15,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,32,32,0,25,,5.0,15.869682168515716
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,28,29,0,19,,27.18934292150498,39.38972897196606
+Regla umbral 85/15,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,1,29,,47.50503889275545,55.614410827213376
+Regla umbral 80/20,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,32,32,0,25,,5.0,15.869682168515716
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,28,29,0,19,,27.18934292150498,39.38972897196606
+Regla umbral 80/20,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,1,29,,47.50503889275545,55.614410827213376
+Regla umbral 75/25,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,32,32,0,25,,5.0,15.869682168515716
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,28,29,0,19,,27.18934292150498,39.38972897196606
+Regla umbral 75/25,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,1,29,,47.50503889275545,55.614410827213376
+Regla umbral 70/30,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,32,32,0,25,,5.0,15.869682168515716
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,28,29,0,19,,27.18934292150498,39.38972897196606
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,15,16,1,29,,47.50503889275545,55.614410827213376
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,15,27,30,0,19,6.085000276565552,5.0,17.616609896482704
+Gemelo (voraz),2,041,Reforma - Av. de la República,115,Roma-Dinamarca,14,28,30,0,25,3.1740000247955322,29.0039165918667,40.004258385085365
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,012,Río Lerma - Villalongín,8,28,29,1,14,2.591000199317932,51.32391913807463,62.568291374073645
