@@ -1,18 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,9,0,20,,5.0,17.411054583752772
-Regla umbral 90/10,2,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,0,31,,24.043549487715506,36.27909653010494
-Regla umbral 85/15,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,9,0,20,,5.0,17.411054583752772
-Regla umbral 85/15,2,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,0,31,,24.043549487715506,36.27909653010494
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,12,14,1,28,,47.74802229518702,54.49365297501352
-Regla umbral 80/20,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,9,0,20,,5.0,17.411054583752772
-Regla umbral 80/20,2,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,0,31,,24.043549487715506,36.27909653010494
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,12,14,1,28,,47.74802229518702,54.49365297501352
-Regla umbral 75/25,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,9,0,20,,5.0,17.411054583752772
-Regla umbral 75/25,2,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,0,31,,24.043549487715506,36.27909653010494
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,12,14,1,28,,47.74802229518702,54.49365297501352
-Regla umbral 70/30,1,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,9,0,20,,5.0,17.411054583752772
-Regla umbral 70/30,2,117,Londres-Nápoles,041,Reforma - Av. de la República,13,28,30,0,31,,24.043549487715506,36.27909653010494
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,003,Reforma - Insurgentes,5,12,14,1,28,,47.74802229518702,54.49365297501352
-Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,10,13,16,0,20,8.887999534606934,5.0,11.478403287846778
-Gemelo (voraz),2,048,Independencia - Azueta,041,Reforma - Av. de la República,7,9,9,0,31,7.226999878883362,23.889457871599546,31.114024419139504
-Gemelo (voraz),3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,9,11,18,2,22,5.605999767780304,37.49573721183149,46.65169866787514
+Regla umbral 85/15,1,117,Londres-Nápoles,008,Reforma - General Prim,6,27,30,0,13,,5.0,12.636347831563015
+Regla umbral 85/15,2,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,1,31,,24.058528539519465,31.283095087059422
+Regla umbral 85/15,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,16,1,21,,41.4423301152409,49.18802016885056
+Regla umbral 80/20,1,117,Londres-Nápoles,008,Reforma - General Prim,6,27,30,0,13,,5.0,12.636347831563015
+Regla umbral 80/20,2,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,1,31,,24.058528539519465,31.283095087059422
+Regla umbral 80/20,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,16,1,21,,41.4423301152409,49.18802016885056
+Regla umbral 75/25,1,117,Londres-Nápoles,008,Reforma - General Prim,6,27,30,0,13,,5.0,12.636347831563015
+Regla umbral 75/25,2,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,1,31,,24.058528539519465,31.283095087059422
+Regla umbral 75/25,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,16,1,21,,41.4423301152409,49.18802016885056
+Regla umbral 70/30,1,117,Londres-Nápoles,008,Reforma - General Prim,6,27,30,0,13,,5.0,12.636347831563015
+Regla umbral 70/30,2,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,1,31,,24.058528539519465,31.283095087059422
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,16,1,21,,41.4423301152409,49.18802016885056
+Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,10,14,16,1,31,8.89799976348877,5.0,15.15923502818148
+Gemelo (voraz),2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,11,18,2,21,5.861000180244446,21.540947820873466,33.72188564895366
+Gemelo (voraz),3,048,Independencia - Azueta,008,Reforma - General Prim,6,8,9,0,13,4.539999961853027,46.13294023270643,57.55512094066288
