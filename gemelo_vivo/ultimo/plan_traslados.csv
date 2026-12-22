@@ -1,16 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,117,Londres-Nápoles,008,Reforma - General Prim,6,27,30,0,13,,5.0,12.636347831563015
-Regla umbral 85/15,2,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,1,31,,24.058528539519465,31.283095087059422
-Regla umbral 85/15,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,16,1,21,,41.4423301152409,49.18802016885056
-Regla umbral 80/20,1,117,Londres-Nápoles,008,Reforma - General Prim,6,27,30,0,13,,5.0,12.636347831563015
-Regla umbral 80/20,2,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,1,31,,24.058528539519465,31.283095087059422
-Regla umbral 80/20,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,16,1,21,,41.4423301152409,49.18802016885056
-Regla umbral 75/25,1,117,Londres-Nápoles,008,Reforma - General Prim,6,27,30,0,13,,5.0,12.636347831563015
-Regla umbral 75/25,2,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,1,31,,24.058528539519465,31.283095087059422
-Regla umbral 75/25,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,16,1,21,,41.4423301152409,49.18802016885056
-Regla umbral 70/30,1,117,Londres-Nápoles,008,Reforma - General Prim,6,27,30,0,13,,5.0,12.636347831563015
-Regla umbral 70/30,2,048,Independencia - Azueta,041,Reforma - Av. de la República,3,8,9,1,31,,24.058528539519465,31.283095087059422
-Regla umbral 70/30,3,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,6,14,16,1,21,,41.4423301152409,49.18802016885056
-Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,10,14,16,1,31,8.89799976348877,5.0,15.15923502818148
-Gemelo (voraz),2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,11,18,2,21,5.861000180244446,21.540947820873466,33.72188564895366
-Gemelo (voraz),3,048,Independencia - Azueta,008,Reforma - General Prim,6,8,9,0,13,4.539999961853027,46.13294023270643,57.55512094066288
+Regla umbral 90/10,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,7,14,14,0,22,,5.0,11.10687979413878
+Regla umbral 90/10,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,25,27,1,33,,19.534846763225772,31.375065488689867
+Regla umbral 85/15,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,7,14,14,0,22,,5.0,11.10687979413878
+Regla umbral 85/15,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,25,27,1,33,,19.534846763225772,31.375065488689867
+Regla umbral 85/15,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,3,8,9,1,27,,44.893214873603114,56.4753556501456
+Regla umbral 80/20,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,7,14,14,0,22,,5.0,11.10687979413878
+Regla umbral 80/20,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,25,27,1,33,,19.534846763225772,31.375065488689867
+Regla umbral 80/20,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,3,8,9,1,27,,44.893214873603114,56.4753556501456
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,7,14,14,0,22,,5.0,11.10687979413878
+Regla umbral 75/25,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,25,27,1,33,,19.534846763225772,31.375065488689867
+Regla umbral 75/25,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,3,8,9,1,27,,44.893214873603114,56.4753556501456
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,7,14,14,0,22,,5.0,11.10687979413878
+Regla umbral 70/30,2,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,25,27,1,33,,19.534846763225772,31.375065488689867
+Regla umbral 70/30,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,3,8,9,1,27,,44.893214873603114,56.4753556501456
+Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,10,12,16,1,24,8.978999853134155,5.0,12.305117700416709
+Gemelo (voraz),2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,13,18,3,32,6.9019999504089355,21.461079156460354,27.842791949152343
+Gemelo (voraz),3,119,Turín-Abraham González,255,José Rosas Moreno-Guillermo Prieto,13,25,27,1,33,4.978000164031982,38.581110035150296,50.42132876061439
