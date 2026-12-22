@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,117,Londres-Nápoles,041,Reforma - Av. de la República,15,30,30,0,32,,5.0,17.235547042389435
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,31,0,21,,25.35708255539917,36.99180232252342
-Regla umbral 90/10,3,115,Roma-Dinamarca,260,Av. Juárez-Balderas,10,22,24,0,20,,46.21565056628966,58.39658839436985
-Regla umbral 85/15,1,117,Londres-Nápoles,041,Reforma - Av. de la República,15,30,30,0,32,,5.0,17.235547042389435
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,31,0,21,,25.35708255539917,36.99180232252342
-Regla umbral 85/15,3,115,Roma-Dinamarca,260,Av. Juárez-Balderas,10,22,24,0,20,,46.21565056628966,58.39658839436985
-Regla umbral 80/20,1,117,Londres-Nápoles,041,Reforma - Av. de la República,15,30,30,0,32,,5.0,17.235547042389435
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,31,0,21,,25.35708255539917,36.99180232252342
-Regla umbral 80/20,3,115,Roma-Dinamarca,260,Av. Juárez-Balderas,10,22,24,0,20,,46.21565056628966,58.39658839436985
-Regla umbral 75/25,1,117,Londres-Nápoles,041,Reforma - Av. de la República,15,30,30,0,32,,5.0,17.235547042389435
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,31,0,21,,25.35708255539917,36.99180232252342
-Regla umbral 75/25,3,115,Roma-Dinamarca,260,Av. Juárez-Balderas,10,22,24,0,20,,46.21565056628966,58.39658839436985
-Regla umbral 70/30,1,117,Londres-Nápoles,041,Reforma - Av. de la República,15,30,30,0,32,,5.0,17.235547042389435
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,31,0,21,,25.35708255539917,36.99180232252342
-Regla umbral 70/30,3,115,Roma-Dinamarca,260,Av. Juárez-Balderas,10,22,24,0,20,,46.21565056628966,58.39658839436985
-Gemelo (voraz),1,117,Londres-Nápoles,041,Reforma - Av. de la República,16,30,30,0,32,5.5340001583099365,5.0,17.235547042389435
-Gemelo (voraz),2,115,Roma-Dinamarca,260,Av. Juárez-Balderas,9,22,24,0,20,2.0360000133514404,28.235888835608097,40.41682666368828
-Gemelo (voraz),3,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,6,12,14,0,21,1.8820000290870667,50.026560669709895,59.48733006423738
+Regla umbral 90/10,1,115,Roma-Dinamarca,041,Reforma - Av. de la República,11,23,24,0,32,,5.0,16.000341793218663
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,29,31,1,21,,24.1218773062284,35.756597073352644
+Regla umbral 85/15,1,115,Roma-Dinamarca,041,Reforma - Av. de la República,11,23,24,0,32,,5.0,16.000341793218663
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,29,31,1,21,,24.1218773062284,35.756597073352644
+Regla umbral 85/15,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,27,30,1,19,,46.6115812211202,59.89875327861159
+Regla umbral 80/20,1,115,Roma-Dinamarca,041,Reforma - Av. de la República,11,23,24,0,32,,5.0,16.000341793218663
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,29,31,1,21,,24.1218773062284,35.756597073352644
+Regla umbral 80/20,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,27,30,1,19,,46.6115812211202,59.89875327861159
+Regla umbral 75/25,1,115,Roma-Dinamarca,041,Reforma - Av. de la República,11,23,24,0,32,,5.0,16.000341793218663
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,29,31,1,21,,24.1218773062284,35.756597073352644
+Regla umbral 75/25,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,27,30,1,19,,46.6115812211202,59.89875327861159
+Regla umbral 70/30,1,115,Roma-Dinamarca,041,Reforma - Av. de la República,11,23,24,0,32,,5.0,16.000341793218663
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,29,31,1,21,,24.1218773062284,35.756597073352644
+Regla umbral 70/30,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,27,30,1,19,,46.6115812211202,59.89875327861159
+Gemelo (voraz),1,115,Roma-Dinamarca,041,Reforma - Av. de la República,12,23,24,0,32,3.2330000400543213,5.0,16.000341793218663
+Gemelo (voraz),2,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,27,30,1,16,2.6269999742507935,28.235888835608097,36.34526077006602
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,7,29,31,1,19,1.5800000429153442,47.27766719505284,55.22884469279427
