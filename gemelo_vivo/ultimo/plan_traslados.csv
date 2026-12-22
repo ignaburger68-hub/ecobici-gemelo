@@ -1,17 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,0,32,,5.0,16.468925765082084
-Regla umbral 90/10,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,21,23,1,28,,25.600151340279968,35.56137162272439
-Regla umbral 85/15,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,0,32,,5.0,16.468925765082084
-Regla umbral 85/15,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,21,23,1,28,,25.600151340279968,35.56137162272439
-Regla umbral 80/20,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,0,32,,5.0,16.468925765082084
-Regla umbral 80/20,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,21,23,1,28,,25.600151340279968,35.56137162272439
-Regla umbral 80/20,3,026,Reforma - Versalles,003,Reforma - Insurgentes,4,11,13,2,29,,43.393879193945395,50.409472589394724
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,0,32,,5.0,16.468925765082084
-Regla umbral 75/25,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,21,23,1,28,,25.600151340279968,35.56137162272439
-Regla umbral 75/25,3,026,Reforma - Versalles,003,Reforma - Insurgentes,4,11,13,2,29,,43.393879193945395,50.409472589394724
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,0,32,,5.0,16.468925765082084
-Regla umbral 70/30,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,21,23,1,28,,25.600151340279968,35.56137162272439
-Regla umbral 70/30,3,026,Reforma - Versalles,003,Reforma - Insurgentes,4,11,13,2,29,,43.393879193945395,50.409472589394724
-Gemelo (voraz),1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,7,13,14,0,32,3.6709999442100525,5.0,16.468925765082084
-Gemelo (voraz),2,026,Reforma - Versalles,008,Reforma - General Prim,5,11,13,3,15,1.966999888420105,24.49788857369847,31.3859196923751
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,003,Reforma - Insurgentes,13,29,36,2,29,1.690999984741211,38.947177357988316,46.5475576374996
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,10,33,35,0,21,,5.0,15.550148292306528
+Regla umbral 90/10,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,20,22,1,28,,25.920569937950468,35.88179022039488
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,10,33,35,0,21,,5.0,15.550148292306528
+Regla umbral 85/15,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,20,22,1,28,,25.920569937950468,35.88179022039488
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,10,33,35,0,21,,5.0,15.550148292306528
+Regla umbral 80/20,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,20,22,1,28,,25.920569937950468,35.88179022039488
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,10,33,35,0,21,,5.0,15.550148292306528
+Regla umbral 75/25,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,20,22,1,28,,25.920569937950468,35.88179022039488
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,9,24,30,1,25,,47.26194045131599,57.626731275751666
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,10,33,35,0,21,,5.0,15.550148292306528
+Regla umbral 70/30,2,114,Lucerna-Abraham González,263,Sadi Carnot - Gómez Farias,9,20,22,1,28,,25.920569937950468,35.88179022039488
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,9,24,30,1,25,,47.26194045131599,57.626731275751666
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,14,33,35,0,21,6.198999881744385,5.0,15.550148292306528
+Gemelo (voraz),2,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,20,22,2,32,2.448000058531761,25.920569937950468,35.05179551314835
+Gemelo (voraz),3,119,Turín-Abraham González,010,Reforma - Ramírez,10,21,28,3,23,2.2910001650452614,45.7901135991463,54.60323161744682
