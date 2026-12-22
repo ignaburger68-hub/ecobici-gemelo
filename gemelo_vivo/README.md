@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 22/12/2026 09:34 (hora de Ciudad de México).
+Página actualizada automáticamente el 22/12/2026 09:48 (hora de Ciudad de México).
 
-## Último pronóstico: 22/12 09:33 a 10:33
+## Último pronóstico: 22/12 09:48 a 10:48
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **19.1 °C** · sin lluvia · viento 6 km/h · día hábil
 
-El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.90** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 086 Sullivan-Insurgentes | 0 / 16 | 0.99 | 0.00 | 0-3 |
+| 113 General Prim-Versalles | 14 / 14 | 0.00 | 0.99 | 11-14 |
 | 012 Río Lerma - Villalongín | 0 / 15 | 0.98 | 0.00 | 0-4 |
-| 113 General Prim-Versalles | 13 / 14 | 0.00 | 0.83 | 11-14 |
-| 041 Reforma - Av. de la Repúblic | 2 / 32 | 0.80 | 0.00 | 0-3 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 21 | 0.69 | 0.00 | 0-5 |
-| 117 Londres-Nápoles | 27 / 30 | 0.00 | 0.59 | 24-30 |
-| 116 Londres-Roma | 20 / 23 | 0.00 | 0.47 | 16-23 |
-| 112 Av. Morelos-Abraham González | 4 / 22 | 0.45 | 0.00 | 0-6 |
-| 118 Liverpool-Dinamarca | 17 / 19 | 0.00 | 0.43 | 13-19 |
-| 260 Av. Juárez-Balderas | 3 / 20 | 0.42 | 0.00 | 0-6 |
+| 041 Reforma - Av. de la Repúblic | 1 / 32 | 0.91 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 2 / 16 | 0.83 | 0.00 | 0-4 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 21 | 0.82 | 0.00 | 0-4 |
+| 116 Londres-Roma | 22 / 23 | 0.00 | 0.80 | 18-23 |
+| 555 Ribera de San Cosme - Insurg | 1 / 31 | 0.79 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 7 / 9 | 0.01 | 0.63 | 4-9 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 31 | 0.00 | 0.48 | 26-31 |
+| 117 Londres-Nápoles | 27 / 30 | 0.00 | 0.43 | 24-30 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 113 (13/14) a 086 (0/16)
-2. Llevar **15 bicis** de 117 (27/30) a 041 (2/32)
-3. Llevar **8 bicis** de 116 (20/23) a 012 (0/15)
+1. Llevar **10 bicis** de 113 (14/14) a 041 (1/32)
+2. Llevar **10 bicis** de 116 (22/23) a 086 (2/16)
+3. Llevar **14 bicis** de 117 (27/30) a 555 (1/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2511 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2512 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |

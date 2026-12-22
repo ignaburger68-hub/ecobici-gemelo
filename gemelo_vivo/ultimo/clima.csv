@@ -3,4 +3,4 @@ hora,tipo_dia,fuente,temperatura_c,temp_dif_c,precipitacion_mm,viento_kmh,variab
 2026-12-22 10:00,hábil,pronosticado,19.15,2.848,0.0,5.85,lluvia previa,seco antes,0.99,1.001
 2026-12-22 10:00,hábil,pronosticado,19.15,2.848,0.0,5.85,temperatura,más cálido (1 a 3 °C),1.019,1.036
 2026-12-22 10:00,hábil,pronosticado,19.15,2.848,0.0,5.85,viento,5-10 km/h,0.872,0.905
-2026-12-22 10:00,hábil,pronosticado,19.15,2.848,0.0,5.85,efecto total en la hora,,0.927,0.961
+2026-12-22 10:00,hábil,pronosticado,19.15,2.848,0.0,5.85,efecto total en la hora,,0.898,0.941
