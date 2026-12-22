@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,9,30,30,0,19,,22.724773212248557,35.341383108731264
-Regla umbral 90/10,3,029,Reforma - Bucareli,008,Reforma - General Prim,7,31,32,1,16,,46.53412432007252,56.3201965827228
+Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
+Regla umbral 90/10,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
 Regla umbral 85/15,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,9,30,30,0,19,,22.724773212248557,35.341383108731264
-Regla umbral 85/15,3,029,Reforma - Bucareli,008,Reforma - General Prim,7,31,32,1,16,,46.53412432007252,56.3201965827228
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
+Regla umbral 85/15,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
 Regla umbral 80/20,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,9,30,30,0,19,,22.724773212248557,35.341383108731264
-Regla umbral 80/20,3,029,Reforma - Bucareli,008,Reforma - General Prim,7,31,32,1,16,,46.53412432007252,56.3201965827228
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
+Regla umbral 80/20,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
 Regla umbral 75/25,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,9,30,30,0,19,,22.724773212248557,35.341383108731264
-Regla umbral 75/25,3,029,Reforma - Bucareli,008,Reforma - General Prim,7,31,32,1,16,,46.53412432007252,56.3201965827228
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
+Regla umbral 75/25,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
 Regla umbral 70/30,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,16,16,0,25,,5.0,11.478403287846778
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,9,30,30,0,19,,22.724773212248557,35.341383108731264
-Regla umbral 70/30,3,029,Reforma - Bucareli,008,Reforma - General Prim,7,31,32,1,16,,46.53412432007252,56.3201965827228
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,20,30,30,0,25,8.26799988746643,5.0,16.24636992440178
-Gemelo (voraz),2,086,Sullivan-Insurgentes,118,Liverpool-Dinamarca,10,16,16,0,19,4.2530001401901245,22.724773212248557,30.840083133037947
-Gemelo (voraz),3,041,Reforma - Av. de la República,026,Reforma - Versalles,9,29,31,2,14,3.195000171661377,42.22738982842195,50.25635263703833
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,29,29,0,19,,22.798064040836042,34.99845009129712
+Regla umbral 70/30,3,029,Reforma - Bucareli,012,Río Lerma - Villalongín,6,31,32,1,14,,46.19119130263838,57.59854552175591
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,19,27,30,0,25,4.462000012397766,5.0,16.24636992440178
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,10,29,29,0,19,3.4520000219345093,27.566030677391044,39.766416727852125
+Gemelo (voraz),3,086,Sullivan-Insurgentes,012,Río Lerma - Villalongín,8,16,16,1,14,2.890999972820282,47.88172664864152,54.22202761634744
