@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 22/12/2026 14:35 (hora de Ciudad de México).
+Página actualizada automáticamente el 22/12/2026 14:49 (hora de Ciudad de México).
 
-## Último pronóstico: 22/12 14:35 a 15:35
+## Último pronóstico: 22/12 14:49 a 15:49
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **25.0 °C** · sin lluvia · viento 9 km/h · día hábil
 
-El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.87** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.85** y las **devoluciones por 0.90** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.87** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 256 Gómez Farías-Sadi Carnot | 0 / 21 | 0.99 | 0.00 | 0-4 |
-| 041 Reforma - Av. de la Repúblic | 2 / 32 | 0.75 | 0.00 | 0-6 |
-| 259 Tómas Alva Edison-Ponciano A | 1 / 25 | 0.74 | 0.00 | 0-5 |
-| 031 Hamburgo - Insurgentes | 33 / 35 | 0.00 | 0.72 | 28-35 |
-| 010 Reforma - Ramírez | 3 / 23 | 0.70 | 0.00 | 0-5 |
-| 263 Sadi Carnot - Gómez Farias | 1 / 28 | 0.66 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 2 / 16 | 0.57 | 0.01 | 0-9 |
-| 048 Independencia - Azueta | 7 / 9 | 0.07 | 0.55 | 2-9 |
-| 003 Reforma - Insurgentes | 3 / 30 | 0.45 | 0.00 | 0-7 |
-| 008 Reforma - General Prim | 5 / 15 | 0.42 | 0.00 | 0-6 |
+| 010 Reforma - Ramírez | 0 / 22 | 0.99 | 0.00 | 0-4 |
+| 259 Tómas Alva Edison-Ponciano A | 0 / 26 | 0.98 | 0.00 | 0-6 |
+| 048 Independencia - Azueta | 8 / 9 | 0.06 | 0.87 | 2-9 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 21 | 0.84 | 0.00 | 0-6 |
+| 003 Reforma - Insurgentes | 1 / 30 | 0.73 | 0.00 | 0-6 |
+| 041 Reforma - Av. de la Repúblic | 2 / 32 | 0.72 | 0.00 | 0-7 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 28 | 0.62 | 0.00 | 0-4 |
+| 031 Hamburgo - Insurgentes | 32 / 36 | 0.00 | 0.56 | 28-36 |
+| 113 General Prim-Versalles | 3 / 13 | 0.49 | 0.00 | 0-7 |
+| 114 Lucerna-Abraham González | 21 / 22 | 0.00 | 0.42 | 13-21 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 031 (33/35) a 256 (0/21)
-2. Llevar **9 bicis** de 114 (20/22) a 041 (2/32)
-3. Llevar **10 bicis** de 119 (21/28) a 010 (3/23)
+1. Llevar **14 bicis** de 031 (32/36) a 010 (0/22)
+2. Llevar **5 bicis** de 048 (8/9) a 256 (1/21)
+3. Llevar **11 bicis** de 119 (22/27) a 041 (2/32)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2532 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2533 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
