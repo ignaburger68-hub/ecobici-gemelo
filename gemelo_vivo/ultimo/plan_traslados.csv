@@ -1,17 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
-Regla umbral 85/15,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,26,30,0,23,,20.696865975777094,31.56654814429281
-Regla umbral 85/15,3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,7,25,29,0,14,,37.72198074569177,45.26657350199622
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
-Regla umbral 80/20,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,26,30,0,23,,20.696865975777094,31.56654814429281
-Regla umbral 80/20,3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,7,25,29,0,14,,37.72198074569177,45.26657350199622
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
-Regla umbral 75/25,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,26,30,0,23,,20.696865975777094,31.56654814429281
-Regla umbral 75/25,3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,7,25,29,0,14,,37.72198074569177,45.26657350199622
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,008,Reforma - General Prim,6,14,15,0,16,,5.0,10.910793713126813
-Regla umbral 70/30,2,029,Reforma - Bucareli,115,Roma-Dinamarca,11,26,30,0,23,,20.696865975777094,31.56654814429281
-Regla umbral 70/30,3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,7,25,29,0,14,,37.72198074569177,45.26657350199622
-Gemelo (voraz),1,029,Reforma - Bucareli,115,Roma-Dinamarca,17,26,30,0,23,6.367999792098999,5.0,15.869682168515716
-Gemelo (voraz),2,086,Sullivan-Insurgentes,117,Londres-Nápoles,7,14,15,1,30,4.047999978065491,22.348085456362494,30.45745739082042
-Gemelo (voraz),3,041,Reforma - Av. de la República,010,Reforma - Ramírez,13,26,31,3,25,2.7400000765919685,42.69300443320985,50.56431100467046
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,17,17,1,25,,5.0,11.478403287846778
+Regla umbral 90/10,2,029,Reforma - Bucareli,008,Reforma - General Prim,7,30,33,1,17,,22.348085456362494,32.13415771901278
+Regla umbral 90/10,3,003,Reforma - Insurgentes,117,Londres-Nápoles,12,28,31,2,31,,37.438987220796214,45.18943712362274
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,17,17,1,25,,5.0,11.478403287846778
+Regla umbral 85/15,2,029,Reforma - Bucareli,008,Reforma - General Prim,7,30,33,1,17,,22.348085456362494,32.13415771901278
+Regla umbral 85/15,3,003,Reforma - Insurgentes,117,Londres-Nápoles,12,28,31,2,31,,37.438987220796214,45.18943712362274
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,17,17,1,25,,5.0,11.478403287846778
+Regla umbral 80/20,2,029,Reforma - Bucareli,008,Reforma - General Prim,7,30,33,1,17,,22.348085456362494,32.13415771901278
+Regla umbral 80/20,3,003,Reforma - Insurgentes,117,Londres-Nápoles,12,28,31,2,31,,37.438987220796214,45.18943712362274
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,17,17,1,25,,5.0,11.478403287846778
+Regla umbral 75/25,2,029,Reforma - Bucareli,008,Reforma - General Prim,7,30,33,1,17,,22.348085456362494,32.13415771901278
+Regla umbral 75/25,3,003,Reforma - Insurgentes,117,Londres-Nápoles,12,28,31,2,31,,37.438987220796214,45.18943712362274
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,8,17,17,1,25,,5.0,11.478403287846778
+Regla umbral 70/30,2,029,Reforma - Bucareli,008,Reforma - General Prim,7,30,33,1,17,,22.348085456362494,32.13415771901278
+Regla umbral 70/30,3,003,Reforma - Insurgentes,117,Londres-Nápoles,12,28,31,2,31,,37.438987220796214,45.18943712362274
+Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,9,17,17,1,25,5.72100031375885,5.0,11.478403287846778
+Gemelo (voraz),2,029,Reforma - Bucareli,117,Londres-Nápoles,15,30,33,2,31,3.963000178337097,22.348085456362494,34.414392049394976
+Gemelo (voraz),3,041,Reforma - Av. de la República,010,Reforma - Ramírez,12,26,30,4,27,2.186999946832657,46.64993909178441,54.52124566324502
