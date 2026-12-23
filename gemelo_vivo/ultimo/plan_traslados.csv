@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,31,31,0,17,,5.0,17.200386050461077
-Regla umbral 90/10,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,8,25,26,2,21,,28.496516545777144,35.90238938557735
-Regla umbral 85/15,1,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,31,31,0,17,,5.0,17.200386050461077
-Regla umbral 85/15,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,8,25,26,2,21,,28.496516545777144,35.90238938557735
-Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,8,31,33,3,22,,44.86522280754294,56.50402568006893
-Regla umbral 80/20,1,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,31,31,0,17,,5.0,17.200386050461077
-Regla umbral 80/20,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,8,25,26,2,21,,28.496516545777144,35.90238938557735
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,8,31,33,3,22,,44.86522280754294,56.50402568006893
-Regla umbral 75/25,1,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,31,31,0,17,,5.0,17.200386050461077
-Regla umbral 75/25,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,8,25,26,2,21,,28.496516545777144,35.90238938557735
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,8,31,33,3,22,,44.86522280754294,56.50402568006893
-Regla umbral 70/30,1,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,8,31,31,0,17,,5.0,17.200386050461077
-Regla umbral 70/30,2,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,8,25,26,2,21,,28.496516545777144,35.90238938557735
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,8,31,33,3,22,,44.86522280754294,56.50402568006893
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,12,31,33,0,17,7.2779998779296875,5.0,17.616609896482704
-Gemelo (voraz),2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,10,15,17,2,21,4.915999889373779,25.731919817272093,33.0370375176888
-Gemelo (voraz),3,048,Independencia - Azueta,085,Rosas Moreno - Sullivan,5,7,8,2,12,2.6840001046657562,42.662018961432196,56.26510692566587
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,22,,5.0,12.305117700416709
+Regla umbral 90/10,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,21.930099144160103,34.22441454397597
+Regla umbral 90/10,3,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,9,36,36,2,22,,40.98978465248658,50.194694339207544
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,22,,5.0,12.305117700416709
+Regla umbral 85/15,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,21.930099144160103,34.22441454397597
+Regla umbral 85/15,3,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,9,36,36,2,22,,40.98978465248658,50.194694339207544
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,22,,5.0,12.305117700416709
+Regla umbral 80/20,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,21.930099144160103,34.22441454397597
+Regla umbral 80/20,3,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,9,36,36,2,22,,40.98978465248658,50.194694339207544
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,22,,5.0,12.305117700416709
+Regla umbral 75/25,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,21.930099144160103,34.22441454397597
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,9,36,36,2,22,,40.98978465248658,50.194694339207544
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,22,,5.0,12.305117700416709
+Regla umbral 70/30,2,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,9,0,17,,21.930099144160103,34.22441454397597
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,9,36,36,2,22,,40.98978465248658,50.194694339207544
+Gemelo (voraz),1,086,Sullivan-Insurgentes,118,Liverpool-Dinamarca,13,17,17,0,17,8.909000158309937,5.0,13.11530992078939
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,14,36,36,0,22,6.214000225067139,19.880680029299995,29.487588235993222
+Gemelo (voraz),3,048,Independencia - Azueta,114,Lucerna-Abraham González,7,9,9,2,22,3.5530000925064087,39.112569679736616,48.78267527926576
