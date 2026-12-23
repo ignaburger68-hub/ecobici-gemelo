@@ -1,13 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,34,34,0,24,,5.0,14.330284091102257
-Regla umbral 85/15,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,34,34,0,24,,5.0,14.330284091102257
-Regla umbral 80/20,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,34,34,0,24,,5.0,14.330284091102257
-Regla umbral 75/25,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,34,34,0,24,,5.0,14.330284091102257
-Regla umbral 75/25,2,119,Turín-Abraham González,118,Liverpool-Dinamarca,8,23,29,0,19,,22.15350081923936,28.518361885102557
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,5,16,21,1,17,,40.855654397532184,51.97574968587294
-Regla umbral 70/30,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,34,34,0,24,,5.0,14.330284091102257
-Regla umbral 70/30,2,119,Turín-Abraham González,118,Liverpool-Dinamarca,8,23,29,0,19,,22.15350081923936,28.518361885102557
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,5,16,21,1,17,,40.855654397532184,51.97574968587294
-Gemelo (voraz),1,255,José Rosas Moreno-Guillermo Prieto,555,Ribera de San Cosme - Insurgentes Centro,11,34,34,16,31,2.3980000019073486,5.0,13.584469559008408
-Gemelo (voraz),2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,23,29,6,17,1.2290000705979764,26.317137260614466,35.106975702333585
-Gemelo (voraz),3,255,José Rosas Moreno-Guillermo Prieto,118,Liverpool-Dinamarca,5,34,34,0,19,1.062000036239624,43.160321927985656,54.26521527194607
+Regla umbral 90/10,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,33,34,0,24,,5.0,14.330284091102257
+Regla umbral 85/15,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,33,34,0,24,,5.0,14.330284091102257
+Regla umbral 80/20,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,33,34,0,24,,5.0,14.330284091102257
+Regla umbral 80/20,2,119,Turín-Abraham González,118,Liverpool-Dinamarca,9,23,28,0,19,,22.15350081923936,28.518361885102557
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,2,17,,40.855654397532184,51.97574968587294
+Regla umbral 75/25,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,33,34,0,24,,5.0,14.330284091102257
+Regla umbral 75/25,2,119,Turín-Abraham González,118,Liverpool-Dinamarca,9,23,28,0,19,,22.15350081923936,28.518361885102557
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,2,17,,40.855654397532184,51.97574968587294
+Regla umbral 70/30,1,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,12,33,34,0,24,,5.0,14.330284091102257
+Regla umbral 70/30,2,119,Turín-Abraham González,118,Liverpool-Dinamarca,9,23,28,0,19,,22.15350081923936,28.518361885102557
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,2,17,,40.855654397532184,51.97574968587294
+Gemelo (voraz),1,255,José Rosas Moreno-Guillermo Prieto,555,Ribera de San Cosme - Insurgentes Centro,16,33,34,12,31,4.890999913215637,5.0,13.584469559008408
+Gemelo (voraz),2,119,Turín-Abraham González,086,Sullivan-Insurgentes,7,23,28,5,16,1.5080000162124634,26.317137260614466,35.106975702333585
+Gemelo (voraz),3,003,Reforma - Insurgentes,012,Río Lerma - Villalongín,6,20,29,3,12,1.4920000513084233,40.71417660700633,47.45980728683283
