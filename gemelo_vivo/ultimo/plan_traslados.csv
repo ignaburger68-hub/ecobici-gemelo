@@ -1,14 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,33,,5.0,13.946992603070793
-Regla umbral 85/15,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,33,,5.0,13.946992603070793
-Regla umbral 80/20,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,33,,5.0,13.946992603070793
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,17,17,6,32,,26.6930863022215,33.07479909491349
-Regla umbral 75/25,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,33,,5.0,13.946992603070793
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,17,17,6,32,,26.6930863022215,33.07479909491349
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,098,Emilio Dondé-Av. Balderas,8,32,32,6,29,,42.301781231268485,54.378184477055086
-Regla umbral 70/30,1,008,Reforma - General Prim,255,José Rosas Moreno-Guillermo Prieto,7,14,14,1,33,,5.0,13.946992603070793
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,17,17,6,32,,26.6930863022215,33.07479909491349
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,098,Emilio Dondé-Av. Balderas,8,32,32,6,29,,42.301781231268485,54.378184477055086
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,20,32,32,1,33,19.175999641418457,5.0,13.584469559008408
-Gemelo (voraz),2,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,16,17,17,13,55,10.942000389099121,26.330563258159113,36.057010119818436
-Gemelo (voraz),3,029,Reforma - Bucareli,115,Roma-Dinamarca,12,27,31,5,20,9.373999834060669,45.493484027351656,56.36316619586737
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
+Regla umbral 85/15,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,9,3,30,,28.845842117436042,36.070408664976
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,6,17,17,2,16,,42.452121457667985,54.78941397009761
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
+Regla umbral 80/20,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,9,3,30,,28.845842117436042,36.070408664976
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,6,17,17,2,16,,42.452121457667985,54.78941397009761
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
+Regla umbral 75/25,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,9,3,30,,28.845842117436042,36.070408664976
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,6,17,17,2,16,,42.452121457667985,54.78941397009761
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
+Regla umbral 70/30,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,9,3,30,,28.845842117436042,36.070408664976
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,6,17,17,2,16,,42.452121457667985,54.78941397009761
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,20,31,32,2,33,17.306999444961548,5.0,13.584469559008408
+Gemelo (voraz),2,029,Reforma - Bucareli,107-108,Tolsa-Balderas,20,29,31,15,53,13.594000443816185,25.01557784078768,34.4520517483209
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,098,Emilio Dondé-Av. Balderas,18,24,28,5,29,10.855000078678131,45.40966782632223,55.13438822671212
