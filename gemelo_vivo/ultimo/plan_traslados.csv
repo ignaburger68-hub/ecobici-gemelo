@@ -1,9 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,33,34,0,17,,5.0,13.053346225652067
-Regla umbral 85/15,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,33,34,0,17,,5.0,13.053346225652067
-Regla umbral 80/20,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,33,34,0,17,,5.0,13.053346225652067
-Regla umbral 75/25,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,33,34,0,17,,5.0,13.053346225652067
-Regla umbral 70/30,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,33,34,0,17,,5.0,13.053346225652067
-Gemelo (voraz),1,255,José Rosas Moreno-Guillermo Prieto,555,Ribera de San Cosme - Insurgentes Centro,20,33,34,2,32,7.767000317573547,5.0,13.584469559008408
-Gemelo (voraz),2,003,Reforma - Insurgentes,086,Sullivan-Insurgentes,10,18,28,0,17,4.839999940246344,23.71569466047026,29.322895565143003
-Gemelo (voraz),3,119,Turín-Abraham González,256,Gómez Farías-Sadi Carnot,10,19,29,5,22,2.822999879717827,38.11273400686213,49.23860255735731
+Regla umbral 75/25,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,28,35,0,17,,5.0,13.053346225652067
+Regla umbral 70/30,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,28,35,0,17,,5.0,13.053346225652067
+Regla umbral 70/30,2,113,General Prim-Versalles,115,Roma-Dinamarca,3,11,15,2,24,,20.94491284237196,28.809795097163992
+Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,9,11,15,0,17,7.016999959945679,5.0,12.891566616719892
+Gemelo (voraz),2,255,José Rosas Moreno-Guillermo Prieto,256,Gómez Farías-Sadi Carnot,16,28,35,3,22,5.272000219672918,20.94491284237196,27.85278505795597
+Gemelo (voraz),3,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,12,21,33,9,32,3.37299981713295,37.42963244252995,44.64247197001476
