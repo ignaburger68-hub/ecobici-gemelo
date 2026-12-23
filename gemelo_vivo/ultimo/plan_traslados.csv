@@ -1,7 +1,10 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,28,35,0,17,,5.0,13.053346225652067
-Regla umbral 70/30,1,255,José Rosas Moreno-Guillermo Prieto,086,Sullivan-Insurgentes,8,28,35,0,17,,5.0,13.053346225652067
-Regla umbral 70/30,2,113,General Prim-Versalles,115,Roma-Dinamarca,3,11,15,2,24,,20.94491284237196,28.809795097163992
-Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,9,11,15,0,17,7.016999959945679,5.0,12.891566616719892
-Gemelo (voraz),2,255,José Rosas Moreno-Guillermo Prieto,256,Gómez Farías-Sadi Carnot,16,28,35,3,22,5.272000219672918,20.94491284237196,27.85278505795597
-Gemelo (voraz),3,029,Reforma - Bucareli,270,De la República-Ponciano Arriaga,12,21,33,9,32,3.37299981713295,37.42963244252995,44.64247197001476
+Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,086,Sullivan-Insurgentes,4,12,15,1,17,,5.0,11.976070619689887
+Regla umbral 75/25,2,029,Reforma - Bucareli,041,Reforma - Av. de la República,9,26,33,5,32,,22.061907634534297,27.337398611945844
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,8,27,35,4,25,,38.70855776855506,48.03884185965732
+Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,086,Sullivan-Insurgentes,4,12,15,1,17,,5.0,11.976070619689887
+Regla umbral 70/30,2,029,Reforma - Bucareli,041,Reforma - Av. de la República,9,26,33,5,32,,22.061907634534297,27.337398611945844
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,115,Roma-Dinamarca,8,27,35,4,25,,38.70855776855506,48.03884185965732
+Gemelo (voraz),1,117,Londres-Nápoles,086,Sullivan-Insurgentes,11,17,31,1,17,4.836000055074692,5.0,13.109371934457926
+Gemelo (voraz),2,255,José Rosas Moreno-Guillermo Prieto,270,De la República-Ponciano Arriaga,15,27,35,7,33,4.259999714791775,21.162718160109993,30.527965896735306
+Gemelo (voraz),3,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,12,26,33,4,23,2.723999969661236,37.74080542422012,47.3176528087941
