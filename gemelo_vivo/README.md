@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 23/12/2026 06:30 (hora de Ciudad de México).
+Página actualizada automáticamente el 23/12/2026 06:45 (hora de Ciudad de México).
 
-## Último pronóstico: 23/12 06:30 a 07:30
+## Último pronóstico: 23/12 06:45 a 07:45
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 23/12/2026 06:30 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**11.3 °C** · sin lluvia · viento 3 km/h · día hábil
+**11.1 °C** · sin lluvia · viento 3 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 116 Londres-Roma | 0 / 21 | 1.00 | 0.00 | 0-5 |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.97 | 0.00 | 1-7 |
-| 008 Reforma - General Prim | 1 / 17 | 0.59 | 0.00 | 0-4 |
-| 255 José Rosas Moreno-Guillermo  | 33 / 34 | 0.00 | 0.51 | 28-34 |
-| 260 Av. Juárez-Balderas | 19 / 21 | 0.00 | 0.23 | 12-20 |
-| 086 Sullivan-Insurgentes | 14 / 17 | 0.01 | 0.18 | 6-16 |
-| 115 Roma-Dinamarca | 2 / 24 | 0.16 | 0.00 | 1-8 |
-| 085 Rosas Moreno - Sullivan | 9 / 13 | 0.01 | 0.14 | 5-12 |
-| 012 Río Lerma - Villalongín | 4 / 12 | 0.09 | 0.02 | 2-8 |
-| 041 Reforma - Av. de la Repúblic | 6 / 32 | 0.09 | 0.00 | 2-10 |
+| 008 Reforma - General Prim | 0 / 17 | 0.98 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.96 | 0.00 | 1-8 |
+| 116 Londres-Roma | 1 / 21 | 0.63 | 0.00 | 0-5 |
+| 255 José Rosas Moreno-Guillermo  | 33 / 34 | 0.00 | 0.44 | 26-33 |
+| 555 Ribera de San Cosme - Insurg | 17 / 29 | 0.33 | 0.00 | 0-12 |
+| 112 Av. Morelos-Abraham González | 3 / 22 | 0.27 | 0.00 | 0-6 |
+| 115 Roma-Dinamarca | 2 / 24 | 0.24 | 0.00 | 1-8 |
+| 041 Reforma - Av. de la Repúblic | 7 / 32 | 0.21 | 0.00 | 0-8 |
+| 085 Rosas Moreno - Sullivan | 10 / 13 | 0.03 | 0.20 | 4-12 |
+| 086 Sullivan-Insurgentes | 10 / 17 | 0.19 | 0.01 | 0-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 255 (33/34) a 116 (0/21)
-2. Llevar **5 bicis** de 260 (19/21) a 118 (0/19)
-3. Llevar **3 bicis** de 086 (14/17) a 008 (1/17)
+1. Llevar **9 bicis** de 255 (33/34) a 555 (17/29)
+2. Llevar **7 bicis** de 119 (24/29) a 008 (0/17)
+3. Llevar **8 bicis** de 255 (33/34) a 116 (1/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
