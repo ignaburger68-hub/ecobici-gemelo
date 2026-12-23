@@ -1,17 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,13,28,30,1,32,,5.0,16.563019873060178
-Regla umbral 90/10,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,1,26,,25.86898138735193,35.777261550966976
-Regla umbral 85/15,1,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,13,28,30,1,32,,5.0,16.563019873060178
-Regla umbral 85/15,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,1,26,,25.86898138735193,35.777261550966976
-Regla umbral 80/20,1,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,13,28,30,1,32,,5.0,16.563019873060178
-Regla umbral 80/20,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,1,26,,25.86898138735193,35.777261550966976
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,6,16,19,1,17,,47.07339204628304,55.18870196707243
-Regla umbral 75/25,1,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,13,28,30,1,32,,5.0,16.563019873060178
-Regla umbral 75/25,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,1,26,,25.86898138735193,35.777261550966976
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,6,16,19,1,17,,47.07339204628304,55.18870196707243
-Regla umbral 70/30,1,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,13,28,30,1,32,,5.0,16.563019873060178
-Regla umbral 70/30,2,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,4,10,11,1,26,,25.86898138735193,35.777261550966976
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,6,16,19,1,17,,47.07339204628304,55.18870196707243
-Gemelo (voraz),1,117,Londres-Nápoles,086,Sullivan-Insurgentes,11,28,30,1,17,5.934000015258789,5.0,13.109371934457926
-Gemelo (voraz),2,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,7,10,11,1,32,3.934999942779541,25.00435235896746,34.31031387325921
-Gemelo (voraz),3,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,6,12,15,1,26,1.6940000653266907,44.318354774543806,54.232473702620915
+Regla umbral 90/10,1,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,29,30,0,17,,5.0,13.109371934457926
+Regla umbral 90/10,2,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,14,15,0,21,,21.000938551177818,30.610672557199425
+Regla umbral 90/10,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,10,11,1,32,,36.72247428237734,46.02843579666909
+Regla umbral 85/15,1,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,29,30,0,17,,5.0,13.109371934457926
+Regla umbral 85/15,2,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,14,15,0,21,,21.000938551177818,30.610672557199425
+Regla umbral 85/15,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,10,11,1,32,,36.72247428237734,46.02843579666909
+Regla umbral 80/20,1,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,29,30,0,17,,5.0,13.109371934457926
+Regla umbral 80/20,2,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,14,15,0,21,,21.000938551177818,30.610672557199425
+Regla umbral 80/20,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,10,11,1,32,,36.72247428237734,46.02843579666909
+Regla umbral 75/25,1,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,29,30,0,17,,5.0,13.109371934457926
+Regla umbral 75/25,2,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,14,15,0,21,,21.000938551177818,30.610672557199425
+Regla umbral 75/25,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,10,11,1,32,,36.72247428237734,46.02843579666909
+Regla umbral 70/30,1,117,Londres-Nápoles,086,Sullivan-Insurgentes,8,29,30,0,17,,5.0,13.109371934457926
+Regla umbral 70/30,2,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,14,15,0,21,,21.000938551177818,30.610672557199425
+Regla umbral 70/30,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,4,10,11,1,32,,36.72247428237734,46.02843579666909
+Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,10,14,15,0,17,5.953999996185303,5.0,12.891566616719892
+Gemelo (voraz),2,117,Londres-Nápoles,260,Av. Juárez-Balderas,12,29,30,0,21,4.556999921798706,21.000938551177818,34.288110608669214
+Gemelo (voraz),3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,7,10,11,1,32,3.3269999027252197,40.39991233384713,49.705873848138886
