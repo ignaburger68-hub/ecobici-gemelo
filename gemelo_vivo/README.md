@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 23/12/2026 10:21 (hora de Ciudad de México).
+Página actualizada automáticamente el 23/12/2026 10:35 (hora de Ciudad de México).
 
-## Último pronóstico: 23/12 10:21 a 11:21
+## Último pronóstico: 23/12 10:35 a 11:35
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 23/12/2026 10:21 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**19.2 °C** · sin lluvia · viento 6 km/h · día hábil
+**21.2 °C** · sin lluvia · viento 7 km/h · día hábil
 
 El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.87** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 15 / 15 | 0.00 | 0.99 | 12-15 |
-| 041 Reforma - Av. de la Repúblic | 0 / 32 | 0.99 | 0.00 | 0-3 |
-| 259 Tómas Alva Edison-Ponciano A | 0 / 25 | 0.99 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 0 / 21 | 0.99 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.99 | 6-11 |
-| 270 De la República-Ponciano Arr | 1 / 31 | 0.79 | 0.00 | 0-4 |
-| 117 Londres-Nápoles | 28 / 30 | 0.00 | 0.72 | 26-30 |
-| 112 Av. Morelos-Abraham González | 2 / 19 | 0.71 | 0.00 | 0-5 |
-| 118 Liverpool-Dinamarca | 17 / 19 | 0.00 | 0.70 | 15-19 |
-| 263 Sadi Carnot - Gómez Farias | 1 / 28 | 0.66 | 0.00 | 0-3 |
+| 270 De la República-Ponciano Arr | 0 / 31 | 0.99 | 0.00 | 0-3 |
+| 118 Liverpool-Dinamarca | 19 / 19 | 0.00 | 0.99 | 16-19 |
+| 026 Reforma - Versalles | 15 / 15 | 0.00 | 0.99 | 10-15 |
+| 113 General Prim-Versalles | 15 / 15 | 0.00 | 0.97 | 10-15 |
+| 041 Reforma - Av. de la Repúblic | 1 / 32 | 0.86 | 0.00 | 0-3 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 21 | 0.81 | 0.00 | 0-5 |
+| 112 Av. Morelos-Abraham González | 1 / 19 | 0.80 | 0.00 | 0-4 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 28 | 0.72 | 0.00 | 0-2 |
+| 450 Ramos Arizpe- Av México Teno | 1 / 31 | 0.69 | 0.00 | 0-4 |
+| 259 Tómas Alva Edison-Ponciano A | 1 / 26 | 0.68 | 0.00 | 0-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 113 (15/15) a 041 (0/32)
-2. Llevar **6 bicis** de 048 (11/11) a 260 (0/21)
-3. Llevar **15 bicis** de 117 (28/30) a 270 (1/31)
+1. Llevar **13 bicis** de 118 (19/19) a 270 (0/31)
+2. Llevar **8 bicis** de 113 (15/15) a 041 (1/32)
+3. Llevar **8 bicis** de 026 (15/15) a 112 (1/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2586 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2587 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
