@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,1,25,,5.0,14.165569848492977
-Regla umbral 90/10,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,28,30,1,21,,25.9138293348926,36.76881348266015
-Regla umbral 90/10,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,20,22,1,15,,47.139235128304094,56.919486351150894
-Regla umbral 85/15,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,1,25,,5.0,14.165569848492977
-Regla umbral 85/15,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,28,30,1,21,,25.9138293348926,36.76881348266015
-Regla umbral 85/15,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,20,22,1,15,,47.139235128304094,56.919486351150894
-Regla umbral 80/20,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,1,25,,5.0,14.165569848492977
-Regla umbral 80/20,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,28,30,1,21,,25.9138293348926,36.76881348266015
-Regla umbral 80/20,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,20,22,1,15,,47.139235128304094,56.919486351150894
-Regla umbral 75/25,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,1,25,,5.0,14.165569848492977
-Regla umbral 75/25,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,28,30,1,21,,25.9138293348926,36.76881348266015
-Regla umbral 75/25,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,20,22,1,15,,47.139235128304094,56.919486351150894
-Regla umbral 70/30,1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,7,15,15,1,25,,5.0,14.165569848492977
-Regla umbral 70/30,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,9,28,30,1,21,,25.9138293348926,36.76881348266015
-Regla umbral 70/30,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,20,22,1,15,,47.139235128304094,56.919486351150894
-Gemelo (voraz),1,113,General Prim-Versalles,555,Ribera de San Cosme - Insurgentes Centro,10,15,15,4,32,5.04800009727478,5.0,15.772950117080928
-Gemelo (voraz),2,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,11,20,22,1,21,3.7760000228881836,27.411752989606917,37.782174635250854
-Gemelo (voraz),3,048,Independencia - Azueta,003,Reforma - Insurgentes,5,9,11,2,29,2.4450000524520874,49.46070561383075,61.04981269852519
+Regla umbral 90/10,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,15,15,1,23,,5.0,14.460769394527489
+Regla umbral 90/10,2,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,1,15,,24.83119104017143,34.611442263018226
+Regla umbral 90/10,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,29,31,2,29,,42.6324507131016,52.99588246370338
+Regla umbral 85/15,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,15,15,1,23,,5.0,14.460769394527489
+Regla umbral 85/15,2,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,1,15,,24.83119104017143,34.611442263018226
+Regla umbral 85/15,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,29,31,2,29,,42.6324507131016,52.99588246370338
+Regla umbral 80/20,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,15,15,1,23,,5.0,14.460769394527489
+Regla umbral 80/20,2,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,1,15,,24.83119104017143,34.611442263018226
+Regla umbral 80/20,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,29,31,2,29,,42.6324507131016,52.99588246370338
+Regla umbral 75/25,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,15,15,1,23,,5.0,14.460769394527489
+Regla umbral 75/25,2,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,1,15,,24.83119104017143,34.611442263018226
+Regla umbral 75/25,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,29,31,2,29,,42.6324507131016,52.99588246370338
+Regla umbral 70/30,1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,7,15,15,1,23,,5.0,14.460769394527489
+Regla umbral 70/30,2,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,22,22,1,15,,24.83119104017143,34.611442263018226
+Regla umbral 70/30,3,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,29,31,2,29,,42.6324507131016,52.99588246370338
+Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,10,15,15,1,23,6.2809998989105225,5.0,14.460769394527489
+Gemelo (voraz),2,114,Lucerna-Abraham González,555,Ribera de San Cosme - Insurgentes Centro,13,22,22,5,32,4.644000053405762,24.83119104017143,36.46999391269742
+Gemelo (voraz),3,048,Independencia - Azueta,008,Reforma - General Prim,6,10,11,3,16,3.0460000038146973,47.87476785772792,59.29694856568437
