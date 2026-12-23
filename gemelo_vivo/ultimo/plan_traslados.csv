@@ -1,17 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
-Regla umbral 85/15,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
-Regla umbral 85/15,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,9,3,30,,28.845842117436042,36.070408664976
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,6,17,17,2,16,,42.452121457667985,54.78941397009761
-Regla umbral 80/20,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
-Regla umbral 80/20,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,9,3,30,,28.845842117436042,36.070408664976
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,6,17,17,2,16,,42.452121457667985,54.78941397009761
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
-Regla umbral 75/25,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,9,3,30,,28.845842117436042,36.070408664976
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,6,17,17,2,16,,42.452121457667985,54.78941397009761
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,35,35,2,33,,5.0,15.327692732522799
-Regla umbral 70/30,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,9,9,3,30,,28.845842117436042,36.070408664976
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,6,17,17,2,16,,42.452121457667985,54.78941397009761
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,20,31,32,2,33,17.306999444961548,5.0,13.584469559008408
-Gemelo (voraz),2,029,Reforma - Bucareli,107-108,Tolsa-Balderas,20,29,31,15,53,13.594000443816185,25.01557784078768,34.4520517483209
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,098,Emilio Dondé-Av. Balderas,18,24,28,5,29,10.855000078678131,45.40966782632223,55.13438822671212
+Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,28,28,1,33,,5.0,14.365247736625314
+Regla umbral 90/10,2,031,Hamburgo - Insurgentes,118,Liverpool-Dinamarca,7,35,35,1,17,,24.692940469148112,31.45831057765872
+Regla umbral 90/10,3,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,5,33,33,1,13,,44.07492047414143,54.84787059122236
+Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,28,28,1,33,,5.0,14.365247736625314
+Regla umbral 85/15,2,031,Hamburgo - Insurgentes,118,Liverpool-Dinamarca,7,35,35,1,17,,24.692940469148112,31.45831057765872
+Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,5,33,33,1,13,,44.07492047414143,54.84787059122236
+Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,28,28,1,33,,5.0,14.365247736625314
+Regla umbral 80/20,2,031,Hamburgo - Insurgentes,118,Liverpool-Dinamarca,7,35,35,1,17,,24.692940469148112,31.45831057765872
+Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,5,33,33,1,13,,44.07492047414143,54.84787059122236
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,28,28,1,33,,5.0,14.365247736625314
+Regla umbral 75/25,2,031,Hamburgo - Insurgentes,118,Liverpool-Dinamarca,7,35,35,1,17,,24.692940469148112,31.45831057765872
+Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,5,33,33,1,13,,44.07492047414143,54.84787059122236
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,255,José Rosas Moreno-Guillermo Prieto,14,28,28,1,33,,5.0,14.365247736625314
+Regla umbral 70/30,2,031,Hamburgo - Insurgentes,118,Liverpool-Dinamarca,7,35,35,1,17,,24.692940469148112,31.45831057765872
+Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,5,33,33,1,13,,44.07492047414143,54.84787059122236
+Gemelo (voraz),1,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,20,31,32,1,33,16.12000012397766,5.0,16.431108281779274
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,107-108,Tolsa-Balderas,20,33,33,23,54,14.698000431060791,25.01557784078768,38.311293437374786
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,098,Emilio Dondé-Av. Balderas,20,28,28,4,29,13.875999689102173,49.268909515376116,58.99362991576601
