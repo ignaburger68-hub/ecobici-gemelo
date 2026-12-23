@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 23/12/2026 06:02 (hora de Ciudad de México).
+Página actualizada automáticamente el 23/12/2026 06:16 (hora de Ciudad de México).
 
-## Último pronóstico: 23/12 06:02 a 07:02
+## Último pronóstico: 23/12 06:16 a 07:16
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,21 +23,22 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-2 |
-| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.99 | 15-21 |
-| 116 Londres-Roma | 0 / 21 | 0.98 | 0.00 | 0-3 |
+| 116 Londres-Roma | 0 / 21 | 0.99 | 0.00 | 0-4 |
+| 008 Reforma - General Prim | 0 / 17 | 0.99 | 0.00 | 0-3 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-5 |
 | 255 José Rosas Moreno-Guillermo  | 34 / 34 | 0.00 | 0.98 | 30-34 |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.98 | 0.00 | 0-4 |
-| 113 General Prim-Versalles | 1 / 14 | 0.52 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 1 / 14 | 0.17 | 0.00 | 1-6 |
-| 086 Sullivan-Insurgentes | 14 / 17 | 0.00 | 0.16 | 8-16 |
-| 085 Rosas Moreno - Sullivan | 9 / 13 | 0.00 | 0.12 | 7-12 |
-| 115 Roma-Dinamarca | 2 / 25 | 0.08 | 0.00 | 1-6 |
+| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.95 | 15-21 |
+| 113 General Prim-Versalles | 2 / 14 | 0.23 | 0.00 | 1-6 |
+| 085 Rosas Moreno - Sullivan | 9 / 13 | 0.00 | 0.16 | 6-12 |
+| 115 Roma-Dinamarca | 2 / 25 | 0.12 | 0.00 | 1-7 |
+| 048 Independencia - Azueta | 8 / 11 | 0.00 | 0.11 | 5-10 |
+| 112 Av. Morelos-Abraham González | 3 / 22 | 0.06 | 0.00 | 2-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 260 (21/21) a 116 (0/21)
-2. Llevar **6 bicis** de 255 (34/34) a 008 (0/17)
+1. Llevar **9 bicis** de 260 (21/21) a 116 (0/21)
+2. Llevar **7 bicis** de 255 (34/34) a 008 (0/17)
+3. Llevar **4 bicis** de 085 (9/13) a 118 (0/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
