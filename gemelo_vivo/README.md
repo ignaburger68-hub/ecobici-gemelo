@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 22/12/2026 19:22 (hora de Ciudad de México).
+Página actualizada automáticamente el 22/12/2026 19:36 (hora de Ciudad de México).
 
-## Último pronóstico: 22/12 19:22 a 20:22
+## Último pronóstico: 22/12 19:36 a 20:36
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 22/12/2026 19:22 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**18.9 °C** · sin lluvia · viento 3 km/h · día hábil
+**17.4 °C** · sin lluvia · viento 3 km/h · día hábil
 
 El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 0.99 | 26-33 |
-| 270 De la República-Ponciano Arr | 27 / 28 | 0.00 | 0.98 | 24-28 |
-| 450 Ramos Arizpe- Av México Teno | 31 / 31 | 0.00 | 0.98 | 23-31 |
-| 085 Rosas Moreno - Sullivan | 0 / 12 | 0.98 | 0.01 | 0-7 |
-| 260 Av. Juárez-Balderas | 19 / 20 | 0.00 | 0.97 | 16-20 |
-| 048 Independencia - Azueta | 7 / 9 | 0.00 | 0.93 | 6-9 |
-| 118 Liverpool-Dinamarca | 1 / 16 | 0.87 | 0.00 | 0-4 |
-| 255 José Rosas Moreno-Guillermo  | 0 / 33 | 0.86 | 0.00 | 1-11 |
-| 012 Río Lerma - Villalongín | 1 / 14 | 0.84 | 0.00 | 0-6 |
-| 113 General Prim-Versalles | 10 / 13 | 0.02 | 0.42 | 5-13 |
+| 048 Independencia - Azueta | 8 / 8 | 0.00 | 0.99 | 5-8 |
+| 555 Ribera de San Cosme - Insurg | 33 / 33 | 0.00 | 0.99 | 24-33 |
+| 118 Liverpool-Dinamarca | 0 / 16 | 0.99 | 0.00 | 0-3 |
+| 450 Ramos Arizpe- Av México Teno | 31 / 31 | 0.00 | 0.97 | 23-31 |
+| 085 Rosas Moreno - Sullivan | 0 / 12 | 0.97 | 0.01 | 0-6 |
+| 031 Hamburgo - Insurgentes | 35 / 35 | 0.00 | 0.95 | 26-35 |
+| 086 Sullivan-Insurgentes | 14 / 15 | 0.00 | 0.88 | 11-15 |
+| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.85 | 16-20 |
+| 119 Turín-Abraham González | 25 / 27 | 0.00 | 0.61 | 20-27 |
+| 012 Río Lerma - Villalongín | 2 / 14 | 0.51 | 0.01 | 1-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 555 (33/33) a 118 (1/16)
-2. Llevar **18 bicis** de 270 (27/28) a 255 (0/33)
-3. Llevar **10 bicis** de 260 (19/20) a 012 (1/14)
+1. Llevar **13 bicis** de 555 (33/33) a 118 (0/16)
+2. Llevar **6 bicis** de 048 (8/8) a 085 (0/12)
+3. Llevar **11 bicis** de 260 (18/20) a 114 (3/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2552 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2553 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
