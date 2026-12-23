@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,29,,5.0,17.369398576473273
-Regla umbral 90/10,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,9,26,27,1,20,,29.604945618862708,40.30175203485338
-Regla umbral 90/10,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,47.742987494620145,57.523238717466946
-Regla umbral 85/15,1,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,29,,5.0,17.369398576473273
-Regla umbral 85/15,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,9,26,27,1,20,,29.604945618862708,40.30175203485338
-Regla umbral 85/15,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,47.742987494620145,57.523238717466946
-Regla umbral 80/20,1,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,29,,5.0,17.369398576473273
-Regla umbral 80/20,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,9,26,27,1,20,,29.604945618862708,40.30175203485338
-Regla umbral 80/20,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,47.742987494620145,57.523238717466946
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,29,,5.0,17.369398576473273
-Regla umbral 75/25,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,9,26,27,1,20,,29.604945618862708,40.30175203485338
-Regla umbral 75/25,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,47.742987494620145,57.523238717466946
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,29,,5.0,17.369398576473273
-Regla umbral 70/30,2,117,Londres-Nápoles,112,Av. Morelos-Abraham González,9,26,27,1,20,,29.604945618862708,40.30175203485338
-Regla umbral 70/30,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,47.742987494620145,57.523238717466946
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,107-108,Tolsa-Balderas,20,25,32,15,54,14.400000594556332,5.0,18.2957155965871
-Gemelo (voraz),2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,17,18,20,7,35,11.4790000282228,28.022162458246427,40.76825615739713
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,32,32,1,29,7.016000151634216,51.09594888991993,63.465347466393204
+Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,10,32,32,1,23,,5.0,16.49900210354682
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,9,19,19,2,35,,27.55635640677923,40.302450105929935
+Regla umbral 90/10,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,51.80628945549643,61.58654067834323
+Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,10,32,32,1,23,,5.0,16.49900210354682
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,9,19,19,2,35,,27.55635640677923,40.302450105929935
+Regla umbral 85/15,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,51.80628945549643,61.58654067834323
+Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,10,32,32,1,23,,5.0,16.49900210354682
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,9,19,19,2,35,,27.55635640677923,40.302450105929935
+Regla umbral 80/20,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,51.80628945549643,61.58654067834323
+Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,10,32,32,1,23,,5.0,16.49900210354682
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,9,19,19,2,35,,27.55635640677923,40.302450105929935
+Regla umbral 75/25,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,51.80628945549643,61.58654067834323
+Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,10,32,32,1,23,,5.0,16.49900210354682
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,9,19,19,2,35,,27.55635640677923,40.302450105929935
+Regla umbral 70/30,3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,6,21,22,1,15,,51.80628945549643,61.58654067834323
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,20,32,32,2,35,19.197999954223633,5.0,13.584469559008408
+Gemelo (voraz),2,260,Av. Juárez-Balderas,116,Londres-Roma,17,19,19,1,23,14.122000217437744,26.330563258159113,37.387917561391525
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,012,Río Lerma - Villalongín,11,25,31,1,15,8.165000438690186,48.298239628546796,59.54261186454581
