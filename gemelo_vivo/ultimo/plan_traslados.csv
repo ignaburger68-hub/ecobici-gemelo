@@ -1,15 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,28,,5.0,15.363431750601787
 Regla umbral 85/15,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,28,,5.0,15.363431750601787
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,7,17,19,0,21,,25.629747809375196,36.388699626923206
+Regla umbral 85/15,2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,13,15,0,21,,24.41673035250476,33.877499747032246
 Regla umbral 80/20,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,28,,5.0,15.363431750601787
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,7,17,19,0,21,,25.629747809375196,36.388699626923206
+Regla umbral 80/20,2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,13,15,0,21,,24.41673035250476,33.877499747032246
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,6,15,18,1,15,,44.636451564580256,53.14921996125909
 Regla umbral 75/25,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,28,,5.0,15.363431750601787
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,7,17,19,0,21,,25.629747809375196,36.388699626923206
-Regla umbral 75/25,3,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,6,17,22,1,26,,46.75912127256714,56.753876200420976
+Regla umbral 75/25,2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,13,15,0,21,,24.41673035250476,33.877499747032246
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,6,15,18,1,15,,44.636451564580256,53.14921996125909
 Regla umbral 70/30,1,117,Londres-Nápoles,263,Sadi Carnot - Gómez Farias,12,27,29,0,28,,5.0,15.363431750601787
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,7,17,19,0,21,,25.629747809375196,36.388699626923206
-Regla umbral 70/30,3,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,6,17,22,1,26,,46.75912127256714,56.753876200420976
-Gemelo (voraz),1,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,12,27,29,0,21,3.6709998548030853,5.0,15.854984147767553
-Gemelo (voraz),2,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,10,17,22,2,17,3.1020001769065857,26.225405793411493,34.886982387503295
-Gemelo (voraz),3,118,Liverpool-Dinamarca,085,Rosas Moreno - Sullivan,7,17,19,1,15,2.40500009059906,43.00229230829269,52.632496227026486
+Regla umbral 70/30,2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,13,15,0,21,,24.41673035250476,33.877499747032246
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,012,Río Lerma - Villalongín,6,15,18,1,15,,44.636451564580256,53.14921996125909
+Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,8,13,15,0,21,4.659000039100647,5.0,14.460769394527489
+Gemelo (voraz),2,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,9,27,29,1,15,2.5299999713897705,25.31575354229504,34.46963339458939
+Gemelo (voraz),3,114,Lucerna-Abraham González,012,Río Lerma - Villalongín,8,17,22,1,15,2.0039999783039093,45.1022067395494,54.8824579623962
