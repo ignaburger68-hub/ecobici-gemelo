@@ -1,16 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,34,1,23,,5.0,14.57684738457398
-Regla umbral 90/10,2,041,Reforma - Av. de la República,112,Av. Morelos-Abraham González,10,30,31,1,22,,24.073812710718578,30.764611344477586
-Regla umbral 85/15,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,34,1,23,,5.0,14.57684738457398
-Regla umbral 85/15,2,041,Reforma - Av. de la República,112,Av. Morelos-Abraham González,10,30,31,1,22,,24.073812710718578,30.764611344477586
-Regla umbral 80/20,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,34,1,23,,5.0,14.57684738457398
-Regla umbral 80/20,2,041,Reforma - Av. de la República,112,Av. Morelos-Abraham González,10,30,31,1,22,,24.073812710718578,30.764611344477586
-Regla umbral 75/25,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,34,1,23,,5.0,14.57684738457398
-Regla umbral 75/25,2,041,Reforma - Av. de la República,112,Av. Morelos-Abraham González,10,30,31,1,22,,24.073812710718578,30.764611344477586
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,9,19,20,8,35,,38.355373757164585,51.10146745631529
-Regla umbral 70/30,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,34,1,23,,5.0,14.57684738457398
-Regla umbral 70/30,2,041,Reforma - Av. de la República,112,Av. Morelos-Abraham González,10,30,31,1,22,,24.073812710718578,30.764611344477586
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,255,José Rosas Moreno-Guillermo Prieto,9,19,20,8,35,,38.355373757164585,51.10146745631529
-Gemelo (voraz),1,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,15,19,20,1,23,6.585999965667725,5.0,15.862330102591041
-Gemelo (voraz),2,029,Reforma - Bucareli,112,Av. Morelos-Abraham González,14,33,34,1,22,4.71999990940094,25.439177487165022,31.897045796692183
-Gemelo (voraz),3,041,Reforma - Av. de la República,107-108,Tolsa-Balderas,17,30,31,21,57,3.2760000228881836,38.58784443045119,48.29948204108216
+Regla umbral 90/10,1,041,Reforma - Av. de la República,256,Gómez Farías-Sadi Carnot,11,31,31,0,23,,5.0,14.496965326144597
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,113,General Prim-Versalles,6,17,17,1,15,,22.242655379754257,30.13422199647415
+Regla umbral 85/15,1,041,Reforma - Av. de la República,256,Gómez Farías-Sadi Carnot,11,31,31,0,23,,5.0,14.496965326144597
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,113,General Prim-Versalles,6,17,17,1,15,,22.242655379754257,30.13422199647415
+Regla umbral 80/20,1,041,Reforma - Av. de la República,256,Gómez Farías-Sadi Carnot,11,31,31,0,23,,5.0,14.496965326144597
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,113,General Prim-Versalles,6,17,17,1,15,,22.242655379754257,30.13422199647415
+Regla umbral 75/25,1,041,Reforma - Av. de la República,256,Gómez Farías-Sadi Carnot,11,31,31,0,23,,5.0,14.496965326144597
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,113,General Prim-Versalles,6,17,17,1,15,,22.242655379754257,30.13422199647415
+Regla umbral 75/25,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,5,11,11,5,22,,39.78151778751957,47.5925801304807
+Regla umbral 70/30,1,041,Reforma - Av. de la República,256,Gómez Farías-Sadi Carnot,11,31,31,0,23,,5.0,14.496965326144597
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,113,General Prim-Versalles,6,17,17,1,15,,22.242655379754257,30.13422199647415
+Regla umbral 70/30,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,5,11,11,5,22,,39.78151778751957,47.5925801304807
+Gemelo (voraz),1,041,Reforma - Av. de la República,256,Gómez Farías-Sadi Carnot,15,31,31,0,23,6.125999927520752,5.0,14.496965326144597
+Gemelo (voraz),2,086,Sullivan-Insurgentes,113,General Prim-Versalles,11,17,17,1,15,4.894999921321869,22.242655379754257,30.13422199647415
+Gemelo (voraz),3,048,Independencia - Azueta,031,Hamburgo - Insurgentes,9,11,11,9,36,3.958999752998352,39.78151778751957,53.406694876212526
