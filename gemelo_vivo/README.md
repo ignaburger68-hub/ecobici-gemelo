@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 24/12/2026 06:07 (hora de Ciudad de México).
+Página actualizada automáticamente el 24/12/2026 06:21 (hora de Ciudad de México).
 
-## Último pronóstico: 24/12 06:06 a 07:06
+## Último pronóstico: 24/12 06:21 a 07:21
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 24/12/2026 06:07 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**14.4 °C** · sin lluvia · viento 1 km/h · día hábil
+**13.2 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,00 = sin efecto).
 
@@ -23,20 +23,22 @@ El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 450 Ramos Arizpe- Av México Teno | 29 / 29 | 0.00 | 0.99 | 25-29 |
-| 026 Reforma - Versalles | 0 / 12 | 0.97 | 0.00 | 0-4 |
-| 116 Londres-Roma | 1 / 23 | 0.49 | 0.00 | 0-3 |
-| 113 General Prim-Versalles | 1 / 15 | 0.47 | 0.00 | 0-2 |
-| 008 Reforma - General Prim | 15 / 16 | 0.00 | 0.42 | 13-16 |
-| 112 Av. Morelos-Abraham González | 1 / 22 | 0.39 | 0.00 | 0-3 |
-| 048 Independencia - Azueta | 8 / 9 | 0.00 | 0.33 | 5-9 |
-| 118 Liverpool-Dinamarca | 1 / 18 | 0.30 | 0.00 | 0-4 |
-| 270 De la República-Ponciano Arr | 27 / 30 | 0.00 | 0.14 | 25-29 |
-| 041 Reforma - Av. de la Repúblic | 4 / 28 | 0.06 | 0.00 | 2-7 |
+| 112 Av. Morelos-Abraham González | 0 / 22 | 0.99 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 0 / 12 | 0.99 | 0.00 | 0-4 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 29 | 0.00 | 0.98 | 24-29 |
+| 116 Londres-Roma | 1 / 23 | 0.50 | 0.00 | 0-4 |
+| 113 General Prim-Versalles | 1 / 15 | 0.47 | 0.00 | 0-4 |
+| 008 Reforma - General Prim | 15 / 16 | 0.00 | 0.47 | 13-16 |
+| 270 De la República-Ponciano Arr | 28 / 30 | 0.00 | 0.40 | 26-30 |
+| 118 Liverpool-Dinamarca | 1 / 18 | 0.38 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 7 / 9 | 0.00 | 0.14 | 4-8 |
+| 041 Reforma - Av. de la Repúblic | 5 / 27 | 0.05 | 0.00 | 2-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **5 bicis** de 450 (29/29) a 116 (1/23)
+1. Llevar **6 bicis** de 450 (29/29) a 112 (0/22)
+2. Llevar **8 bicis** de 270 (28/30) a 116 (1/23)
+3. Llevar **5 bicis** de 008 (15/16) a 113 (1/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
