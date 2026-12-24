@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 23/12/2026 18:59 (hora de Ciudad de México).
+Página actualizada automáticamente el 23/12/2026 19:13 (hora de Ciudad de México).
 
-## Último pronóstico: 23/12 18:58 a 19:58
+## Último pronóstico: 23/12 19:13 a 20:13
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **19.5 °C** · sin lluvia · viento 2 km/h · día hábil
 
-El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.98** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.98** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 33 / 33 | 0.00 | 1.00 | 29-33 |
-| 086 Sullivan-Insurgentes | 17 / 17 | 0.00 | 0.99 | 11-17 |
-| 270 De la República-Ponciano Arr | 27 / 31 | 0.00 | 0.86 | 25-31 |
-| 260 Av. Juárez-Balderas | 15 / 21 | 0.00 | 0.78 | 16-21 |
-| 048 Independencia - Azueta | 3 / 9 | 0.06 | 0.67 | 4-9 |
-| 555 Ribera de San Cosme - Insurg | 20 / 31 | 0.00 | 0.52 | 21-31 |
-| 012 Río Lerma - Villalongín | 5 / 15 | 0.37 | 0.00 | 0-7 |
-| 113 General Prim-Versalles | 6 / 14 | 0.36 | 0.01 | 0-8 |
-| 026 Reforma - Versalles | 7 / 13 | 0.03 | 0.34 | 4-12 |
-| 450 Ramos Arizpe- Av México Teno | 17 / 31 | 0.00 | 0.33 | 21-31 |
+| 029 Reforma - Bucareli | 33 / 33 | 0.00 | 0.99 | 31-33 |
+| 555 Ribera de San Cosme - Insurg | 28 / 31 | 0.00 | 0.96 | 27-31 |
+| 086 Sullivan-Insurgentes | 15 / 17 | 0.00 | 0.84 | 10-17 |
+| 270 De la República-Ponciano Arr | 27 / 31 | 0.00 | 0.78 | 25-31 |
+| 260 Av. Juárez-Balderas | 16 / 21 | 0.00 | 0.77 | 15-21 |
+| 048 Independencia - Azueta | 5 / 10 | 0.01 | 0.66 | 5-10 |
+| 113 General Prim-Versalles | 4 / 13 | 0.59 | 0.01 | 0-8 |
+| 003 Reforma - Insurgentes | 25 / 28 | 0.00 | 0.58 | 20-28 |
+| 012 Río Lerma - Villalongín | 3 / 15 | 0.56 | 0.00 | 0-6 |
+| 020 Reforma- Río Támesis | 19 / 22 | 0.00 | 0.41 | 14-22 |
 
 ### Plan recomendado del camión
 
-1. Llevar **19 bicis** de 029 (33/33) a 098 (4/30)
-2. Llevar **11 bicis** de 086 (17/17) a 112 (3/23)
-3. Llevar **16 bicis** de 270 (27/31) a 107-108 (25/54)
+1. Llevar **20 bicis** de 555 (28/31) a 107-108 (24/54)
+2. Llevar **14 bicis** de 029 (33/33) a 112 (4/23)
+3. Llevar **8 bicis** de 260 (16/21) a 012 (3/15)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2622 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2623 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
