@@ -1,18 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,119,Turín-Abraham González,12,33,33,2,29,,5.0,15.811146941790387
-Regla umbral 90/10,2,012,Río Lerma - Villalongín,010,Reforma - Ramírez,6,14,15,2,26,,25.345007291797934,33.981001307073704
-Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,119,Turín-Abraham González,12,33,33,2,29,,5.0,15.811146941790387
-Regla umbral 85/15,2,012,Río Lerma - Villalongín,010,Reforma - Ramírez,6,14,15,2,26,,25.345007291797934,33.981001307073704
-Regla umbral 85/15,3,259,Tómas Alva Edison-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,9,23,27,2,23,,41.386874146873915,48.41118682608666
-Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,119,Turín-Abraham González,12,33,33,2,29,,5.0,15.811146941790387
-Regla umbral 80/20,2,012,Río Lerma - Villalongín,010,Reforma - Ramírez,6,14,15,2,26,,25.345007291797934,33.981001307073704
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,9,23,27,2,23,,41.386874146873915,48.41118682608666
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,119,Turín-Abraham González,12,33,33,2,29,,5.0,15.811146941790387
-Regla umbral 75/25,2,012,Río Lerma - Villalongín,010,Reforma - Ramírez,6,14,15,2,26,,25.345007291797934,33.981001307073704
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,9,23,27,2,23,,41.386874146873915,48.41118682608666
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,119,Turín-Abraham González,12,33,33,2,29,,5.0,15.811146941790387
-Regla umbral 70/30,2,012,Río Lerma - Villalongín,010,Reforma - Ramírez,6,14,15,2,26,,25.345007291797934,33.981001307073704
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,9,23,27,2,23,,41.386874146873915,48.41118682608666
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,9,33,33,2,26,3.1369999647140503,5.0,12.049118548205584
-Gemelo (voraz),2,012,Río Lerma - Villalongín,256,Gómez Farías-Sadi Carnot,6,14,15,2,23,1.5450000166893005,20.685112563481354,29.0506363072176
-Gemelo (voraz),3,048,Independencia - Azueta,119,Turín-Abraham González,4,9,11,2,29,1.1450000405311584,40.729167285797494,52.02091527338372
+Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,116,Londres-Roma,10,33,33,1,23,,5.0,14.745618578077686
+Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,116,Londres-Roma,10,33,33,1,23,,5.0,14.745618578077686
+Regla umbral 85/15,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,15,3,31,,23.073687338300644,34.54261310338273
+Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,116,Londres-Roma,10,33,33,1,23,,5.0,14.745618578077686
+Regla umbral 80/20,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,15,3,31,,23.073687338300644,34.54261310338273
+Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,8,22,27,3,26,,42.22655408615651,49.63242692595672
+Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,116,Londres-Roma,10,33,33,1,23,,5.0,14.745618578077686
+Regla umbral 75/25,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,15,3,31,,23.073687338300644,34.54261310338273
+Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,8,22,27,3,26,,42.22655408615651,49.63242692595672
+Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,116,Londres-Roma,10,33,33,1,23,,5.0,14.745618578077686
+Regla umbral 70/30,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,15,3,31,,23.073687338300644,34.54261310338273
+Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,010,Reforma - Ramírez,8,22,27,3,26,,42.22655408615651,49.63242692595672
+Gemelo (voraz),1,270,De la República-Ponciano Arriaga,041,Reforma - Av. de la República,11,33,33,3,31,3.346000075340271,5.0,12.084841949680968
+Gemelo (voraz),2,012,Río Lerma - Villalongín,116,Londres-Roma,8,13,15,1,23,1.7450001239776611,23.55376771476305,31.88183647498601
+Gemelo (voraz),3,048,Independencia - Azueta,010,Reforma - Ramírez,5,8,11,3,26,1.218999981880188,42.967294808601096,52.59227625234449
