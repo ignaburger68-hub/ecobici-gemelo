@@ -1,9 +1,9 @@
 dias,modelo,instantes,pares,brier_vacia,brier_llena
-días hábiles,Gemelo,1906,54250,0.0902,0.0494
-días hábiles,Sin resincronizar,1906,54250,0.1841,0.1078
-días hábiles,Persistencia,1906,54250,0.1795,0.0955
-días hábiles,Persistencia 0/1,1906,54250,0.1795,0.0955
-todos los días,Gemelo,2634,74741,0.0844,0.0455
-todos los días,Sin resincronizar,2634,74741,0.1771,0.1062
-todos los días,Persistencia,2634,74741,0.1639,0.0849
-todos los días,Persistencia 0/1,2634,74741,0.1639,0.0849
+días hábiles,Gemelo,1907,54280,0.0902,0.0494
+días hábiles,Sin resincronizar,1907,54280,0.184,0.1077
+días hábiles,Persistencia,1907,54280,0.1794,0.0955
+días hábiles,Persistencia 0/1,1907,54280,0.1794,0.0955
+todos los días,Gemelo,2635,74771,0.0844,0.0455
+todos los días,Sin resincronizar,2635,74771,0.1771,0.1062
+todos los días,Persistencia,2635,74771,0.1639,0.0849
+todos los días,Persistencia 0/1,2635,74771,0.1639,0.0849
