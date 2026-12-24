@@ -1,17 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,5.0,14.57684738457398
-Regla umbral 85/15,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,5.0,14.57684738457398
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,11,31,31,3,29,,21.726429712241,29.316788992160184
-Regla umbral 85/15,3,020,Reforma- Río Támesis,113,General Prim-Versalles,5,21,22,2,14,,37.60224626791905,45.79939550751298
-Regla umbral 80/20,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,5.0,14.57684738457398
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,11,31,31,3,29,,21.726429712241,29.316788992160184
-Regla umbral 80/20,3,020,Reforma- Río Támesis,113,General Prim-Versalles,5,21,22,2,14,,37.60224626791905,45.79939550751298
-Regla umbral 75/25,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,5.0,14.57684738457398
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,11,31,31,3,29,,21.726429712241,29.316788992160184
-Regla umbral 75/25,3,020,Reforma- Río Támesis,113,General Prim-Versalles,5,21,22,2,14,,37.60224626791905,45.79939550751298
-Regla umbral 70/30,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,33,1,22,,5.0,14.57684738457398
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,11,31,31,3,29,,21.726429712241,29.316788992160184
-Regla umbral 70/30,3,020,Reforma- Río Támesis,113,General Prim-Versalles,5,21,22,2,14,,37.60224626791905,45.79939550751298
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,17,31,31,1,22,11.928999662399292,5.0,12.14958232766702
-Gemelo (voraz),2,029,Reforma - Bucareli,112,Av. Morelos-Abraham González,15,33,33,4,23,8.16100001335144,21.726429712241,28.18429802176816
-Gemelo (voraz),3,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,15,19,21,3,29,5.953999706543982,35.77506043445516,46.602982321241726
+Regla umbral 85/15,1,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,2,15,,5.0,16.40735421911753
+Regla umbral 85/15,2,020,Reforma- Río Támesis,256,Gómez Farías-Sadi Carnot,8,22,22,3,22,,22.51423401325631,31.282196211336903
+Regla umbral 85/15,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,10,10,4,29,,42.960727189916796,54.54286796645928
+Regla umbral 80/20,1,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,2,15,,5.0,16.40735421911753
+Regla umbral 80/20,2,020,Reforma- Río Támesis,256,Gómez Farías-Sadi Carnot,8,22,22,3,22,,22.51423401325631,31.282196211336903
+Regla umbral 80/20,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,10,10,4,29,,42.960727189916796,54.54286796645928
+Regla umbral 75/25,1,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,2,15,,5.0,16.40735421911753
+Regla umbral 75/25,2,020,Reforma- Río Támesis,256,Gómez Farías-Sadi Carnot,8,22,22,3,22,,22.51423401325631,31.282196211336903
+Regla umbral 75/25,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,10,10,4,29,,42.960727189916796,54.54286796645928
+Regla umbral 70/30,1,029,Reforma - Bucareli,012,Río Lerma - Villalongín,5,33,33,2,15,,5.0,16.40735421911753
+Regla umbral 70/30,2,020,Reforma- Río Támesis,256,Gómez Farías-Sadi Carnot,8,22,22,3,22,,22.51423401325631,31.282196211336903
+Regla umbral 70/30,3,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,10,10,4,29,,42.960727189916796,54.54286796645928
+Gemelo (voraz),1,029,Reforma - Bucareli,112,Av. Morelos-Abraham González,13,33,33,4,22,7.310999929904938,5.0,11.45786830952716
+Gemelo (voraz),2,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,12,21,21,3,22,5.269000127911568,19.048630722214163,29.910960824805205
+Gemelo (voraz),3,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,11,16,17,5,30,4.399000312201679,37.656650878414865,48.58905730340169
