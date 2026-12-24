@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 23/12/2026 18:42 (hora de Ciudad de México).
+Página actualizada automáticamente el 23/12/2026 18:59 (hora de Ciudad de México).
 
-## Último pronóstico: 23/12 18:42 a 19:42
+## Último pronóstico: 23/12 18:58 a 19:58
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **19.5 °C** · sin lluvia · viento 2 km/h · día hábil
 
-El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 33 / 33 | 0.00 | 1.00 | 28-33 |
-| 086 Sullivan-Insurgentes | 16 / 17 | 0.00 | 0.92 | 11-17 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.91 | 0.00 | 0-3 |
-| 116 Londres-Roma | 1 / 23 | 0.84 | 0.00 | 0-6 |
-| 048 Independencia - Azueta | 6 / 10 | 0.01 | 0.77 | 6-10 |
-| 270 De la República-Ponciano Arr | 23 / 31 | 0.00 | 0.76 | 26-31 |
-| 260 Av. Juárez-Balderas | 13 / 21 | 0.00 | 0.62 | 16-21 |
-| 555 Ribera de San Cosme - Insurg | 19 / 31 | 0.00 | 0.52 | 21-31 |
-| 012 Río Lerma - Villalongín | 6 / 15 | 0.35 | 0.00 | 0-7 |
-| 450 Ramos Arizpe- Av México Teno | 15 / 31 | 0.00 | 0.29 | 19-31 |
+| 029 Reforma - Bucareli | 33 / 33 | 0.00 | 1.00 | 29-33 |
+| 086 Sullivan-Insurgentes | 17 / 17 | 0.00 | 0.99 | 11-17 |
+| 270 De la República-Ponciano Arr | 27 / 31 | 0.00 | 0.86 | 25-31 |
+| 260 Av. Juárez-Balderas | 15 / 21 | 0.00 | 0.78 | 16-21 |
+| 048 Independencia - Azueta | 3 / 9 | 0.06 | 0.67 | 4-9 |
+| 555 Ribera de San Cosme - Insurg | 20 / 31 | 0.00 | 0.52 | 21-31 |
+| 012 Río Lerma - Villalongín | 5 / 15 | 0.37 | 0.00 | 0-7 |
+| 113 General Prim-Versalles | 6 / 14 | 0.36 | 0.01 | 0-8 |
+| 026 Reforma - Versalles | 7 / 13 | 0.03 | 0.34 | 4-12 |
+| 450 Ramos Arizpe- Av México Teno | 17 / 31 | 0.00 | 0.33 | 21-31 |
 
 ### Plan recomendado del camión
 
-1. Llevar **17 bicis** de 029 (33/33) a 116 (1/23)
-2. Llevar **14 bicis** de 270 (23/31) a 118 (1/19)
-3. Llevar **10 bicis** de 086 (16/17) a 098 (4/30)
+1. Llevar **19 bicis** de 029 (33/33) a 098 (4/30)
+2. Llevar **11 bicis** de 086 (17/17) a 112 (3/23)
+3. Llevar **16 bicis** de 270 (27/31) a 107-108 (25/54)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2621 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2622 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
