@@ -1,16 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,031,Hamburgo - Insurgentes,7,15,15,0,35,,5.0,12.838368094915353
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,031,Hamburgo - Insurgentes,7,15,15,0,35,,5.0,12.838368094915353
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,12,27,30,1,26,,25.604429627722496,33.847515336802395
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,031,Hamburgo - Insurgentes,7,15,15,0,35,,5.0,12.838368094915353
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,12,27,30,1,26,,25.604429627722496,33.847515336802395
-Regla umbral 80/20,3,003,Reforma - Insurgentes,020,Reforma- Río Támesis,9,22,26,1,22,,40.976277527634764,47.01014848135422
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,031,Hamburgo - Insurgentes,7,15,15,0,35,,5.0,12.838368094915353
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,12,27,30,1,26,,25.604429627722496,33.847515336802395
-Regla umbral 75/25,3,003,Reforma - Insurgentes,020,Reforma- Río Támesis,9,22,26,1,22,,40.976277527634764,47.01014848135422
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,031,Hamburgo - Insurgentes,7,15,15,0,35,,5.0,12.838368094915353
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,12,27,30,1,26,,25.604429627722496,33.847515336802395
-Regla umbral 70/30,3,003,Reforma - Insurgentes,020,Reforma- Río Támesis,9,22,26,1,22,,40.976277527634764,47.01014848135422
-Gemelo (voraz),1,086,Sullivan-Insurgentes,031,Hamburgo - Insurgentes,11,15,15,0,35,8.484999656677246,5.0,12.838368094915353
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,14,27,30,1,26,4.547000050544739,25.604429627722496,33.847515336802395
-Gemelo (voraz),3,003,Reforma - Insurgentes,115,Roma-Dinamarca,11,22,26,2,24,2.820000112056732,40.976277527634764,47.13171012903373
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,13,13,0,14,,5.0,12.31616904304469
+Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,13,28,30,0,36,,20.954852160991948,33.72091369379909
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,13,13,0,14,,5.0,12.31616904304469
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,13,28,30,0,36,,20.954852160991948,33.72091369379909
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,13,13,0,14,,5.0,12.31616904304469
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,13,28,30,0,36,,20.954852160991948,33.72091369379909
+Regla umbral 80/20,3,003,Reforma - Insurgentes,010,Reforma - Ramírez,9,22,26,1,26,,41.321293973310375,48.450056164142744
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,13,13,0,14,,5.0,12.31616904304469
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,13,28,30,0,36,,20.954852160991948,33.72091369379909
+Regla umbral 75/25,3,003,Reforma - Insurgentes,010,Reforma - Ramírez,9,22,26,1,26,,41.321293973310375,48.450056164142744
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,13,13,0,14,,5.0,12.31616904304469
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,031,Hamburgo - Insurgentes,13,28,30,0,36,,20.954852160991948,33.72091369379909
+Regla umbral 70/30,3,003,Reforma - Insurgentes,010,Reforma - Ramírez,9,22,26,1,26,,41.321293973310375,48.450056164142744
+Gemelo (voraz),1,086,Sullivan-Insurgentes,031,Hamburgo - Insurgentes,9,13,13,0,36,7.759999990463257,5.0,12.838368094915353
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,026,Reforma - Versalles,9,28,30,0,14,5.448999881744385,25.604429627722496,34.243112745669755
+Gemelo (voraz),3,003,Reforma - Insurgentes,010,Reforma - Ramírez,10,22,26,1,26,3.4480000138282776,41.258706141119085,48.38746833195145
