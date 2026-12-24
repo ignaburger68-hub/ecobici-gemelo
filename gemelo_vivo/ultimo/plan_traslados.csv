@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,270,De la República-Ponciano Arriaga,026,Reforma - Versalles,7,30,30,0,14,,5.0,12.488072394246704
-Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,21.12675551219396,33.32714156265504
-Regla umbral 90/10,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,1,23,,45.943751459137744,57.58255433166373
-Regla umbral 85/15,1,270,De la República-Ponciano Arriaga,026,Reforma - Versalles,7,30,30,0,14,,5.0,12.488072394246704
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,21.12675551219396,33.32714156265504
-Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,1,23,,45.943751459137744,57.58255433166373
-Regla umbral 80/20,1,270,De la República-Ponciano Arriaga,026,Reforma - Versalles,7,30,30,0,14,,5.0,12.488072394246704
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,21.12675551219396,33.32714156265504
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,1,23,,45.943751459137744,57.58255433166373
-Regla umbral 75/25,1,270,De la República-Ponciano Arriaga,026,Reforma - Versalles,7,30,30,0,14,,5.0,12.488072394246704
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,21.12675551219396,33.32714156265504
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,1,23,,45.943751459137744,57.58255433166373
-Regla umbral 70/30,1,270,De la República-Ponciano Arriaga,026,Reforma - Versalles,7,30,30,0,14,,5.0,12.488072394246704
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,21.12675551219396,33.32714156265504
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,34,34,1,23,,45.943751459137744,57.58255433166373
-Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,18,30,30,2,24,13.219000339508057,5.0,16.319660752989265
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,12,34,34,0,18,7.610000133514404,27.566030677391044,40.18264057387375
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,026,Reforma - Versalles,9,30,30,0,14,5.666000127792358,51.19261709303193,58.68068948727863
+Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,7,34,34,0,14,,5.0,15.772950117080928
+Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,25.524879391862072,37.72526544232315
+Regla umbral 90/10,3,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,12,30,31,1,26,,48.73524196148132,55.784360509686906
+Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,7,34,34,0,14,,5.0,15.772950117080928
+Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,25.524879391862072,37.72526544232315
+Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,12,30,31,1,26,,48.73524196148132,55.784360509686906
+Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,7,34,34,0,14,,5.0,15.772950117080928
+Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,25.524879391862072,37.72526544232315
+Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,12,30,31,1,26,,48.73524196148132,55.784360509686906
+Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,7,34,34,0,14,,5.0,15.772950117080928
+Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,25.524879391862072,37.72526544232315
+Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,12,30,31,1,26,,48.73524196148132,55.784360509686906
+Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,113,General Prim-Versalles,7,34,34,0,14,,5.0,15.772950117080928
+Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,30,30,0,18,,25.524879391862072,37.72526544232315
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,010,Reforma - Ramírez,12,30,31,1,26,,48.73524196148132,55.784360509686906
+Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,13,30,30,0,18,9.908000230789185,5.0,17.200386050461077
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,14,30,31,2,24,6.072999954223633,28.210362569619253,38.26946500292933
+Gemelo (voraz),3,086,Sullivan-Insurgentes,026,Reforma - Versalles,8,12,15,1,14,5.063999652862549,44.74786829077611,52.0640373338208
