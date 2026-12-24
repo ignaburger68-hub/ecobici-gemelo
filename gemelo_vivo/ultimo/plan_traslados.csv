@@ -1,17 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,33,33,2,22,,5.0,14.57684738457398
-Regla umbral 85/15,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,33,33,2,22,,5.0,14.57684738457398
-Regla umbral 85/15,2,020,Reforma- Río Támesis,098,Emilio Dondé-Av. Balderas,11,22,22,3,30,,23.344809582654573,34.706087342379845
-Regla umbral 85/15,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,10,31,31,4,29,,44.430807742769744,51.93329128526876
-Regla umbral 80/20,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,33,33,2,22,,5.0,14.57684738457398
-Regla umbral 80/20,2,020,Reforma- Río Támesis,098,Emilio Dondé-Av. Balderas,11,22,22,3,30,,23.344809582654573,34.706087342379845
-Regla umbral 80/20,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,10,31,31,4,29,,44.430807742769744,51.93329128526876
-Regla umbral 75/25,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,33,33,2,22,,5.0,14.57684738457398
-Regla umbral 75/25,2,020,Reforma- Río Támesis,098,Emilio Dondé-Av. Balderas,11,22,22,3,30,,23.344809582654573,34.706087342379845
-Regla umbral 75/25,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,10,31,31,4,29,,44.430807742769744,51.93329128526876
-Regla umbral 70/30,1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,9,33,33,2,22,,5.0,14.57684738457398
-Regla umbral 70/30,2,020,Reforma- Río Támesis,098,Emilio Dondé-Av. Balderas,11,22,22,3,30,,23.344809582654573,34.706087342379845
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,10,31,31,4,29,,44.430807742769744,51.93329128526876
-Gemelo (voraz),1,270,De la República-Ponciano Arriaga,256,Gómez Farías-Sadi Carnot,13,31,31,2,22,6.7760003209114075,5.0,12.461594732650822
-Gemelo (voraz),2,029,Reforma - Bucareli,098,Emilio Dondé-Av. Balderas,16,33,33,3,30,5.758999977260828,22.038442117224804,29.89456492695416
-Gemelo (voraz),3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,12,21,21,7,24,5.4899997189641,37.84574242469559,47.00170388073923
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,8,16,16,2,27,,5.0,15.109993598395498
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,8,16,16,2,27,,5.0,15.109993598395498
+Regla umbral 85/15,2,048,Independencia - Azueta,098,Emilio Dondé-Av. Balderas,5,11,11,4,31,,24.156210577978616,31.409327339456723
+Regla umbral 85/15,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,12,33,34,5,35,,39.26545014918608,50.696558430965354
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,8,16,16,2,27,,5.0,15.109993598395498
+Regla umbral 80/20,2,048,Independencia - Azueta,098,Emilio Dondé-Av. Balderas,5,11,11,4,31,,24.156210577978616,31.409327339456723
+Regla umbral 80/20,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,12,33,34,5,35,,39.26545014918608,50.696558430965354
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,8,16,16,2,27,,5.0,15.109993598395498
+Regla umbral 75/25,2,048,Independencia - Azueta,098,Emilio Dondé-Av. Balderas,5,11,11,4,31,,24.156210577978616,31.409327339456723
+Regla umbral 75/25,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,12,33,34,5,35,,39.26545014918608,50.696558430965354
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,8,16,16,2,27,,5.0,15.109993598395498
+Regla umbral 70/30,2,048,Independencia - Azueta,098,Emilio Dondé-Av. Balderas,5,11,11,4,31,,24.156210577978616,31.409327339456723
+Regla umbral 70/30,3,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,12,33,34,5,35,,39.26545014918608,50.696558430965354
+Gemelo (voraz),1,086,Sullivan-Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,12,16,16,2,27,6.968000054359436,5.0,15.109993598395498
+Gemelo (voraz),2,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,14,20,21,6,35,5.2700000405311584,23.098507156930857,33.47729390390234
+Gemelo (voraz),3,029,Reforma - Bucareli,026,Reforma - Versalles,8,33,34,4,15,3.235000044107437,42.89841552935338,50.79886003490808
