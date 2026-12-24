@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 24/12/2026 09:11 (hora de Ciudad de México).
+Página actualizada automáticamente el 24/12/2026 09:25 (hora de Ciudad de México).
 
-## Último pronóstico: 24/12 09:11 a 10:11
+## Último pronóstico: 24/12 09:25 a 10:25
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 086 Sullivan-Insurgentes | 0 / 17 | 0.99 | 0.00 | 0-3 |
 | 048 Independencia - Azueta | 11 / 11 | 0.00 | 0.99 | 9-11 |
-| 008 Reforma - General Prim | 15 / 17 | 0.00 | 0.71 | 13-17 |
-| 026 Reforma - Versalles | 14 / 15 | 0.00 | 0.69 | 11-15 |
-| 012 Río Lerma - Villalongín | 12 / 14 | 0.00 | 0.56 | 9-14 |
-| 003 Reforma - Insurgentes | 2 / 29 | 0.50 | 0.00 | 0-5 |
-| 256 Gómez Farías-Sadi Carnot | 3 / 23 | 0.38 | 0.00 | 0-5 |
-| 112 Av. Morelos-Abraham González | 3 / 23 | 0.30 | 0.00 | 0-7 |
-| 085 Rosas Moreno - Sullivan | 9 / 14 | 0.00 | 0.19 | 7-14 |
-| 117 Londres-Nápoles | 19 / 30 | 0.00 | 0.18 | 20-29 |
+| 086 Sullivan-Insurgentes | 0 / 17 | 0.98 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 14 / 15 | 0.00 | 0.80 | 13-15 |
+| 116 Londres-Roma | 1 / 23 | 0.65 | 0.00 | 0-6 |
+| 112 Av. Morelos-Abraham González | 1 / 23 | 0.64 | 0.00 | 0-6 |
+| 113 General Prim-Versalles | 12 / 15 | 0.00 | 0.61 | 12-15 |
+| 012 Río Lerma - Villalongín | 13 / 15 | 0.00 | 0.58 | 11-15 |
+| 003 Reforma - Insurgentes | 2 / 29 | 0.49 | 0.00 | 0-5 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 23 | 0.43 | 0.00 | 0-5 |
+| 085 Rosas Moreno - Sullivan | 11 / 14 | 0.00 | 0.40 | 10-14 |
 
 ### Plan recomendado del camión
 
 1. Llevar **8 bicis** de 048 (11/11) a 086 (0/17)
-2. Llevar **9 bicis** de 008 (15/17) a 003 (2/29)
-3. Llevar **7 bicis** de 026 (14/15) a 256 (3/23)
+2. Llevar **9 bicis** de 026 (14/15) a 116 (1/23)
+3. Llevar **8 bicis** de 113 (12/15) a 112 (1/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2652 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2653 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
