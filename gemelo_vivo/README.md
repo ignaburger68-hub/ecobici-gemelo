@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 24/12/2026 05:52 (hora de Ciudad de México).
+Página actualizada automáticamente el 24/12/2026 06:07 (hora de Ciudad de México).
 
-## Último pronóstico: 23/12 22:46 a 23:46
+## Último pronóstico: 24/12 06:06 a 07:06
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,33 @@ Página actualizada automáticamente el 24/12/2026 05:52 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**15.4 °C** · sin lluvia · viento 2 km/h · día hábil
+**14.4 °C** · sin lluvia · viento 1 km/h · día hábil
 
-El clima multiplica los **retiros por 0.98** y las **devoluciones por 1.00** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.89** y las **devoluciones por 0.90** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | más cálido (1 a 3 °C) | 1.019 | 1.036 |
+| temperatura | mucho más cálido (> 3 °C) | 0.925 | 0.927 |
 | viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 34 / 34 | 0.00 | 0.99 | 28-34 |
-| 041 Reforma - Av. de la Repúblic | 31 / 31 | 0.00 | 0.99 | 27-31 |
-| 260 Av. Juárez-Balderas | 20 / 20 | 0.00 | 0.99 | 17-20 |
-| 086 Sullivan-Insurgentes | 16 / 17 | 0.00 | 0.82 | 14-17 |
-| 113 General Prim-Versalles | 1 / 15 | 0.71 | 0.00 | 0-3 |
-| 048 Independencia - Azueta | 8 / 9 | 0.00 | 0.45 | 5-9 |
-| 026 Reforma - Versalles | 2 / 15 | 0.29 | 0.00 | 0-4 |
-| 112 Av. Morelos-Abraham González | 2 / 22 | 0.24 | 0.00 | 1-5 |
-| 118 Liverpool-Dinamarca | 17 / 19 | 0.00 | 0.22 | 15-19 |
-| 008 Reforma - General Prim | 14 / 16 | 0.00 | 0.16 | 12-15 |
+| 450 Ramos Arizpe- Av México Teno | 29 / 29 | 0.00 | 0.99 | 25-29 |
+| 026 Reforma - Versalles | 0 / 12 | 0.97 | 0.00 | 0-4 |
+| 116 Londres-Roma | 1 / 23 | 0.49 | 0.00 | 0-3 |
+| 113 General Prim-Versalles | 1 / 15 | 0.47 | 0.00 | 0-2 |
+| 008 Reforma - General Prim | 15 / 16 | 0.00 | 0.42 | 13-16 |
+| 112 Av. Morelos-Abraham González | 1 / 22 | 0.39 | 0.00 | 0-3 |
+| 048 Independencia - Azueta | 8 / 9 | 0.00 | 0.33 | 5-9 |
+| 118 Liverpool-Dinamarca | 1 / 18 | 0.30 | 0.00 | 0-4 |
+| 270 De la República-Ponciano Arr | 27 / 30 | 0.00 | 0.14 | 25-29 |
+| 041 Reforma - Av. de la Repúblic | 4 / 28 | 0.06 | 0.00 | 2-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 041 (31/31) a 113 (1/15)
-2. Llevar **8 bicis** de 086 (16/17) a 026 (2/15)
-3. Llevar **10 bicis** de 029 (34/34) a 112 (2/22)
+1. Llevar **5 bicis** de 450 (29/29) a 116 (1/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
