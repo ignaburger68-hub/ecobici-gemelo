@@ -1,16 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,34,34,0,23,,5.0,16.638802872525986
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,9,19,20,1,55,,26.484237984210164,36.21068484586949
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,20,20,0,30,,26.484237984210164,32.86595077690215
 Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,34,34,0,23,,5.0,16.638802872525986
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,9,19,20,1,55,,26.484237984210164,36.21068484586949
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,20,20,0,30,,26.484237984210164,32.86595077690215
 Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,34,34,0,23,,5.0,16.638802872525986
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,9,19,20,1,55,,26.484237984210164,36.21068484586949
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,20,20,0,30,,26.484237984210164,32.86595077690215
 Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,34,34,0,23,,5.0,16.638802872525986
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,9,19,20,1,55,,26.484237984210164,36.21068484586949
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,4,12,15,1,30,,48.42188361007979,59.89080937516187
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,20,20,0,30,,26.484237984210164,32.86595077690215
+Regla umbral 75/25,3,003,Reforma - Insurgentes,107-108,Tolsa-Balderas,7,20,25,2,55,,42.86002663934139,53.37483225831687
 Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,34,34,0,23,,5.0,16.638802872525986
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,9,19,20,1,55,,26.484237984210164,36.21068484586949
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,4,12,15,1,30,,48.42188361007979,59.89080937516187
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,17,34,34,0,23,6.737000465393066,5.0,16.638802872525986
-Gemelo (voraz),2,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,11,19,20,1,55,2.8910000324249268,26.484237984210164,36.21068484586949
-Gemelo (voraz),3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,12,15,1,30,1.2150000035762787,48.42188361007979,59.89080937516187
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,20,20,0,30,,26.484237984210164,32.86595077690215
+Regla umbral 70/30,3,003,Reforma - Insurgentes,107-108,Tolsa-Balderas,7,20,25,2,55,,42.86002663934139,53.37483225831687
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,17,34,34,0,23,6.172000169754028,5.0,16.638802872525986
+Gemelo (voraz),2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,11,20,20,0,30,4.291000127792358,26.484237984210164,32.86595077690215
+Gemelo (voraz),3,003,Reforma - Insurgentes,085,Rosas Moreno - Sullivan,6,20,25,1,13,1.2490000389516354,42.86002663934139,50.40461939564584
