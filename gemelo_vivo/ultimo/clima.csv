@@ -3,4 +3,4 @@ hora,tipo_dia,fuente,temperatura_c,temp_dif_c,precipitacion_mm,viento_kmh,variab
 2026-12-25 13:00,hábil,pronosticado,17.6,-3.579,0.1,6.75,lluvia previa,seco antes,0.99,1.001
 2026-12-25 13:00,hábil,pronosticado,17.6,-3.579,0.1,6.75,temperatura,mucho más frío (< −3 °C),0.84,0.889
 2026-12-25 13:00,hábil,pronosticado,17.6,-3.579,0.1,6.75,viento,5-10 km/h,0.872,0.905
-2026-12-25 13:00,hábil,pronosticado,17.6,-3.579,0.1,6.75,efecto total en la hora,,0.717,0.799
+2026-12-25 13:00,hábil,pronosticado,17.6,-3.579,0.1,6.75,efecto total en la hora,,0.685,0.779
