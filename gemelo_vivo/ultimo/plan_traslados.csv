@@ -1,15 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,14,15,0,30,,5.0,15.15923502818148
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,14,15,0,30,,5.0,15.15923502818148
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,048,Independencia - Azueta,5,29,34,0,10,,24.386217164536475,35.790991109566974
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,14,15,0,30,,5.0,15.15923502818148
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,048,Independencia - Azueta,5,29,34,0,10,,24.386217164536475,35.790991109566974
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,14,15,0,30,,5.0,15.15923502818148
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,048,Independencia - Azueta,5,29,34,0,10,,24.386217164536475,35.790991109566974
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,4,12,15,1,26,,49.02624979710093,58.94036872517804
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,14,15,0,30,,5.0,15.15923502818148
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,048,Independencia - Azueta,5,29,34,0,10,,24.386217164536475,35.790991109566974
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,4,12,15,1,26,,49.02624979710093,58.94036872517804
-Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,7,14,15,0,30,2.5730000138282776,5.0,15.15923502818148
-Gemelo (voraz),2,012,Río Lerma - Villalongín,048,Independencia - Azueta,5,12,15,0,10,1.0870000943541527,26.62816079326356,39.86341948079752
-Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,6,29,34,1,13,1.0360000468790531,51.26819342582802,61.20398215752773
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
+Regla umbral 85/15,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,15,1,30,,30.130239112043487,41.599164877125574
+Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,29,34,1,23,,50.82614701348057,62.46494988600656
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
+Regla umbral 80/20,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,15,1,30,,30.130239112043487,41.599164877125574
+Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,29,34,1,23,,50.82614701348057,62.46494988600656
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
+Regla umbral 75/25,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,15,1,30,,30.130239112043487,41.599164877125574
+Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,29,34,1,23,,50.82614701348057,62.46494988600656
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
+Regla umbral 70/30,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,5,13,15,1,30,,30.130239112043487,41.599164877125574
+Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,10,29,34,1,23,,50.82614701348057,62.46494988600656
+Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,7,14,15,1,30,1.734000027179718,5.0,15.15923502818148
+Gemelo (voraz),2,012,Río Lerma - Villalongín,048,Independencia - Azueta,5,13,15,0,10,1.4590000659227371,26.62816079326356,39.86341948079752
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,6,29,34,1,13,0.7390000075101852,51.26819342582802,61.20398215752773
