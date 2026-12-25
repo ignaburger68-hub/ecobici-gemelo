@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 24/12/2026 22:05 (hora de Ciudad de México).
+Página actualizada automáticamente el 24/12/2026 22:19 (hora de Ciudad de México).
 
-## Último pronóstico: 24/12 22:05 a 23:05
+## Último pronóstico: 24/12 22:19 a 23:19
 
 ![Mapa](ultimo/mapa.png)
 
@@ -24,24 +24,23 @@ El clima multiplica los **retiros por 0.72** y las **devoluciones por 0.78** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 048 Independencia - Azueta | 0 / 10 | 0.99 | 0.00 | 0-2 |
-| 086 Sullivan-Insurgentes | 14 / 15 | 0.00 | 0.79 | 12-15 |
-| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.69 | 18-21 |
-| 555 Ribera de San Cosme - Insurg | 30 / 34 | 0.00 | 0.25 | 28-34 |
-| 026 Reforma - Versalles | 3 / 14 | 0.10 | 0.00 | 1-4 |
-| 020 Reforma- Río Támesis | 3 / 22 | 0.10 | 0.00 | 1-4 |
-| 041 Reforma - Av. de la Repúblic | 4 / 30 | 0.03 | 0.00 | 3-8 |
-| 098 Emilio Dondé-Av. Balderas | 3 / 28 | 0.02 | 0.00 | 2-5 |
+| 086 Sullivan-Insurgentes | 14 / 15 | 0.00 | 0.80 | 12-15 |
+| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.38 | 16-20 |
+| 555 Ribera de San Cosme - Insurg | 30 / 34 | 0.00 | 0.31 | 29-34 |
+| 020 Reforma- Río Támesis | 3 / 22 | 0.11 | 0.00 | 1-4 |
+| 041 Reforma - Av. de la Repúblic | 4 / 30 | 0.04 | 0.00 | 1-7 |
+| 026 Reforma - Versalles | 4 / 14 | 0.03 | 0.00 | 2-5 |
 | 012 Río Lerma - Villalongín | 12 / 15 | 0.00 | 0.02 | 10-13 |
-| 116 Londres-Roma | 4 / 23 | 0.02 | 0.00 | 2-6 |
+| 085 Rosas Moreno - Sullivan | 3 / 13 | 0.01 | 0.00 | 2-5 |
+| 114 Lucerna-Abraham González | 4 / 23 | 0.01 | 0.00 | 2-6 |
 
 ### Plan recomendado del camión
 
 1. Llevar **7 bicis** de 086 (14/15) a 048 (0/10)
-2. Llevar **7 bicis** de 260 (20/21) a 026 (3/14)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2706 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2707 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
