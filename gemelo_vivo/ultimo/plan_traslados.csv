@@ -1,10 +1,12 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 85/15,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,13,15,1,22,,5.0,11.10687979413878
 Regla umbral 80/20,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,13,15,1,22,,5.0,11.10687979413878
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,6,17,21,2,23,,23.378698609254315,30.969461021941317
 Regla umbral 75/25,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,13,15,1,22,,5.0,11.10687979413878
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,6,17,21,2,23,,23.378698609254315,30.969461021941317
 Regla umbral 70/30,1,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,13,15,1,22,,5.0,11.10687979413878
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,112,Av. Morelos-Abraham González,3,11,15,2,23,,17.181335460620577,26.27966484011949
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,116,Londres-Roma,4,15,21,2,23,,33.87042725280649,44.9277815560389
-Gemelo (voraz),1,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,5,11,15,1,22,1.2360000312328339,5.0,11.074455666481796
-Gemelo (voraz),2,260,Av. Juárez-Balderas,116,Londres-Roma,9,15,21,2,23,1.1620000004768372,23.34627448159733,34.40362878482974
-Gemelo (voraz),3,012,Río Lerma - Villalongín,085,Rosas Moreno - Sullivan,5,13,15,2,13,0.6420000046491623,42.731697545052704,48.86994736602516
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,6,17,21,2,23,,23.378698609254315,30.969461021941317
+Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,8,25,34,2,23,,40.88247170702151,52.38147381056833
+Gemelo (voraz),1,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,10,17,21,1,22,1.2419999539852142,5.0,17.271818815115534
+Gemelo (voraz),2,086,Sullivan-Insurgentes,116,Londres-Roma,5,11,15,2,23,0.8819999992847443,23.34627448159733,30.801605274328438
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,112,Av. Morelos-Abraham González,14,25,34,2,23,0.7020000517368317,42.30060737787526,52.21361806295545
