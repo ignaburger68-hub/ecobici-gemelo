@@ -1,42 +1,42 @@
-Simulación de una hora — viernes 25/12/2026 07:03 a 08:03 (en vivo)
+Simulación de una hora — viernes 25/12/2026 07:18 a 08:18 (en vivo)
 Réplicas: 1000 · phi = 0.1 · ventana: 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24
 Factor del día: retiros 0.40, devoluciones 0.40
 Estaciones con dato: 30 de 30
 
 Clima pronosticado de 07:00 a 08:00 (día hábil): 7.6 °C (-1.7 °C respecto de lo normal a esa hora), sin lluvia, viento 5 km/h
-Efecto del clima en la hora: retiros ×0.81 (-19 %), devoluciones ×0.84 (-16 %)  (×1,00 = sin efecto)
+Efecto del clima en la hora: retiros ×0.81 (-19 %), devoluciones ×0.85 (-15 %)  (×1,00 = sin efecto)
   lluvia         sin lluvia                     retiros ×0.988  devoluciones ×0.981
   lluvia previa  seco antes                     retiros ×0.990  devoluciones ×1.001
   temperatura    más frío (−3 a −1 °C)          retiros ×0.841  devoluciones ×0.872
   viento         < 5 km/h                       retiros ×0.988  devoluciones ×0.985
 
 Estaciones con más riesgo:
-       259 Tómas Alva Edison-Ponciano B=0/23  p vacía 0.97  p llena 0.00  B(t+60) 0-3
-       555 Ribera de San Cosme - Insu B=33/34  p vacía 0.00  p llena 0.54  B(t+60) 26-33
-       085 Rosas Moreno - Sullivan    B=2/13  p vacía 0.41  p llena 0.00  B(t+60) 0-4
-       041 Reforma - Av. de la Repúbl B=3/30  p vacía 0.24  p llena 0.00  B(t+60) 0-5
+       259 Tómas Alva Edison-Ponciano B=0/23  p vacía 0.98  p llena 0.00  B(t+60) 0-3
+       085 Rosas Moreno - Sullivan    B=2/13  p vacía 0.53  p llena 0.00  B(t+60) 0-4
+       555 Ribera de San Cosme - Insu B=33/34  p vacía 0.00  p llena 0.41  B(t+60) 25-33
+       041 Reforma - Av. de la Repúbl B=3/30  p vacía 0.25  p llena 0.00  B(t+60) 0-6
        048 Independencia - Azueta     B=2/10  p vacía 0.23  p llena 0.00  B(t+60) 0-4
-       012 Río Lerma - Villalongín    B=12/15  p vacía 0.00  p llena 0.15  B(t+60) 10-14
-       020 Reforma- Río Támesis       B=3/21  p vacía 0.12  p llena 0.00  B(t+60) 1-6
-   107-108 Tolsa-Balderas             B=8/56  p vacía 0.09  p llena 0.00  B(t+60) 1-8
+       020 Reforma- Río Támesis       B=3/21  p vacía 0.18  p llena 0.00  B(t+60) 0-6
+       012 Río Lerma - Villalongín    B=12/15  p vacía 0.00  p llena 0.13  B(t+60) 8-14
+       026 Reforma - Versalles        B=3/14  p vacía 0.10  p llena 0.00  B(t+60) 1-6
 
 Plan Regla umbral 75/25 (la mejor de las 5 reglas umbral en esta hora):
   1. llevar 11 bicis de 555 (33/34) a 259 (0/23)
   2. llevar 10 bicis de 270 (26/31) a 041 (3/30)
   3. llevar 4 bicis de 012 (12/15) a 020 (3/21)
 Plan Gemelo (voraz):
-  1. llevar 5 bicis de 555 (33/34) a 085 (2/13)
+  1. llevar 6 bicis de 555 (33/34) a 085 (2/13)
 
 Demanda no atendida esperada en la hora (30 estaciones, réplicas nuevas y comunes a los planes):
-  Sin acción                                4.3  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
-  Regla umbral 90/10                        3.8  (atiende +0.4 vs sin acción, IC95 +0.4 a +0.5)
-  Regla umbral 85/15                        3.8  (atiende +0.4 vs sin acción, IC95 +0.4 a +0.5)
-  Regla umbral 80/20                        3.6  (atiende +0.7 vs sin acción, IC95 +0.6 a +0.8)
-★ Regla umbral 75/25                        3.4  (atiende +0.8 vs sin acción, IC95 +0.8 a +0.9)
-  Regla umbral 70/30                        3.4  (atiende +0.8 vs sin acción, IC95 +0.8 a +0.9)
-  Gemelo (voraz)                            3.4  (atiende +0.8 vs sin acción, IC95 +0.7 a +0.9)
-  Gemelo (voraz) con tiempos de viaje       3.5  (atiende +0.8 vs sin acción, IC95 +0.7 a +0.9)
+  Sin acción                                5.1  (atiende +0.0 vs sin acción, IC95 +0.0 a +0.0)
+  Regla umbral 90/10                        4.8  (atiende +0.3 vs sin acción, IC95 +0.2 a +0.3)
+  Regla umbral 85/15                        4.8  (atiende +0.3 vs sin acción, IC95 +0.2 a +0.3)
+  Regla umbral 80/20                        4.6  (atiende +0.6 vs sin acción, IC95 +0.5 a +0.6)
+★ Regla umbral 75/25                        4.3  (atiende +0.8 vs sin acción, IC95 +0.7 a +0.9)
+  Regla umbral 70/30                        4.3  (atiende +0.8 vs sin acción, IC95 +0.7 a +0.9)
+  Gemelo (voraz)                            4.2  (atiende +0.9 vs sin acción, IC95 +0.9 a +1.0)
+  Gemelo (voraz) con tiempos de viaje       4.2  (atiende +0.9 vs sin acción, IC95 +0.8 a +1.0)
 
-Validación: |simulada − exacta| máx 0.011, media 0.001 (error de Monte Carlo ≈ 0.016)
+Validación: |simulada − exacta| máx 0.031, media 0.001 (error de Monte Carlo ≈ 0.016)
 
 Tiempo de cálculo: 0.7 s
