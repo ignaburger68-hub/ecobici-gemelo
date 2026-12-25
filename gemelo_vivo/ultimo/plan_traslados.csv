@@ -1,13 +1,12 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,12,13,1,28,,5.0,15.932406424986821
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,12,13,1,28,,5.0,15.932406424986821
-Regla umbral 85/15,2,012,Río Lerma - Villalongín,116,Londres-Roma,5,13,15,1,23,,28.151621783236422,36.479690543459384
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,12,13,1,28,,5.0,15.932406424986821
-Regla umbral 80/20,2,012,Río Lerma - Villalongín,116,Londres-Roma,5,13,15,1,23,,28.151621783236422,36.479690543459384
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,12,13,1,28,,5.0,15.932406424986821
-Regla umbral 75/25,2,012,Río Lerma - Villalongín,116,Londres-Roma,5,13,15,1,23,,28.151621783236422,36.479690543459384
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,12,13,1,28,,5.0,15.932406424986821
-Regla umbral 70/30,2,012,Río Lerma - Villalongín,116,Londres-Roma,5,13,15,1,23,,28.151621783236422,36.479690543459384
-Gemelo (voraz),1,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,7,12,13,1,22,3.789000153541565,5.0,11.074455666481796
-Gemelo (voraz),2,270,De la República-Ponciano Arriaga,116,Londres-Roma,12,20,31,1,23,2.357000097632408,20.953308648175117,30.698927226252803
-Gemelo (voraz),3,012,Río Lerma - Villalongín,098,Emilio Dondé-Av. Balderas,5,13,15,1,28,1.2760000228881836,39.02699598647576,51.24621134472537
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,13,15,2,28,,5.0,15.932406424986821
+Regla umbral 85/15,2,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,13,15,2,22,,28.151621783236422,34.258501577375206
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,13,15,2,28,,5.0,15.932406424986821
+Regla umbral 80/20,2,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,13,15,2,22,,28.151621783236422,34.258501577375206
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,13,15,2,28,,5.0,15.932406424986821
+Regla umbral 75/25,2,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,13,15,2,22,,28.151621783236422,34.258501577375206
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,5,13,15,2,28,,5.0,15.932406424986821
+Regla umbral 70/30,2,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,5,13,15,2,22,,28.151621783236422,34.258501577375206
+Gemelo (voraz),1,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,7,13,15,2,22,2.583000063896179,5.0,11.074455666481796
+Gemelo (voraz),2,260,Av. Juárez-Balderas,116,Londres-Roma,7,13,20,3,23,1.3810000121593475,23.34627448159733,34.40362878482974
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,098,Emilio Dondé-Av. Balderas,12,21,34,2,28,0.9439999759197235,45.902630888376564,57.979034134163165
