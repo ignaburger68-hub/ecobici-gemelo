@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 25/12/2026 07:33 (hora de Ciudad de México).
+Página actualizada automáticamente el 25/12/2026 07:47 (hora de Ciudad de México).
 
-## Último pronóstico: 25/12 07:33 a 08:33
+## Último pronóstico: 25/12 07:47 a 08:47
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **8.3 °C** · sin lluvia · viento 4 km/h · día hábil
 
-El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.85** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.86** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -24,23 +24,24 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.85** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 259 Tómas Alva Edison-Ponciano A | 0 / 23 | 0.98 | 0.00 | 0-3 |
-| 555 Ribera de San Cosme - Insurg | 33 / 34 | 0.00 | 0.44 | 26-34 |
-| 085 Rosas Moreno - Sullivan | 3 / 13 | 0.35 | 0.00 | 0-5 |
-| 041 Reforma - Av. de la Repúblic | 3 / 30 | 0.34 | 0.00 | 0-6 |
-| 020 Reforma- Río Támesis | 3 / 21 | 0.33 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 2 / 10 | 0.26 | 0.00 | 0-4 |
-| 107-108 Tolsa-Balderas | 7 / 56 | 0.14 | 0.00 | 1-8 |
-| 026 Reforma - Versalles | 3 / 14 | 0.11 | 0.00 | 1-6 |
-| 012 Río Lerma - Villalongín | 12 / 15 | 0.00 | 0.10 | 7-13 |
-| 086 Sullivan-Insurgentes | 11 / 15 | 0.00 | 0.07 | 6-13 |
+| 555 Ribera de San Cosme - Insurg | 34 / 34 | 0.00 | 0.95 | 27-34 |
+| 085 Rosas Moreno - Sullivan | 3 / 13 | 0.39 | 0.00 | 0-5 |
+| 020 Reforma- Río Támesis | 3 / 21 | 0.38 | 0.00 | 0-5 |
+| 041 Reforma - Av. de la Repúblic | 3 / 30 | 0.36 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 2 / 10 | 0.25 | 0.00 | 0-4 |
+| 107-108 Tolsa-Balderas | 7 / 56 | 0.15 | 0.00 | 0-8 |
+| 012 Río Lerma - Villalongín | 12 / 15 | 0.00 | 0.07 | 7-13 |
+| 086 Sullivan-Insurgentes | 11 / 15 | 0.00 | 0.06 | 6-13 |
+| 026 Reforma - Versalles | 3 / 14 | 0.05 | 0.00 | 2-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 555 (33/34) a 020 (3/21)
+1. Llevar **11 bicis** de 555 (34/34) a 020 (3/21)
+2. Llevar **10 bicis** de 270 (26/31) a 041 (3/30)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2716 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2717 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
