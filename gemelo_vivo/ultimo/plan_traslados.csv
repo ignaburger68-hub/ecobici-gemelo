@@ -1,15 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,259,Tómas Alva Edison-Ponciano Arriaga,8,18,20,3,26,,23.006782149687453,31.986228508932548
-Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,11,30,34,4,30,,38.71844240946083,47.945424545815825
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,259,Tómas Alva Edison-Ponciano Arriaga,8,18,20,3,26,,23.006782149687453,31.986228508932548
-Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,11,30,34,4,30,,38.71844240946083,47.945424545815825
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,259,Tómas Alva Edison-Ponciano Arriaga,8,18,20,3,26,,23.006782149687453,31.986228508932548
-Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,11,30,34,4,30,,38.71844240946083,47.945424545815825
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,048,Independencia - Azueta,5,14,15,0,10,,5.0,16.894980424509534
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,259,Tómas Alva Edison-Ponciano Arriaga,8,18,20,3,26,,23.006782149687453,31.986228508932548
-Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,11,30,34,4,30,,38.71844240946083,47.945424545815825
-Gemelo (voraz),1,086,Sullivan-Insurgentes,048,Independencia - Azueta,7,14,15,0,10,1.7660000920295715,5.0,16.894980424509534
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,6,14,15,3,26,,5.0,13.864748957202384
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,18,20,4,30,,22.84419531644748,29.225908109139468
+Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,30,34,3,22,,38.452890245494466,49.303722118143185
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,6,14,15,3,26,,5.0,13.864748957202384
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,18,20,4,30,,22.84419531644748,29.225908109139468
+Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,30,34,3,22,,38.452890245494466,49.303722118143185
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,6,14,15,3,26,,5.0,13.864748957202384
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,18,20,4,30,,22.84419531644748,29.225908109139468
+Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,30,34,3,22,,38.452890245494466,49.303722118143185
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,6,14,15,3,26,,5.0,13.864748957202384
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,18,20,4,30,,22.84419531644748,29.225908109139468
+Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,8,30,34,3,22,,38.452890245494466,49.303722118143185
+Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,14,15,4,30,0.6350000165402889,5.0,15.15923502818148
