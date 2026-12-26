@@ -1,11 +1,13 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,12,0,53,,5.0,18.048053819774005
-Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,12,0,53,,5.0,18.048053819774005
-Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,12,0,53,,5.0,18.048053819774005
-Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,12,0,53,,5.0,18.048053819774005
-Regla umbral 75/25,2,255,José Rosas Moreno-Guillermo Prieto,041,Reforma - Av. de la República,9,26,34,1,30,,31.84516771363019,43.216326870239406
-Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,12,0,53,,5.0,18.048053819774005
-Regla umbral 70/30,2,255,José Rosas Moreno-Guillermo Prieto,041,Reforma - Av. de la República,9,26,34,1,30,,31.84516771363019,43.216326870239406
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,7,11,12,0,53,3.008000075817108,5.0,18.048053819774005
-Gemelo (voraz),2,260,Av. Juárez-Balderas,026,Reforma - Versalles,7,14,20,1,14,1.0619999766349792,27.77450068143333,37.00773757080855
-Gemelo (voraz),3,029,Reforma - Bucareli,041,Reforma - Av. de la República,8,18,30,1,30,0.8169999765232205,44.90818207636325,50.1836730537748
+Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,11,12,0,23,,5.0,15.632573344960019
+Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,11,12,0,23,,5.0,15.632573344960019
+Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,11,12,0,23,,5.0,15.632573344960019
+Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,11,12,0,23,,5.0,15.632573344960019
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,6,16,20,0,30,,25.478008456644197,31.859721249336186
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,107-108,Tolsa-Balderas,9,26,34,0,53,,43.2308804059454,57.027994299801584
+Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,11,12,0,23,,5.0,15.632573344960019
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,6,16,20,0,30,,25.478008456644197,31.859721249336186
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,107-108,Tolsa-Balderas,9,26,34,0,53,,43.2308804059454,57.027994299801584
+Gemelo (voraz),1,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,9,16,20,0,53,2.636000007390976,5.0,14.726446861659324
+Gemelo (voraz),2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,5,11,12,0,30,1.5039999783039093,27.77450068143333,39.43044861285123
+Gemelo (voraz),3,116,Londres-Roma,114,Lucerna-Abraham González,6,15,22,0,23,0.7790000280365348,49.50307927229233,56.15093805702945
