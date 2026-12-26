@@ -1,9 +1,8 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,12,0,23,,5.0,15.632573344960019
-Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,12,0,23,,5.0,15.632573344960019
-Regla umbral 75/25,2,255,José Rosas Moreno-Guillermo Prieto,107-108,Tolsa-Balderas,9,26,34,0,53,,27.136412694526516,40.933526588382705
-Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,12,0,23,,5.0,15.632573344960019
-Regla umbral 70/30,2,255,José Rosas Moreno-Guillermo Prieto,107-108,Tolsa-Balderas,9,26,34,0,53,,27.136412694526516,40.933526588382705
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,6,10,12,0,53,2.595999926328659,5.0,18.048053819774005
-Gemelo (voraz),2,263,Sadi Carnot - Gómez Farias,114,Lucerna-Abraham González,8,17,27,0,23,1.6690000295639038,30.147601210124332,40.10882149256875
-Gemelo (voraz),3,255,José Rosas Moreno-Guillermo Prieto,450,Ramos Arizpe- Av México Tenochtitlan,11,26,34,3,28,1.3910000324249268,51.61266084213525,61.90656428123911
+Regla umbral 75/25,1,255,José Rosas Moreno-Guillermo Prieto,107-108,Tolsa-Balderas,9,26,34,0,53,,5.0,18.797113893856185
+Regla umbral 70/30,1,255,José Rosas Moreno-Guillermo Prieto,107-108,Tolsa-Balderas,9,26,34,0,53,,5.0,18.797113893856185
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,3,9,12,1,23,,31.84516771363019,42.47774105859021
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,5,15,20,2,30,,52.323176170274394,58.70488896296638
+Gemelo (voraz),1,260,Av. Juárez-Balderas,107-108,Tolsa-Balderas,9,15,20,0,53,2.5589998364448547,5.0,14.726446861659324
+Gemelo (voraz),2,085,Rosas Moreno - Sullivan,026,Reforma - Versalles,5,9,12,1,13,0.9990000128746033,27.77450068143333,36.92043705042035
+Gemelo (voraz),3,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,6,26,34,1,23,0.5570000200532377,46.487683924615894,57.99152327418239
