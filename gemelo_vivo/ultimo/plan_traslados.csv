@@ -1,9 +1,5 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,5,12,14,0,23,,5.0,15.880583561176554
-Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,5,12,14,0,23,,5.0,15.880583561176554
-Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,5,12,14,0,23,,5.0,15.880583561176554
-Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,5,12,14,0,23,,5.0,15.880583561176554
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,7,23,32,0,23,,25.793594246256745,37.43239711878273
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,13,20,31,0,31,3.368000030517578,5.0,13.121535513009736
-Gemelo (voraz),2,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,5,13,20,0,23,1.438999980688095,19.503248305701725,27.094010718388727
-Gemelo (voraz),3,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,12,14,0,23,1.1850000619888306,37.97459427956528,48.6071676245253
+Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,3,10,14,0,23,,5.0,15.880583561176554
+Gemelo (voraz),1,255,José Rosas Moreno-Guillermo Prieto,041,Reforma - Av. de la República,13,19,35,0,31,3.4399999846937135,5.0,16.371159156609217
+Gemelo (voraz),2,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,5,14,21,0,23,1.283999890089035,22.752871949301205,32.598307060985384
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,8,18,30,0,23,1.0759999752044678,40.42730884453489,47.68100345310903
