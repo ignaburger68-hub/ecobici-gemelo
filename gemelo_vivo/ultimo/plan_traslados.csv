@@ -1,9 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,10,20,20,0,23,,5.0,14.845435111684179
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,10,20,20,0,23,,5.0,14.845435111684179
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,10,20,20,0,23,,5.0,14.845435111684179
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,10,20,20,0,23,,5.0,14.845435111684179
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,10,20,20,0,23,,5.0,14.845435111684179
-Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,256,Gómez Farías-Sadi Carnot,3,9,12,2,23,,25.478008456644197,33.321566039751964
-Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,041,Reforma - Av. de la República,7,24,34,4,30,,40.22943825533598,51.600597411945195
-Gemelo (voraz),1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,12,20,20,0,23,2.9739999175071716,5.0,14.845435111684179
+Regla umbral 90/10,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,9,19,20,1,23,,5.0,14.845435111684179
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,9,19,20,1,23,,5.0,14.845435111684179
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,9,19,20,1,23,,5.0,14.845435111684179
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,9,19,20,1,23,,5.0,14.845435111684179
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,9,19,20,1,23,,5.0,14.845435111684179
+Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,19,20,2,24,1.4510000348091125,5.0,14.155961456043645
