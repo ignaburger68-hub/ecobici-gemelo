@@ -1,12 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,041,Reforma - Av. de la República,9,21,23,1,32,,5.0,15.072630659441103
-Regla umbral 85/15,1,116,Londres-Roma,041,Reforma - Av. de la República,9,21,23,1,32,,5.0,15.072630659441103
-Regla umbral 80/20,1,116,Londres-Roma,041,Reforma - Av. de la República,9,21,23,1,32,,5.0,15.072630659441103
-Regla umbral 75/25,1,116,Londres-Roma,041,Reforma - Av. de la República,9,21,23,1,32,,5.0,15.072630659441103
-Regla umbral 75/25,2,115,Roma-Dinamarca,114,Lucerna-Abraham González,6,19,25,1,23,,26.072972452659766,34.40730304746391
-Regla umbral 70/30,1,116,Londres-Roma,041,Reforma - Av. de la República,9,21,23,1,32,,5.0,15.072630659441103
-Regla umbral 70/30,2,115,Roma-Dinamarca,114,Lucerna-Abraham González,6,19,25,1,23,,26.072972452659766,34.40730304746391
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,3,10,14,1,22,,44.18755427031071,54.625063321846994
-Gemelo (voraz),1,116,Londres-Roma,041,Reforma - Av. de la República,10,21,23,1,32,2.76200008392334,5.0,15.072630659441103
-Gemelo (voraz),2,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,5,10,14,1,22,1.0860000252723694,26.541556424523186,36.979065476059475
-Gemelo (voraz),3,115,Roma-Dinamarca,114,Lucerna-Abraham González,7,19,25,1,23,0.7349999845027924,46.60944274112943,54.94377333593357
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,3,10,13,1,32,,5.0,16.468925765082084
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,3,10,13,1,32,,5.0,16.468925765082084
+Regla umbral 70/30,2,115,Roma-Dinamarca,112,Av. Morelos-Abraham González,6,18,24,1,23,,27.469267558300746,37.0996448233707
+Gemelo (voraz),1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,7,10,13,1,32,2.2190000414848328,5.0,16.468925765082084
+Gemelo (voraz),2,115,Roma-Dinamarca,112,Av. Morelos-Abraham González,9,18,24,1,23,1.3149999529123306,27.469267558300746,37.0996448233707
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,7,20,33,1,23,0.8830000516027212,44.65959874963542,54.15722663986744
