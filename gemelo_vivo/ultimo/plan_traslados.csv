@@ -1,15 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,21,22,0,16,,5.0,11.17078891979271
-Regla umbral 85/15,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,21,22,0,16,,5.0,11.17078891979271
-Regla umbral 80/20,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,21,22,0,16,,5.0,11.17078891979271
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,7,17,20,1,23,,22.290884208133466,32.136319319817645
-Regla umbral 80/20,3,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,8,21,25,2,31,,42.13107424767148,49.81501523044526
-Regla umbral 75/25,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,21,22,0,16,,5.0,11.17078891979271
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,7,17,20,1,23,,22.290884208133466,32.136319319817645
-Regla umbral 75/25,3,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,8,21,25,2,31,,42.13107424767148,49.81501523044526
-Regla umbral 70/30,1,020,Reforma- Río Támesis,008,Reforma - General Prim,8,21,22,0,16,,5.0,11.17078891979271
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,7,17,20,1,23,,22.290884208133466,32.136319319817645
-Regla umbral 70/30,3,259,Tómas Alva Edison-Ponciano Arriaga,041,Reforma - Av. de la República,8,21,25,2,31,,42.13107424767148,49.81501523044526
-Gemelo (voraz),1,020,Reforma- Río Támesis,008,Reforma - General Prim,9,21,22,0,16,2.915000081062317,5.0,11.17078891979271
-Gemelo (voraz),2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,17,20,2,31,1.566000074148178,22.290884208133466,28.672597000825455
-Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,115,Roma-Dinamarca,9,21,25,2,22,1.1850000321865082,36.35653798359924,46.54166072235867
+Regla umbral 90/10,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,23,,5.0,12.864882254792033
+Regla umbral 90/10,2,020,Reforma- Río Támesis,118,Liverpool-Dinamarca,8,21,22,1,19,,18.49968999708276,25.934705226023457
+Regla umbral 85/15,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,23,,5.0,12.864882254792033
+Regla umbral 85/15,2,020,Reforma- Río Támesis,118,Liverpool-Dinamarca,8,21,22,1,19,,18.49968999708276,25.934705226023457
+Regla umbral 80/20,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,23,,5.0,12.864882254792033
+Regla umbral 80/20,2,020,Reforma- Río Támesis,118,Liverpool-Dinamarca,8,21,22,1,19,,18.49968999708276,25.934705226023457
+Regla umbral 75/25,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,23,,5.0,12.864882254792033
+Regla umbral 75/25,2,020,Reforma- Río Támesis,118,Liverpool-Dinamarca,8,21,22,1,19,,18.49968999708276,25.934705226023457
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,24,30,1,16,,36.414501501083876,46.64944571785676
+Regla umbral 70/30,1,113,General Prim-Versalles,115,Roma-Dinamarca,7,15,15,1,23,,5.0,12.864882254792033
+Regla umbral 70/30,2,020,Reforma- Río Támesis,118,Liverpool-Dinamarca,8,21,22,1,19,,18.49968999708276,25.934705226023457
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,24,30,1,16,,36.414501501083876,46.64944571785676
+Gemelo (voraz),1,113,General Prim-Versalles,450,Ramos Arizpe- Av México Tenochtitlan,9,15,15,2,30,3.8009999990463257,5.0,14.751929274781144
+Gemelo (voraz),2,020,Reforma- Río Támesis,008,Reforma - General Prim,8,21,22,1,16,2.4000000953674316,25.89652663349457,32.06731555328728
+Gemelo (voraz),3,086,Sullivan-Insurgentes,115,Roma-Dinamarca,4,9,14,1,23,1.4010000228881836,37.978109266414094,44.456512554260875
