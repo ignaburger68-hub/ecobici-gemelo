@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 26/12/2026 17:10 (hora de Ciudad de México).
+Página actualizada automáticamente el 26/12/2026 17:24 (hora de Ciudad de México).
 
-## Último pronóstico: 26/12 17:10 a 18:10
+## Último pronóstico: 26/12 17:24 a 18:24
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **21.2 °C** · sin lluvia · viento 8 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.94** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.95** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.94** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 15 / 15 | 0.00 | 0.98 | 11-15 |
-| 008 Reforma - General Prim | 1 / 16 | 0.78 | 0.00 | 0-3 |
-| 450 Ramos Arizpe- Av México Teno | 2 / 30 | 0.74 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 1 / 23 | 0.71 | 0.00 | 0-6 |
-| 020 Reforma- Río Támesis | 21 / 22 | 0.00 | 0.70 | 16-22 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.57 | 0.00 | 0-4 |
-| 086 Sullivan-Insurgentes | 9 / 14 | 0.00 | 0.28 | 5-14 |
-| 041 Reforma - Av. de la Repúblic | 5 / 31 | 0.23 | 0.00 | 0-8 |
-| 048 Independencia - Azueta | 7 / 11 | 0.02 | 0.20 | 3-10 |
-| 114 Lucerna-Abraham González | 3 / 23 | 0.17 | 0.00 | 1-8 |
+| 113 General Prim-Versalles | 14 / 15 | 0.00 | 0.70 | 10-15 |
+| 115 Roma-Dinamarca | 1 / 23 | 0.70 | 0.00 | 0-6 |
+| 450 Ramos Arizpe- Av México Teno | 3 / 30 | 0.60 | 0.00 | 0-4 |
+| 008 Reforma - General Prim | 2 / 17 | 0.58 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 9 / 11 | 0.01 | 0.48 | 5-11 |
+| 020 Reforma- Río Támesis | 19 / 21 | 0.00 | 0.46 | 14-21 |
+| 010 Reforma - Ramírez | 3 / 24 | 0.43 | 0.00 | 0-5 |
+| 555 Ribera de San Cosme - Insurg | 4 / 34 | 0.41 | 0.00 | 0-9 |
+| 118 Liverpool-Dinamarca | 2 / 19 | 0.29 | 0.00 | 0-5 |
+| 003 Reforma - Insurgentes | 4 / 27 | 0.27 | 0.00 | 1-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 113 (15/15) a 450 (2/30)
-2. Llevar **8 bicis** de 020 (21/22) a 008 (1/16)
-3. Llevar **4 bicis** de 086 (9/14) a 115 (1/23)
+1. Llevar **7 bicis** de 113 (14/15) a 115 (1/23)
+2. Llevar **9 bicis** de 020 (19/21) a 450 (3/30)
+3. Llevar **5 bicis** de 048 (9/11) a 555 (4/34)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2827 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2828 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
