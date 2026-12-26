@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 26/12/2026 09:27 (hora de Ciudad de México).
+Página actualizada automáticamente el 26/12/2026 09:44 (hora de Ciudad de México).
 
-## Último pronóstico: 26/12 09:27 a 10:27
+## Último pronóstico: 26/12 09:43 a 10:43
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,38 +10,32 @@ Página actualizada automáticamente el 26/12/2026 09:27 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**13.9 °C** · sin lluvia · viento 2 km/h · día fin de semana
+Sin datos de clima para esta hora: se toma como normal.
 
-El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
-
-| Variable | Condición | Factor retiros | Factor devoluciones |
-| --- | --- | --- | --- |
-| lluvia | sin lluvia | 0.991 | 0.996 |
-| lluvia previa | seco antes | 1.006 | 1.009 |
-| temperatura | normal (±1 °C) | 0.977 | 0.981 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+El clima multiplica los **retiros por 1.00** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 116 Londres-Roma | 23 / 23 | 0.00 | 1.00 | 20-23 |
-| 041 Reforma - Av. de la Repúblic | 0 / 31 | 0.91 | 0.00 | 2-15 |
-| 114 Lucerna-Abraham González | 1 / 23 | 0.44 | 0.00 | 0-5 |
-| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.41 | 0.00 | 1-7 |
-| 112 Av. Morelos-Abraham González | 2 / 23 | 0.34 | 0.00 | 0-7 |
-| 115 Roma-Dinamarca | 17 / 23 | 0.00 | 0.13 | 15-22 |
-| 012 Río Lerma - Villalongín | 9 / 14 | 0.00 | 0.12 | 7-13 |
-| 085 Rosas Moreno - Sullivan | 10 / 14 | 0.00 | 0.11 | 7-13 |
-| 118 Liverpool-Dinamarca | 12 / 18 | 0.00 | 0.10 | 11-17 |
-| 031 Hamburgo - Insurgentes | 4 / 36 | 0.08 | 0.00 | 2-11 |
+| 116 Londres-Roma | 23 / 23 | 0.00 | 0.99 | 19-23 |
+| 086 Sullivan-Insurgentes | 1 / 17 | 0.60 | 0.00 | 0-6 |
+| 114 Lucerna-Abraham González | 1 / 23 | 0.56 | 0.00 | 0-4 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.54 | 0.00 | 0-5 |
+| 112 Av. Morelos-Abraham González | 2 / 23 | 0.42 | 0.00 | 0-6 |
+| 041 Reforma - Av. de la Repúblic | 2 / 32 | 0.42 | 0.00 | 2-14 |
+| 012 Río Lerma - Villalongín | 11 / 15 | 0.00 | 0.20 | 9-15 |
+| 020 Reforma- Río Támesis | 4 / 22 | 0.17 | 0.00 | 2-12 |
+| 260 Av. Juárez-Balderas | 3 / 20 | 0.16 | 0.00 | 2-11 |
+| 115 Roma-Dinamarca | 19 / 25 | 0.00 | 0.10 | 16-24 |
 
 ### Plan recomendado del camión
 
-1. Llevar **11 bicis** de 116 (23/23) a 041 (0/31)
-2. Llevar **9 bicis** de 115 (17/23) a 112 (2/23)
+1. Llevar **10 bicis** de 116 (23/23) a 041 (2/32)
+2. Llevar **5 bicis** de 012 (11/15) a 086 (1/17)
+3. Llevar **8 bicis** de 115 (19/25) a 256 (1/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2795 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2796 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
