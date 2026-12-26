@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 26/12/2026 06:07 (hora de Ciudad de México).
+Página actualizada automáticamente el 26/12/2026 06:22 (hora de Ciudad de México).
 
-## Último pronóstico: 26/12 06:07 a 07:07
+## Último pronóstico: 26/12 06:22 a 07:22
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 26/12/2026 06:07 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**8.3 °C** · sin lluvia · viento 1 km/h · día fin de semana
+**8.3 °C** · sin lluvia · viento 0 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -24,19 +24,20 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 114 Lucerna-Abraham González | 0 / 23 | 1.00 | 0.00 | 0-1 |
-| 116 Londres-Roma | 20 / 22 | 0.00 | 0.24 | 18-22 |
-| 026 Reforma - Versalles | 1 / 14 | 0.17 | 0.00 | 1-3 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 23 | 0.15 | 0.00 | 0-4 |
-| 086 Sullivan-Insurgentes | 5 / 15 | 0.12 | 0.00 | 1-6 |
-| 041 Reforma - Av. de la Repúblic | 2 / 30 | 0.10 | 0.00 | 1-5 |
-| 555 Ribera de San Cosme - Insurg | 3 / 33 | 0.09 | 0.00 | 2-9 |
-| 048 Independencia - Azueta | 2 / 9 | 0.06 | 0.00 | 1-3 |
-| 010 Reforma - Ramírez | 2 / 24 | 0.04 | 0.00 | 2-7 |
-| 020 Reforma- Río Támesis | 4 / 21 | 0.02 | 0.00 | 2-6 |
+| 555 Ribera de San Cosme - Insurg | 1 / 33 | 0.57 | 0.00 | 0-6 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.55 | 0.00 | 0-2 |
+| 086 Sullivan-Insurgentes | 4 / 15 | 0.24 | 0.00 | 0-5 |
+| 026 Reforma - Versalles | 1 / 14 | 0.20 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 2 / 30 | 0.16 | 0.00 | 1-4 |
+| 048 Independencia - Azueta | 2 / 9 | 0.10 | 0.00 | 1-3 |
+| 020 Reforma- Río Támesis | 3 / 21 | 0.09 | 0.00 | 1-4 |
+| 116 Londres-Roma | 19 / 22 | 0.00 | 0.07 | 17-21 |
+| 010 Reforma - Ramírez | 2 / 24 | 0.04 | 0.00 | 1-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **5 bicis** de 116 (20/22) a 114 (0/23)
+1. Llevar **5 bicis** de 116 (19/22) a 114 (0/23)
+2. Llevar **6 bicis** de 031 (31/35) a 555 (1/33)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
