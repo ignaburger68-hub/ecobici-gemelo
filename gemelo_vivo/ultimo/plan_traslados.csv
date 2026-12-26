@@ -1,4 +1,8 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Gemelo (voraz),1,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,7,14,20,0,23,2.681000053882599,5.0,12.590762412687003
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,11,20,31,2,31,1.9690001010894775,19.844457021261142,27.965992534270878
-Gemelo (voraz),3,107-108,Tolsa-Balderas,114,Lucerna-Abraham González,9,19,58,0,23,1.4520000219345093,37.67763014490184,45.10866070463857
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,3,10,13,0,23,,5.0,15.437509051536285
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,3,10,13,0,23,,5.0,15.437509051536285
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,114,Lucerna-Abraham González,5,15,20,0,23,,23.028271464223288,32.87370657590746
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,048,Independencia - Azueta,4,14,19,0,11,,40.53818274435022,52.832498144166095
+Gemelo (voraz),1,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,15,20,0,23,3.037999987602234,5.0,12.590762412687003
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,11,24,33,2,31,1.8889999315142632,22.503773097767194,31.730755234122192
+Gemelo (voraz),3,012,Río Lerma - Villalongín,114,Lucerna-Abraham González,5,10,13,0,23,1.4709999710321426,43.199680999204276,52.979932222051076
