@@ -1,10 +1,6 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,6,16,20,0,23,,5.0,12.590762412687003
-Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,12,15,0,23,,23.471345973863556,34.10391931882357
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,048,Independencia - Azueta,3,10,13,0,11,,43.88417054167037,57.11942922920433
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,6,16,20,0,23,,5.0,12.590762412687003
-Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,12,15,0,23,,23.471345973863556,34.10391931882357
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,048,Independencia - Azueta,3,10,13,0,11,,43.88417054167037,57.11942922920433
-Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,10,16,20,1,31,3.3700000047683716,5.0,11.381712792691989
-Gemelo (voraz),2,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,6,12,15,0,23,1.7009999752044678,23.037660724109884,33.918244285286434
-Gemelo (voraz),3,012,Río Lerma - Villalongín,048,Independencia - Azueta,4,10,13,0,11,1.013000000268221,44.35575333682272,57.59101202435667
+Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,4,12,15,0,23,,5.0,15.880583561176554
+Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,4,12,15,0,23,,5.0,15.880583561176554
+Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,13,19,1,31,2.60999995470047,5.0,11.381712792691989
+Gemelo (voraz),2,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,6,12,15,0,23,1.5850001014769077,23.037660724109884,33.918244285286434
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,8,22,32,0,23,1.075000026728958,43.83125497036663,55.470057842892615
