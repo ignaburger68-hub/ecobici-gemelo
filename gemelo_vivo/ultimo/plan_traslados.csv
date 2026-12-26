@@ -1,13 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,31,35,0,23,,5.0,14.204909686720967
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,32,35,0,23,,5.0,14.204909686720967
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,32,35,0,23,,5.0,14.204909686720967
 Regla umbral 85/15,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,22,0,23,,20.852768471458084,30.653980880554986
-Regla umbral 80/20,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,31,35,0,23,,5.0,14.204909686720967
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,32,35,0,23,,5.0,14.204909686720967
 Regla umbral 80/20,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,22,0,23,,20.852768471458084,30.653980880554986
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,31,35,0,23,,5.0,14.204909686720967
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,32,35,0,23,,5.0,14.204909686720967
 Regla umbral 75/25,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,22,0,23,,20.852768471458084,30.653980880554986
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,31,35,0,23,,5.0,14.204909686720967
+Regla umbral 75/25,3,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,4,12,15,1,20,,39.01950462429124,45.12638441843002
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,32,35,0,23,,5.0,14.204909686720967
 Regla umbral 70/30,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,22,0,23,,20.852768471458084,30.653980880554986
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,3,11,15,2,30,,39.01950462429124,50.48843038937332
-Gemelo (voraz),1,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,9,19,22,0,23,1.3860000055283308,5.0,14.801212409096902
-Gemelo (voraz),2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,7,31,35,1,14,1.0800000475719571,25.35136070140343,33.18972879631878
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,7,16,28,0,23,0.890999972820282,42.03758703486729,51.53521492509931
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,020,Reforma- Río Támesis,4,12,15,1,20,,39.01950462429124,45.12638441843002
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,11,32,35,0,23,1.8829999789595604,5.0,15.550148292306528
+Gemelo (voraz),2,012,Río Lerma - Villalongín,114,Lucerna-Abraham González,7,12,15,0,23,1.2299999929964542,23.915672036042775,33.69592325888957
+Gemelo (voraz),3,116,Londres-Roma,086,Sullivan-Insurgentes,7,19,22,1,14,1.072999938391149,40.34378204362669,47.79911283635779
