@@ -1,7 +1,6 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,3,10,13,1,32,,5.0,16.468925765082084
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,3,10,13,1,32,,5.0,16.468925765082084
-Regla umbral 70/30,2,115,Roma-Dinamarca,112,Av. Morelos-Abraham González,6,18,24,1,23,,27.469267558300746,37.0996448233707
-Gemelo (voraz),1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,7,10,13,1,32,2.2190000414848328,5.0,16.468925765082084
-Gemelo (voraz),2,115,Roma-Dinamarca,112,Av. Morelos-Abraham González,9,18,24,1,23,1.3149999529123306,27.469267558300746,37.0996448233707
-Gemelo (voraz),3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,7,20,33,1,23,0.8830000516027212,44.65959874963542,54.15722663986744
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,3,10,13,0,22,,5.0,15.437509051536285
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,3,10,13,0,22,,5.0,15.437509051536285
+Gemelo (voraz),1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,6,10,13,0,22,2.2299999594688416,5.0,15.437509051536285
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,10,21,31,1,32,1.6209999630227685,22.691203660110425,30.81273917312016
+Gemelo (voraz),3,010,Reforma - Ramírez,114,Lucerna-Abraham González,6,14,25,0,23,1.4029999636113644,38.684045744580764,46.383560016148046
