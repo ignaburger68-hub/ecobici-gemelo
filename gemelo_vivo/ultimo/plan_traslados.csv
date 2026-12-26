@@ -7,6 +7,7 @@ Regla umbral 75/25,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11
 Regla umbral 75/25,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,22,0,23,,20.852768471458084,30.653980880554986
 Regla umbral 70/30,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,31,35,0,23,,5.0,14.204909686720967
 Regla umbral 70/30,2,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,8,19,22,0,23,,20.852768471458084,30.653980880554986
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,5,15,20,2,33,,41.51631098314603,51.89509773011751
-Gemelo (voraz),1,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,7,19,22,0,23,1.1330000013113022,5.0,14.801212409096902
-Gemelo (voraz),2,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,7,15,28,0,23,0.7329999804496765,22.26280714174772,31.76043503197974
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,3,11,15,2,30,,39.01950462429124,50.48843038937332
+Gemelo (voraz),1,116,Londres-Roma,256,Gómez Farías-Sadi Carnot,9,19,22,0,23,1.3860000055283308,5.0,14.801212409096902
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,7,31,35,1,14,1.0800000475719571,25.35136070140343,33.18972879631878
+Gemelo (voraz),3,270,De la República-Ponciano Arriaga,114,Lucerna-Abraham González,7,16,28,0,23,0.890999972820282,42.03758703486729,51.53521492509931
