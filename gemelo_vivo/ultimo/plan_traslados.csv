@@ -1,18 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,20,21,0,24,,5.0,17.18093782808019
-Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,14,32,35,0,30,,28.42730775248197,37.65428988883696
 Regla umbral 85/15,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,20,21,0,24,,5.0,17.18093782808019
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,14,32,35,0,30,,28.42730775248197,37.65428988883696
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,5,13,15,0,19,,49.12321565391905,57.635984050597884
+Regla umbral 85/15,2,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,5,13,15,0,19,,23.911887851462616,32.42465624814145
 Regla umbral 80/20,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,20,21,0,24,,5.0,17.18093782808019
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,14,32,35,0,30,,28.42730775248197,37.65428988883696
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,5,13,15,0,19,,49.12321565391905,57.635984050597884
+Regla umbral 80/20,2,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,5,13,15,0,19,,23.911887851462616,32.42465624814145
 Regla umbral 75/25,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,20,21,0,24,,5.0,17.18093782808019
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,14,32,35,0,30,,28.42730775248197,37.65428988883696
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,5,13,15,0,19,,49.12321565391905,57.635984050597884
+Regla umbral 75/25,2,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,5,13,15,0,19,,23.911887851462616,32.42465624814145
+Regla umbral 75/25,3,020,Reforma- Río Támesis,450,Ramos Arizpe- Av México Tenochtitlan,6,17,22,2,30,,39.859671477082145,51.00426883579557
 Regla umbral 70/30,1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,20,21,0,24,,5.0,17.18093782808019
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,14,32,35,0,30,,28.42730775248197,37.65428988883696
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,5,13,15,0,19,,49.12321565391905,57.635984050597884
-Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,12,20,21,0,30,5.585000038146973,5.0,11.381712792691989
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,14,32,35,0,24,3.64900004863739,20.608694929046983,31.855064853448763
-Gemelo (voraz),3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,6,13,15,0,19,1.7140000462532043,38.586014876831186,47.09878327351002
+Regla umbral 70/30,2,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,5,13,15,0,19,,23.911887851462616,32.42465624814145
+Regla umbral 70/30,3,020,Reforma- Río Támesis,450,Ramos Arizpe- Av México Tenochtitlan,6,17,22,2,30,,39.859671477082145,51.00426883579557
+Gemelo (voraz),1,260,Av. Juárez-Balderas,115,Roma-Dinamarca,11,20,21,0,24,4.53600001335144,5.0,17.18093782808019
+Gemelo (voraz),2,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,6,13,15,0,19,1.813999891281128,23.911887851462616,32.42465624814145
+Gemelo (voraz),3,086,Sullivan-Insurgentes,048,Independencia - Azueta,4,11,15,1,10,1.7010000050067902,40.539966168930846,52.43494659344038
