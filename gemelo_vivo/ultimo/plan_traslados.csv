@@ -1,12 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,116,Londres-Roma,114,Lucerna-Abraham González,11,22,22,0,23,,5.0,11.647858784737117
-Regla umbral 85/15,1,116,Londres-Roma,114,Lucerna-Abraham González,11,22,22,0,23,,5.0,11.647858784737117
-Regla umbral 80/20,1,116,Londres-Roma,114,Lucerna-Abraham González,11,22,22,0,23,,5.0,11.647858784737117
-Regla umbral 75/25,1,116,Londres-Roma,114,Lucerna-Abraham González,11,22,22,0,23,,5.0,11.647858784737117
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,9,25,32,0,23,,23.286661657263103,30.436243984930123
-Regla umbral 70/30,1,116,Londres-Roma,114,Lucerna-Abraham González,11,22,22,0,23,,5.0,11.647858784737117
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,9,25,32,0,23,,23.286661657263103,30.436243984930123
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,3,10,14,2,32,,38.80176772866637,50.27069349374845
-Gemelo (voraz),1,116,Londres-Roma,041,Reforma - Av. de la República,13,22,22,2,32,5.506000280380249,5.0,15.072630659441103
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,256,Gómez Farías-Sadi Carnot,11,25,32,0,23,2.9089999198913574,24.2996127957961,31.44919512346312
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,11,18,30,2,22,2.0959999561309814,43.083914890587366,54.445192650312634
+Regla umbral 90/10,1,116,Londres-Roma,114,Lucerna-Abraham González,10,21,22,0,23,,5.0,11.647858784737117
+Regla umbral 85/15,1,116,Londres-Roma,114,Lucerna-Abraham González,10,21,22,0,23,,5.0,11.647858784737117
+Regla umbral 80/20,1,116,Londres-Roma,114,Lucerna-Abraham González,10,21,22,0,23,,5.0,11.647858784737117
+Regla umbral 75/25,1,116,Londres-Roma,114,Lucerna-Abraham González,10,21,22,0,23,,5.0,11.647858784737117
+Regla umbral 70/30,1,116,Londres-Roma,114,Lucerna-Abraham González,10,21,22,0,23,,5.0,11.647858784737117
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,256,Gómez Farías-Sadi Carnot,3,10,14,1,23,,22.280432129697136,30.123989712804903
+Gemelo (voraz),1,116,Londres-Roma,114,Lucerna-Abraham González,14,21,22,0,23,4.51500016450882,5.0,11.647858784737117
+Gemelo (voraz),2,012,Río Lerma - Villalongín,256,Gómez Farías-Sadi Carnot,4,10,15,1,23,0.5559999942779541,21.428110007583918,29.793633751320165
