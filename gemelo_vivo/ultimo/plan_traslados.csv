@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,24,,5.0,17.411054583752772
-Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,28.657424508154552,37.884406644509546
-Regla umbral 90/10,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,6,14,15,0,19,,49.35333240959163,57.86610080627047
-Regla umbral 85/15,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,24,,5.0,17.411054583752772
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,28.657424508154552,37.884406644509546
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,6,14,15,0,19,,49.35333240959163,57.86610080627047
-Regla umbral 80/20,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,24,,5.0,17.411054583752772
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,28.657424508154552,37.884406644509546
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,6,14,15,0,19,,49.35333240959163,57.86610080627047
-Regla umbral 75/25,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,24,,5.0,17.411054583752772
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,28.657424508154552,37.884406644509546
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,6,14,15,0,19,,49.35333240959163,57.86610080627047
-Regla umbral 70/30,1,048,Independencia - Azueta,115,Roma-Dinamarca,5,11,11,0,24,,5.0,17.411054583752772
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,33,35,0,31,,28.657424508154552,37.884406644509546
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,6,14,15,0,19,,49.35333240959163,57.86610080627047
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,16,33,35,0,31,5.388999938964844,5.0,14.226982136354996
-Gemelo (voraz),2,048,Independencia - Azueta,115,Roma-Dinamarca,6,11,11,0,24,3.9760000705718994,21.451548683894956,33.86260326764773
-Gemelo (voraz),3,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,7,14,15,0,19,2.802000045776367,40.593553291030155,49.10632168770899
+Regla umbral 90/10,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,7,15,15,0,24,,5.0,11.730950023382425
+Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,34,35,0,30,,22.977319947784206,32.2043020841392
+Regla umbral 85/15,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,7,15,15,0,24,,5.0,11.730950023382425
+Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,34,35,0,30,,22.977319947784206,32.2043020841392
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,450,Ramos Arizpe- Av México Tenochtitlan,7,18,21,1,30,,38.586014876831186,46.574528435366545
+Regla umbral 80/20,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,7,15,15,0,24,,5.0,11.730950023382425
+Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,34,35,0,30,,22.977319947784206,32.2043020841392
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,450,Ramos Arizpe- Av México Tenochtitlan,7,18,21,1,30,,38.586014876831186,46.574528435366545
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,7,15,15,0,24,,5.0,11.730950023382425
+Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,34,35,0,30,,22.977319947784206,32.2043020841392
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,450,Ramos Arizpe- Av México Tenochtitlan,7,18,21,1,30,,38.586014876831186,46.574528435366545
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,115,Roma-Dinamarca,7,15,15,0,24,,5.0,11.730950023382425
+Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,15,34,35,0,30,,22.977319947784206,32.2043020841392
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,450,Ramos Arizpe- Av México Tenochtitlan,7,18,21,1,30,,38.586014876831186,46.574528435366545
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,18,34,35,0,30,6.177999973297119,5.0,14.226982136354996
+Gemelo (voraz),2,012,Río Lerma - Villalongín,115,Roma-Dinamarca,8,15,15,0,24,4.2159998416900635,25.695907901437078,32.4268579248195
+Gemelo (voraz),3,260,Av. Juárez-Balderas,450,Ramos Arizpe- Av México Tenochtitlan,9,18,21,1,30,2.1980000138282776,44.60779575289969,52.59630931143505
