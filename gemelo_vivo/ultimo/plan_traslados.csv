@@ -1,14 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,21,22,0,31,,5.0,16.027903608655105
-Regla umbral 85/15,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,21,22,0,31,,5.0,16.027903608655105
-Regla umbral 80/20,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,21,22,0,31,,5.0,16.027903608655105
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,7,17,20,1,24,,22.409616401347094,34.59055422942728
-Regla umbral 75/25,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,21,22,0,31,,5.0,16.027903608655105
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,7,17,20,1,24,,22.409616401347094,34.59055422942728
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,9,24,30,1,23,,45.614702016493766,53.44370380004327
-Regla umbral 70/30,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,10,21,22,0,31,,5.0,16.027903608655105
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,7,17,20,1,24,,22.409616401347094,34.59055422942728
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,114,Lucerna-Abraham González,9,24,30,1,23,,45.614702016493766,53.44370380004327
-Gemelo (voraz),1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,12,21,22,0,31,4.912000238895416,5.0,16.027903608655105
-Gemelo (voraz),2,260,Av. Juárez-Balderas,115,Roma-Dinamarca,9,17,20,1,24,3.122999846935272,22.409616401347094,34.59055422942728
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,13,24,30,3,35,2.013999953866005,45.614702016493766,57.69110526228037
+Regla umbral 90/10,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,11,22,22,1,31,,5.0,16.027903608655105
+Regla umbral 90/10,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,8,21,21,1,19,,22.409616401347094,34.74690891377672
+Regla umbral 85/15,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,11,22,22,1,31,,5.0,16.027903608655105
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,8,21,21,1,19,,22.409616401347094,34.74690891377672
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,11,26,30,2,35,,45.226705188837144,57.303108434623745
+Regla umbral 80/20,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,11,22,22,1,31,,5.0,16.027903608655105
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,8,21,21,1,19,,22.409616401347094,34.74690891377672
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,11,26,30,2,35,,45.226705188837144,57.303108434623745
+Regla umbral 75/25,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,11,22,22,1,31,,5.0,16.027903608655105
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,8,21,21,1,19,,22.409616401347094,34.74690891377672
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,11,26,30,2,35,,45.226705188837144,57.303108434623745
+Regla umbral 70/30,1,020,Reforma- Río Támesis,041,Reforma - Av. de la República,11,22,22,1,31,,5.0,16.027903608655105
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,8,21,21,1,19,,22.409616401347094,34.74690891377672
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,11,26,30,2,35,,45.226705188837144,57.303108434623745
+Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,11,21,21,1,31,5.2079997062683105,5.0,11.381712792691989
+Gemelo (voraz),2,020,Reforma- Río Támesis,555,Ribera de San Cosme - Insurgentes Centro,13,22,22,2,35,4.306000113487244,22.409616401347094,33.26044827399581
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,12,26,30,2,24,2.0709999948740005,45.336851519782414,56.360999306848896
