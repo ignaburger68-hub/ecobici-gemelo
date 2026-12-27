@@ -1,5 +1,5 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,8,26,35,0,26,,5.0,13.96283342196559
-Gemelo (voraz),1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,17,28,58,0,26,6.663999641314149,5.0,14.67985937371558
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,12,26,35,1,19,5.278000125661492,23.64269279568117,34.49352466832989
-Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,117,Londres-Nápoles,11,17,26,0,31,4.263000056147575,44.42259260797034,56.17085209436996
+Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,112,Av. Morelos-Abraham González,8,26,35,0,23,,5.0,14.913010685080192
+Gemelo (voraz),1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,17,29,58,1,26,5.671999827958643,5.0,14.67985937371558
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,020,Reforma- Río Támesis,11,26,35,1,18,4.406000040471554,23.64269279568117,34.49352466832989
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,11,18,31,0,25,3.6370000652968884,45.85480242805516,56.33026777857228
