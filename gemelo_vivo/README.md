@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 27/12/2026 06:12 (hora de Ciudad de México).
+Página actualizada automáticamente el 27/12/2026 06:26 (hora de Ciudad de México).
 
-## Último pronóstico: 27/12 06:12 a 07:12
+## Último pronóstico: 27/12 06:26 a 07:26
 
 ![Mapa](ultimo/mapa.png)
 
@@ -24,19 +24,19 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 114 Lucerna-Abraham González | 0 / 23 | 1.00 | 0.00 | 0-1 |
-| 085 Rosas Moreno - Sullivan | 13 / 14 | 0.00 | 0.49 | 11-14 |
-| 048 Independencia - Azueta | 10 / 11 | 0.00 | 0.31 | 9-11 |
-| 270 De la República-Ponciano Arr | 25 / 32 | 0.00 | 0.15 | 25-32 |
-| 555 Ribera de San Cosme - Insurg | 28 / 35 | 0.00 | 0.15 | 27-35 |
-| 031 Hamburgo - Insurgentes | 4 / 36 | 0.04 | 0.00 | 2-5 |
+| 085 Rosas Moreno - Sullivan | 13 / 14 | 0.00 | 0.52 | 11-14 |
+| 048 Independencia - Azueta | 10 / 11 | 0.00 | 0.38 | 9-11 |
+| 555 Ribera de San Cosme - Insurg | 29 / 35 | 0.00 | 0.21 | 28-35 |
+| 270 De la República-Ponciano Arr | 25 / 32 | 0.00 | 0.12 | 25-31 |
+| 026 Reforma - Versalles | 11 / 14 | 0.00 | 0.11 | 10-13 |
 | 041 Reforma - Av. de la Repúblic | 3 / 27 | 0.03 | 0.00 | 2-6 |
-| 026 Reforma - Versalles | 9 / 14 | 0.00 | 0.02 | 9-12 |
-| 086 Sullivan-Insurgentes | 8 / 15 | 0.02 | 0.00 | 3-9 |
-| 116 Londres-Roma | 5 / 23 | 0.01 | 0.00 | 3-8 |
+| 260 Av. Juárez-Balderas | 17 / 21 | 0.00 | 0.02 | 15-18 |
+| 031 Hamburgo - Insurgentes | 5 / 36 | 0.01 | 0.00 | 3-7 |
+| 086 Sullivan-Insurgentes | 8 / 16 | 0.01 | 0.00 | 4-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **5 bicis** de 085 (13/14) a 114 (0/23)
+1. Llevar **12 bicis** de 555 (29/35) a 114 (0/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
