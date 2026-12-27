@@ -1,14 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,33,34,3,23,,5.0,13.890917098199335
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,8,28,31,3,22,,21.71991888174884,33.354638648873085
-Regla umbral 85/15,3,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,8,20,23,5,35,,43.15585105796998,54.654853161516805
-Regla umbral 80/20,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,33,34,3,23,,5.0,13.890917098199335
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,8,28,31,3,22,,21.71991888174884,33.354638648873085
-Regla umbral 80/20,3,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,8,20,23,5,35,,43.15585105796998,54.654853161516805
-Regla umbral 75/25,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,33,34,3,23,,5.0,13.890917098199335
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,8,28,31,3,22,,21.71991888174884,33.354638648873085
-Regla umbral 75/25,3,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,8,20,23,5,35,,43.15585105796998,54.654853161516805
-Regla umbral 70/30,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,8,33,34,3,23,,5.0,13.890917098199335
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,8,28,31,3,22,,21.71991888174884,33.354638648873085
-Regla umbral 70/30,3,116,Londres-Roma,555,Ribera de San Cosme - Insurgentes Centro,8,20,23,5,35,,43.15585105796998,54.654853161516805
-Gemelo (voraz),1,029,Reforma - Bucareli,256,Gómez Farías-Sadi Carnot,10,33,34,3,22,0.7060000076889992,5.0,14.57684738457398
+Regla umbral 90/10,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,33,34,2,23,,5.0,13.890917098199335
+Regla umbral 85/15,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,33,34,2,23,,5.0,13.890917098199335
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,8,29,31,3,22,,21.71991888174884,33.354638648873085
+Regla umbral 85/15,3,116,Londres-Roma,010,Reforma - Ramírez,9,21,23,4,27,,43.15585105796998,50.85323899141643
+Regla umbral 80/20,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,33,34,2,23,,5.0,13.890917098199335
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,8,29,31,3,22,,21.71991888174884,33.354638648873085
+Regla umbral 80/20,3,116,Londres-Roma,010,Reforma - Ramírez,9,21,23,4,27,,43.15585105796998,50.85323899141643
+Regla umbral 75/25,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,33,34,2,23,,5.0,13.890917098199335
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,8,29,31,3,22,,21.71991888174884,33.354638648873085
+Regla umbral 75/25,3,116,Londres-Roma,010,Reforma - Ramírez,9,21,23,4,27,,43.15585105796998,50.85323899141643
+Regla umbral 70/30,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,9,33,34,2,23,,5.0,13.890917098199335
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,8,29,31,3,22,,21.71991888174884,33.354638648873085
+Regla umbral 70/30,3,116,Londres-Roma,010,Reforma - Ramírez,9,21,23,4,27,,43.15585105796998,50.85323899141643
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,9,29,31,3,22,0.6119999885559082,5.0,16.634719767124245
+Gemelo (voraz),2,029,Reforma - Bucareli,008,Reforma - General Prim,6,33,34,4,17,0.5080000124871731,26.211567151698226,35.99763941434851
