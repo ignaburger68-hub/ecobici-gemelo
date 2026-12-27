@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,33,35,0,23,,5.0,16.638802872525986
-Regla umbral 90/10,2,026,Reforma - Versalles,008,Reforma - General Prim,6,13,14,0,16,,23.854917299112145,30.742948417788774
-Regla umbral 90/10,3,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,1,26,,42.165129125745224,49.38969567328518
-Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,33,35,0,23,,5.0,16.638802872525986
-Regla umbral 85/15,2,026,Reforma - Versalles,008,Reforma - General Prim,6,13,14,0,16,,23.854917299112145,30.742948417788774
-Regla umbral 85/15,3,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,1,26,,42.165129125745224,49.38969567328518
-Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,33,35,0,23,,5.0,16.638802872525986
-Regla umbral 80/20,2,026,Reforma - Versalles,008,Reforma - General Prim,6,13,14,0,16,,23.854917299112145,30.742948417788774
-Regla umbral 80/20,3,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,1,26,,42.165129125745224,49.38969567328518
-Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,33,35,0,23,,5.0,16.638802872525986
-Regla umbral 75/25,2,026,Reforma - Versalles,008,Reforma - General Prim,6,13,14,0,16,,23.854917299112145,30.742948417788774
-Regla umbral 75/25,3,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,1,26,,42.165129125745224,49.38969567328518
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,114,Lucerna-Abraham González,11,33,35,0,23,,5.0,16.638802872525986
-Regla umbral 70/30,2,026,Reforma - Versalles,008,Reforma - General Prim,6,13,14,0,16,,23.854917299112145,30.742948417788774
-Regla umbral 70/30,3,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,1,26,,42.165129125745224,49.38969567328518
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,18,33,35,1,26,7.671999931335449,5.0,14.226982136354996
-Gemelo (voraz),2,026,Reforma - Versalles,008,Reforma - General Prim,7,13,14,0,16,4.235000103712082,22.255944944971382,29.14397606364801
-Gemelo (voraz),3,107-108,Tolsa-Balderas,029,Reforma - Bucareli,15,27,58,2,33,4.03899965249002,39.37010962820972,48.80658353574294
+Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
+Regla umbral 90/10,2,048,Independencia - Azueta,008,Reforma - General Prim,4,10,11,0,17,,25.30267894448916,36.72485965244561
+Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
+Regla umbral 85/15,2,048,Independencia - Azueta,008,Reforma - General Prim,4,10,11,0,17,,25.30267894448916,36.72485965244561
+Regla umbral 85/15,3,555,Ribera de San Cosme - Insurgentes Centro,029,Reforma - Bucareli,13,31,35,0,33,,47.01751151433039,56.43863313978142
+Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
+Regla umbral 80/20,2,048,Independencia - Azueta,008,Reforma - General Prim,4,10,11,0,17,,25.30267894448916,36.72485965244561
+Regla umbral 80/20,3,555,Ribera de San Cosme - Insurgentes Centro,029,Reforma - Bucareli,13,31,35,0,33,,47.01751151433039,56.43863313978142
+Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
+Regla umbral 75/25,2,048,Independencia - Azueta,008,Reforma - General Prim,4,10,11,0,17,,25.30267894448916,36.72485965244561
+Regla umbral 75/25,3,555,Ribera de San Cosme - Insurgentes Centro,029,Reforma - Bucareli,13,31,35,0,33,,47.01751151433039,56.43863313978142
+Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
+Regla umbral 70/30,2,048,Independencia - Azueta,008,Reforma - General Prim,4,10,11,0,17,,25.30267894448916,36.72485965244561
+Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,029,Reforma - Bucareli,13,31,35,0,33,,47.01751151433039,56.43863313978142
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,19,31,35,1,27,8.73600011318922,5.0,14.226982136354996
+Gemelo (voraz),2,107-108,Tolsa-Balderas,029,Reforma - Bucareli,16,27,58,0,33,7.001999713480473,23.938619746985964,33.37509365451918
+Gemelo (voraz),3,259,Tómas Alva Edison-Ponciano Arriaga,008,Reforma - General Prim,12,21,27,0,17,4.469000393524766,41.207145363867696,50.31939364274288
