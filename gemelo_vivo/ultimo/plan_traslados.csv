@@ -1,17 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,34,34,1,23,,5.0,13.890917098199335
 Regla umbral 85/15,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,34,34,1,23,,5.0,13.890917098199335
-Regla umbral 85/15,2,116,Londres-Roma,118,Liverpool-Dinamarca,7,22,23,2,19,,20.538775882936456,26.858217281439146
-Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,10,29,31,4,29,,37.33801355649957,47.81347890701669
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,12,30,31,5,35,,21.71991888174884,33.79632212753544
 Regla umbral 80/20,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,34,34,1,23,,5.0,13.890917098199335
-Regla umbral 80/20,2,116,Londres-Roma,118,Liverpool-Dinamarca,7,22,23,2,19,,20.538775882936456,26.858217281439146
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,10,29,31,4,29,,37.33801355649957,47.81347890701669
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,12,30,31,5,35,,21.71991888174884,33.79632212753544
 Regla umbral 75/25,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,34,34,1,23,,5.0,13.890917098199335
-Regla umbral 75/25,2,116,Londres-Roma,118,Liverpool-Dinamarca,7,22,23,2,19,,20.538775882936456,26.858217281439146
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,10,29,31,4,29,,37.33801355649957,47.81347890701669
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,12,30,31,5,35,,21.71991888174884,33.79632212753544
+Regla umbral 75/25,3,116,Londres-Roma,118,Liverpool-Dinamarca,5,22,23,4,19,,45.29532423108226,51.61476562958495
 Regla umbral 70/30,1,029,Reforma - Bucareli,114,Lucerna-Abraham González,10,34,34,1,23,,5.0,13.890917098199335
-Regla umbral 70/30,2,116,Londres-Roma,118,Liverpool-Dinamarca,7,22,23,2,19,,20.538775882936456,26.858217281439146
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,10,29,31,4,29,,37.33801355649957,47.81347890701669
-Gemelo (voraz),1,029,Reforma - Bucareli,114,Lucerna-Abraham González,13,34,34,1,23,3.247999921441078,5.0,13.890917098199335
-Gemelo (voraz),2,116,Londres-Roma,118,Liverpool-Dinamarca,8,22,23,2,19,1.0830000452697277,20.538775882936456,26.858217281439146
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,9,29,31,4,27,0.5690000019967556,37.33801355649957,46.342139824765034
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,12,30,31,5,35,,21.71991888174884,33.79632212753544
+Regla umbral 70/30,3,116,Londres-Roma,118,Liverpool-Dinamarca,5,22,23,4,19,,45.29532423108226,51.61476562958495
+Gemelo (voraz),1,029,Reforma - Bucareli,114,Lucerna-Abraham González,11,34,34,1,23,2.3989998921751976,5.0,13.890917098199335
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,555,Ribera de San Cosme - Insurgentes Centro,11,30,31,5,35,1.533999990671873,21.71991888174884,33.79632212753544
+Gemelo (voraz),3,116,Londres-Roma,008,Reforma - General Prim,6,22,23,4,17,0.7730000205338001,45.29532423108226,51.846110952258684
