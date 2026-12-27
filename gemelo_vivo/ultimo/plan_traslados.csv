@@ -1,19 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,5,11,11,1,25,,5.0,14.908280163615046
-Regla umbral 90/10,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,33,2,29,,22.74033187296356,32.239543593439635
-Regla umbral 90/10,3,041,Reforma - Av. de la República,010,Reforma - Ramírez,10,23,24,2,25,,41.688034634084616,49.55934120554522
-Regla umbral 85/15,1,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,5,11,11,1,25,,5.0,14.908280163615046
-Regla umbral 85/15,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,33,2,29,,22.74033187296356,32.239543593439635
-Regla umbral 85/15,3,041,Reforma - Av. de la República,010,Reforma - Ramírez,10,23,24,2,25,,41.688034634084616,49.55934120554522
-Regla umbral 80/20,1,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,5,11,11,1,25,,5.0,14.908280163615046
-Regla umbral 80/20,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,33,2,29,,22.74033187296356,32.239543593439635
-Regla umbral 80/20,3,041,Reforma - Av. de la República,010,Reforma - Ramírez,10,23,24,2,25,,41.688034634084616,49.55934120554522
-Regla umbral 75/25,1,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,5,11,11,1,25,,5.0,14.908280163615046
-Regla umbral 75/25,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,33,2,29,,22.74033187296356,32.239543593439635
-Regla umbral 75/25,3,041,Reforma - Av. de la República,010,Reforma - Ramírez,10,23,24,2,25,,41.688034634084616,49.55934120554522
-Regla umbral 70/30,1,048,Independencia - Azueta,259,Tómas Alva Edison-Ponciano Arriaga,5,11,11,1,25,,5.0,14.908280163615046
-Regla umbral 70/30,2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,32,33,2,29,,22.74033187296356,32.239543593439635
-Regla umbral 70/30,3,041,Reforma - Av. de la República,010,Reforma - Ramírez,10,23,24,2,25,,41.688034634084616,49.55934120554522
-Gemelo (voraz),1,041,Reforma - Av. de la República,010,Reforma - Ramírez,12,23,24,2,25,6.836000084877014,5.0,12.871306571460607
-Gemelo (voraz),2,029,Reforma - Bucareli,259,Tómas Alva Edison-Ponciano Arriaga,14,32,33,1,25,4.82699990272522,20.65525568983674,28.48730739918525
-Gemelo (voraz),3,048,Independencia - Azueta,012,Río Lerma - Villalongín,6,11,11,2,13,3.514000117778778,38.395587562800294,51.630846250334244
+Regla umbral 90/10,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,33,33,2,29,,5.0,14.499211720476076
+Regla umbral 85/15,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,33,33,2,29,,5.0,14.499211720476076
+Regla umbral 85/15,2,041,Reforma - Av. de la República,008,Reforma - General Prim,6,25,25,2,16,,23.947702761121057,33.85212501027037
+Regla umbral 85/15,3,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,11,11,3,23,,45.27430571822682,56.95283669680671
+Regla umbral 80/20,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,33,33,2,29,,5.0,14.499211720476076
+Regla umbral 80/20,2,041,Reforma - Av. de la República,008,Reforma - General Prim,6,25,25,2,16,,23.947702761121057,33.85212501027037
+Regla umbral 80/20,3,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,11,11,3,23,,45.27430571822682,56.95283669680671
+Regla umbral 75/25,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,33,33,2,29,,5.0,14.499211720476076
+Regla umbral 75/25,2,041,Reforma - Av. de la República,008,Reforma - General Prim,6,25,25,2,16,,23.947702761121057,33.85212501027037
+Regla umbral 75/25,3,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,11,11,3,23,,45.27430571822682,56.95283669680671
+Regla umbral 70/30,1,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,12,33,33,2,29,,5.0,14.499211720476076
+Regla umbral 70/30,2,041,Reforma - Av. de la República,008,Reforma - General Prim,6,25,25,2,16,,23.947702761121057,33.85212501027037
+Regla umbral 70/30,3,048,Independencia - Azueta,256,Gómez Farías-Sadi Carnot,5,11,11,3,23,,45.27430571822682,56.95283669680671
+Gemelo (voraz),1,041,Reforma - Av. de la República,003,Reforma - Insurgentes,13,25,25,4,25,6.102999806404114,5.0,14.994075862439239
+Gemelo (voraz),2,029,Reforma - Bucareli,263,Sadi Carnot - Gómez Farias,19,33,33,2,29,5.7139997482299805,24.88469150483185,34.383903225307925
+Gemelo (voraz),3,260,Av. Juárez-Balderas,008,Reforma - General Prim,9,21,21,2,16,4.776000142097473,45.21182511209448,56.33192040043524
