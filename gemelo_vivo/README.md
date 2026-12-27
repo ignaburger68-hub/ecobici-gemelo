@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 26/12/2026 20:00 (hora de Ciudad de México).
+Página actualizada automáticamente el 26/12/2026 20:16 (hora de Ciudad de México).
 
-## Último pronóstico: 26/12 20:00 a 21:00
+## Último pronóstico: 26/12 20:16 a 21:16
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **16.3 °C** · sin lluvia · viento 11 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.97** y las **devoluciones por 0.99** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.96** y las **devoluciones por 0.97** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.97** y las **devoluciones por 0.99** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-3 |
-| 260 Av. Juárez-Balderas | 21 / 21 | 0.00 | 0.98 | 16-21 |
-| 029 Reforma - Bucareli | 34 / 34 | 0.00 | 0.98 | 27-34 |
-| 098 Emilio Dondé-Av. Balderas | 30 / 31 | 0.00 | 0.77 | 28-31 |
-| 008 Reforma - General Prim | 1 / 17 | 0.74 | 0.00 | 0-8 |
-| 041 Reforma - Av. de la Repúblic | 1 / 29 | 0.74 | 0.00 | 1-12 |
-| 026 Reforma - Versalles | 11 / 14 | 0.00 | 0.60 | 8-14 |
-| 115 Roma-Dinamarca | 2 / 24 | 0.53 | 0.00 | 1-10 |
-| 116 Londres-Roma | 19 / 23 | 0.00 | 0.31 | 17-23 |
-| 085 Rosas Moreno - Sullivan | 11 / 14 | 0.00 | 0.31 | 9-14 |
+| 029 Reforma - Bucareli | 34 / 34 | 0.00 | 0.98 | 28-34 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.98 | 0.00 | 0-2 |
+| 008 Reforma - General Prim | 0 / 17 | 0.96 | 0.00 | 0-7 |
+| 010 Reforma - Ramírez | 1 / 27 | 0.74 | 0.00 | 0-8 |
+| 116 Londres-Roma | 21 / 23 | 0.00 | 0.62 | 19-23 |
+| 003 Reforma - Insurgentes | 2 / 29 | 0.47 | 0.00 | 1-10 |
+| 026 Reforma - Versalles | 10 / 14 | 0.00 | 0.43 | 7-14 |
+| 041 Reforma - Av. de la Repúblic | 3 / 30 | 0.42 | 0.00 | 1-12 |
+| 098 Emilio Dondé-Av. Balderas | 28 / 31 | 0.00 | 0.25 | 26-31 |
+| 115 Roma-Dinamarca | 4 / 24 | 0.22 | 0.00 | 1-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 029 (34/34) a 041 (1/29)
-2. Llevar **9 bicis** de 260 (21/21) a 008 (1/17)
-3. Llevar **6 bicis** de 026 (11/14) a 115 (2/24)
+1. Llevar **9 bicis** de 029 (34/34) a 008 (0/17)
+2. Llevar **12 bicis** de 116 (21/23) a 010 (1/27)
+3. Llevar **5 bicis** de 026 (10/14) a 118 (0/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2839 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2840 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
