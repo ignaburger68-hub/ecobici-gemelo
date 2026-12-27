@@ -3,4 +3,4 @@ hora,tipo_dia,fuente,temperatura_c,temp_dif_c,precipitacion_mm,viento_kmh,variab
 2026-12-27 14:00,fin de semana,pronosticado,18.4,-3.282,0.0,5.15,lluvia previa,seco antes,1.006,1.009
 2026-12-27 14:00,fin de semana,pronosticado,18.4,-3.282,0.0,5.15,temperatura,mucho más frío (< −3 °C),1.0,1.0
 2026-12-27 14:00,fin de semana,pronosticado,18.4,-3.282,0.0,5.15,viento,5-10 km/h,0.93,0.955
-2026-12-27 14:00,fin de semana,pronosticado,18.4,-3.282,0.0,5.15,efecto total en la hora,,0.927,0.96
+2026-12-27 14:00,fin de semana,pronosticado,18.4,-3.282,0.0,5.15,efecto total en la hora,,0.894,0.93

@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,008,Reforma - General Prim,6,33,33,1,15,,5.0,14.786072262650283
-Regla umbral 90/10,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,11,11,2,29,,26.208252970606736,37.790393747149224
-Regla umbral 85/15,1,029,Reforma - Bucareli,008,Reforma - General Prim,6,33,33,1,15,,5.0,14.786072262650283
-Regla umbral 85/15,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,11,11,2,29,,26.208252970606736,37.790393747149224
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,20,21,3,23,,48.61831563393578,56.20907804662278
-Regla umbral 80/20,1,029,Reforma - Bucareli,008,Reforma - General Prim,6,33,33,1,15,,5.0,14.786072262650283
-Regla umbral 80/20,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,11,11,2,29,,26.208252970606736,37.790393747149224
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,20,21,3,23,,48.61831563393578,56.20907804662278
-Regla umbral 75/25,1,029,Reforma - Bucareli,008,Reforma - General Prim,6,33,33,1,15,,5.0,14.786072262650283
-Regla umbral 75/25,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,11,11,2,29,,26.208252970606736,37.790393747149224
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,20,21,3,23,,48.61831563393578,56.20907804662278
-Regla umbral 70/30,1,029,Reforma - Bucareli,008,Reforma - General Prim,6,33,33,1,15,,5.0,14.786072262650283
-Regla umbral 70/30,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,5,11,11,2,29,,26.208252970606736,37.790393747149224
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,112,Av. Morelos-Abraham González,8,20,21,3,23,,48.61831563393578,56.20907804662278
-Gemelo (voraz),1,029,Reforma - Bucareli,008,Reforma - General Prim,10,33,33,1,15,6.785000205039978,5.0,14.786072262650283
-Gemelo (voraz),2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,8,11,11,2,29,4.679000020027161,26.208252970606736,37.790393747149224
-Gemelo (voraz),3,260,Av. Juárez-Balderas,031,Hamburgo - Insurgentes,11,20,21,5,34,3.7929998636245728,48.61831563393578,62.11091764313787
+Regla umbral 90/10,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,16,,5.0,14.786072262650283
+Regla umbral 90/10,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,28,28,2,29,,23.736990042838162,31.239473585337176
+Regla umbral 85/15,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,16,,5.0,14.786072262650283
+Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,28,28,2,29,,23.736990042838162,31.239473585337176
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,30,30,4,34,,42.61962381625828,54.641944893925036
+Regla umbral 80/20,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,16,,5.0,14.786072262650283
+Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,28,28,2,29,,23.736990042838162,31.239473585337176
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,30,30,4,34,,42.61962381625828,54.641944893925036
+Regla umbral 75/25,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,16,,5.0,14.786072262650283
+Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,28,28,2,29,,23.736990042838162,31.239473585337176
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,30,30,4,34,,42.61962381625828,54.641944893925036
+Regla umbral 70/30,1,029,Reforma - Bucareli,008,Reforma - General Prim,7,33,33,1,16,,5.0,14.786072262650283
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,12,28,28,2,29,,23.736990042838162,31.239473585337176
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,13,30,30,4,34,,42.61962381625828,54.641944893925036
+Gemelo (voraz),1,270,De la República-Ponciano Arriaga,263,Sadi Carnot - Gómez Farias,20,28,28,2,29,7.973000198602676,5.0,12.502483542499014
+Gemelo (voraz),2,029,Reforma - Bucareli,008,Reforma - General Prim,11,33,33,1,16,6.5329999923706055,22.00169526297509,31.787767525625373
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,003,Reforma - Insurgentes,13,30,30,5,26,5.814000137150288,42.02271174239825,52.49817709291537
