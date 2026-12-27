@@ -1,15 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
 Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
-Regla umbral 85/15,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,4,27,,25.30267894448916,32.52724549202912
+Regla umbral 85/15,2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,4,10,11,5,36,,25.30267894448916,38.92785603318212
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,19,21,4,27,,52.4204580423842,58.80217083507618
 Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
-Regla umbral 80/20,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,4,27,,25.30267894448916,32.52724549202912
-Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,11,27,31,6,36,,40.64878100503885,52.6711020827056
+Regla umbral 80/20,2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,4,10,11,5,36,,25.30267894448916,38.92785603318212
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,19,21,4,27,,52.4204580423842,58.80217083507618
 Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
-Regla umbral 75/25,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,4,27,,25.30267894448916,32.52724549202912
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,11,27,31,6,36,,40.64878100503885,52.6711020827056
+Regla umbral 75/25,2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,4,10,11,5,36,,25.30267894448916,38.92785603318212
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,19,21,4,27,,52.4204580423842,58.80217083507618
 Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,,5.0,15.632573344960019
-Regla umbral 70/30,2,048,Independencia - Azueta,041,Reforma - Av. de la República,4,10,11,4,27,,25.30267894448916,32.52724549202912
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,031,Hamburgo - Insurgentes,11,27,31,6,36,,40.64878100503885,52.6711020827056
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,14,0,23,1.1359999775886536,5.0,15.632573344960019
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,041,Reforma - Av. de la República,12,29,35,4,27,0.56199998955708,27.271376217486008,36.498358353841006
+Regla umbral 70/30,2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,4,10,11,5,36,,25.30267894448916,38.92785603318212
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,19,21,4,27,,52.4204580423842,58.80217083507618
+Gemelo (voraz),1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,13,14,0,23,1.3119999766349792,5.0,15.632573344960019
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,116,Londres-Roma,12,30,35,5,23,0.5490000136196613,27.271376217486008,38.77037832103283
