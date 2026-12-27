@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 27/12/2026 11:28 (hora de Ciudad de México).
+Página actualizada automáticamente el 27/12/2026 11:42 (hora de Ciudad de México).
 
-## Último pronóstico: 27/12 11:28 a 12:28
+## Último pronóstico: 27/12 11:42 a 12:42
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,39 +10,39 @@ Página actualizada automáticamente el 27/12/2026 11:28 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**14.4 °C** · sin lluvia · viento 4 km/h · día fin de semana
+**16.1 °C** · sin lluvia · viento 5 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.991 | 0.996 |
 | lluvia previa | seco antes | 1.006 | 1.009 |
 | temperatura | mucho más frío (< −3 °C) | 1.000 | 1.000 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+| viento | 5-10 km/h | 0.930 | 0.955 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-3 |
-| 020 Reforma- Río Támesis | 0 / 19 | 0.99 | 0.00 | 0-7 |
-| 112 Av. Morelos-Abraham González | 0 / 23 | 0.99 | 0.00 | 0-5 |
-| 117 Londres-Nápoles | 0 / 31 | 0.99 | 0.00 | 0-5 |
-| 010 Reforma - Ramírez | 0 / 26 | 0.98 | 0.00 | 0-5 |
-| 086 Sullivan-Insurgentes | 0 / 16 | 0.98 | 0.00 | 0-5 |
-| 116 Londres-Roma | 1 / 23 | 0.92 | 0.00 | 0-5 |
-| 113 General Prim-Versalles | 1 / 15 | 0.86 | 0.00 | 0-4 |
-| 114 Lucerna-Abraham González | 1 / 23 | 0.78 | 0.00 | 0-4 |
-| 115 Roma-Dinamarca | 2 / 24 | 0.76 | 0.00 | 0-5 |
+| 117 Londres-Nápoles | 0 / 31 | 0.99 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 0 / 26 | 0.99 | 0.00 | 0-5 |
+| 114 Lucerna-Abraham González | 0 / 23 | 0.98 | 0.00 | 0-4 |
+| 112 Av. Morelos-Abraham González | 0 / 23 | 0.98 | 0.00 | 0-7 |
+| 115 Roma-Dinamarca | 0 / 24 | 0.98 | 0.00 | 0-5 |
+| 020 Reforma- Río Támesis | 1 / 19 | 0.93 | 0.00 | 0-7 |
+| 116 Londres-Roma | 1 / 23 | 0.93 | 0.00 | 0-5 |
+| 119 Turín-Abraham González | 1 / 28 | 0.84 | 0.00 | 0-5 |
+| 086 Sullivan-Insurgentes | 1 / 16 | 0.84 | 0.00 | 0-6 |
+| 031 Hamburgo - Insurgentes | 3 / 35 | 0.64 | 0.00 | 0-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 555 (27/35) a 020 (0/19)
-2. Llevar **17 bicis** de 107-108 (28/58) a 010 (0/26)
-3. Llevar **11 bicis** de 259 (18/26) a 116 (1/23)
+1. Llevar **17 bicis** de 107-108 (28/58) a 010 (0/26)
+2. Llevar **12 bicis** de 555 (26/35) a 020 (1/19)
+3. Llevar **11 bicis** de 259 (17/26) a 117 (0/31)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2874 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2875 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
