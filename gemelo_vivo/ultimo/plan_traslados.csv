@@ -3,12 +3,12 @@ Regla umbral 90/10,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.
 Regla umbral 85/15,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
 Regla umbral 80/20,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
 Regla umbral 80/20,2,041,Reforma - Av. de la República,118,Liverpool-Dinamarca,7,17,20,1,19,,26.87002396173438,38.25733065711837
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,1,16,,50.594623169548,61.71471845788876
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,4,17,21,1,11,,50.594623169548,63.61693519479114
 Regla umbral 75/25,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
 Regla umbral 75/25,2,041,Reforma - Av. de la República,118,Liverpool-Dinamarca,7,17,20,1,19,,26.87002396173438,38.25733065711837
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,1,16,,50.594623169548,61.71471845788876
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,4,17,21,1,11,,50.594623169548,63.61693519479114
 Regla umbral 70/30,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
 Regla umbral 70/30,2,041,Reforma - Av. de la República,118,Liverpool-Dinamarca,7,17,20,1,19,,26.87002396173438,38.25733065711837
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,1,16,,50.594623169548,61.71471845788876
-Gemelo (voraz),1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,2.6130000352859497,5.0,15.869682168515716
-Gemelo (voraz),2,041,Reforma - Av. de la República,008,Reforma - General Prim,8,17,20,1,16,1.2080000042915344,26.87002396173438,36.77444621088369
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,4,17,21,1,11,,50.594623169548,63.61693519479114
+Gemelo (voraz),1,029,Reforma - Bucareli,115,Roma-Dinamarca,9,31,32,0,24,2.100000023841858,5.0,15.869682168515716
+Gemelo (voraz),2,041,Reforma - Av. de la República,118,Liverpool-Dinamarca,8,17,20,1,19,0.6980000138282776,26.87002396173438,38.25733065711837

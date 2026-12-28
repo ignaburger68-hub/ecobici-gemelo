@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 27/12/2026 21:44 (hora de Ciudad de México).
+Página actualizada automáticamente el 27/12/2026 21:58 (hora de Ciudad de México).
 
-## Último pronóstico: 27/12 21:44 a 22:44
+## Último pronóstico: 27/12 21:58 a 22:58
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **9.9 °C** · sin lluvia · viento 3 km/h · día fin de semana
 
-El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.96** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,25 +23,25 @@ El clima multiplica los **retiros por 0.93** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 115 Roma-Dinamarca | 0 / 24 | 0.98 | 0.00 | 0-3 |
-| 029 Reforma - Bucareli | 31 / 32 | 0.00 | 0.81 | 29-32 |
-| 008 Reforma - General Prim | 1 / 16 | 0.63 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.46 | 0.00 | 0-3 |
-| 041 Reforma - Av. de la Repúblic | 17 / 20 | 0.00 | 0.36 | 14-20 |
-| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.31 | 6-10 |
-| 085 Rosas Moreno - Sullivan | 2 / 11 | 0.11 | 0.00 | 1-5 |
-| 260 Av. Juárez-Balderas | 17 / 21 | 0.00 | 0.10 | 15-20 |
-| 010 Reforma - Ramírez | 4 / 24 | 0.07 | 0.00 | 1-7 |
-| 112 Av. Morelos-Abraham González | 18 / 23 | 0.00 | 0.04 | 17-21 |
+| 115 Roma-Dinamarca | 0 / 24 | 0.99 | 0.00 | 0-3 |
+| 029 Reforma - Bucareli | 31 / 32 | 0.00 | 0.73 | 29-32 |
+| 118 Liverpool-Dinamarca | 1 / 19 | 0.49 | 0.00 | 0-3 |
+| 085 Rosas Moreno - Sullivan | 1 / 11 | 0.32 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 17 / 20 | 0.00 | 0.31 | 14-20 |
+| 008 Reforma - General Prim | 2 / 16 | 0.30 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.30 | 7-10 |
+| 010 Reforma - Ramírez | 3 / 24 | 0.13 | 0.00 | 1-6 |
+| 260 Av. Juárez-Balderas | 17 / 21 | 0.00 | 0.07 | 15-20 |
+| 086 Sullivan-Insurgentes | 9 / 15 | 0.00 | 0.03 | 7-13 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 029 (31/32) a 115 (0/24)
-2. Llevar **8 bicis** de 041 (17/20) a 008 (1/16)
+1. Llevar **9 bicis** de 029 (31/32) a 115 (0/24)
+2. Llevar **8 bicis** de 041 (17/20) a 118 (1/19)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2917 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2918 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
