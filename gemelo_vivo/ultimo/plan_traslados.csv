@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,13,27,28,0,28,,5.0,14.724720400389895
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,19,20,1,29,,23.144346224519484,33.97226811130604
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,13,27,28,0,28,,5.0,14.724720400389895
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,19,20,1,29,,23.144346224519484,33.97226811130604
-Regla umbral 85/15,3,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,1,26,,43.02556671320902,51.70422670021402
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,13,27,28,0,28,,5.0,14.724720400389895
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,19,20,1,29,,23.144346224519484,33.97226811130604
-Regla umbral 80/20,3,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,1,26,,43.02556671320902,51.70422670021402
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,13,27,28,0,28,,5.0,14.724720400389895
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,19,20,1,29,,23.144346224519484,33.97226811130604
-Regla umbral 75/25,3,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,1,26,,43.02556671320902,51.70422670021402
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,13,27,28,0,28,,5.0,14.724720400389895
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,9,19,20,1,29,,23.144346224519484,33.97226811130604
-Regla umbral 70/30,3,113,General Prim-Versalles,041,Reforma - Av. de la República,5,12,14,1,26,,43.02556671320902,51.70422670021402
-Gemelo (voraz),1,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,12,19,20,1,26,5.515000104904175,5.0,11.381712792691989
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,13,27,28,0,28,3.1029999256134033,19.503248305701725,29.22796870609162
-Gemelo (voraz),3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,15,19,1,16,2.0220000445842743,40.237945225249796,48.35325514603919
+Regla umbral 90/10,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,19,19,0,29,,5.0,15.26631605877341
+Regla umbral 90/10,2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,28,,24.319614660676386,33.02960941416911
+Regla umbral 90/10,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,11,26,28,1,25,,42.754329814559,50.87586532756873
+Regla umbral 85/15,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,19,19,0,29,,5.0,15.26631605877341
+Regla umbral 85/15,2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,28,,24.319614660676386,33.02960941416911
+Regla umbral 85/15,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,11,26,28,1,25,,42.754329814559,50.87586532756873
+Regla umbral 80/20,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,19,19,0,29,,5.0,15.26631605877341
+Regla umbral 80/20,2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,28,,24.319614660676386,33.02960941416911
+Regla umbral 80/20,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,11,26,28,1,25,,42.754329814559,50.87586532756873
+Regla umbral 75/25,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,19,19,0,29,,5.0,15.26631605877341
+Regla umbral 75/25,2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,28,,24.319614660676386,33.02960941416911
+Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,11,26,28,1,25,,42.754329814559,50.87586532756873
+Regla umbral 70/30,1,118,Liverpool-Dinamarca,263,Sadi Carnot - Gómez Farias,9,19,19,0,29,,5.0,15.26631605877341
+Regla umbral 70/30,2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,28,,24.319614660676386,33.02960941416911
+Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,11,26,28,1,25,,42.754329814559,50.87586532756873
+Gemelo (voraz),1,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,11,19,19,1,25,5.728000164031982,5.0,16.387306695383998
+Gemelo (voraz),2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,10,18,20,2,25,3.834999918937683,22.769019488075987,31.924980944119632
+Gemelo (voraz),3,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,13,14,0,28,2.654000222682953,38.73883229969445,47.44882705318717
