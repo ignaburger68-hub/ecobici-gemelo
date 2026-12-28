@@ -1,11 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,28,31,0,17,,5.0,15.932406424986821
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,28,31,0,17,,5.0,15.932406424986821
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,28,31,0,17,,5.0,15.932406424986821
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,28,31,0,17,,5.0,15.932406424986821
-Regla umbral 75/25,2,113,General Prim-Versalles,112,Av. Morelos-Abraham González,4,12,15,1,22,,23.82397304170671,30.861208537350215
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,28,31,0,17,,5.0,15.932406424986821
-Regla umbral 70/30,2,113,General Prim-Versalles,112,Av. Morelos-Abraham González,4,12,15,1,22,,23.82397304170671,30.861208537350215
-Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,8,12,15,0,17,3.932000160217285,5.0,12.891566616719892
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,28,31,1,22,1.6089999377727509,23.823973041706715,31.07766765028085
-Gemelo (voraz),3,010,Reforma - Ramírez,555,Ribera de San Cosme - Insurgentes Centro,8,15,23,4,30,1.1669999808073044,37.9693509068295,46.93218432879509
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,27,31,0,17,,5.0,15.932406424986821
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,27,31,0,17,,5.0,15.932406424986821
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,27,31,0,17,,5.0,15.932406424986821
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,27,31,0,17,,5.0,15.932406424986821
+Regla umbral 70/30,2,113,General Prim-Versalles,112,Av. Morelos-Abraham González,3,11,15,2,22,,23.82397304170671,30.861208537350215
+Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,11,15,0,17,2.6059998869895935,5.0,12.891566616719892
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,112,Av. Morelos-Abraham González,10,27,31,2,22,1.1350000202655792,23.823973041706715,31.07766765028085
+Gemelo (voraz),3,010,Reforma - Ramírez,256,Gómez Farías-Sadi Carnot,8,17,27,3,23,0.529000036418438,37.9693509068295,45.73596726182885
