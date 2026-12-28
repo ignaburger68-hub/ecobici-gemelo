@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 27/12/2026 18:24 (hora de Ciudad de México).
+Página actualizada automáticamente el 27/12/2026 18:39 (hora de Ciudad de México).
 
-## Último pronóstico: 27/12 18:24 a 19:24
+## Último pronóstico: 27/12 18:38 a 19:38
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 27/12/2026 18:24 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**16.0 °C** · sin lluvia · viento 11 km/h · día fin de semana
+**13.3 °C** · sin lluvia · viento 12 km/h · día fin de semana
 
 El clima multiplica los **retiros por 1.00** y las **devoluciones por 1.00** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 1.00** y las **devoluciones por 1.00** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 029 Reforma - Bucareli | 32 / 33 | 0.00 | 0.91 | 27-33 |
-| 085 Rosas Moreno - Sullivan | 1 / 11 | 0.77 | 0.00 | 0-3 |
-| 048 Independencia - Azueta | 9 / 10 | 0.01 | 0.76 | 4-10 |
-| 031 Hamburgo - Insurgentes | 5 / 34 | 0.46 | 0.00 | 1-10 |
-| 026 Reforma - Versalles | 12 / 14 | 0.00 | 0.45 | 7-14 |
-| 113 General Prim-Versalles | 13 / 15 | 0.00 | 0.38 | 9-15 |
-| 041 Reforma - Av. de la Repúblic | 17 / 22 | 0.00 | 0.32 | 11-22 |
-| 008 Reforma - General Prim | 3 / 16 | 0.32 | 0.00 | 0-8 |
-| 260 Av. Juárez-Balderas | 16 / 21 | 0.00 | 0.18 | 11-20 |
-| 116 Londres-Roma | 19 / 23 | 0.00 | 0.18 | 12-22 |
+| 085 Rosas Moreno - Sullivan | 0 / 11 | 0.99 | 0.00 | 0-2 |
+| 029 Reforma - Bucareli | 33 / 33 | 0.00 | 0.98 | 25-33 |
+| 048 Independencia - Azueta | 10 / 10 | 0.01 | 0.98 | 5-10 |
+| 008 Reforma - General Prim | 2 / 16 | 0.53 | 0.00 | 0-8 |
+| 031 Hamburgo - Insurgentes | 5 / 34 | 0.46 | 0.00 | 2-11 |
+| 041 Reforma - Av. de la Repúblic | 16 / 22 | 0.01 | 0.32 | 10-22 |
+| 026 Reforma - Versalles | 11 / 14 | 0.01 | 0.26 | 6-14 |
+| 555 Ribera de San Cosme - Insurg | 6 / 32 | 0.26 | 0.00 | 1-12 |
+| 260 Av. Juárez-Balderas | 5 / 20 | 0.24 | 0.00 | 1-11 |
+| 113 General Prim-Versalles | 11 / 14 | 0.00 | 0.24 | 7-14 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 029 (32/33) a 031 (5/34)
-2. Llevar **5 bicis** de 048 (9/10) a 085 (1/11)
-3. Llevar **5 bicis** de 041 (17/22) a 008 (3/16)
+1. Llevar **9 bicis** de 029 (33/33) a 085 (0/11)
+2. Llevar **5 bicis** de 048 (10/10) a 031 (5/34)
+3. Llevar **6 bicis** de 041 (16/22) a 008 (2/16)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2903 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2904 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
