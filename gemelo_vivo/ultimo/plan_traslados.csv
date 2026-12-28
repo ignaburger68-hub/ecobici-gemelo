@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,7,15,15,2,29,,23.617091320114195,30.87126247554202
-Regla umbral 85/15,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,7,15,15,2,29,,23.617091320114195,30.87126247554202
-Regla umbral 85/15,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,3,32,33,1,9,,40.939401639817014,54.56457872850997
-Regla umbral 80/20,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,7,15,15,2,29,,23.617091320114195,30.87126247554202
-Regla umbral 80/20,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,3,32,33,1,9,,40.939401639817014,54.56457872850997
-Regla umbral 75/25,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,7,15,15,2,29,,23.617091320114195,30.87126247554202
-Regla umbral 75/25,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,3,32,33,1,9,,40.939401639817014,54.56457872850997
-Regla umbral 70/30,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,7,15,15,2,29,,23.617091320114195,30.87126247554202
-Regla umbral 70/30,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,3,32,33,1,9,,40.939401639817014,54.56457872850997
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,263,Sadi Carnot - Gómez Farias,20,30,33,2,29,10.935999765992165,5.0,12.590359279919182
-Gemelo (voraz),2,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,15,32,33,3,23,7.248999804258347,22.658498444194173,31.86340813091514
-Gemelo (voraz),3,086,Sullivan-Insurgentes,255,José Rosas Moreno-Guillermo Prieto,12,15,15,6,35,6.086000233888626,40.524984725006945,48.57833095065901
+Regla umbral 90/10,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,6,15,15,1,15,,5.0,12.005966361214792
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,7,15,15,2,23,,18.34626732892071,27.007843923012512
+Regla umbral 90/10,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,4,33,33,1,11,,35.89876102121185,47.53978172163615
+Regla umbral 85/15,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,6,15,15,1,15,,5.0,12.005966361214792
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,7,15,15,2,23,,18.34626732892071,27.007843923012512
+Regla umbral 85/15,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,4,33,33,1,11,,35.89876102121185,47.53978172163615
+Regla umbral 80/20,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,6,15,15,1,15,,5.0,12.005966361214792
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,7,15,15,2,23,,18.34626732892071,27.007843923012512
+Regla umbral 80/20,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,4,33,33,1,11,,35.89876102121185,47.53978172163615
+Regla umbral 75/25,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,6,15,15,1,15,,5.0,12.005966361214792
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,7,15,15,2,23,,18.34626732892071,27.007843923012512
+Regla umbral 75/25,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,4,33,33,1,11,,35.89876102121185,47.53978172163615
+Regla umbral 70/30,1,008,Reforma - General Prim,012,Río Lerma - Villalongín,6,15,15,1,15,,5.0,12.005966361214792
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,7,15,15,2,23,,18.34626732892071,27.007843923012512
+Regla umbral 70/30,3,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,4,33,33,1,11,,35.89876102121185,47.53978172163615
+Gemelo (voraz),1,029,Reforma - Bucareli,114,Lucerna-Abraham González,15,33,33,2,23,7.521000146865845,5.0,13.890917098199335
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,012,Río Lerma - Villalongín,10,32,33,1,15,6.058000266551971,23.095826784920302,30.594113613030494
+Gemelo (voraz),3,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,12,15,15,3,29,5.58799970895052,36.934414580736416,44.18858573616424
