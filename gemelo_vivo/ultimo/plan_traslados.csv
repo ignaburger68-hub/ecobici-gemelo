@@ -1,14 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,16,33,33,0,33,,5.0,17.220845796407534
-Regla umbral 85/15,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,16,33,33,0,33,,5.0,17.220845796407534
-Regla umbral 85/15,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,10,2,16,,30.846022885100492,42.268203593056946
-Regla umbral 80/20,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,16,33,33,0,33,,5.0,17.220845796407534
-Regla umbral 80/20,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,10,2,16,,30.846022885100492,42.268203593056946
-Regla umbral 75/25,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,16,33,33,0,33,,5.0,17.220845796407534
-Regla umbral 75/25,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,10,2,16,,30.846022885100492,42.268203593056946
-Regla umbral 70/30,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,16,33,33,0,33,,5.0,17.220845796407534
-Regla umbral 70/30,2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,10,2,16,,30.846022885100492,42.268203593056946
-Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,115,Roma-Dinamarca,6,26,29,6,24,,51.219121373244825,61.278223806554905
-Gemelo (voraz),1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,13,33,33,0,33,4.839000046253204,5.0,17.220845796407534
-Gemelo (voraz),2,048,Independencia - Azueta,008,Reforma - General Prim,4,9,10,2,16,1.88400000333786,30.846022885100492,42.268203593056946
-Gemelo (voraz),3,086,Sullivan-Insurgentes,118,Liverpool-Dinamarca,6,13,15,6,19,1.319000095129013,48.17899730618376,56.294307226973146
+Regla umbral 90/10,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,14,33,33,2,32,,5.0,17.220845796407534
+Regla umbral 85/15,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,14,33,33,2,32,,5.0,17.220845796407534
+Regla umbral 85/15,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,5,28,29,2,15,,28.727337659119833,37.67825543930771
+Regla umbral 80/20,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,14,33,33,2,32,,5.0,17.220845796407534
+Regla umbral 80/20,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,5,28,29,2,15,,28.727337659119833,37.67825543930771
+Regla umbral 75/25,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,14,33,33,2,32,,5.0,17.220845796407534
+Regla umbral 75/25,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,5,28,29,2,15,,28.727337659119833,37.67825543930771
+Regla umbral 75/25,3,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,10,5,24,,49.10043614726416,61.511490731016934
+Regla umbral 70/30,1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,14,33,33,2,32,,5.0,17.220845796407534
+Regla umbral 70/30,2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,5,28,29,2,15,,28.727337659119833,37.67825543930771
+Regla umbral 70/30,3,048,Independencia - Azueta,115,Roma-Dinamarca,4,9,10,5,24,,49.10043614726416,61.511490731016934
+Gemelo (voraz),1,029,Reforma - Bucareli,031,Hamburgo - Insurgentes,14,33,33,2,32,3.8380001336336136,5.0,17.220845796407534
+Gemelo (voraz),2,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,6,28,29,2,15,2.488999903202057,28.727337659119833,37.67825543930771
+Gemelo (voraz),3,041,Reforma - Av. de la República,118,Liverpool-Dinamarca,7,13,21,4,19,1.5399998724460602,47.582677688457025,58.96998438384102
