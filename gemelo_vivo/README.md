@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/12/2026 06:16 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/12/2026 06:30 (hora de Ciudad de México).
 
-## Último pronóstico: 28/12 06:16 a 07:16
+## Último pronóstico: 28/12 06:30 a 07:30
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 28/12/2026 06:16 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**5.8 °C** · sin lluvia · viento 0 km/h · día hábil
+**6.2 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 116 Londres-Roma | 0 / 23 | 1.00 | 0.00 | 0-4 |
+| 116 Londres-Roma | 0 / 23 | 0.99 | 0.00 | 0-4 |
 | 008 Reforma - General Prim | 0 / 16 | 0.99 | 0.00 | 0-3 |
-| 114 Lucerna-Abraham González | 1 / 23 | 0.71 | 0.00 | 0-2 |
-| 085 Rosas Moreno - Sullivan | 1 / 11 | 0.50 | 0.00 | 0-5 |
-| 112 Av. Morelos-Abraham González | 21 / 23 | 0.00 | 0.47 | 20-23 |
-| 026 Reforma - Versalles | 10 / 13 | 0.00 | 0.46 | 10-13 |
-| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.21 | 5-10 |
-| 260 Av. Juárez-Balderas | 19 / 21 | 0.00 | 0.20 | 14-20 |
-| 041 Reforma - Av. de la Repúblic | 3 / 20 | 0.17 | 0.00 | 1-7 |
-| 012 Río Lerma - Villalongín | 9 / 13 | 0.00 | 0.16 | 8-13 |
+| 112 Av. Morelos-Abraham González | 23 / 23 | 0.00 | 0.99 | 21-23 |
+| 114 Lucerna-Abraham González | 1 / 23 | 0.72 | 0.00 | 0-2 |
+| 085 Rosas Moreno - Sullivan | 1 / 11 | 0.58 | 0.00 | 0-5 |
+| 026 Reforma - Versalles | 10 / 13 | 0.00 | 0.40 | 10-13 |
+| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.17 | 5-9 |
+| 256 Gómez Farías-Sadi Carnot | 5 / 20 | 0.17 | 0.00 | 0-7 |
+| 010 Reforma - Ramírez | 2 / 24 | 0.16 | 0.00 | 1-11 |
+| 115 Roma-Dinamarca | 2 / 24 | 0.14 | 0.00 | 1-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 026 (10/13) a 116 (0/23)
-2. Llevar **7 bicis** de 112 (21/23) a 008 (0/16)
-3. Llevar **7 bicis** de 260 (19/21) a 114 (1/23)
+1. Llevar **9 bicis** de 112 (23/23) a 008 (0/16)
+2. Llevar **7 bicis** de 026 (10/13) a 116 (0/23)
+3. Llevar **5 bicis** de 012 (9/13) a 114 (1/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
