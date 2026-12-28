@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/12/2026 05:47 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/12/2026 06:01 (hora de Ciudad de México).
 
-## Último pronóstico: 27/12 22:56 a 23:56
+## Último pronóstico: 28/12 06:01 a 07:01
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,34 @@ Página actualizada automáticamente el 28/12/2026 05:47 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**9.3 °C** · sin lluvia · viento 1 km/h · día fin de semana
+**5.8 °C** · sin lluvia · viento 0 km/h · día hábil
 
-El clima multiplica los **retiros por 0.94** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
-| lluvia | sin lluvia | 0.991 | 0.996 |
-| lluvia previa | seco antes | 1.006 | 1.009 |
-| temperatura | mucho más frío (< −3 °C) | 1.000 | 1.000 |
-| viento | < 5 km/h | 0.943 | 0.954 |
+| lluvia | sin lluvia | 0.988 | 0.981 |
+| lluvia previa | seco antes | 0.990 | 1.001 |
+| temperatura | más frío (−3 a −1 °C) | 0.841 | 0.872 |
+| viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-2 |
-| 029 Reforma - Bucareli | 32 / 32 | 0.00 | 0.99 | 30-32 |
-| 085 Rosas Moreno - Sullivan | 0 / 11 | 0.98 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 1 / 24 | 0.57 | 0.00 | 0-2 |
-| 008 Reforma - General Prim | 1 / 16 | 0.56 | 0.00 | 0-2 |
-| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.49 | 17-21 |
-| 041 Reforma - Av. de la Repúblic | 19 / 20 | 0.00 | 0.43 | 15-20 |
-| 048 Independencia - Azueta | 9 / 10 | 0.00 | 0.35 | 7-10 |
-| 010 Reforma - Ramírez | 3 / 24 | 0.10 | 0.00 | 1-5 |
-| 031 Hamburgo - Insurgentes | 6 / 32 | 0.02 | 0.00 | 3-8 |
+| 008 Reforma - General Prim | 0 / 16 | 0.99 | 0.00 | 0-2 |
+| 114 Lucerna-Abraham González | 1 / 23 | 0.63 | 0.00 | 0-2 |
+| 116 Londres-Roma | 1 / 23 | 0.46 | 0.00 | 0-4 |
+| 085 Rosas Moreno - Sullivan | 1 / 11 | 0.44 | 0.00 | 0-5 |
+| 112 Av. Morelos-Abraham González | 21 / 23 | 0.00 | 0.44 | 20-23 |
+| 260 Av. Juárez-Balderas | 19 / 21 | 0.00 | 0.26 | 15-21 |
+| 026 Reforma - Versalles | 9 / 13 | 0.00 | 0.25 | 9-13 |
+| 115 Roma-Dinamarca | 1 / 24 | 0.24 | 0.00 | 1-5 |
+| 012 Río Lerma - Villalongín | 10 / 13 | 0.00 | 0.20 | 9-13 |
+| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.20 | 6-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 029 (32/32) a 118 (0/19)
-2. Llevar **5 bicis** de 260 (20/21) a 085 (0/11)
-3. Llevar **7 bicis** de 041 (19/20) a 115 (1/24)
+1. Llevar **7 bicis** de 112 (21/23) a 008 (0/16)
+2. Llevar **6 bicis** de 026 (9/13) a 114 (1/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
