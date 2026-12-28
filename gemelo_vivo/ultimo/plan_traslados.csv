@@ -1,15 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,5.0,15.234944216772881
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,5.0,15.234944216772881
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,17,19,0,16,,22.5970743021078,30.71238422289719
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,5.0,15.234944216772881
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,17,19,0,16,,22.5970743021078,30.71238422289719
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,5.0,15.234944216772881
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,17,19,0,16,,22.5970743021078,30.71238422289719
-Regla umbral 75/25,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,3,8,10,1,28,,42.607364647406726,51.91332616169848
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,7,29,30,0,15,,5.0,15.234944216772881
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,17,19,0,16,,22.5970743021078,30.71238422289719
-Regla umbral 70/30,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,3,8,10,1,28,,42.607364647406726,51.91332616169848
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,11,29,30,0,16,3.3660000264644623,5.0,15.932406424986821
-Gemelo (voraz),2,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,17,19,0,15,2.317999929189682,24.047716345776212,31.40984643111113
-Gemelo (voraz),3,107-108,Tolsa-Balderas,256,Gómez Farías-Sadi Carnot,10,24,58,1,22,1.4570000171661377,41.63597999567284,54.081933602673736
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,5.0,15.364790824435675
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,5.0,15.364790824435675
+Regla umbral 85/15,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,9,10,0,16,,25.27307098805072,37.16805141256025
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,5.0,15.364790824435675
+Regla umbral 80/20,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,9,10,0,16,,25.27307098805072,37.16805141256025
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,16,19,0,22,,45.283361333349646,56.042313150897655
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,5.0,15.364790824435675
+Regla umbral 75/25,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,9,10,0,16,,25.27307098805072,37.16805141256025
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,16,19,0,22,,45.283361333349646,56.042313150897655
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,12,29,30,0,25,,5.0,15.364790824435675
+Regla umbral 70/30,2,048,Independencia - Azueta,086,Sullivan-Insurgentes,4,9,10,0,16,,25.27307098805072,37.16805141256025
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,16,19,0,22,,45.283361333349646,56.042313150897655
+Gemelo (voraz),1,048,Independencia - Azueta,086,Sullivan-Insurgentes,6,9,10,0,16,3.7749998569488525,5.0,16.894980424509534
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,256,Gómez Farías-Sadi Carnot,10,29,30,0,22,2.5190001726150513,27.827386849496357,39.4621066166206
+Gemelo (voraz),3,118,Liverpool-Dinamarca,041,Reforma - Av. de la República,8,16,19,2,26,1.8610000163316727,50.22105843416861,61.60836512955261
