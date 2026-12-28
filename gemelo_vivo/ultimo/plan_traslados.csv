@@ -1,18 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
-Regla umbral 90/10,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,19,21,0,11,,28.050619996595906,41.072932021839044
-Regla umbral 85/15,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,19,21,0,11,,28.050619996595906,41.072932021839044
-Regla umbral 85/15,3,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,10,1,19,,54.67601998607272,66.97033538588859
-Regla umbral 80/20,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,19,21,0,11,,28.050619996595906,41.072932021839044
-Regla umbral 80/20,3,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,10,1,19,,54.67601998607272,66.97033538588859
-Regla umbral 75/25,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,19,21,0,11,,28.050619996595906,41.072932021839044
-Regla umbral 75/25,3,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,10,1,19,,54.67601998607272,66.97033538588859
-Regla umbral 70/30,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,33,33,0,24,,5.0,15.869682168515716
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,5,19,21,0,11,,28.050619996595906,41.072932021839044
-Regla umbral 70/30,3,048,Independencia - Azueta,118,Liverpool-Dinamarca,4,9,10,1,19,,54.67601998607272,66.97033538588859
-Gemelo (voraz),1,029,Reforma - Bucareli,115,Roma-Dinamarca,11,33,33,0,24,3.8830000162124634,5.0,15.869682168515716
-Gemelo (voraz),2,041,Reforma - Av. de la República,085,Rosas Moreno - Sullivan,6,18,20,0,11,1.7429999709129333,26.87002396173438,38.525971893152274
-Gemelo (voraz),3,048,Independencia - Azueta,008,Reforma - General Prim,5,9,10,2,16,1.0570000112056732,52.12905985738595,63.5512405653424
+Regla umbral 90/10,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
+Regla umbral 85/15,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
+Regla umbral 80/20,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
+Regla umbral 80/20,2,041,Reforma - Av. de la República,118,Liverpool-Dinamarca,7,17,20,1,19,,26.87002396173438,38.25733065711837
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,1,16,,50.594623169548,61.71471845788876
+Regla umbral 75/25,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
+Regla umbral 75/25,2,041,Reforma - Av. de la República,118,Liverpool-Dinamarca,7,17,20,1,19,,26.87002396173438,38.25733065711837
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,1,16,,50.594623169548,61.71471845788876
+Regla umbral 70/30,1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,,5.0,15.869682168515716
+Regla umbral 70/30,2,041,Reforma - Av. de la República,118,Liverpool-Dinamarca,7,17,20,1,19,,26.87002396173438,38.25733065711837
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,008,Reforma - General Prim,6,17,21,1,16,,50.594623169548,61.71471845788876
+Gemelo (voraz),1,029,Reforma - Bucareli,115,Roma-Dinamarca,12,31,32,0,24,2.6130000352859497,5.0,15.869682168515716
+Gemelo (voraz),2,041,Reforma - Av. de la República,008,Reforma - General Prim,8,17,20,1,16,1.2080000042915344,26.87002396173438,36.77444621088369
