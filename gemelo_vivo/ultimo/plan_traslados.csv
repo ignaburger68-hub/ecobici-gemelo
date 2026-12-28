@@ -1,16 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,16,,5.0,15.234944216772881
-Regla umbral 90/10,2,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,18,19,1,28,,22.5970743021078,30.186417723468793
+Regla umbral 90/10,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,8,18,19,1,28,,22.5970743021078,33.60705082126597
 Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,16,,5.0,15.234944216772881
-Regla umbral 85/15,2,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,18,19,1,28,,22.5970743021078,30.186417723468793
+Regla umbral 85/15,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,8,18,19,1,28,,22.5970743021078,33.60705082126597
+Regla umbral 85/15,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,8,9,1,22,,42.913012335557724,50.724074678518846
 Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,16,,5.0,15.234944216772881
-Regla umbral 80/20,2,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,18,19,1,28,,22.5970743021078,30.186417723468793
+Regla umbral 80/20,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,8,18,19,1,28,,22.5970743021078,33.60705082126597
+Regla umbral 80/20,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,8,9,1,22,,42.913012335557724,50.724074678518846
 Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,16,,5.0,15.234944216772881
-Regla umbral 75/25,2,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,18,19,1,28,,22.5970743021078,30.186417723468793
-Regla umbral 75/25,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,3,8,10,1,28,,41.775524808163226,51.08148632245498
+Regla umbral 75/25,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,8,18,19,1,28,,22.5970743021078,33.60705082126597
+Regla umbral 75/25,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,8,9,1,22,,42.913012335557724,50.724074678518846
 Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,008,Reforma - General Prim,8,29,30,0,16,,5.0,15.234944216772881
-Regla umbral 70/30,2,118,Liverpool-Dinamarca,003,Reforma - Insurgentes,8,18,19,1,28,,22.5970743021078,30.186417723468793
-Regla umbral 70/30,3,048,Independencia - Azueta,270,De la República-Ponciano Arriaga,3,8,10,1,28,,41.775524808163226,51.08148632245498
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,13,29,30,1,28,3.050999879837036,5.0,14.724720400389895
-Gemelo (voraz),2,118,Liverpool-Dinamarca,008,Reforma - General Prim,8,18,19,0,16,2.154999941587448,25.73469691954807,33.09682700488299
-Gemelo (voraz),3,117,Londres-Nápoles,086,Sullivan-Insurgentes,9,20,31,2,17,1.2350000143051147,40.733174836446004,48.84254677090393
+Regla umbral 70/30,2,118,Liverpool-Dinamarca,270,De la República-Ponciano Arriaga,8,18,19,1,28,,22.5970743021078,33.60705082126597
+Regla umbral 70/30,3,048,Independencia - Azueta,112,Av. Morelos-Abraham González,3,8,9,1,22,,42.913012335557724,50.724074678518846
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,270,De la República-Ponciano Arriaga,12,29,30,1,28,2.9909998774528503,5.0,14.724720400389895
+Gemelo (voraz),2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,10,18,19,1,17,2.5280000269412994,25.73469691954807,33.85000684033746
+Gemelo (voraz),3,048,Independencia - Azueta,008,Reforma - General Prim,4,8,9,0,16,1.9610000252723694,45.74498726484699,57.16716797280344
