@@ -1,15 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
 Regla umbral 85/15,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 85/15,2,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,16,,30.24410866465798,41.66628937261443
+Regla umbral 85/15,2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,5,10,10,4,33,,30.24410866465798,43.86928575335094
 Regla umbral 80/20,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 80/20,2,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,16,,30.24410866465798,41.66628937261443
+Regla umbral 80/20,2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,5,10,10,4,33,,30.24410866465798,43.86928575335094
 Regla umbral 75/25,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 75/25,2,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,16,,30.24410866465798,41.66628937261443
-Regla umbral 75/25,3,113,General Prim-Versalles,031,Hamburgo - Insurgentes,4,11,14,5,34,,48.765969650350364,57.74836400245229
+Regla umbral 75/25,2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,5,10,10,4,33,,30.24410866465798,43.86928575335094
 Regla umbral 70/30,1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,5,33,33,0,11,,5.0,16.641020700424306
-Regla umbral 70/30,2,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,16,,30.24410866465798,41.66628937261443
-Regla umbral 70/30,3,113,General Prim-Versalles,031,Hamburgo - Insurgentes,4,11,14,5,34,,48.765969650350364,57.74836400245229
-Gemelo (voraz),1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,9,33,33,0,11,5.461999893188477,5.0,16.641020700424306
-Gemelo (voraz),2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,5,10,10,5,34,2.6110000610351562,30.24410866465798,43.86928575335094
-Gemelo (voraz),3,041,Reforma - Av. de la República,008,Reforma - General Prim,6,16,22,2,16,1.5489999651908875,56.23868432982421,66.14310657897352
+Regla umbral 70/30,2,048,Independencia - Azueta,031,Hamburgo - Insurgentes,5,10,10,4,33,,30.24410866465798,43.86928575335094
+Regla umbral 70/30,3,270,De la República-Ponciano Arriaga,008,Reforma - General Prim,6,21,28,2,16,,55.37577761606324,64.32669539625111
+Gemelo (voraz),1,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,8,33,33,0,11,5.005999803543091,5.0,16.641020700424306
+Gemelo (voraz),2,048,Independencia - Azueta,008,Reforma - General Prim,5,10,10,2,16,3.0109999775886536,30.24410866465798,41.66628937261443
+Gemelo (voraz),3,041,Reforma - Av. de la República,031,Hamburgo - Insurgentes,8,15,22,4,33,2.25900000333786,51.57071162176374,63.940110198237015
