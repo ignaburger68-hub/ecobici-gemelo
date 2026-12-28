@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/12/2026 06:30 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/12/2026 06:44 (hora de Ciudad de México).
 
-## Último pronóstico: 28/12 06:30 a 07:30
+## Último pronóstico: 28/12 06:44 a 07:44
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
+| 008 Reforma - General Prim | 0 / 16 | 1.00 | 0.00 | 0-3 |
 | 116 Londres-Roma | 0 / 23 | 0.99 | 0.00 | 0-4 |
-| 008 Reforma - General Prim | 0 / 16 | 0.99 | 0.00 | 0-3 |
-| 112 Av. Morelos-Abraham González | 23 / 23 | 0.00 | 0.99 | 21-23 |
-| 114 Lucerna-Abraham González | 1 / 23 | 0.72 | 0.00 | 0-2 |
-| 085 Rosas Moreno - Sullivan | 1 / 11 | 0.58 | 0.00 | 0-5 |
-| 026 Reforma - Versalles | 10 / 13 | 0.00 | 0.40 | 10-13 |
-| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.17 | 5-9 |
-| 256 Gómez Farías-Sadi Carnot | 5 / 20 | 0.17 | 0.00 | 0-7 |
-| 010 Reforma - Ramírez | 2 / 24 | 0.16 | 0.00 | 1-11 |
-| 115 Roma-Dinamarca | 2 / 24 | 0.14 | 0.00 | 1-6 |
+| 085 Rosas Moreno - Sullivan | 0 / 10 | 0.99 | 0.00 | 0-4 |
+| 114 Lucerna-Abraham González | 1 / 23 | 0.74 | 0.00 | 0-2 |
+| 112 Av. Morelos-Abraham González | 21 / 23 | 0.00 | 0.46 | 19-23 |
+| 026 Reforma - Versalles | 10 / 13 | 0.00 | 0.42 | 9-13 |
+| 010 Reforma - Ramírez | 1 / 24 | 0.38 | 0.00 | 1-10 |
+| 098 Emilio Dondé-Av. Balderas | 30 / 31 | 0.00 | 0.24 | 26-31 |
+| 256 Gómez Farías-Sadi Carnot | 5 / 21 | 0.21 | 0.00 | 0-7 |
+| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.19 | 5-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 112 (23/23) a 008 (0/16)
-2. Llevar **7 bicis** de 026 (10/13) a 116 (0/23)
-3. Llevar **5 bicis** de 012 (9/13) a 114 (1/23)
+1. Llevar **5 bicis** de 026 (10/13) a 085 (0/10)
+2. Llevar **7 bicis** de 112 (21/23) a 008 (0/16)
+3. Llevar **4 bicis** de 012 (9/13) a 116 (0/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
