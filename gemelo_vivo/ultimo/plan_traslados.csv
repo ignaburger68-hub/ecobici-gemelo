@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,18,18,0,15,,5.0,12.362130085334918
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,22.5970743021078,33.9772245330289
-Regla umbral 85/15,1,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,18,18,0,15,,5.0,12.362130085334918
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,22.5970743021078,33.9772245330289
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,6,18,20,1,15,,44.80514641981546,57.59215436879417
-Regla umbral 80/20,1,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,18,18,0,15,,5.0,12.362130085334918
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,22.5970743021078,33.9772245330289
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,6,18,20,1,15,,44.80514641981546,57.59215436879417
-Regla umbral 75/25,1,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,18,18,0,15,,5.0,12.362130085334918
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,22.5970743021078,33.9772245330289
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,6,18,20,1,15,,44.80514641981546,57.59215436879417
-Regla umbral 70/30,1,118,Liverpool-Dinamarca,008,Reforma - General Prim,7,18,18,0,15,,5.0,12.362130085334918
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,22.5970743021078,33.9772245330289
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,6,18,20,1,15,,44.80514641981546,57.59215436879417
-Gemelo (voraz),1,260,Av. Juárez-Balderas,008,Reforma - General Prim,10,18,20,0,15,5.175999999046326,5.0,16.120095288340757
-Gemelo (voraz),2,118,Liverpool-Dinamarca,010,Reforma - Ramírez,8,18,18,2,25,3.6939998865127563,23.482225373675675,32.446732183451076
-Gemelo (voraz),3,048,Independencia - Azueta,012,Río Lerma - Villalongín,4,7,8,1,15,2.962000012397766,42.07171362719447,55.30697231472843
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,5.0,16.380150230921107
+Regla umbral 90/10,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,30,33,1,25,,26.4482893951961,36.055197601889326
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,5.0,16.380150230921107
+Regla umbral 85/15,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,30,33,1,25,,26.4482893951961,36.055197601889326
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,18,20,1,25,,45.211159057932974,51.59287185062496
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,5.0,16.380150230921107
+Regla umbral 80/20,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,30,33,1,25,,26.4482893951961,36.055197601889326
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,18,20,1,25,,45.211159057932974,51.59287185062496
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,5.0,16.380150230921107
+Regla umbral 75/25,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,30,33,1,25,,26.4482893951961,36.055197601889326
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,18,20,1,25,,45.211159057932974,51.59287185062496
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,263,Sadi Carnot - Gómez Farias,13,27,28,1,29,,5.0,16.380150230921107
+Regla umbral 70/30,2,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,11,30,33,1,25,,26.4482893951961,36.055197601889326
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,8,18,20,1,25,,45.211159057932974,51.59287185062496
+Gemelo (voraz),1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,11,18,20,1,25,5.199000120162964,5.0,14.155961456043645
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,008,Reforma - General Prim,10,30,33,1,15,4.148000001907349,23.762869662736872,31.324127328350087
+Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,12,27,28,1,25,2.5810000896453857,41.55907154512297,49.68060705813271

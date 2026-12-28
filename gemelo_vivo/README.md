@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 28/12/2026 14:37 (hora de Ciudad de México).
+Página actualizada automáticamente el 28/12/2026 14:52 (hora de Ciudad de México).
 
-## Último pronóstico: 28/12 14:37 a 15:37
+## Último pronóstico: 28/12 14:51 a 15:51
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **23.1 °C** · sin lluvia · viento 3 km/h · día hábil
 
-El clima multiplica los **retiros por 0.95** y las **devoluciones por 0.96** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.97** y las **devoluciones por 0.98** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.95** y las **devoluciones por 0.96** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 008 Reforma - General Prim | 0 / 15 | 0.99 | 0.00 | 0-2 |
-| 118 Liverpool-Dinamarca | 18 / 18 | 0.00 | 0.96 | 10-17 |
-| 012 Río Lerma - Villalongín | 1 / 15 | 0.86 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 7 / 8 | 0.03 | 0.78 | 3-8 |
-| 010 Reforma - Ramírez | 2 / 25 | 0.75 | 0.00 | 0-5 |
-| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.71 | 14-20 |
-| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.67 | 0.00 | 0-4 |
-| 041 Reforma - Av. de la Repúblic | 2 / 25 | 0.66 | 0.00 | 0-6 |
-| 098 Emilio Dondé-Av. Balderas | 27 / 28 | 0.00 | 0.56 | 20-27 |
-| 003 Reforma - Insurgentes | 2 / 27 | 0.56 | 0.00 | 0-6 |
+| 008 Reforma - General Prim | 1 / 15 | 0.86 | 0.00 | 0-3 |
+| 010 Reforma - Ramírez | 1 / 25 | 0.83 | 0.00 | 0-5 |
+| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.78 | 14-20 |
+| 041 Reforma - Av. de la Repúblic | 1 / 25 | 0.75 | 0.00 | 0-6 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.68 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 7 / 9 | 0.05 | 0.67 | 2-8 |
+| 031 Hamburgo - Insurgentes | 30 / 33 | 0.00 | 0.65 | 25-33 |
+| 026 Reforma - Versalles | 3 / 14 | 0.62 | 0.00 | 0-5 |
+| 098 Emilio Dondé-Av. Balderas | 27 / 28 | 0.00 | 0.59 | 20-27 |
+| 012 Río Lerma - Villalongín | 2 / 15 | 0.58 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 260 (18/20) a 008 (0/15)
-2. Llevar **8 bicis** de 118 (18/18) a 010 (2/25)
-3. Llevar **4 bicis** de 048 (7/8) a 012 (1/15)
+1. Llevar **11 bicis** de 260 (18/20) a 010 (1/25)
+2. Llevar **10 bicis** de 031 (30/33) a 008 (1/15)
+3. Llevar **12 bicis** de 098 (27/28) a 041 (1/25)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-2959 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+2960 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
