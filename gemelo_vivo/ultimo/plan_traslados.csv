@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,8,29,30,2,21,,5.0,12.951177497741423
-Regla umbral 90/10,2,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,12,35,37,3,31,,26.443779506943507,39.20984103975065
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,8,29,30,2,21,,5.0,12.951177497741423
-Regla umbral 85/15,2,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,12,35,37,3,31,,26.443779506943507,39.20984103975065
-Regla umbral 85/15,3,117,Londres-Nápoles,020,Reforma- Río Támesis,8,29,31,3,22,,52.01469902056943,59.151232219205895
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,8,29,30,2,21,,5.0,12.951177497741423
-Regla umbral 80/20,2,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,12,35,37,3,31,,26.443779506943507,39.20984103975065
-Regla umbral 80/20,3,117,Londres-Nápoles,020,Reforma- Río Támesis,8,29,31,3,22,,52.01469902056943,59.151232219205895
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,8,29,30,2,21,,5.0,12.951177497741423
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,12,35,37,3,31,,26.443779506943507,39.20984103975065
-Regla umbral 75/25,3,117,Londres-Nápoles,020,Reforma- Río Támesis,8,29,31,3,22,,52.01469902056943,59.151232219205895
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,8,29,30,2,21,,5.0,12.951177497741423
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,450,Ramos Arizpe- Av México Tenochtitlan,12,35,37,3,31,,26.443779506943507,39.20984103975065
-Regla umbral 70/30,3,117,Londres-Nápoles,020,Reforma- Río Támesis,8,29,31,3,22,,52.01469902056943,59.151232219205895
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,048,Independencia - Azueta,5,35,37,2,10,2.1269999742507935,5.0,18.625177088692958
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,29,30,2,21,1.652999997138977,25.87829385017107,33.82947134791249
-Gemelo (voraz),3,117,Londres-Nápoles,119,Turín-Abraham González,11,29,31,4,29,1.0930000245571136,47.116643405403885,54.665905561717004
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,048,Independencia - Azueta,5,37,37,0,10,,5.0,18.625177088692958
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,12,30,30,3,31,,25.87829385017107,35.940468085823056
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,048,Independencia - Azueta,5,37,37,0,10,,5.0,18.625177088692958
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,12,30,30,3,31,,25.87829385017107,35.940468085823056
+Regla umbral 85/15,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,6,29,31,2,17,,48.74532606664184,56.85469800109976
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,048,Independencia - Azueta,5,37,37,0,10,,5.0,18.625177088692958
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,12,30,30,3,31,,25.87829385017107,35.940468085823056
+Regla umbral 80/20,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,6,29,31,2,17,,48.74532606664184,56.85469800109976
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,048,Independencia - Azueta,5,37,37,0,10,,5.0,18.625177088692958
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,12,30,30,3,31,,25.87829385017107,35.940468085823056
+Regla umbral 75/25,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,6,29,31,2,17,,48.74532606664184,56.85469800109976
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,048,Independencia - Azueta,5,37,37,0,10,,5.0,18.625177088692958
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,12,30,30,3,31,,25.87829385017107,35.940468085823056
+Regla umbral 70/30,3,117,Londres-Nápoles,086,Sullivan-Insurgentes,6,29,31,2,17,,48.74532606664184,56.85469800109976
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,048,Independencia - Azueta,7,37,37,0,10,4.942999839782715,5.0,18.625177088692958
+Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,086,Sullivan-Insurgentes,8,30,30,2,17,2.571000039577484,25.87829385017107,36.81070027515789
+Gemelo (voraz),3,117,Londres-Nápoles,041,Reforma - Av. de la República,10,29,31,5,28,1.1769999861717224,44.92007220961582,57.15561925200525
