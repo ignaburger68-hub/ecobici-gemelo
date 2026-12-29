@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/12/2026 08:28 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/12/2026 08:43 (hora de Ciudad de México).
 
-## Último pronóstico: 29/12 08:28 a 09:28
+## Último pronóstico: 29/12 08:43 a 09:43
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 29/12/2026 08:28 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**9.6 °C** · sin lluvia · viento 2 km/h · día hábil
+**12.2 °C** · sin lluvia · viento 4 km/h · día hábil
 
 El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 086 Sullivan-Insurgentes | 0 / 17 | 1.00 | 0.00 | 0-3 |
-| 012 Río Lerma - Villalongín | 0 / 12 | 0.99 | 0.00 | 0-4 |
-| 450 Ramos Arizpe- Av México Teno | 1 / 31 | 0.98 | 0.00 | 0-2 |
+| 086 Sullivan-Insurgentes | 0 / 17 | 0.99 | 0.00 | 0-3 |
+| 012 Río Lerma - Villalongín | 0 / 12 | 0.98 | 0.00 | 0-6 |
+| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.98 | 27-30 |
 | 116 Londres-Roma | 0 / 23 | 0.97 | 0.00 | 0-6 |
-| 256 Gómez Farías-Sadi Carnot | 4 / 23 | 0.70 | 0.00 | 0-3 |
-| 260 Av. Juárez-Balderas | 2 / 21 | 0.67 | 0.00 | 0-4 |
-| 098 Emilio Dondé-Av. Balderas | 30 / 31 | 0.00 | 0.52 | 26-31 |
-| 114 Lucerna-Abraham González | 1 / 19 | 0.52 | 0.00 | 1-8 |
-| 270 De la República-Ponciano Arr | 6 / 32 | 0.52 | 0.00 | 0-6 |
-| 085 Rosas Moreno - Sullivan | 13 / 15 | 0.00 | 0.31 | 7-15 |
+| 450 Ramos Arizpe- Av México Teno | 1 / 31 | 0.96 | 0.00 | 0-3 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 23 | 0.83 | 0.00 | 0-3 |
+| 114 Lucerna-Abraham González | 1 / 19 | 0.46 | 0.01 | 1-10 |
+| 270 De la República-Ponciano Arr | 5 / 31 | 0.43 | 0.00 | 0-6 |
+| 260 Av. Juárez-Balderas | 3 / 21 | 0.42 | 0.00 | 0-6 |
+| 085 Rosas Moreno - Sullivan | 12 / 14 | 0.00 | 0.41 | 8-14 |
 
 ### Plan recomendado del camión
 
-1. Llevar **13 bicis** de 098 (30/31) a 086 (0/17)
-2. Llevar **15 bicis** de 107-108 (36/58) a 450 (1/31)
-3. Llevar **7 bicis** de 085 (13/15) a 012 (0/12)
+1. Llevar **11 bicis** de 098 (30/30) a 086 (0/17)
+2. Llevar **7 bicis** de 026 (11/15) a 450 (1/31)
+3. Llevar **6 bicis** de 085 (12/14) a 256 (2/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3005 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3006 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
