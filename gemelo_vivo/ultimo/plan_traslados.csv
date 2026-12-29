@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,029,Reforma - Bucareli,010,Reforma - Ramírez,13,33,33,0,27,,5.0,12.783949118376132
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,20.08906681879284,27.405235861837532
-Regla umbral 90/10,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,15,15,1,15,,36.06000900289122,45.16500055814671
-Regla umbral 85/15,1,029,Reforma - Bucareli,010,Reforma - Ramírez,13,33,33,0,27,,5.0,12.783949118376132
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,20.08906681879284,27.405235861837532
-Regla umbral 85/15,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,15,15,1,15,,36.06000900289122,45.16500055814671
-Regla umbral 80/20,1,029,Reforma - Bucareli,010,Reforma - Ramírez,13,33,33,0,27,,5.0,12.783949118376132
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,20.08906681879284,27.405235861837532
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,15,15,1,15,,36.06000900289122,45.16500055814671
-Regla umbral 75/25,1,029,Reforma - Bucareli,010,Reforma - Ramírez,13,33,33,0,27,,5.0,12.783949118376132
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,20.08906681879284,27.405235861837532
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,15,15,1,15,,36.06000900289122,45.16500055814671
-Regla umbral 70/30,1,029,Reforma - Bucareli,010,Reforma - Ramírez,13,33,33,0,27,,5.0,12.783949118376132
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,026,Reforma - Versalles,6,17,17,1,15,,20.08906681879284,27.405235861837532
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,15,15,1,15,,36.06000900289122,45.16500055814671
-Gemelo (voraz),1,029,Reforma - Bucareli,010,Reforma - Ramírez,12,33,33,0,27,5.297999858856201,5.0,12.783949118376132
-Gemelo (voraz),2,086,Sullivan-Insurgentes,026,Reforma - Versalles,9,17,17,1,15,4.226000070571899,20.08906681879284,27.405235861837532
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,048,Independencia - Azueta,5,30,30,1,9,2.552999973297119,36.13799713973779,43.3911139012159
+Regla umbral 90/10,1,029,Reforma - Bucareli,026,Reforma - Versalles,7,33,33,0,15,,5.0,12.9004445055547
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,28,30,0,27,,21.633205783454954,30.63733205172042
+Regla umbral 90/10,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,14,15,1,15,,39.27332606699619,48.37831762225168
+Regla umbral 85/15,1,029,Reforma - Bucareli,026,Reforma - Versalles,7,33,33,0,15,,5.0,12.9004445055547
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,28,30,0,27,,21.633205783454954,30.63733205172042
+Regla umbral 85/15,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,14,15,1,15,,39.27332606699619,48.37831762225168
+Regla umbral 80/20,1,029,Reforma - Bucareli,026,Reforma - Versalles,7,33,33,0,15,,5.0,12.9004445055547
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,28,30,0,27,,21.633205783454954,30.63733205172042
+Regla umbral 80/20,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,14,15,1,15,,39.27332606699619,48.37831762225168
+Regla umbral 75/25,1,029,Reforma - Bucareli,026,Reforma - Versalles,7,33,33,0,15,,5.0,12.9004445055547
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,28,30,0,27,,21.633205783454954,30.63733205172042
+Regla umbral 75/25,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,14,15,1,15,,39.27332606699619,48.37831762225168
+Regla umbral 70/30,1,029,Reforma - Bucareli,026,Reforma - Versalles,7,33,33,0,15,,5.0,12.9004445055547
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,13,28,30,0,27,,21.633205783454954,30.63733205172042
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,113,General Prim-Versalles,6,14,15,1,15,,39.27332606699619,48.37831762225168
+Gemelo (voraz),1,029,Reforma - Bucareli,026,Reforma - Versalles,11,33,33,0,15,3.7760000228881836,5.0,12.9004445055547
+Gemelo (voraz),2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,15,17,0,27,2.6160000562667847,20.21661354859939,27.5217312490161
+Gemelo (voraz),3,260,Av. Juárez-Balderas,113,General Prim-Versalles,8,19,21,1,15,1.2730000019073486,36.67769270505974,46.28742671108135
