@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/12/2026 12:18 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/12/2026 12:32 (hora de Ciudad de México).
 
-## Último pronóstico: 29/12 12:18 a 13:18
+## Último pronóstico: 29/12 12:32 a 13:32
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 29/12/2026 12:18 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**19.6 °C** · sin lluvia · viento 8 km/h · día hábil
+**21.1 °C** · sin lluvia · viento 6 km/h · día hábil
 
 El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 020 Reforma- Río Támesis | 0 / 20 | 0.99 | 0.00 | 0-3 |
-| 098 Emilio Dondé-Av. Balderas | 30 / 30 | 0.00 | 0.97 | 21-29 |
-| 048 Independencia - Azueta | 0 / 9 | 0.96 | 0.01 | 0-5 |
-| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.87 | 0.00 | 0-3 |
-| 031 Hamburgo - Insurgentes | 36 / 37 | 0.00 | 0.81 | 31-37 |
-| 118 Liverpool-Dinamarca | 2 / 19 | 0.69 | 0.00 | 0-5 |
-| 086 Sullivan-Insurgentes | 2 / 17 | 0.64 | 0.00 | 0-6 |
-| 119 Turín-Abraham González | 3 / 29 | 0.47 | 0.00 | 0-6 |
-| 270 De la República-Ponciano Arr | 2 / 31 | 0.42 | 0.00 | 0-7 |
-| 012 Río Lerma - Villalongín | 2 / 15 | 0.40 | 0.00 | 0-6 |
+| 041 Reforma - Av. de la Repúblic | 0 / 28 | 0.99 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 0 / 9 | 0.99 | 0.01 | 0-4 |
+| 020 Reforma- Río Támesis | 0 / 20 | 0.98 | 0.00 | 0-4 |
+| 031 Hamburgo - Insurgentes | 36 / 37 | 0.00 | 0.79 | 30-37 |
+| 118 Liverpool-Dinamarca | 2 / 19 | 0.65 | 0.00 | 0-6 |
+| 012 Río Lerma - Villalongín | 1 / 15 | 0.63 | 0.00 | 0-5 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 23 | 0.60 | 0.00 | 0-5 |
+| 098 Emilio Dondé-Av. Balderas | 28 / 29 | 0.00 | 0.54 | 21-29 |
+| 255 José Rosas Moreno-Guillermo  | 4 / 34 | 0.48 | 0.00 | 0-5 |
+| 450 Ramos Arizpe- Av México Teno | 2 / 29 | 0.43 | 0.00 | 0-6 |
 
 ### Plan recomendado del camión
 
-1. Llevar **19 bicis** de 031 (36/37) a 041 (1/28)
-2. Llevar **8 bicis** de 098 (30/30) a 020 (0/20)
-3. Llevar **9 bicis** de 117 (27/31) a 118 (2/19)
+1. Llevar **16 bicis** de 031 (36/37) a 041 (0/28)
+2. Llevar **12 bicis** de 098 (28/29) a 020 (0/20)
+3. Llevar **5 bicis** de 117 (28/31) a 048 (0/9)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3021 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3022 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
