@@ -1,15 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,28,30,2,22,,5.0,16.36127775972527
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,28,30,2,22,,5.0,16.36127775972527
-Regla umbral 85/15,2,031,Hamburgo - Insurgentes,260,Av. Juárez-Balderas,8,32,37,2,21,,23.143963583912207,36.63656559311429
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,28,30,2,22,,5.0,16.36127775972527
-Regla umbral 80/20,2,031,Hamburgo - Insurgentes,260,Av. Juárez-Balderas,8,32,37,2,21,,23.143963583912207,36.63656559311429
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,28,30,2,22,,5.0,16.36127775972527
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,260,Av. Juárez-Balderas,8,32,37,2,21,,23.143963583912207,36.63656559311429
-Regla umbral 75/25,3,117,Londres-Nápoles,450,Ramos Arizpe- Av México Tenochtitlan,8,23,29,3,31,,49.92373765060569,62.72859563142447
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,9,28,30,2,22,,5.0,16.36127775972527
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,260,Av. Juárez-Balderas,8,32,37,2,21,,23.143963583912207,36.63656559311429
-Regla umbral 70/30,3,117,Londres-Nápoles,450,Ramos Arizpe- Av México Tenochtitlan,8,23,29,3,31,,49.92373765060569,62.72859563142447
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,9,28,30,2,21,1.562999963760376,5.0,12.951177497741423
-Gemelo (voraz),2,031,Hamburgo - Insurgentes,012,Río Lerma - Villalongín,5,32,37,2,12,0.8690000474452972,26.443779506943507,33.942066335053696
-Gemelo (voraz),3,117,Londres-Nápoles,020,Reforma- Río Támesis,7,23,29,2,22,0.6319999769330025,41.96307478513707,49.09960798377353
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,13,29,30,2,31,,5.0,15.062174235651987
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,13,29,30,2,31,,5.0,15.062174235651987
+Regla umbral 85/15,2,117,Londres-Nápoles,020,Reforma- Río Támesis,9,27,31,2,22,,27.86703221647077,35.00356541510723
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,13,29,30,2,31,,5.0,15.062174235651987
+Regla umbral 80/20,2,117,Londres-Nápoles,020,Reforma- Río Támesis,9,27,31,2,22,,27.86703221647077,35.00356541510723
+Regla umbral 80/20,3,031,Hamburgo - Insurgentes,260,Av. Juárez-Balderas,8,31,37,2,21,,41.78625123929417,55.27885324849625
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,13,29,30,2,31,,5.0,15.062174235651987
+Regla umbral 75/25,2,117,Londres-Nápoles,020,Reforma- Río Támesis,9,27,31,2,22,,27.86703221647077,35.00356541510723
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,260,Av. Juárez-Balderas,8,31,37,2,21,,41.78625123929417,55.27885324849625
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,450,Ramos Arizpe- Av México Tenochtitlan,13,29,30,2,31,,5.0,15.062174235651987
+Regla umbral 70/30,2,117,Londres-Nápoles,020,Reforma- Río Támesis,9,27,31,2,22,,27.86703221647077,35.00356541510723
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,260,Av. Juárez-Balderas,8,31,37,2,21,,41.78625123929417,55.27885324849625
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,260,Av. Juárez-Balderas,10,29,30,2,21,2.162999987602234,5.0,12.951177497741423
+Gemelo (voraz),2,117,Londres-Nápoles,450,Ramos Arizpe- Av México Tenochtitlan,11,27,31,2,31,0.8760000169277191,26.238349555232823,39.043207536051604
+Gemelo (voraz),3,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,7,31,37,2,22,0.6060000061988831,51.80926906885875,58.59195489304568
