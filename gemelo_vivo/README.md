@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/12/2026 13:01 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/12/2026 13:15 (hora de Ciudad de México).
 
-## Último pronóstico: 29/12 13:00 a 14:00
+## Último pronóstico: 29/12 13:15 a 14:15
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 29/12/2026 13:01 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**21.1 °C** · sin lluvia · viento 6 km/h · día hábil
+**20.6 °C** · sin lluvia · viento 5 km/h · día hábil
 
 El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 041 Reforma - Av. de la Repúblic | 0 / 28 | 0.99 | 0.00 | 0-3 |
-| 048 Independencia - Azueta | 0 / 10 | 0.99 | 0.00 | 0-3 |
-| 020 Reforma- Río Támesis | 0 / 20 | 0.98 | 0.00 | 0-3 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.74 | 0.00 | 0-5 |
-| 098 Emilio Dondé-Av. Balderas | 28 / 29 | 0.00 | 0.71 | 24-29 |
-| 012 Río Lerma - Villalongín | 1 / 15 | 0.70 | 0.00 | 0-4 |
-| 450 Ramos Arizpe- Av México Teno | 1 / 29 | 0.68 | 0.00 | 0-5 |
-| 119 Turín-Abraham González | 2 / 28 | 0.63 | 0.00 | 0-5 |
-| 085 Rosas Moreno - Sullivan | 2 / 14 | 0.52 | 0.00 | 0-4 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 23 | 0.40 | 0.00 | 0-5 |
+| 098 Emilio Dondé-Av. Balderas | 29 / 29 | 0.00 | 0.98 | 24-29 |
+| 012 Río Lerma - Villalongín | 0 / 15 | 0.98 | 0.00 | 0-4 |
+| 255 José Rosas Moreno-Guillermo  | 1 / 34 | 0.85 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 1 / 28 | 0.83 | 0.00 | 0-4 |
+| 085 Rosas Moreno - Sullivan | 1 / 14 | 0.76 | 0.00 | 0-4 |
+| 020 Reforma- Río Támesis | 1 / 20 | 0.69 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 3 / 10 | 0.41 | 0.01 | 0-6 |
+| 450 Ramos Arizpe- Av México Teno | 2 / 29 | 0.30 | 0.00 | 0-6 |
+| 029 Reforma - Bucareli | 28 / 32 | 0.00 | 0.29 | 25-32 |
+| 270 De la República-Ponciano Arr | 4 / 31 | 0.28 | 0.00 | 0-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 098 (28/29) a 041 (0/28)
-2. Llevar **6 bicis** de 029 (29/33) a 048 (0/10)
-3. Llevar **8 bicis** de 031 (32/37) a 020 (0/20)
+1. Llevar **15 bicis** de 098 (29/29) a 041 (1/28)
+2. Llevar **8 bicis** de 029 (28/32) a 012 (0/15)
+3. Llevar **14 bicis** de 031 (33/37) a 255 (1/34)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3024 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3025 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |

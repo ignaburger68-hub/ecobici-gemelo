@@ -1,18 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,28,29,0,20,,5.0,16.36127775972527
-Regla umbral 90/10,2,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,0,28,,23.497810958361736,35.73335800075117
-Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,28,29,0,20,,5.0,16.36127775972527
-Regla umbral 85/15,2,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,0,28,,23.497810958361736,35.73335800075117
-Regla umbral 85/15,3,029,Reforma - Bucareli,048,Independencia - Azueta,5,29,33,0,10,,41.00884897816271,48.113836442315694
-Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,28,29,0,20,,5.0,16.36127775972527
-Regla umbral 80/20,2,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,0,28,,23.497810958361736,35.73335800075117
-Regla umbral 80/20,3,029,Reforma - Bucareli,048,Independencia - Azueta,5,29,33,0,10,,41.00884897816271,48.113836442315694
-Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,28,29,0,20,,5.0,16.36127775972527
-Regla umbral 75/25,2,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,0,28,,23.497810958361736,35.73335800075117
-Regla umbral 75/25,3,029,Reforma - Bucareli,048,Independencia - Azueta,5,29,33,0,10,,41.00884897816271,48.113836442315694
-Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,020,Reforma- Río Támesis,10,28,29,0,20,,5.0,16.36127775972527
-Regla umbral 70/30,2,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,0,28,,23.497810958361736,35.73335800075117
-Regla umbral 70/30,3,029,Reforma - Bucareli,048,Independencia - Azueta,5,29,33,0,10,,41.00884897816271,48.113836442315694
-Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,15,28,29,0,28,4.556999921798706,5.0,13.121535513009736
-Gemelo (voraz),2,029,Reforma - Bucareli,048,Independencia - Azueta,6,29,33,0,10,2.1839998960494995,18.397026490421283,25.502013954574267
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,020,Reforma- Río Támesis,8,32,37,0,20,1.7230000421404839,39.127191043267224,45.90987686745416
+Regla umbral 90/10,1,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,7,29,29,0,15,,5.0,17.219215358249603
+Regla umbral 90/10,2,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,12,28,31,1,34,,25.240223808332974,36.05767338757112
+Regla umbral 85/15,1,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,7,29,29,0,15,,5.0,17.219215358249603
+Regla umbral 85/15,2,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,12,28,31,1,34,,25.240223808332974,36.05767338757112
+Regla umbral 85/15,3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,33,37,1,28,,46.38536612009392,58.75476469656719
+Regla umbral 80/20,1,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,7,29,29,0,15,,5.0,17.219215358249603
+Regla umbral 80/20,2,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,12,28,31,1,34,,25.240223808332974,36.05767338757112
+Regla umbral 80/20,3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,33,37,1,28,,46.38536612009392,58.75476469656719
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,7,29,29,0,15,,5.0,17.219215358249603
+Regla umbral 75/25,2,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,12,28,31,1,34,,25.240223808332974,36.05767338757112
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,33,37,1,28,,46.38536612009392,58.75476469656719
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,012,Río Lerma - Villalongín,7,29,29,0,15,,5.0,17.219215358249603
+Regla umbral 70/30,2,117,Londres-Nápoles,255,José Rosas Moreno-Guillermo Prieto,12,28,31,1,34,,25.240223808332974,36.05767338757112
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,33,37,1,28,,46.38536612009392,58.75476469656719
+Gemelo (voraz),1,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,15,29,29,1,28,4.426000118255615,5.0,13.121535513009736
+Gemelo (voraz),2,029,Reforma - Bucareli,012,Río Lerma - Villalongín,8,28,32,0,15,2.3360000252723694,18.397026490421283,29.804380709538812
+Gemelo (voraz),3,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,14,33,37,1,34,2.173999935388565,37.302667537649,47.6303602701718
