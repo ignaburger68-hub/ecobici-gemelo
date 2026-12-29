@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,36,37,0,23,,5.0,14.204909686720967
-Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,28,29,0,22,,22.03391147027047,32.39870229470615
-Regla umbral 90/10,3,117,Londres-Nápoles,020,Reforma- Río Támesis,10,28,31,0,20,,44.14696178110577,51.28349497974224
-Regla umbral 85/15,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,36,37,0,23,,5.0,14.204909686720967
-Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,28,29,0,22,,22.03391147027047,32.39870229470615
-Regla umbral 85/15,3,117,Londres-Nápoles,020,Reforma- Río Támesis,10,28,31,0,20,,44.14696178110577,51.28349497974224
-Regla umbral 80/20,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,36,37,0,23,,5.0,14.204909686720967
-Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,28,29,0,22,,22.03391147027047,32.39870229470615
-Regla umbral 80/20,3,117,Londres-Nápoles,020,Reforma- Río Támesis,10,28,31,0,20,,44.14696178110577,51.28349497974224
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,36,37,0,23,,5.0,14.204909686720967
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,28,29,0,22,,22.03391147027047,32.39870229470615
-Regla umbral 75/25,3,117,Londres-Nápoles,020,Reforma- Río Támesis,10,28,31,0,20,,44.14696178110577,51.28349497974224
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,11,36,37,0,23,,5.0,14.204909686720967
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,259,Tómas Alva Edison-Ponciano Arriaga,11,28,29,0,22,,22.03391147027047,32.39870229470615
-Regla umbral 70/30,3,117,Londres-Nápoles,020,Reforma- Río Támesis,10,28,31,0,20,,44.14696178110577,51.28349497974224
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,114,Lucerna-Abraham González,16,36,37,0,23,6.549000263214111,5.0,14.204909686720967
-Gemelo (voraz),2,098,Emilio Dondé-Av. Balderas,010,Reforma - Ramírez,14,28,29,1,26,3.7910001277923584,22.03391147027047,31.038037738535934
-Gemelo (voraz),3,117,Londres-Nápoles,020,Reforma- Río Támesis,11,28,31,0,20,2.904999792575836,40.620967808606835,47.7575010072433
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,113,General Prim-Versalles,7,37,37,0,15,,5.0,13.982394352101924
+Regla umbral 90/10,2,098,Emilio Dondé-Av. Balderas,048,Independencia - Azueta,5,27,29,0,10,,22.150489304279354,29.403606065757465
+Regla umbral 90/10,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,1,28,,42.740186032166925,54.97573307455636
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,113,General Prim-Versalles,7,37,37,0,15,,5.0,13.982394352101924
+Regla umbral 85/15,2,098,Emilio Dondé-Av. Balderas,048,Independencia - Azueta,5,27,29,0,10,,22.150489304279354,29.403606065757465
+Regla umbral 85/15,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,1,28,,42.740186032166925,54.97573307455636
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,113,General Prim-Versalles,7,37,37,0,15,,5.0,13.982394352101924
+Regla umbral 80/20,2,098,Emilio Dondé-Av. Balderas,048,Independencia - Azueta,5,27,29,0,10,,22.150489304279354,29.403606065757465
+Regla umbral 80/20,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,1,28,,42.740186032166925,54.97573307455636
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,113,General Prim-Versalles,7,37,37,0,15,,5.0,13.982394352101924
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,048,Independencia - Azueta,5,27,29,0,10,,22.150489304279354,29.403606065757465
+Regla umbral 75/25,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,1,28,,42.740186032166925,54.97573307455636
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,113,General Prim-Versalles,7,37,37,0,15,,5.0,13.982394352101924
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,048,Independencia - Azueta,5,27,29,0,10,,22.150489304279354,29.403606065757465
+Regla umbral 70/30,3,117,Londres-Nápoles,041,Reforma - Av. de la República,12,28,31,1,28,,42.740186032166925,54.97573307455636
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,113,General Prim-Versalles,10,37,37,0,15,7.345999717712402,5.0,13.982394352101924
+Gemelo (voraz),2,029,Reforma - Bucareli,085,Rosas Moreno - Sullivan,8,27,33,1,14,3.269999921321869,22.454348383088757,34.09536908351306
+Gemelo (voraz),3,117,Londres-Nápoles,010,Reforma - Ramírez,14,28,31,2,26,2.877000093460083,43.24924893580741,52.83217900587832
