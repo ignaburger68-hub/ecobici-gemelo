@@ -1,13 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,031,Hamburgo - Insurgentes,085,Rosas Moreno - Sullivan,6,32,36,0,13,,5.0,13.607585048625557
-Regla umbral 80/20,1,031,Hamburgo - Insurgentes,085,Rosas Moreno - Sullivan,6,32,36,0,13,,5.0,13.607585048625557
-Regla umbral 80/20,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,10,26,31,0,23,,22.7614649009199,33.61644904868746
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,085,Rosas Moreno - Sullivan,6,32,36,0,13,,5.0,13.607585048625557
-Regla umbral 75/25,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,10,26,31,0,23,,22.7614649009199,33.61644904868746
-Regla umbral 75/25,3,026,Reforma - Versalles,255,José Rosas Moreno-Guillermo Prieto,4,11,14,1,33,,41.81683157438964,51.384078448585186
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,085,Rosas Moreno - Sullivan,6,32,36,0,13,,5.0,13.607585048625557
-Regla umbral 70/30,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,10,26,31,0,23,,22.7614649009199,33.61644904868746
-Regla umbral 70/30,3,026,Reforma - Versalles,255,José Rosas Moreno-Guillermo Prieto,4,11,14,1,33,,41.81683157438964,51.384078448585186
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,085,Rosas Moreno - Sullivan,8,32,36,0,13,3.762000024318695,5.0,13.607585048625557
-Gemelo (voraz),2,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,5,10,14,0,23,3.440999984741211,20.583655668315444,28.329345721925105
-Gemelo (voraz),3,026,Reforma - Versalles,118,Liverpool-Dinamarca,6,11,14,2,19,2.896000027656555,36.52972824762729,45.09586670489241
+Regla umbral 90/10,1,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,10,10,1,33,,5.0,18.518149384913244
+Regla umbral 85/15,1,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,10,10,1,33,,5.0,18.518149384913244
+Regla umbral 85/15,2,031,Hamburgo - Insurgentes,263,Sadi Carnot - Gómez Farias,13,32,36,1,29,,28.845842117436042,38.91398128171103
+Regla umbral 80/20,1,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,10,10,1,33,,5.0,18.518149384913244
+Regla umbral 80/20,2,031,Hamburgo - Insurgentes,263,Sadi Carnot - Gómez Farias,13,32,36,1,29,,28.845842117436042,38.91398128171103
+Regla umbral 80/20,3,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,5,25,31,1,13,,49.27741303231282,58.43129288460717
+Regla umbral 75/25,1,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,10,10,1,33,,5.0,18.518149384913244
+Regla umbral 75/25,2,031,Hamburgo - Insurgentes,263,Sadi Carnot - Gómez Farias,13,32,36,1,29,,28.845842117436042,38.91398128171103
+Regla umbral 75/25,3,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,5,25,31,1,13,,49.27741303231282,58.43129288460717
+Regla umbral 70/30,1,048,Independencia - Azueta,255,José Rosas Moreno-Guillermo Prieto,5,10,10,1,33,,5.0,18.518149384913244
+Regla umbral 70/30,2,031,Hamburgo - Insurgentes,263,Sadi Carnot - Gómez Farias,13,32,36,1,29,,28.845842117436042,38.91398128171103
+Regla umbral 70/30,3,117,Londres-Nápoles,085,Rosas Moreno - Sullivan,5,25,31,1,13,,49.27741303231282,58.43129288460717
+Gemelo (voraz),1,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,7,10,15,1,13,4.964999675750732,5.0,11.976070619689887
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,255,José Rosas Moreno-Guillermo Prieto,20,32,36,1,33,4.35699999332428,20.583655668315444,30.911348400838243
+Gemelo (voraz),3,048,Independencia - Azueta,118,Liverpool-Dinamarca,7,10,10,2,19,4.049999952316284,44.42949778575149,56.72381318556735
