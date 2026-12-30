@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/12/2026 06:21 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/12/2026 06:35 (hora de Ciudad de México).
 
-## Último pronóstico: 30/12 06:21 a 07:21
+## Último pronóstico: 30/12 06:35 a 07:35
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,35 +10,35 @@ Página actualizada automáticamente el 30/12/2026 06:21 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**7.8 °C** · sin lluvia · viento 2 km/h · día hábil
+**8.0 °C** · sin lluvia · viento 2 km/h · día hábil
 
-El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
 | lluvia | sin lluvia | 0.988 | 0.981 |
 | lluvia previa | seco antes | 0.990 | 1.001 |
-| temperatura | normal (±1 °C) | 0.944 | 0.951 |
+| temperatura | más frío (−3 a −1 °C) | 0.841 | 0.872 |
 | viento | < 5 km/h | 0.988 | 0.985 |
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 085 Rosas Moreno - Sullivan | 12 / 12 | 0.00 | 0.99 | 9-12 |
-| 012 Río Lerma - Villalongín | 0 / 12 | 0.98 | 0.00 | 1-5 |
-| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 0.98 | 22-29 |
-| 114 Lucerna-Abraham González | 1 / 23 | 0.77 | 0.00 | 0-2 |
-| 116 Londres-Roma | 1 / 22 | 0.66 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 1 / 21 | 0.57 | 0.00 | 0-4 |
-| 260 Av. Juárez-Balderas | 20 / 21 | 0.00 | 0.32 | 14-20 |
-| 086 Sullivan-Insurgentes | 7 / 15 | 0.21 | 0.00 | 0-8 |
-| 048 Independencia - Azueta | 4 / 10 | 0.16 | 0.00 | 0-5 |
-| 112 Av. Morelos-Abraham González | 16 / 20 | 0.00 | 0.10 | 14-19 |
+| 114 Lucerna-Abraham González | 0 / 23 | 1.00 | 0.00 | 0-2 |
+| 085 Rosas Moreno - Sullivan | 12 / 12 | 0.00 | 0.99 | 8-12 |
+| 012 Río Lerma - Villalongín | 0 / 13 | 0.98 | 0.00 | 1-6 |
+| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 0.91 | 21-29 |
+| 116 Londres-Roma | 1 / 22 | 0.68 | 0.00 | 0-4 |
+| 020 Reforma- Río Támesis | 1 / 21 | 0.63 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 7 / 15 | 0.24 | 0.00 | 0-8 |
+| 048 Independencia - Azueta | 4 / 10 | 0.14 | 0.00 | 1-5 |
+| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.10 | 12-18 |
+| 010 Reforma - Ramírez | 3 / 26 | 0.09 | 0.00 | 1-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 085 (12/12) a 114 (1/23)
+1. Llevar **6 bicis** de 085 (12/12) a 114 (0/23)
 2. Llevar **7 bicis** de 450 (30/30) a 116 (1/22)
-3. Llevar **7 bicis** de 260 (20/21) a 020 (1/21)
+3. Llevar **6 bicis** de 260 (18/20) a 020 (1/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
