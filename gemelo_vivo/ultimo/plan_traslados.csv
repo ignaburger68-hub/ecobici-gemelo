@@ -1,15 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,8,20,23,0,17,,5.0,13.661576594091802
-Regla umbral 85/15,2,012,Río Lerma - Villalongín,119,Turín-Abraham González,5,13,15,0,28,,20.00187756179772,29.53573791180527
-Regla umbral 80/20,1,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,8,20,23,0,17,,5.0,13.661576594091802
-Regla umbral 80/20,2,012,Río Lerma - Villalongín,119,Turín-Abraham González,5,13,15,0,28,,20.00187756179772,29.53573791180527
-Regla umbral 80/20,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,16,19,1,23,,35.900598977668466,46.659550795216475
-Regla umbral 75/25,1,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,8,20,23,0,17,,5.0,13.661576594091802
-Regla umbral 75/25,2,012,Río Lerma - Villalongín,119,Turín-Abraham González,5,13,15,0,28,,20.00187756179772,29.53573791180527
-Regla umbral 75/25,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,16,19,1,23,,35.900598977668466,46.659550795216475
-Regla umbral 70/30,1,114,Lucerna-Abraham González,086,Sullivan-Insurgentes,8,20,23,0,17,,5.0,13.661576594091802
-Regla umbral 70/30,2,012,Río Lerma - Villalongín,119,Turín-Abraham González,5,13,15,0,28,,20.00187756179772,29.53573791180527
-Regla umbral 70/30,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,16,19,1,23,,35.900598977668466,46.659550795216475
-Gemelo (voraz),1,012,Río Lerma - Villalongín,119,Turín-Abraham González,7,13,15,0,28,2.8230000734329224,5.0,14.533860350007549
-Gemelo (voraz),2,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,12,15,0,17,2.5709999799728394,21.671458710287084,29.563025327006976
-Gemelo (voraz),3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,7,16,19,1,23,1.5450000166893005,37.67833524779637,48.43728706534438
+Regla umbral 90/10,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,14,15,0,17,,5.0,12.891566616719892
+Regla umbral 90/10,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,11,28,31,0,23,,21.000938551177818,31.85592269894537
+Regla umbral 85/15,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,14,15,0,17,,5.0,12.891566616719892
+Regla umbral 85/15,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,11,28,31,0,23,,21.000938551177818,31.85592269894537
+Regla umbral 80/20,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,14,15,0,17,,5.0,12.891566616719892
+Regla umbral 80/20,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,11,28,31,0,23,,21.000938551177818,31.85592269894537
+Regla umbral 75/25,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,14,15,0,17,,5.0,12.891566616719892
+Regla umbral 75/25,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,11,28,31,0,23,,21.000938551177818,31.85592269894537
+Regla umbral 75/25,3,085,Rosas Moreno - Sullivan,119,Turín-Abraham González,4,12,15,1,28,,39.69948028205314,50.28121070304975
+Regla umbral 70/30,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,6,14,15,0,17,,5.0,12.891566616719892
+Regla umbral 70/30,2,117,Londres-Nápoles,256,Gómez Farías-Sadi Carnot,11,28,31,0,23,,21.000938551177818,31.85592269894537
+Regla umbral 70/30,3,085,Rosas Moreno - Sullivan,119,Turín-Abraham González,4,12,15,1,28,,39.69948028205314,50.28121070304975
+Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,9,14,15,0,17,4.985000133514404,5.0,12.891566616719892
+Gemelo (voraz),2,118,Liverpool-Dinamarca,119,Turín-Abraham González,8,15,19,1,28,2.078000009059906,21.00687653750928,27.37173760337248
+Gemelo (voraz),3,012,Río Lerma - Villalongín,256,Gómez Farías-Sadi Carnot,6,12,15,0,23,1.8569999933242798,36.90559795338003,45.27112169711628
