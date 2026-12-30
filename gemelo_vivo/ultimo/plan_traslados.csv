@@ -1,18 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,13,0,23,,5.0,15.632573344960019
-Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,11,27,29,0,22,,26.08339976363466,36.99372183078993
-Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,13,0,23,,5.0,15.632573344960019
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,11,27,29,0,22,,26.08339976363466,36.99372183078993
-Regla umbral 85/15,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,6,18,21,0,12,,48.05107613402234,60.83808408300105
-Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,13,0,23,,5.0,15.632573344960019
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,11,27,29,0,22,,26.08339976363466,36.99372183078993
-Regla umbral 80/20,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,6,18,21,0,12,,48.05107613402234,60.83808408300105
-Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,13,0,23,,5.0,15.632573344960019
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,11,27,29,0,22,,26.08339976363466,36.99372183078993
-Regla umbral 75/25,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,6,18,21,0,12,,48.05107613402234,60.83808408300105
-Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,6,13,13,0,23,,5.0,15.632573344960019
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,116,Londres-Roma,11,27,29,0,22,,26.08339976363466,36.99372183078993
-Regla umbral 70/30,3,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,6,18,21,0,12,,48.05107613402234,60.83808408300105
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,086,Sullivan-Insurgentes,7,13,13,4,15,2.8440001010894775,5.0,11.976070619689887
-Gemelo (voraz),2,003,Reforma - Insurgentes,116,Londres-Roma,9,22,29,0,22,1.437999942805618,17.58327152436263,24.432672453170824
-Gemelo (voraz),3,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,6,28,33,0,23,1.345999981975183,34.93015717420492,46.43399652377142
+Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,12,13,0,23,,5.0,15.632573344960019
+Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,12,13,0,23,,5.0,15.632573344960019
+Regla umbral 85/15,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,18,21,0,11,,25.478008456644197,38.26501640562291
+Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,12,13,0,23,,5.0,15.632573344960019
+Regla umbral 80/20,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,18,21,0,11,,25.478008456644197,38.26501640562291
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,116,Londres-Roma,10,28,33,1,22,,46.09699855084606,56.59448327188015
+Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,12,13,0,23,,5.0,15.632573344960019
+Regla umbral 75/25,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,18,21,0,11,,25.478008456644197,38.26501640562291
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,116,Londres-Roma,10,28,33,1,22,,46.09699855084606,56.59448327188015
+Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,12,13,0,23,,5.0,15.632573344960019
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,012,Río Lerma - Villalongín,5,18,21,0,11,,25.478008456644197,38.26501640562291
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,116,Londres-Roma,10,28,33,1,22,,46.09699855084606,56.59448327188015
+Gemelo (voraz),1,085,Rosas Moreno - Sullivan,020,Reforma- Río Támesis,5,12,13,1,21,2.0979999601840973,5.0,12.197906410477813
+Gemelo (voraz),2,112,Av. Morelos-Abraham González,086,Sullivan-Insurgentes,7,16,20,4,15,1.6170000545680523,21.982201419515103,31.080530799014017
+Gemelo (voraz),3,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,8,28,33,0,23,1.3440000544069335,39.133877024666084,50.63771637423258
