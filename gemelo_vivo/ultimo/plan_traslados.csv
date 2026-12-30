@@ -1,14 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,026,Reforma - Versalles,048,Independencia - Azueta,5,12,14,0,10,,5.0,14.587245190925291
-Regla umbral 85/15,2,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,10,29,34,1,23,,28.105394575838538,39.609233925405036
-Regla umbral 80/20,1,026,Reforma - Versalles,048,Independencia - Azueta,5,12,14,0,10,,5.0,14.587245190925291
-Regla umbral 80/20,2,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,10,29,34,1,23,,28.105394575838538,39.609233925405036
-Regla umbral 75/25,1,026,Reforma - Versalles,048,Independencia - Azueta,5,12,14,0,10,,5.0,14.587245190925291
-Regla umbral 75/25,2,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,10,29,34,1,23,,28.105394575838538,39.609233925405036
-Regla umbral 75/25,3,085,Rosas Moreno - Sullivan,020,Reforma- Río Támesis,3,10,13,1,21,,50.24180727036505,57.439713680842864
-Regla umbral 70/30,1,026,Reforma - Versalles,048,Independencia - Azueta,5,12,14,0,10,,5.0,14.587245190925291
-Regla umbral 70/30,2,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,10,29,34,1,23,,28.105394575838538,39.609233925405036
-Regla umbral 70/30,3,085,Rosas Moreno - Sullivan,020,Reforma- Río Támesis,3,10,13,1,21,,50.24180727036505,57.439713680842864
-Gemelo (voraz),1,026,Reforma - Versalles,048,Independencia - Azueta,5,12,14,0,10,2.861999988555908,5.0,14.587245190925291
-Gemelo (voraz),2,113,General Prim-Versalles,020,Reforma- Río Támesis,6,9,15,1,21,1.7869999706745148,24.23454098197071,32.431690221564644
-Gemelo (voraz),3,115,Roma-Dinamarca,086,Sullivan-Insurgentes,6,12,24,4,15,1.2690001130104065,38.066497963855376,44.54490125170216
+Regla umbral 80/20,1,255,José Rosas Moreno-Guillermo Prieto,020,Reforma- Río Támesis,10,28,34,0,21,,5.0,13.721675762846605
+Regla umbral 75/25,1,255,José Rosas Moreno-Guillermo Prieto,020,Reforma- Río Támesis,10,28,34,0,21,,5.0,13.721675762846605
+Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,048,Independencia - Azueta,4,11,14,0,10,,20.919582173324418,34.522670137558094
+Regla umbral 70/30,1,255,José Rosas Moreno-Guillermo Prieto,020,Reforma- Río Támesis,10,28,34,0,21,,5.0,13.721675762846605
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,048,Independencia - Azueta,4,11,14,0,10,,20.919582173324418,34.522670137558094
+Gemelo (voraz),1,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,6,9,15,1,22,2.865999937057495,5.0,14.460769394527489
+Gemelo (voraz),2,115,Roma-Dinamarca,020,Reforma- Río Támesis,8,13,24,0,21,2.4910000562667847,23.68461763829373,29.319425380584462
+Gemelo (voraz),3,118,Liverpool-Dinamarca,048,Independencia - Azueta,5,12,19,0,10,1.8840000331401825,36.75444060952516,49.048756009341034
