@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/12/2026 15:53 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/12/2026 16:07 (hora de Ciudad de México).
 
-## Último pronóstico: 30/12 15:53 a 16:53
+## Último pronóstico: 30/12 16:07 a 17:07
 
 ![Mapa](ultimo/mapa.png)
 
@@ -12,7 +12,7 @@ _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Me
 
 **21.9 °C** · sin lluvia · viento 5 km/h · día hábil
 
-El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.86** (1,00 = sin efecto).
+El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
 | Variable | Condición | Factor retiros | Factor devoluciones |
 | --- | --- | --- | --- |
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.83** y las **devoluciones por 0.86** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 256 Gómez Farías-Sadi Carnot | 0 / 23 | 0.99 | 0.00 | 0-5 |
-| 114 Lucerna-Abraham González | 23 / 23 | 0.00 | 0.98 | 20-23 |
-| 031 Hamburgo - Insurgentes | 35 / 35 | 0.00 | 0.96 | 25-34 |
-| 041 Reforma - Av. de la Repúblic | 1 / 27 | 0.89 | 0.00 | 0-5 |
-| 003 Reforma - Insurgentes | 1 / 28 | 0.71 | 0.00 | 1-8 |
-| 259 Tómas Alva Edison-Ponciano A | 21 / 23 | 0.00 | 0.69 | 19-23 |
-| 115 Roma-Dinamarca | 2 / 23 | 0.65 | 0.00 | 0-7 |
-| 012 Río Lerma - Villalongín | 13 / 15 | 0.00 | 0.46 | 10-15 |
-| 117 Londres-Nápoles | 28 / 30 | 0.00 | 0.46 | 22-29 |
-| 010 Reforma - Ramírez | 3 / 27 | 0.46 | 0.00 | 0-8 |
+| 114 Lucerna-Abraham González | 23 / 23 | 0.00 | 0.99 | 20-23 |
+| 041 Reforma - Av. de la Repúblic | 0 / 27 | 0.99 | 0.00 | 0-6 |
+| 031 Hamburgo - Insurgentes | 35 / 35 | 0.00 | 0.93 | 26-35 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.75 | 0.00 | 0-5 |
+| 115 Roma-Dinamarca | 2 / 23 | 0.72 | 0.00 | 0-7 |
+| 118 Liverpool-Dinamarca | 18 / 19 | 0.00 | 0.58 | 12-19 |
+| 260 Av. Juárez-Balderas | 15 / 20 | 0.00 | 0.43 | 12-20 |
+| 259 Tómas Alva Edison-Ponciano A | 17 / 22 | 0.00 | 0.39 | 16-22 |
+| 117 Londres-Nápoles | 28 / 30 | 0.00 | 0.39 | 21-29 |
+| 086 Sullivan-Insurgentes | 3 / 16 | 0.36 | 0.01 | 1-10 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 114 (23/23) a 041 (1/27)
-2. Llevar **12 bicis** de 031 (35/35) a 256 (0/23)
-3. Llevar **10 bicis** de 259 (21/23) a 115 (2/23)
+1. Llevar **14 bicis** de 114 (23/23) a 041 (0/27)
+2. Llevar **11 bicis** de 031 (35/35) a 115 (2/23)
+3. Llevar **9 bicis** de 260 (15/20) a 256 (1/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3107 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3108 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
