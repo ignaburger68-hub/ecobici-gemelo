@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,118,Liverpool-Dinamarca,048,Independencia - Azueta,5,18,18,0,11,,5.0,17.29431539981587
-Regla umbral 90/10,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,7,34,35,1,17,,30.919492488508826,38.757860583424176
-Regla umbral 90/10,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,28,29,2,21,,46.8672325178821,60.1544045753735
-Regla umbral 85/15,1,118,Liverpool-Dinamarca,048,Independencia - Azueta,5,18,18,0,11,,5.0,17.29431539981587
-Regla umbral 85/15,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,7,34,35,1,17,,30.919492488508826,38.757860583424176
-Regla umbral 85/15,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,28,29,2,21,,46.8672325178821,60.1544045753735
-Regla umbral 80/20,1,118,Liverpool-Dinamarca,048,Independencia - Azueta,5,18,18,0,11,,5.0,17.29431539981587
-Regla umbral 80/20,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,7,34,35,1,17,,30.919492488508826,38.757860583424176
-Regla umbral 80/20,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,28,29,2,21,,46.8672325178821,60.1544045753735
-Regla umbral 75/25,1,118,Liverpool-Dinamarca,048,Independencia - Azueta,5,18,18,0,11,,5.0,17.29431539981587
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,7,34,35,1,17,,30.919492488508826,38.757860583424176
-Regla umbral 75/25,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,28,29,2,21,,46.8672325178821,60.1544045753735
-Regla umbral 70/30,1,118,Liverpool-Dinamarca,048,Independencia - Azueta,5,18,18,0,11,,5.0,17.29431539981587
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,086,Sullivan-Insurgentes,7,34,35,1,17,,30.919492488508826,38.757860583424176
-Regla umbral 70/30,3,117,Londres-Nápoles,260,Av. Juárez-Balderas,8,28,29,2,21,,46.8672325178821,60.1544045753735
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,048,Independencia - Azueta,7,34,35,0,11,3.7940001487731934,5.0,18.625177088692958
-Gemelo (voraz),2,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,8,18,18,1,17,2.5439999103546143,30.919492488508826,39.034802409298216
-Gemelo (voraz),3,117,Londres-Nápoles,026,Reforma - Versalles,7,28,29,2,14,1.8770000338554382,47.14417434375614,56.409344493144275
+Regla umbral 90/10,1,118,Liverpool-Dinamarca,119,Turín-Abraham González,9,18,18,1,27,,5.0,11.364861065863197
+Regla umbral 90/10,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,7,28,29,1,17,,18.914123222176315,27.02349515663424
+Regla umbral 90/10,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,4,33,35,1,11,,34.86186325154959,48.48704034024255
+Regla umbral 85/15,1,118,Liverpool-Dinamarca,119,Turín-Abraham González,9,18,18,1,27,,5.0,11.364861065863197
+Regla umbral 85/15,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,7,28,29,1,17,,18.914123222176315,27.02349515663424
+Regla umbral 85/15,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,4,33,35,1,11,,34.86186325154959,48.48704034024255
+Regla umbral 80/20,1,118,Liverpool-Dinamarca,119,Turín-Abraham González,9,18,18,1,27,,5.0,11.364861065863197
+Regla umbral 80/20,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,7,28,29,1,17,,18.914123222176315,27.02349515663424
+Regla umbral 80/20,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,4,33,35,1,11,,34.86186325154959,48.48704034024255
+Regla umbral 75/25,1,118,Liverpool-Dinamarca,119,Turín-Abraham González,9,18,18,1,27,,5.0,11.364861065863197
+Regla umbral 75/25,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,7,28,29,1,17,,18.914123222176315,27.02349515663424
+Regla umbral 75/25,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,4,33,35,1,11,,34.86186325154959,48.48704034024255
+Regla umbral 70/30,1,118,Liverpool-Dinamarca,119,Turín-Abraham González,9,18,18,1,27,,5.0,11.364861065863197
+Regla umbral 70/30,2,117,Londres-Nápoles,086,Sullivan-Insurgentes,7,28,29,1,17,,18.914123222176315,27.02349515663424
+Regla umbral 70/30,3,031,Hamburgo - Insurgentes,048,Independencia - Azueta,4,33,35,1,11,,34.86186325154959,48.48704034024255
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,119,Turín-Abraham González,12,33,35,1,27,2.8450000286102295,5.0,13.125300416218305
+Gemelo (voraz),2,117,Londres-Nápoles,048,Independencia - Azueta,6,28,29,1,11,2.4280000925064087,20.674562572531425,34.01114253894089
+Gemelo (voraz),3,118,Liverpool-Dinamarca,086,Sullivan-Insurgentes,7,18,18,1,17,2.1080000400543213,46.30545793875676,54.420767859546146
