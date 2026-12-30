@@ -1,13 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,21,23,0,27,,5.0,14.131225575197885
-Regla umbral 85/15,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,21,23,0,27,,5.0,14.131225575197885
-Regla umbral 80/20,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,21,23,0,27,,5.0,14.131225575197885
-Regla umbral 75/25,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,21,23,0,27,,5.0,14.131225575197885
-Regla umbral 75/25,2,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,9,27,35,0,23,,26.50062415167116,37.05077244397769
-Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,263,Sadi Carnot - Gómez Farias,8,25,33,1,29,,43.958644659561706,50.89520486959135
-Regla umbral 70/30,1,114,Lucerna-Abraham González,041,Reforma - Av. de la República,9,21,23,0,27,,5.0,14.131225575197885
-Regla umbral 70/30,2,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,9,27,35,0,23,,26.50062415167116,37.05077244397769
-Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,263,Sadi Carnot - Gómez Farias,8,25,33,1,29,,43.958644659561706,50.89520486959135
-Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,10,12,16,0,27,7.350999355316162,5.0,15.15923502818148
-Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,14,23,31,1,23,6.251999855041504,24.386217164536475,35.63258708893825
-Gemelo (voraz),3,031,Hamburgo - Insurgentes,256,Gómez Farías-Sadi Carnot,10,27,35,0,23,2.6839999854564667,42.0804655527229,52.63061384502943
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,8,16,16,1,29,,5.0,12.254171155427827
+Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,10,30,31,1,23,,19.84453043534701,31.09090035974879
+Regla umbral 90/10,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,10,22,23,1,23,,39.42523095455293,49.795652600196874
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,8,16,16,1,29,,5.0,12.254171155427827
+Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,10,30,31,1,23,,19.84453043534701,31.09090035974879
+Regla umbral 85/15,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,10,22,23,1,23,,39.42523095455293,49.795652600196874
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,8,16,16,1,29,,5.0,12.254171155427827
+Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,10,30,31,1,23,,19.84453043534701,31.09090035974879
+Regla umbral 80/20,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,10,22,23,1,23,,39.42523095455293,49.795652600196874
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,8,16,16,1,29,,5.0,12.254171155427827
+Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,10,30,31,1,23,,19.84453043534701,31.09090035974879
+Regla umbral 75/25,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,10,22,23,1,23,,39.42523095455293,49.795652600196874
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,8,16,16,1,29,,5.0,12.254171155427827
+Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,10,30,31,1,23,,19.84453043534701,31.09090035974879
+Regla umbral 70/30,3,114,Lucerna-Abraham González,256,Gómez Farías-Sadi Carnot,10,22,23,1,23,,39.42523095455293,49.795652600196874
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,16,30,31,1,23,10.390999794006348,5.0,16.24636992440178
+Gemelo (voraz),2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,11,16,16,2,27,6.64799952507019,22.724773212248557,32.884008240430035
+Gemelo (voraz),3,114,Lucerna-Abraham González,010,Reforma - Ramírez,10,22,23,4,26,2.2100000381469727,42.01523381562792,49.714748087195204
