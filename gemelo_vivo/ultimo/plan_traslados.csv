@@ -1,18 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,114,Lucerna-Abraham González,026,Reforma - Versalles,6,23,23,0,13,,5.0,12.216114426586161
-Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,11,28,31,0,23,,21.668822573434902,32.915192497836685
-Regla umbral 85/15,1,114,Lucerna-Abraham González,026,Reforma - Versalles,6,23,23,0,13,,5.0,12.216114426586161
-Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,11,28,31,0,23,,21.668822573434902,32.915192497836685
-Regla umbral 85/15,3,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,12,27,30,1,32,,39.547687401799415,51.11070727485959
-Regla umbral 80/20,1,114,Lucerna-Abraham González,026,Reforma - Versalles,6,23,23,0,13,,5.0,12.216114426586161
-Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,11,28,31,0,23,,21.668822573434902,32.915192497836685
-Regla umbral 80/20,3,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,12,27,30,1,32,,39.547687401799415,51.11070727485959
-Regla umbral 75/25,1,114,Lucerna-Abraham González,026,Reforma - Versalles,6,23,23,0,13,,5.0,12.216114426586161
-Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,11,28,31,0,23,,21.668822573434902,32.915192497836685
-Regla umbral 75/25,3,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,12,27,30,1,32,,39.547687401799415,51.11070727485959
-Regla umbral 70/30,1,114,Lucerna-Abraham González,026,Reforma - Versalles,6,23,23,0,13,,5.0,12.216114426586161
-Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,11,28,31,0,23,,21.668822573434902,32.915192497836685
-Regla umbral 70/30,3,117,Londres-Nápoles,270,De la República-Ponciano Arriaga,12,27,30,1,32,,39.547687401799415,51.11070727485959
-Gemelo (voraz),1,114,Lucerna-Abraham González,115,Roma-Dinamarca,13,23,23,0,23,6.046999931335449,5.0,13.334330594804143
-Gemelo (voraz),2,260,Av. Juárez-Balderas,270,De la República-Ponciano Arriaga,10,16,20,1,32,3.609999895095825,25.515268422884333,33.93489424701392
-Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,11,28,31,3,26,1.8650000095367432,41.29296236184359,50.255795783809184
+Regla umbral 90/10,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,10,22,23,1,31,,5.0,14.497627890232017
+Regla umbral 90/10,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,4,10,11,1,29,,23.80358940452377,35.38573018106626
+Regla umbral 85/15,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,10,22,23,1,31,,5.0,14.497627890232017
+Regla umbral 85/15,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,4,10,11,1,29,,23.80358940452377,35.38573018106626
+Regla umbral 80/20,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,10,22,23,1,31,,5.0,14.497627890232017
+Regla umbral 80/20,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,4,10,11,1,29,,23.80358940452377,35.38573018106626
+Regla umbral 75/25,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,10,22,23,1,31,,5.0,14.497627890232017
+Regla umbral 75/25,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,4,10,11,1,29,,23.80358940452377,35.38573018106626
+Regla umbral 75/25,3,117,Londres-Nápoles,115,Roma-Dinamarca,9,24,30,1,23,,45.74916193166805,52.38165683563078
+Regla umbral 70/30,1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,10,22,23,1,31,,5.0,14.497627890232017
+Regla umbral 70/30,2,048,Independencia - Azueta,263,Sadi Carnot - Gómez Farias,4,10,11,1,29,,23.80358940452377,35.38573018106626
+Regla umbral 70/30,3,117,Londres-Nápoles,115,Roma-Dinamarca,9,24,30,1,23,,45.74916193166805,52.38165683563078
+Gemelo (voraz),1,114,Lucerna-Abraham González,270,De la República-Ponciano Arriaga,12,22,23,1,31,4.0010000467300415,5.0,14.497627890232017
+Gemelo (voraz),2,048,Independencia - Azueta,115,Roma-Dinamarca,6,10,11,1,23,3.593999981880188,23.80358940452377,36.21464398827654
+Gemelo (voraz),3,012,Río Lerma - Villalongín,026,Reforma - Versalles,5,11,14,1,13,2.367000102996826,42.94559401165897,51.60036715271265
