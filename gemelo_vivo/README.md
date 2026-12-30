@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/12/2026 06:35 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/12/2026 06:49 (hora de Ciudad de México).
 
-## Último pronóstico: 30/12 06:35 a 07:35
+## Último pronóstico: 30/12 06:49 a 07:49
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,21 +23,21 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 114 Lucerna-Abraham González | 0 / 23 | 1.00 | 0.00 | 0-2 |
-| 085 Rosas Moreno - Sullivan | 12 / 12 | 0.00 | 0.99 | 8-12 |
-| 012 Río Lerma - Villalongín | 0 / 13 | 0.98 | 0.00 | 1-6 |
-| 450 Ramos Arizpe- Av México Teno | 30 / 30 | 0.00 | 0.91 | 21-29 |
-| 116 Londres-Roma | 1 / 22 | 0.68 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 1 / 21 | 0.63 | 0.00 | 0-4 |
-| 086 Sullivan-Insurgentes | 7 / 15 | 0.24 | 0.00 | 0-8 |
-| 048 Independencia - Azueta | 4 / 10 | 0.14 | 0.00 | 1-5 |
-| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.10 | 12-18 |
-| 010 Reforma - Ramírez | 3 / 26 | 0.09 | 0.00 | 1-10 |
+| 114 Lucerna-Abraham González | 0 / 23 | 0.99 | 0.00 | 0-2 |
+| 085 Rosas Moreno - Sullivan | 12 / 12 | 0.00 | 0.99 | 7-12 |
+| 116 Londres-Roma | 0 / 22 | 0.98 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 0 / 12 | 0.97 | 0.00 | 1-6 |
+| 020 Reforma- Río Támesis | 1 / 21 | 0.64 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 6 / 15 | 0.29 | 0.00 | 0-7 |
+| 048 Independencia - Azueta | 3 / 10 | 0.27 | 0.00 | 0-4 |
+| 450 Ramos Arizpe- Av México Teno | 28 / 29 | 0.00 | 0.26 | 18-26 |
+| 260 Av. Juárez-Balderas | 18 / 20 | 0.00 | 0.17 | 12-18 |
+| 117 Londres-Nápoles | 3 / 31 | 0.07 | 0.00 | 2-8 |
 
 ### Plan recomendado del camión
 
 1. Llevar **6 bicis** de 085 (12/12) a 114 (0/23)
-2. Llevar **7 bicis** de 450 (30/30) a 116 (1/22)
+2. Llevar **7 bicis** de 450 (28/29) a 116 (0/22)
 3. Llevar **6 bicis** de 260 (18/20) a 020 (1/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
