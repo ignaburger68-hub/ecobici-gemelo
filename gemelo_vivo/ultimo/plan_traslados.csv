@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,112,Av. Morelos-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,22,22,0,33,,5.0,16.056112678602744
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,1,26,,24.10945890425481,31.41457660467152
-Regla umbral 90/10,3,116,Londres-Roma,119,Turín-Abraham González,9,20,22,2,25,,39.11196453811797,45.462982460280585
-Regla umbral 85/15,1,112,Av. Morelos-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,22,22,0,33,,5.0,16.056112678602744
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,1,26,,24.10945890425481,31.41457660467152
-Regla umbral 85/15,3,116,Londres-Roma,119,Turín-Abraham González,9,20,22,2,25,,39.11196453811797,45.462982460280585
-Regla umbral 80/20,1,112,Av. Morelos-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,22,22,0,33,,5.0,16.056112678602744
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,1,26,,24.10945890425481,31.41457660467152
-Regla umbral 80/20,3,116,Londres-Roma,119,Turín-Abraham González,9,20,22,2,25,,39.11196453811797,45.462982460280585
-Regla umbral 75/25,1,112,Av. Morelos-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,22,22,0,33,,5.0,16.056112678602744
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,1,26,,24.10945890425481,31.41457660467152
-Regla umbral 75/25,3,116,Londres-Roma,119,Turín-Abraham González,9,20,22,2,25,,39.11196453811797,45.462982460280585
-Regla umbral 70/30,1,112,Av. Morelos-Abraham González,255,José Rosas Moreno-Guillermo Prieto,11,22,22,0,33,,5.0,16.056112678602744
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,1,26,,24.10945890425481,31.41457660467152
-Regla umbral 70/30,3,116,Londres-Roma,119,Turín-Abraham González,9,20,22,2,25,,39.11196453811797,45.462982460280585
-Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,20,29,33,0,33,9.8340003490448,5.0,13.584469559008408
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,14,22,27,1,26,5.730000019073486,23.87837299811227,32.12145870719217
-Gemelo (voraz),3,029,Reforma - Bucareli,119,Turín-Abraham González,13,28,33,2,25,4.5640000104904175,39.9054078255683,50.41419510135609
+Regla umbral 90/10,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,11,22,22,0,23,,5.0,14.630377265069955
+Regla umbral 90/10,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,15,31,32,0,33,,25.876747189471736,34.46121674848014
+Regla umbral 85/15,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,11,22,22,0,23,,5.0,14.630377265069955
+Regla umbral 85/15,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,15,31,32,0,33,,25.876747189471736,34.46121674848014
+Regla umbral 85/15,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,3,27,,42.51456297413221,49.81968067454892
+Regla umbral 80/20,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,11,22,22,0,23,,5.0,14.630377265069955
+Regla umbral 80/20,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,15,31,32,0,33,,25.876747189471736,34.46121674848014
+Regla umbral 80/20,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,3,27,,42.51456297413221,49.81968067454892
+Regla umbral 75/25,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,11,22,22,0,23,,5.0,14.630377265069955
+Regla umbral 75/25,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,15,31,32,0,33,,25.876747189471736,34.46121674848014
+Regla umbral 75/25,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,3,27,,42.51456297413221,49.81968067454892
+Regla umbral 70/30,1,112,Av. Morelos-Abraham González,115,Roma-Dinamarca,11,22,22,0,23,,5.0,14.630377265069955
+Regla umbral 70/30,2,555,Ribera de San Cosme - Insurgentes Centro,255,José Rosas Moreno-Guillermo Prieto,15,31,32,0,33,,25.876747189471736,34.46121674848014
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,14,15,3,27,,42.51456297413221,49.81968067454892
+Gemelo (voraz),1,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,16,31,32,0,23,12.013999938964844,5.0,16.24636992440178
+Gemelo (voraz),2,029,Reforma - Bucareli,255,José Rosas Moreno-Guillermo Prieto,20,28,33,0,33,6.451000213623047,27.116052092917496,38.54716037469677
+Gemelo (voraz),3,112,Av. Morelos-Abraham González,010,Reforma - Ramírez,12,22,22,3,27,4.217999875545502,49.60327305329952,56.49495630984816
