@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 29/12/2026 19:27 (hora de Ciudad de México).
+Página actualizada automáticamente el 29/12/2026 19:41 (hora de Ciudad de México).
 
-## Último pronóstico: 29/12 19:27 a 20:27
+## Último pronóstico: 29/12 19:41 a 20:41
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 29/12/2026 19:27 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**16.3 °C** · sin lluvia · viento 8 km/h · día hábil
+**14.8 °C** · sin lluvia · viento 5 km/h · día hábil
 
 El clima multiplica los **retiros por 0.72** y las **devoluciones por 0.78** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.72** y las **devoluciones por 0.78** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 270 De la República-Ponciano Arr | 29 / 29 | 0.00 | 0.98 | 24-29 |
-| 259 Tómas Alva Edison-Ponciano A | 21 / 22 | 0.00 | 0.92 | 18-22 |
-| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.86 | 6-10 |
-| 260 Av. Juárez-Balderas | 17 / 20 | 0.00 | 0.84 | 16-20 |
-| 003 Reforma - Insurgentes | 26 / 29 | 0.00 | 0.65 | 23-29 |
-| 450 Ramos Arizpe- Av México Teno | 23 / 27 | 0.00 | 0.59 | 16-26 |
-| 008 Reforma - General Prim | 2 / 15 | 0.59 | 0.00 | 0-6 |
-| 086 Sullivan-Insurgentes | 10 / 15 | 0.00 | 0.56 | 9-15 |
-| 118 Liverpool-Dinamarca | 17 / 19 | 0.00 | 0.56 | 14-19 |
-| 031 Hamburgo - Insurgentes | 30 / 36 | 0.00 | 0.50 | 29-36 |
+| 048 Independencia - Azueta | 10 / 10 | 0.00 | 1.00 | 6-10 |
+| 260 Av. Juárez-Balderas | 19 / 20 | 0.00 | 0.92 | 17-20 |
+| 086 Sullivan-Insurgentes | 12 / 15 | 0.00 | 0.87 | 12-15 |
+| 259 Tómas Alva Edison-Ponciano A | 20 / 22 | 0.00 | 0.69 | 17-22 |
+| 031 Hamburgo - Insurgentes | 32 / 36 | 0.00 | 0.67 | 29-36 |
+| 118 Liverpool-Dinamarca | 17 / 19 | 0.00 | 0.66 | 14-19 |
+| 008 Reforma - General Prim | 2 / 16 | 0.55 | 0.00 | 0-6 |
+| 114 Lucerna-Abraham González | 4 / 23 | 0.31 | 0.00 | 0-7 |
+| 010 Reforma - Ramírez | 5 / 26 | 0.28 | 0.00 | 0-8 |
+| 041 Reforma - Av. de la Repúblic | 18 / 28 | 0.00 | 0.23 | 17-27 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 270 (29/29) a 010 (3/26)
-2. Llevar **9 bicis** de 260 (17/20) a 008 (2/15)
-3. Llevar **11 bicis** de 259 (21/22) a 119 (5/24)
+1. Llevar **13 bicis** de 260 (19/20) a 010 (5/26)
+2. Llevar **9 bicis** de 086 (12/15) a 008 (2/16)
+3. Llevar **7 bicis** de 048 (10/10) a 114 (4/23)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3051 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3052 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
