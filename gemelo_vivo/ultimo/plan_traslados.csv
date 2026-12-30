@@ -1,17 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,17,,5.0,12.891566616719892
-Regla umbral 85/15,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,17,,5.0,12.891566616719892
-Regla umbral 85/15,2,085,Rosas Moreno - Sullivan,020,Reforma- Río Támesis,5,12,14,1,22,,19.867637236409777,27.06554364688759
-Regla umbral 85/15,3,255,José Rosas Moreno-Guillermo Prieto,260,Av. Juárez-Balderas,9,29,34,1,21,,35.78721940973419,48.5333131088849
-Regla umbral 80/20,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,17,,5.0,12.891566616719892
-Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,020,Reforma- Río Támesis,5,12,14,1,22,,19.867637236409777,27.06554364688759
-Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,260,Av. Juárez-Balderas,9,29,34,1,21,,35.78721940973419,48.5333131088849
-Regla umbral 75/25,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,17,,5.0,12.891566616719892
-Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,020,Reforma- Río Támesis,5,12,14,1,22,,19.867637236409777,27.06554364688759
-Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,260,Av. Juárez-Balderas,9,29,34,1,21,,35.78721940973419,48.5333131088849
-Regla umbral 70/30,1,113,General Prim-Versalles,086,Sullivan-Insurgentes,7,15,15,0,17,,5.0,12.891566616719892
-Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,020,Reforma- Río Támesis,5,12,14,1,22,,19.867637236409777,27.06554364688759
-Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,260,Av. Juárez-Balderas,9,29,34,1,21,,35.78721940973419,48.5333131088849
-Gemelo (voraz),1,113,General Prim-Versalles,086,Sullivan-Insurgentes,9,15,15,0,17,5.596999883651733,5.0,12.891566616719892
-Gemelo (voraz),2,085,Rosas Moreno - Sullivan,260,Av. Juárez-Balderas,6,12,14,1,21,2.278999984264374,19.867637236409777,32.889949261652916
-Gemelo (voraz),3,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,6,13,18,1,22,1.1740001142024994,45.22724177408254,52.66225700302324
+Regla umbral 90/10,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,7,15,15,0,21,,5.0,14.609734006021608
+Regla umbral 90/10,2,085,Rosas Moreno - Sullivan,263,Sadi Carnot - Gómez Farias,6,13,13,1,29,,27.63204603126475,35.16744635770098
+Regla umbral 85/15,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,7,15,15,0,21,,5.0,14.609734006021608
+Regla umbral 85/15,2,085,Rosas Moreno - Sullivan,263,Sadi Carnot - Gómez Farias,6,13,13,1,29,,27.63204603126475,35.16744635770098
+Regla umbral 80/20,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,7,15,15,0,21,,5.0,14.609734006021608
+Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,263,Sadi Carnot - Gómez Farias,6,13,13,1,29,,27.63204603126475,35.16744635770098
+Regla umbral 80/20,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,15,18,1,23,,45.433762416474394,56.192714234022404
+Regla umbral 75/25,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,7,15,15,0,21,,5.0,14.609734006021608
+Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,263,Sadi Carnot - Gómez Farias,6,13,13,1,29,,27.63204603126475,35.16744635770098
+Regla umbral 75/25,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,15,18,1,23,,45.433762416474394,56.192714234022404
+Regla umbral 70/30,1,113,General Prim-Versalles,260,Av. Juárez-Balderas,7,15,15,0,21,,5.0,14.609734006021608
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,263,Sadi Carnot - Gómez Farias,6,13,13,1,29,,27.63204603126475,35.16744635770098
+Regla umbral 70/30,3,118,Liverpool-Dinamarca,256,Gómez Farías-Sadi Carnot,6,15,18,1,23,,45.433762416474394,56.192714234022404
+Gemelo (voraz),1,113,General Prim-Versalles,260,Av. Juárez-Balderas,10,15,15,0,21,5.044999837875366,5.0,14.609734006021608
+Gemelo (voraz),2,085,Rosas Moreno - Sullivan,256,Gómez Farías-Sadi Carnot,7,13,13,1,23,3.63100004196167,27.63204603126475,35.47560361437252
+Gemelo (voraz),3,118,Liverpool-Dinamarca,020,Reforma- Río Támesis,8,15,18,1,22,1.7899999618530273,46.234555431920526,53.669570660861226

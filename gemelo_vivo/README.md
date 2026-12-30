@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/12/2026 09:27 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/12/2026 09:41 (hora de Ciudad de México).
 
-## Último pronóstico: 30/12 09:27 a 10:27
+## Último pronóstico: 30/12 09:41 a 10:41
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 30/12/2026 09:27 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**13.8 °C** · sin lluvia · viento 4 km/h · día hábil
+**15.9 °C** · sin lluvia · viento 5 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 113 General Prim-Versalles | 15 / 15 | 0.00 | 1.00 | 12-15 |
-| 086 Sullivan-Insurgentes | 0 / 17 | 0.98 | 0.00 | 0-6 |
-| 260 Av. Juárez-Balderas | 1 / 21 | 0.77 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 1 / 22 | 0.68 | 0.00 | 0-5 |
-| 026 Reforma - Versalles | 2 / 15 | 0.56 | 0.00 | 0-6 |
-| 085 Rosas Moreno - Sullivan | 12 / 14 | 0.00 | 0.53 | 9-14 |
-| 119 Turín-Abraham González | 3 / 28 | 0.47 | 0.00 | 0-6 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 22 | 0.45 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 5 / 11 | 0.03 | 0.21 | 3-11 |
-| 112 Av. Morelos-Abraham González | 5 / 23 | 0.14 | 0.00 | 2-10 |
+| 113 General Prim-Versalles | 15 / 15 | 0.00 | 0.99 | 12-15 |
+| 085 Rosas Moreno - Sullivan | 13 / 13 | 0.00 | 0.99 | 9-13 |
+| 260 Av. Juárez-Balderas | 0 / 21 | 0.98 | 0.00 | 0-4 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.75 | 0.00 | 0-5 |
+| 020 Reforma- Río Támesis | 1 / 22 | 0.70 | 0.00 | 0-5 |
+| 086 Sullivan-Insurgentes | 1 / 17 | 0.69 | 0.00 | 0-6 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 29 | 0.68 | 0.00 | 0-2 |
+| 026 Reforma - Versalles | 1 / 15 | 0.62 | 0.00 | 0-7 |
+| 119 Turín-Abraham González | 3 / 28 | 0.53 | 0.00 | 0-7 |
+| 118 Liverpool-Dinamarca | 15 / 18 | 0.00 | 0.35 | 12-18 |
 
 ### Plan recomendado del camión
 
-1. Llevar **9 bicis** de 113 (15/15) a 086 (0/17)
-2. Llevar **6 bicis** de 085 (12/14) a 260 (1/21)
-3. Llevar **6 bicis** de 118 (13/18) a 020 (1/22)
+1. Llevar **10 bicis** de 113 (15/15) a 260 (0/21)
+2. Llevar **7 bicis** de 085 (13/13) a 256 (1/23)
+3. Llevar **8 bicis** de 118 (15/18) a 020 (1/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3080 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3081 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
