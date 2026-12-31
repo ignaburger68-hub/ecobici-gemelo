@@ -1,15 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,16,16,2,24,,5.0,15.15923502818148
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,16,16,2,24,,5.0,15.15923502818148
-Regla umbral 85/15,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,7,20,20,3,21,,21.540947820873466,33.812766635989
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,16,16,2,24,,5.0,15.15923502818148
-Regla umbral 80/20,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,7,20,20,3,21,,21.540947820873466,33.812766635989
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,16,16,2,24,,5.0,15.15923502818148
-Regla umbral 75/25,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,7,20,20,3,21,,21.540947820873466,33.812766635989
-Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,010,Reforma - Ramírez,7,32,33,6,26,,42.53444239883561,51.773681408519856
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,16,16,2,24,,5.0,15.15923502818148
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,020,Reforma- Río Támesis,7,20,20,3,21,,21.540947820873466,33.812766635989
-Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,010,Reforma - Ramírez,7,32,33,6,26,,42.53444239883561,51.773681408519856
-Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,13,16,16,6,26,7.132000029087067,5.0,12.305117700416709
-Gemelo (voraz),2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,12,20,20,2,24,5.9789997935295105,21.461079156460354,27.842791949152343
-Gemelo (voraz),3,029,Reforma - Bucareli,020,Reforma- Río Támesis,11,32,33,3,21,5.005000293254852,33.11828292656389,44.042030215733604
+Regla umbral 90/10,1,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,27,27,2,22,,5.0,13.778044819704572
+Regla umbral 85/15,1,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,27,27,2,22,,5.0,13.778044819704572
+Regla umbral 80/20,1,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,27,27,2,22,,5.0,13.778044819704572
+Regla umbral 80/20,2,115,Roma-Dinamarca,041,Reforma - Av. de la República,9,23,23,4,26,,23.40842208477453,34.408763877993195
+Regla umbral 80/20,3,029,Reforma - Bucareli,450,Ramos Arizpe- Av México Tenochtitlan,9,33,33,4,26,,39.68425485540474,46.90814595924414
+Regla umbral 75/25,1,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,27,27,2,22,,5.0,13.778044819704572
+Regla umbral 75/25,2,115,Roma-Dinamarca,041,Reforma - Av. de la República,9,23,23,4,26,,23.40842208477453,34.408763877993195
+Regla umbral 75/25,3,029,Reforma - Bucareli,450,Ramos Arizpe- Av México Tenochtitlan,9,33,33,4,26,,39.68425485540474,46.90814595924414
+Regla umbral 70/30,1,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,27,27,2,22,,5.0,13.778044819704572
+Regla umbral 70/30,2,115,Roma-Dinamarca,041,Reforma - Av. de la República,9,23,23,4,26,,23.40842208477453,34.408763877993195
+Regla umbral 70/30,3,029,Reforma - Bucareli,450,Ramos Arizpe- Av México Tenochtitlan,9,33,33,4,26,,39.68425485540474,46.90814595924414
+Gemelo (voraz),1,260,Av. Juárez-Balderas,450,Ramos Arizpe- Av México Tenochtitlan,16,20,20,4,26,8.57399982213974,5.0,12.98851355853536
+Gemelo (voraz),2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,13,15,16,5,26,7.4970003962516785,23.098507156930857,30.403624857347566
+Gemelo (voraz),3,029,Reforma - Bucareli,555,Ribera de San Cosme - Insurgentes Centro,13,33,33,9,32,6.031999588012695,38.187573975723694,47.60869560117473
