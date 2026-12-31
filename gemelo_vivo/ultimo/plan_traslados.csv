@@ -1,18 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
-Regla umbral 90/10,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
-Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
-Regla umbral 85/15,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
-Regla umbral 85/15,3,119,Turín-Abraham González,116,Londres-Roma,7,25,29,3,21,,44.44414475295741,50.79516267512003
-Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
-Regla umbral 80/20,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
-Regla umbral 80/20,3,119,Turín-Abraham González,116,Londres-Roma,7,25,29,3,21,,44.44414475295741,50.79516267512003
-Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
-Regla umbral 75/25,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
-Regla umbral 75/25,3,119,Turín-Abraham González,116,Londres-Roma,7,25,29,3,21,,44.44414475295741,50.79516267512003
-Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
-Regla umbral 70/30,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
-Regla umbral 70/30,3,119,Turín-Abraham González,116,Londres-Roma,7,25,29,3,21,,44.44414475295741,50.79516267512003
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,1.7900000214576721,5.0,15.632573344960019
-Gemelo (voraz),2,256,Gómez Farías-Sadi Carnot,086,Sullivan-Insurgentes,7,19,21,4,17,1.2179999351501465,26.00299499060396,33.748685044213616
-Gemelo (voraz),3,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,23,27,2,23,1.0119999926537275,39.35588594888636,48.13393076859093
+Regla umbral 85/15,1,119,Turín-Abraham González,114,Lucerna-Abraham González,10,25,29,0,23,,5.0,11.651548938320555
+Regla umbral 85/15,2,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,23,27,2,23,,19.74276822274281,28.520813042447383
+Regla umbral 80/20,1,119,Turín-Abraham González,114,Lucerna-Abraham González,10,25,29,0,23,,5.0,11.651548938320555
+Regla umbral 80/20,2,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,23,27,2,23,,19.74276822274281,28.520813042447383
+Regla umbral 80/20,3,255,José Rosas Moreno-Guillermo Prieto,116,Londres-Roma,8,28,34,2,21,,39.57692572105013,50.07441044208423
+Regla umbral 75/25,1,119,Turín-Abraham González,114,Lucerna-Abraham González,10,25,29,0,23,,5.0,11.651548938320555
+Regla umbral 75/25,2,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,23,27,2,23,,19.74276822274281,28.520813042447383
+Regla umbral 75/25,3,255,José Rosas Moreno-Guillermo Prieto,116,Londres-Roma,8,28,34,2,21,,39.57692572105013,50.07441044208423
+Regla umbral 70/30,1,119,Turín-Abraham González,114,Lucerna-Abraham González,10,25,29,0,23,,5.0,11.651548938320555
+Regla umbral 70/30,2,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,23,27,2,23,,19.74276822274281,28.520813042447383
+Regla umbral 70/30,3,255,José Rosas Moreno-Guillermo Prieto,116,Londres-Roma,8,28,34,2,21,,39.57692572105013,50.07441044208423
+Gemelo (voraz),1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,3,9,11,0,23,1.19200000166893,5.0,15.632573344960019
+Gemelo (voraz),2,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,23,27,2,23,0.8540000095963478,23.72379262938227,32.50183744908684
+Gemelo (voraz),3,008,Reforma - General Prim,086,Sullivan-Insurgentes,5,9,14,5,17,0.5230000028386712,41.11676187479698,47.02755558792379
