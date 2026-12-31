@@ -1,10 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,13,16,0,25,,5.0,14.155961456043645
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,13,16,0,25,,5.0,14.155961456043645
-Regla umbral 75/25,2,048,Independencia - Azueta,113,General Prim-Versalles,3,8,10,0,13,,23.78094289978704,33.42823869083246
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,13,16,0,25,,5.0,14.155961456043645
-Regla umbral 70/30,2,048,Independencia - Azueta,113,General Prim-Versalles,3,8,10,0,13,,23.78094289978704,33.42823869083246
-Regla umbral 70/30,3,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,3,12,17,0,22,,41.31980530755235,49.981381901644156
-Gemelo (voraz),1,260,Av. Juárez-Balderas,117,Londres-Nápoles,9,13,16,1,31,6.015000224113464,5.0,18.287172057491397
-Gemelo (voraz),2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,9,12,17,0,25,5.62200003862381,26.396543991949322,33.70166169236603
-Gemelo (voraz),3,107-108,Tolsa-Balderas,115,Roma-Dinamarca,15,31,56,0,22,4.817000389099121,43.38152106608161,54.10333341482063
+Regla umbral 75/25,1,048,Independencia - Azueta,010,Reforma - Ramírez,3,8,10,0,25,,5.0,14.624981443743394
+Regla umbral 70/30,1,048,Independencia - Azueta,010,Reforma - Ramírez,3,8,10,0,25,,5.0,14.624981443743394
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,113,General Prim-Versalles,4,12,16,0,13,,23.78094289978704,33.39067690580865
+Gemelo (voraz),1,107-108,Tolsa-Balderas,117,Londres-Nápoles,19,30,55,0,31,7.774999774992466,5.0,15.86684333071258
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,010,Reforma - Ramírez,13,23,34,0,25,6.5269999504089355,28.74001438077279,37.70284780273838
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,11,17,28,0,22,5.553999900817871,45.94593351181828,57.26559426480755
