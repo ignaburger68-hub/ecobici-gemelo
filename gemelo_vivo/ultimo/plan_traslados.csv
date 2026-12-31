@@ -1,10 +1,10 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,4,12,15,0,25,,5.0,14.155961456043645
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,4,13,17,0,22,,21.461079156460354,30.122655750552155
-Regla umbral 75/25,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,7,22,29,0,25,,37.95165753410166,46.0731930471114
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,4,12,15,0,25,,5.0,14.155961456043645
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,4,13,17,0,22,,21.461079156460354,30.122655750552155
-Regla umbral 70/30,3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,7,22,29,0,25,,37.95165753410166,46.0731930471114
-Gemelo (voraz),1,086,Sullivan-Insurgentes,117,Londres-Nápoles,9,13,17,0,30,6.200999855995178,5.0,13.109371934457926
-Gemelo (voraz),2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,7,12,15,0,25,4.490999758243561,26.396543991949322,35.55250544799297
-Gemelo (voraz),3,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,13,22,29,0,25,3.532999973744154,44.55663171625844,52.67816722926817
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,13,16,0,25,,5.0,14.155961456043645
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,13,16,0,25,,5.0,14.155961456043645
+Regla umbral 75/25,2,048,Independencia - Azueta,113,General Prim-Versalles,3,8,10,0,13,,23.78094289978704,33.42823869083246
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,13,16,0,25,,5.0,14.155961456043645
+Regla umbral 70/30,2,048,Independencia - Azueta,113,General Prim-Versalles,3,8,10,0,13,,23.78094289978704,33.42823869083246
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,114,Lucerna-Abraham González,3,12,17,0,22,,41.31980530755235,49.981381901644156
+Gemelo (voraz),1,260,Av. Juárez-Balderas,117,Londres-Nápoles,9,13,16,1,31,6.015000224113464,5.0,18.287172057491397
+Gemelo (voraz),2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,9,12,17,0,25,5.62200003862381,26.396543991949322,33.70166169236603
+Gemelo (voraz),3,107-108,Tolsa-Balderas,115,Roma-Dinamarca,15,31,56,0,22,4.817000389099121,43.38152106608161,54.10333341482063
