@@ -1,16 +1,11 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,33,35,0,25,,5.0,14.606908206693227
-Regla umbral 90/10,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,1,27,,23.242902221968997,34.71182798705108
-Regla umbral 85/15,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,33,35,0,25,,5.0,14.606908206693227
-Regla umbral 85/15,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,1,27,,23.242902221968997,34.71182798705108
-Regla umbral 80/20,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,33,35,0,25,,5.0,14.606908206693227
-Regla umbral 80/20,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,1,27,,23.242902221968997,34.71182798705108
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,33,35,0,25,,5.0,14.606908206693227
-Regla umbral 75/25,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,1,27,,23.242902221968997,34.71182798705108
-Regla umbral 75/25,3,003,Reforma - Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,7,22,29,1,26,,44.70590384949032,53.73559613359605
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,33,35,0,25,,5.0,14.606908206693227
-Regla umbral 70/30,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,6,13,14,1,27,,23.242902221968997,34.71182798705108
-Regla umbral 70/30,3,003,Reforma - Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,7,22,29,1,26,,44.70590384949032,53.73559613359605
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,15,33,35,1,27,4.485999882221222,5.0,17.369398576473273
-Gemelo (voraz),2,012,Río Lerma - Villalongín,010,Reforma - Ramírez,7,13,14,0,25,3.985000103712082,28.838324341555357,37.47431835683113
-Gemelo (voraz),3,107-108,Tolsa-Balderas,115,Roma-Dinamarca,13,28,55,2,23,1.906000018119812,47.15417773054671,57.87599007928573
+Regla umbral 90/10,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,7,14,14,0,25,,5.0,13.635994015275768
+Regla umbral 85/15,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,7,14,14,0,25,,5.0,13.635994015275768
+Regla umbral 80/20,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,7,14,14,0,25,,5.0,13.635994015275768
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,7,14,14,0,25,,5.0,13.635994015275768
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,7,14,14,0,25,,5.0,13.635994015275768
+Regla umbral 70/30,2,119,Turín-Abraham González,048,Independencia - Azueta,5,20,27,0,10,,22.449112033576288,33.74086002116251
+Regla umbral 70/30,3,003,Reforma - Insurgentes,041,Reforma - Av. de la República,6,21,29,1,27,,45.32996710585695,55.32404296829619
+Gemelo (voraz),1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,8,14,14,0,25,4.580999970436096,5.0,13.635994015275768
+Gemelo (voraz),2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,13,26,53,1,27,2.946000099182129,23.31585338899135,33.027490999622316
+Gemelo (voraz),3,003,Reforma - Insurgentes,116,Londres-Roma,10,21,29,1,22,2.3439998626708984,43.021566862061555,49.87096779086975
