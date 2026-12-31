@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 31/12/2026 14:25 (hora de Ciudad de México).
+Página actualizada automáticamente el 31/12/2026 14:39 (hora de Ciudad de México).
 
-## Último pronóstico: 31/12 14:25 a 15:25
+## Último pronóstico: 31/12 14:39 a 15:39
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 31/12/2026 14:25 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**21.9 °C** · sin lluvia · viento 2 km/h · día hábil
+**22.4 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 031 Hamburgo - Insurgentes | 35 / 35 | 0.00 | 0.99 | 29-35 |
-| 041 Reforma - Av. de la Repúblic | 0 / 27 | 0.99 | 0.00 | 0-4 |
-| 115 Roma-Dinamarca | 0 / 21 | 0.99 | 0.00 | 0-3 |
-| 116 Londres-Roma | 0 / 22 | 0.98 | 0.00 | 0-5 |
-| 085 Rosas Moreno - Sullivan | 0 / 11 | 0.97 | 0.01 | 0-4 |
-| 010 Reforma - Ramírez | 2 / 25 | 0.87 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 1 / 10 | 0.85 | 0.03 | 0-6 |
-| 026 Reforma - Versalles | 2 / 13 | 0.79 | 0.00 | 0-3 |
-| 113 General Prim-Versalles | 2 / 13 | 0.77 | 0.00 | 0-4 |
-| 114 Lucerna-Abraham González | 3 / 22 | 0.57 | 0.00 | 0-6 |
+| 026 Reforma - Versalles | 0 / 13 | 0.99 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 0 / 27 | 0.98 | 0.00 | 0-5 |
+| 085 Rosas Moreno - Sullivan | 0 / 11 | 0.98 | 0.00 | 0-5 |
+| 115 Roma-Dinamarca | 1 / 21 | 0.89 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 1 / 25 | 0.87 | 0.00 | 0-5 |
+| 113 General Prim-Versalles | 2 / 13 | 0.76 | 0.00 | 0-5 |
+| 116 Londres-Roma | 2 / 22 | 0.71 | 0.00 | 0-6 |
+| 114 Lucerna-Abraham González | 2 / 22 | 0.55 | 0.00 | 0-6 |
+| 048 Independencia - Azueta | 2 / 10 | 0.48 | 0.07 | 0-7 |
+| 259 Tómas Alva Edison-Ponciano A | 3 / 26 | 0.41 | 0.00 | 0-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **15 bicis** de 031 (35/35) a 115 (0/21)
-2. Llevar **14 bicis** de 031 (35/35) a 041 (0/27)
-3. Llevar **11 bicis** de 003 (21/29) a 116 (0/22)
+1. Llevar **16 bicis** de 031 (27/35) a 041 (0/27)
+2. Llevar **9 bicis** de 119 (19/27) a 026 (0/13)
+3. Llevar **13 bicis** de 107-108 (26/56) a 115 (1/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3172 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3173 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
