@@ -1,10 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,16,17,0,22,,5.0,11.478403287846778
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,16,17,0,22,,5.0,11.478403287846778
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,16,17,0,22,,5.0,11.478403287846778
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,16,17,0,22,,5.0,11.478403287846778
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,16,17,0,22,,5.0,11.478403287846778
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,3,10,14,0,26,,23.659341115926967,30.041053908618956
-Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,11,16,17,0,26,6.825000286102295,5.0,15.15923502818148
-Gemelo (voraz),2,107-108,Tolsa-Balderas,115,Roma-Dinamarca,15,35,55,0,22,5.013999938964844,24.870872638812443,35.592684987551465
-Gemelo (voraz),3,107-108,Tolsa-Balderas,117,Londres-Nápoles,10,35,55,1,31,4.401999652385712,46.314497336290486,57.18134066700307
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
+Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,10,17,17,0,26,6.941999912261963,5.0,15.15923502818148
+Gemelo (voraz),2,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,14,34,54,1,19,3.7760000228881836,24.870872638812443,34.54740046734068
+Gemelo (voraz),3,003,Reforma - Insurgentes,020,Reforma- Río Támesis,10,20,30,1,20,3.049999963492155,42.13674388870167,48.17061484242113
