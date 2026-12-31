@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 31/12/2026 08:43 (hora de Ciudad de México).
+Página actualizada automáticamente el 31/12/2026 08:57 (hora de Ciudad de México).
 
-## Último pronóstico: 31/12 08:43 a 09:43
+## Último pronóstico: 31/12 08:57 a 09:57
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 048 Independencia - Azueta | 0 / 11 | 0.99 | 0.00 | 0-4 |
-| 555 Ribera de San Cosme - Insurg | 2 / 34 | 0.75 | 0.00 | 0-4 |
-| 041 Reforma - Av. de la Repúblic | 3 / 26 | 0.45 | 0.00 | 0-6 |
-| 086 Sullivan-Insurgentes | 5 / 16 | 0.28 | 0.00 | 0-6 |
-| 270 De la República-Ponciano Arr | 4 / 31 | 0.25 | 0.00 | 0-6 |
-| 112 Av. Morelos-Abraham González | 4 / 23 | 0.16 | 0.00 | 0-7 |
-| 116 Londres-Roma | 4 / 21 | 0.14 | 0.00 | 1-8 |
-| 260 Av. Juárez-Balderas | 4 / 20 | 0.14 | 0.00 | 1-7 |
+| 048 Independencia - Azueta | 1 / 11 | 0.63 | 0.00 | 0-5 |
+| 260 Av. Juárez-Balderas | 2 / 19 | 0.55 | 0.00 | 0-5 |
+| 555 Ribera de San Cosme - Insurg | 4 / 34 | 0.41 | 0.00 | 0-7 |
+| 086 Sullivan-Insurgentes | 4 / 17 | 0.39 | 0.00 | 0-6 |
+| 041 Reforma - Av. de la Repúblic | 3 / 27 | 0.31 | 0.00 | 1-7 |
+| 114 Lucerna-Abraham González | 2 / 23 | 0.21 | 0.00 | 1-9 |
+| 116 Londres-Roma | 4 / 21 | 0.17 | 0.00 | 1-8 |
+| 085 Rosas Moreno - Sullivan | 6 / 10 | 0.02 | 0.12 | 3-9 |
 | 008 Reforma - General Prim | 10 / 14 | 0.00 | 0.11 | 7-13 |
-| 003 Reforma - Insurgentes | 23 / 26 | 0.00 | 0.10 | 18-25 |
+| 115 Roma-Dinamarca | 17 / 24 | 0.00 | 0.11 | 15-22 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 003 (23/26) a 555 (2/34)
-2. Llevar **5 bicis** de 115 (14/24) a 048 (0/11)
-3. Llevar **5 bicis** de 008 (10/14) a 041 (3/26)
+1. Llevar **8 bicis** de 115 (17/24) a 555 (4/34)
+2. Llevar **4 bicis** de 113 (7/14) a 260 (2/19)
+3. Llevar **4 bicis** de 008 (10/14) a 048 (1/11)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3148 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3149 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
