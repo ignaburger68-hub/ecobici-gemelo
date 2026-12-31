@@ -1,10 +1,10 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,003,Reforma - Insurgentes,260,Av. Juárez-Balderas,7,21,26,1,17,,5.0,16.242051804680216
-Regla umbral 75/25,1,003,Reforma - Insurgentes,260,Av. Juárez-Balderas,7,21,26,1,17,,5.0,16.242051804680216
-Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,031,Hamburgo - Insurgentes,3,8,10,3,36,,29.264363829923354,37.87194887854891
-Regla umbral 70/30,1,003,Reforma - Insurgentes,260,Av. Juárez-Balderas,7,21,26,1,17,,5.0,16.242051804680216
-Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,031,Hamburgo - Insurgentes,3,8,10,3,36,,29.264363829923354,37.87194887854891
-Regla umbral 70/30,3,115,Roma-Dinamarca,114,Lucerna-Abraham González,6,18,24,2,23,,44.31982734233356,52.654157937137704
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,260,Av. Juárez-Balderas,4,8,10,1,17,1.4089999496936798,5.0,18.02231202524314
-Gemelo (voraz),2,115,Roma-Dinamarca,086,Sullivan-Insurgentes,7,18,24,3,17,1.130999967455864,30.203249853323328,36.68165314117011
-Gemelo (voraz),3,008,Reforma - General Prim,048,Independencia - Azueta,4,10,14,1,11,0.7280000150203705,42.592446854296924,54.014627562253374
+Regla umbral 80/20,1,003,Reforma - Insurgentes,260,Av. Juárez-Balderas,8,21,26,0,18,,5.0,16.242051804680216
+Regla umbral 75/25,1,003,Reforma - Insurgentes,260,Av. Juárez-Balderas,8,21,26,0,18,,5.0,16.242051804680216
+Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,3,8,10,1,26,,29.264363829923354,40.92031176134125
+Regla umbral 70/30,1,003,Reforma - Insurgentes,260,Av. Juárez-Balderas,8,21,26,0,18,,5.0,16.242051804680216
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,3,8,10,1,26,,29.264363829923354,40.92031176134125
+Regla umbral 70/30,3,115,Roma-Dinamarca,114,Lucerna-Abraham González,6,18,24,1,23,,51.92065355455991,60.254984149364056
+Gemelo (voraz),1,113,General Prim-Versalles,260,Av. Juárez-Balderas,6,10,14,0,18,2.5279999524354935,5.0,14.609734006021608
+Gemelo (voraz),2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,4,8,10,1,26,1.0930000096559525,27.63204603126475,39.28799396268265
+Gemelo (voraz),3,115,Roma-Dinamarca,086,Sullivan-Insurgentes,7,18,24,3,17,0.7020000442862511,50.28833575590131,56.76673904374809
