@@ -1,12 +1,14 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,9,28,28,4,27,,5.0,12.128762190832367
-Regla umbral 80/20,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,9,28,28,4,27,,5.0,12.128762190832367
-Regla umbral 75/25,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,9,28,28,4,27,,5.0,12.128762190832367
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,8,16,16,6,30,,19.433879891249077,30.3662863162359
-Regla umbral 75/25,3,115,Roma-Dinamarca,555,Ribera de San Cosme - Insurgentes Centro,10,23,23,7,34,,41.39043410330238,52.63680402770416
-Regla umbral 70/30,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,9,28,28,4,27,,5.0,12.128762190832367
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,098,Emilio Dondé-Av. Balderas,8,16,16,6,30,,19.433879891249077,30.3662863162359
-Regla umbral 70/30,3,115,Roma-Dinamarca,555,Ribera de San Cosme - Insurgentes Centro,10,23,23,7,34,,41.39043410330238,52.63680402770416
-Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,9,16,16,4,27,4.037999868392944,5.0,12.305117700416709
-Gemelo (voraz),2,115,Roma-Dinamarca,026,Reforma - Versalles,6,23,23,4,15,2.2139999866485596,20.492143844608666,28.46393014264816
-Gemelo (voraz),3,003,Reforma - Insurgentes,041,Reforma - Av. de la República,10,28,28,6,29,1.9909999817609787,35.47952353809749,45.47359940053673
+Regla umbral 85/15,1,263,Sadi Carnot - Gómez Farias,010,Reforma - Ramírez,10,27,27,3,27,,5.0,12.430387304566555
+Regla umbral 80/20,1,263,Sadi Carnot - Gómez Farias,010,Reforma - Ramírez,10,27,27,3,27,,5.0,12.430387304566555
+Regla umbral 80/20,2,115,Roma-Dinamarca,041,Reforma - Av. de la República,9,23,23,5,29,,20.617413448758512,31.617755241977175
+Regla umbral 80/20,3,086,Sullivan-Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,8,17,17,6,34,,41.776990270158656,51.56858271496807
+Regla umbral 75/25,1,263,Sadi Carnot - Gómez Farias,010,Reforma - Ramírez,10,27,27,3,27,,5.0,12.430387304566555
+Regla umbral 75/25,2,115,Roma-Dinamarca,041,Reforma - Av. de la República,9,23,23,5,29,,20.617413448758512,31.617755241977175
+Regla umbral 75/25,3,086,Sullivan-Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,8,17,17,6,34,,41.776990270158656,51.56858271496807
+Regla umbral 70/30,1,263,Sadi Carnot - Gómez Farias,010,Reforma - Ramírez,10,27,27,3,27,,5.0,12.430387304566555
+Regla umbral 70/30,2,115,Roma-Dinamarca,041,Reforma - Av. de la República,9,23,23,5,29,,20.617413448758512,31.617755241977175
+Regla umbral 70/30,3,086,Sullivan-Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,8,17,17,6,34,,41.776990270158656,51.56858271496807
+Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,9,17,17,3,27,3.7040001153945923,5.0,12.305117700416709
+Gemelo (voraz),2,115,Roma-Dinamarca,026,Reforma - Versalles,7,23,23,3,15,2.0070000290870667,20.492143844608666,28.46393014264816
+Gemelo (voraz),3,263,Sadi Carnot - Gómez Farias,041,Reforma - Av. de la República,8,27,27,5,29,1.5599999725818634,36.29643771386917,45.74492875451415
