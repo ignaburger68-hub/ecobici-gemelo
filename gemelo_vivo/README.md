@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 31/12/2026 08:57 (hora de Ciudad de México).
+Página actualizada automáticamente el 31/12/2026 09:11 (hora de Ciudad de México).
 
-## Último pronóstico: 31/12 08:57 a 09:57
+## Último pronóstico: 31/12 09:11 a 10:11
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 048 Independencia - Azueta | 1 / 11 | 0.63 | 0.00 | 0-5 |
-| 260 Av. Juárez-Balderas | 2 / 19 | 0.55 | 0.00 | 0-5 |
-| 555 Ribera de San Cosme - Insurg | 4 / 34 | 0.41 | 0.00 | 0-7 |
-| 086 Sullivan-Insurgentes | 4 / 17 | 0.39 | 0.00 | 0-6 |
-| 041 Reforma - Av. de la Repúblic | 3 / 27 | 0.31 | 0.00 | 1-7 |
-| 114 Lucerna-Abraham González | 2 / 23 | 0.21 | 0.00 | 1-9 |
-| 116 Londres-Roma | 4 / 21 | 0.17 | 0.00 | 1-8 |
-| 085 Rosas Moreno - Sullivan | 6 / 10 | 0.02 | 0.12 | 3-9 |
-| 008 Reforma - General Prim | 10 / 14 | 0.00 | 0.11 | 7-13 |
-| 115 Roma-Dinamarca | 17 / 24 | 0.00 | 0.11 | 15-22 |
+| 260 Av. Juárez-Balderas | 1 / 17 | 0.74 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 1 / 11 | 0.60 | 0.00 | 0-6 |
+| 086 Sullivan-Insurgentes | 3 / 17 | 0.57 | 0.00 | 0-5 |
+| 085 Rosas Moreno - Sullivan | 8 / 10 | 0.00 | 0.45 | 5-10 |
+| 555 Ribera de San Cosme - Insurg | 5 / 34 | 0.33 | 0.00 | 0-7 |
+| 114 Lucerna-Abraham González | 2 / 23 | 0.26 | 0.00 | 1-8 |
+| 031 Hamburgo - Insurgentes | 3 / 36 | 0.23 | 0.00 | 1-9 |
+| 112 Av. Morelos-Abraham González | 5 / 23 | 0.17 | 0.00 | 1-8 |
+| 008 Reforma - General Prim | 10 / 14 | 0.00 | 0.14 | 7-13 |
+| 041 Reforma - Av. de la Repúblic | 4 / 27 | 0.11 | 0.00 | 1-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 115 (17/24) a 555 (4/34)
-2. Llevar **4 bicis** de 113 (7/14) a 260 (2/19)
+1. Llevar **4 bicis** de 085 (8/10) a 260 (1/17)
+2. Llevar **7 bicis** de 115 (18/24) a 086 (3/17)
 3. Llevar **4 bicis** de 008 (10/14) a 048 (1/11)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3149 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3150 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
