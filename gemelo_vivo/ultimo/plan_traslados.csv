@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 90/10,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,19.89537854583172,29.28546158909593
+Regla umbral 90/10,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
+Regla umbral 90/10,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
 Regla umbral 85/15,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 85/15,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,19.89537854583172,29.28546158909593
-Regla umbral 85/15,3,119,Turín-Abraham González,114,Lucerna-Abraham González,9,26,29,2,23,,38.33652830818517,44.988077246505725
+Regla umbral 85/15,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
+Regla umbral 85/15,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
 Regla umbral 80/20,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 80/20,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,19.89537854583172,29.28546158909593
-Regla umbral 80/20,3,119,Turín-Abraham González,114,Lucerna-Abraham González,9,26,29,2,23,,38.33652830818517,44.988077246505725
+Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
+Regla umbral 80/20,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
 Regla umbral 75/25,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 75/25,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,19.89537854583172,29.28546158909593
-Regla umbral 75/25,3,119,Turín-Abraham González,114,Lucerna-Abraham González,9,26,29,2,23,,38.33652830818517,44.988077246505725
+Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
+Regla umbral 75/25,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
 Regla umbral 70/30,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 70/30,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,19.89537854583172,29.28546158909593
-Regla umbral 70/30,3,119,Turín-Abraham González,114,Lucerna-Abraham González,9,26,29,2,23,,38.33652830818517,44.988077246505725
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,086,Sullivan-Insurgentes,5,10,12,6,17,1.0250000357627869,5.0,11.976070619689887
-Gemelo (voraz),2,003,Reforma - Insurgentes,114,Lucerna-Abraham González,6,26,27,2,23,0.6389999985694885,17.58327152436263,25.67449080878488
-Gemelo (voraz),3,256,Gómez Farías-Sadi Carnot,116,Londres-Roma,8,19,21,2,21,0.5350000113248825,36.044912454428825,45.84612486352573
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
+Regla umbral 70/30,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
+Gemelo (voraz),1,085,Rosas Moreno - Sullivan,086,Sullivan-Insurgentes,6,10,11,5,17,1.9279999732971191,5.0,11.976070619689887
+Gemelo (voraz),2,003,Reforma - Insurgentes,114,Lucerna-Abraham González,9,26,27,1,23,1.2600000202655792,17.58327152436263,25.67449080878488
+Gemelo (voraz),3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,6,19,21,2,27,0.7489999830722809,36.044912454428825,45.54187778057342
