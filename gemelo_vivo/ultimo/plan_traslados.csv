@@ -1,10 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,6,30,35,0,13,,5.0,14.452708146848739
-Regla umbral 80/20,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,6,30,35,0,13,,5.0,14.452708146848739
-Regla umbral 75/25,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,6,30,35,0,13,,5.0,14.452708146848739
-Regla umbral 70/30,1,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,6,30,35,0,13,,5.0,14.452708146848739
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,115,Roma-Dinamarca,6,21,29,0,22,,23.185469424748995,34.20961721181547
-Regla umbral 70/30,3,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,3,12,17,0,11,,40.68802049966225,47.664091119352136
-Gemelo (voraz),1,086,Sullivan-Insurgentes,115,Roma-Dinamarca,7,12,17,0,22,3.515000104904175,5.0,11.478403287846778
-Gemelo (voraz),2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,9,15,1,25,2.0859999656677246,23.659341115926967,32.81530257197061
-Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,085,Rosas Moreno - Sullivan,5,30,35,0,11,1.6570000648498535,41.7781359939362,51.71392472563592
+Regla umbral 75/25,1,098,Emilio Dondé-Av. Balderas,026,Reforma - Versalles,6,22,29,0,13,,5.0,13.732761277900256
+Regla umbral 70/30,1,098,Emilio Dondé-Av. Balderas,026,Reforma - Versalles,6,22,29,0,13,,5.0,13.732761277900256
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,3,12,17,0,25,,21.048930320944947,28.354048021361656
+Gemelo (voraz),1,086,Sullivan-Insurgentes,117,Londres-Nápoles,8,12,17,0,30,4.95199990272522,5.0,13.109371934457926
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,10,19,28,0,22,2.4740000218153,25.914229915276707,37.23389066826597
+Gemelo (voraz),3,260,Av. Juárez-Balderas,085,Rosas Moreno - Sullivan,4,8,15,0,11,2.01500004529953,49.41482849634616,62.4371405215893
