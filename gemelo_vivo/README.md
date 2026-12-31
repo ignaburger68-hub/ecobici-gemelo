@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 31/12/2026 15:23 (hora de Ciudad de México).
+Página actualizada automáticamente el 31/12/2026 15:37 (hora de Ciudad de México).
 
-## Último pronóstico: 31/12 15:23 a 16:23
+## Último pronóstico: 31/12 15:37 a 16:37
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 31/12/2026 15:23 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**22.4 °C** · sin lluvia · viento 1 km/h · día hábil
+**22.1 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 026 Reforma - Versalles | 0 / 13 | 0.99 | 0.00 | 0-3 |
-| 010 Reforma - Ramírez | 1 / 25 | 0.82 | 0.00 | 0-5 |
-| 114 Lucerna-Abraham González | 1 / 21 | 0.81 | 0.00 | 0-5 |
-| 041 Reforma - Av. de la Repúblic | 2 / 27 | 0.77 | 0.00 | 0-5 |
-| 085 Rosas Moreno - Sullivan | 2 / 11 | 0.65 | 0.01 | 0-7 |
-| 113 General Prim-Versalles | 2 / 13 | 0.64 | 0.00 | 0-6 |
-| 008 Reforma - General Prim | 3 / 12 | 0.55 | 0.00 | 0-5 |
-| 116 Londres-Roma | 4 / 22 | 0.50 | 0.00 | 0-6 |
-| 115 Roma-Dinamarca | 4 / 22 | 0.49 | 0.00 | 0-6 |
-| 020 Reforma- Río Támesis | 3 / 20 | 0.42 | 0.00 | 0-7 |
+| 026 Reforma - Versalles | 0 / 13 | 0.99 | 0.01 | 1-7 |
+| 010 Reforma - Ramírez | 1 / 25 | 0.80 | 0.00 | 1-8 |
+| 555 Ribera de San Cosme - Insurg | 31 / 35 | 0.00 | 0.55 | 21-32 |
+| 113 General Prim-Versalles | 2 / 13 | 0.53 | 0.01 | 0-7 |
+| 115 Roma-Dinamarca | 3 / 22 | 0.52 | 0.00 | 0-7 |
+| 270 De la República-Ponciano Arr | 4 / 31 | 0.50 | 0.00 | 0-8 |
+| 085 Rosas Moreno - Sullivan | 3 / 11 | 0.47 | 0.02 | 0-7 |
+| 112 Av. Morelos-Abraham González | 3 / 23 | 0.46 | 0.00 | 0-6 |
+| 041 Reforma - Av. de la Repúblic | 5 / 27 | 0.39 | 0.00 | 0-8 |
+| 114 Lucerna-Abraham González | 3 / 21 | 0.35 | 0.00 | 1-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 555 (30/35) a 026 (0/13)
-2. Llevar **12 bicis** de 107-108 (27/56) a 041 (2/27)
-3. Llevar **11 bicis** de 003 (20/30) a 010 (1/25)
+1. Llevar **9 bicis** de 555 (31/35) a 026 (0/13)
+2. Llevar **6 bicis** de 086 (12/16) a 010 (1/25)
+3. Llevar **4 bicis** de 260 (10/15) a 115 (3/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3176 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3177 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
