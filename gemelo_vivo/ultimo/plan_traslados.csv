@@ -1,7 +1,6 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,4,11,14,0,25,,5.0,13.635994015275768
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,4,11,14,0,25,,5.0,13.635994015275768
-Regla umbral 70/30,2,260,Av. Juárez-Balderas,113,General Prim-Versalles,3,12,17,0,13,,22.791955471319415,32.40168947734102
-Gemelo (voraz),1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,7,11,14,0,25,4.04399961233139,5.0,13.635994015275768
-Gemelo (voraz),2,031,Hamburgo - Insurgentes,116,Londres-Roma,12,22,35,1,22,3.9410000387579203,23.242902221968997,30.82854361535636
-Gemelo (voraz),3,119,Turín-Abraham González,086,Sullivan-Insurgentes,9,17,27,1,17,2.7960001677274704,37.17956153751898,45.9693999792381
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,048,Independencia - Azueta,4,11,14,0,10,,5.0,18.235258687533953
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,048,Independencia - Azueta,4,11,14,0,10,,5.0,18.235258687533953
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,13,22,35,1,27,4.22199996560812,5.0,17.369398576473273
+Gemelo (voraz),2,255,José Rosas Moreno-Guillermo Prieto,116,Londres-Roma,11,21,34,2,22,3.5390001609921455,28.74055773308249,39.23804245411658
+Gemelo (voraz),3,119,Turín-Abraham González,115,Roma-Dinamarca,10,17,27,2,22,3.3519999794662,45.5890603762792,53.412277104416304
