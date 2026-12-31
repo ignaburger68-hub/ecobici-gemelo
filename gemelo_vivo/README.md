@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 31/12/2026 12:45 (hora de Ciudad de México).
+Página actualizada automáticamente el 31/12/2026 13:00 (hora de Ciudad de México).
 
-## Último pronóstico: 31/12 12:45 a 13:45
+## Último pronóstico: 31/12 13:00 a 14:00
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 31/12/2026 12:45 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**21.1 °C** · sin lluvia · viento 2 km/h · día hábil
+**20.9 °C** · sin lluvia · viento 2 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 116 Londres-Roma | 0 / 22 | 1.00 | 0.00 | 0-2 |
-| 041 Reforma - Av. de la Repúblic | 0 / 27 | 0.99 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 1 / 10 | 0.84 | 0.01 | 0-5 |
-| 115 Roma-Dinamarca | 2 / 23 | 0.78 | 0.00 | 0-5 |
-| 270 De la República-Ponciano Arr | 2 / 31 | 0.75 | 0.00 | 0-4 |
-| 008 Reforma - General Prim | 2 / 15 | 0.71 | 0.00 | 0-4 |
-| 113 General Prim-Versalles | 1 / 13 | 0.69 | 0.00 | 0-5 |
-| 114 Lucerna-Abraham González | 2 / 23 | 0.66 | 0.00 | 0-4 |
-| 026 Reforma - Versalles | 4 / 13 | 0.26 | 0.00 | 0-7 |
+| 116 Londres-Roma | 1 / 22 | 0.93 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 1 / 27 | 0.92 | 0.00 | 0-4 |
+| 115 Roma-Dinamarca | 1 / 22 | 0.89 | 0.00 | 0-4 |
+| 114 Lucerna-Abraham González | 1 / 23 | 0.81 | 0.00 | 0-4 |
+| 113 General Prim-Versalles | 2 / 13 | 0.43 | 0.00 | 0-7 |
+| 010 Reforma - Ramírez | 5 / 25 | 0.41 | 0.00 | 0-6 |
+| 270 De la República-Ponciano Arr | 5 / 31 | 0.40 | 0.00 | 0-7 |
+| 008 Reforma - General Prim | 3 / 14 | 0.39 | 0.00 | 0-5 |
+| 048 Independencia - Azueta | 3 / 10 | 0.38 | 0.04 | 0-7 |
+| 086 Sullivan-Insurgentes | 5 / 17 | 0.34 | 0.00 | 0-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **14 bicis** de 107-108 (25/53) a 116 (0/22)
-2. Llevar **13 bicis** de 003 (21/29) a 041 (0/27)
-3. Llevar **10 bicis** de 255 (21/34) a 010 (0/25)
+1. Llevar **12 bicis** de 031 (24/35) a 116 (1/22)
+2. Llevar **13 bicis** de 107-108 (25/53) a 041 (1/27)
+3. Llevar **10 bicis** de 003 (18/29) a 115 (1/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3165 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3166 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
