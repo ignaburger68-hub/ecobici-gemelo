@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 30/12/2026 20:25 (hora de Ciudad de México).
+Página actualizada automáticamente el 30/12/2026 20:39 (hora de Ciudad de México).
 
-## Último pronóstico: 30/12 20:25 a 21:25
+## Último pronóstico: 30/12 20:39 a 21:39
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 30/12/2026 20:25 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**16.4 °C** · sin lluvia · viento 4 km/h · día hábil
+**15.0 °C** · sin lluvia · viento 3 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 008 Reforma - General Prim | 12 / 12 | 0.00 | 0.98 | 8-12 |
-| 086 Sullivan-Insurgentes | 15 / 16 | 0.00 | 0.97 | 12-16 |
-| 115 Roma-Dinamarca | 23 / 23 | 0.00 | 0.94 | 17-23 |
-| 255 José Rosas Moreno-Guillermo  | 34 / 35 | 0.00 | 0.90 | 31-35 |
-| 020 Reforma- Río Támesis | 20 / 21 | 0.00 | 0.82 | 17-21 |
-| 048 Independencia - Azueta | 9 / 10 | 0.01 | 0.79 | 6-10 |
-| 029 Reforma - Bucareli | 28 / 31 | 0.00 | 0.70 | 25-31 |
-| 118 Liverpool-Dinamarca | 18 / 19 | 0.00 | 0.66 | 14-19 |
-| 010 Reforma - Ramírez | 3 / 26 | 0.62 | 0.00 | 0-6 |
-| 256 Gómez Farías-Sadi Carnot | 21 / 23 | 0.00 | 0.58 | 17-23 |
+| 086 Sullivan-Insurgentes | 16 / 16 | 0.00 | 1.00 | 11-16 |
+| 020 Reforma- Río Támesis | 22 / 22 | 0.00 | 0.97 | 17-22 |
+| 115 Roma-Dinamarca | 23 / 23 | 0.00 | 0.96 | 17-23 |
+| 048 Independencia - Azueta | 9 / 10 | 0.01 | 0.72 | 6-10 |
+| 255 José Rosas Moreno-Guillermo  | 33 / 35 | 0.00 | 0.70 | 31-35 |
+| 263 Sadi Carnot - Gómez Farias | 27 / 29 | 0.00 | 0.67 | 26-29 |
+| 008 Reforma - General Prim | 15 / 16 | 0.00 | 0.63 | 11-16 |
+| 256 Gómez Farías-Sadi Carnot | 21 / 23 | 0.00 | 0.45 | 16-23 |
+| 118 Liverpool-Dinamarca | 17 / 19 | 0.00 | 0.33 | 13-19 |
+| 010 Reforma - Ramírez | 5 / 27 | 0.31 | 0.00 | 0-8 |
 
 ### Plan recomendado del camión
 
-1. Llevar **12 bicis** de 086 (15/16) a 010 (3/26)
-2. Llevar **12 bicis** de 255 (34/35) a 041 (3/27)
-3. Llevar **11 bicis** de 029 (28/31) a 112 (2/22)
+1. Llevar **12 bicis** de 086 (16/16) a 010 (5/27)
+2. Llevar **6 bicis** de 115 (23/23) a 026 (4/14)
+3. Llevar **9 bicis** de 020 (22/22) a 041 (7/28)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3126 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3127 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
