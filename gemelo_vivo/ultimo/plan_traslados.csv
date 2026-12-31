@@ -1,9 +1,11 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,031,Hamburgo - Insurgentes,026,Reforma - Versalles,6,27,35,0,13,,5.0,14.349476501166123
-Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,7,22,29,0,27,,23.08223777906638,31.203773292076114
-Regla umbral 70/30,1,031,Hamburgo - Insurgentes,026,Reforma - Versalles,6,27,35,0,13,,5.0,14.349476501166123
-Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,7,22,29,0,27,,23.08223777906638,31.203773292076114
-Regla umbral 70/30,3,119,Turín-Abraham González,085,Rosas Moreno - Sullivan,5,19,27,0,11,,41.94209137807407,52.52382179907068
-Gemelo (voraz),1,031,Hamburgo - Insurgentes,041,Reforma - Av. de la República,16,27,35,0,27,5.207000017166138,5.0,17.369398576473273
-Gemelo (voraz),2,119,Turín-Abraham González,026,Reforma - Versalles,9,19,27,0,13,4.5179997980594635,28.107716662471226,36.446118535563485
-Gemelo (voraz),3,107-108,Tolsa-Balderas,115,Roma-Dinamarca,13,26,56,1,21,3.9649999774992466,45.71536424749732,56.43717659623634
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,29,34,0,25,,5.0,14.606908206693227
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,29,34,0,25,,5.0,14.606908206693227
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,29,34,0,25,,5.0,14.606908206693227
+Regla umbral 75/25,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,7,22,29,0,27,,23.611034474958693,31.73256998796843
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,29,34,0,25,,5.0,14.606908206693227
+Regla umbral 70/30,2,098,Emilio Dondé-Av. Balderas,041,Reforma - Av. de la República,7,22,29,0,27,,23.611034474958693,31.73256998796843
+Regla umbral 70/30,3,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,8,26,35,1,22,,40.95955212432342,52.2059220487252
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,026,Reforma - Versalles,10,29,34,1,13,6.974999904632568,5.0,14.349476501166123
+Gemelo (voraz),2,555,Ribera de San Cosme - Insurgentes Centro,115,Roma-Dinamarca,12,26,35,1,22,5.243999868631363,23.802184648014862,35.04855457241664
+Gemelo (voraz),3,003,Reforma - Insurgentes,010,Reforma - Ramírez,11,20,29,0,25,4.80000002682209,41.203987173815605,48.332749364647974
