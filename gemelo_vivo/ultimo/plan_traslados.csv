@@ -1,19 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 90/10,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
-Regla umbral 90/10,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
-Regla umbral 85/15,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 85/15,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
-Regla umbral 85/15,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
-Regla umbral 80/20,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
-Regla umbral 80/20,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
-Regla umbral 75/25,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
-Regla umbral 75/25,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
-Regla umbral 70/30,1,003,Reforma - Insurgentes,010,Reforma - Ramírez,12,26,27,1,26,,5.0,12.128762190832367
-Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,1,23,,21.123709697138615,31.756283042098634
-Regla umbral 70/30,3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,8,19,21,2,27,,42.126704687742574,51.62367001388717
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,086,Sullivan-Insurgentes,6,10,11,5,17,1.9279999732971191,5.0,11.976070619689887
-Gemelo (voraz),2,003,Reforma - Insurgentes,114,Lucerna-Abraham González,9,26,27,1,23,1.2600000202655792,17.58327152436263,25.67449080878488
-Gemelo (voraz),3,256,Gómez Farías-Sadi Carnot,041,Reforma - Av. de la República,6,19,21,2,27,0.7489999830722809,36.044912454428825,45.54187778057342
+Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
+Regla umbral 90/10,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
+Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
+Regla umbral 85/15,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
+Regla umbral 85/15,3,003,Reforma - Insurgentes,116,Londres-Roma,8,24,27,2,21,,44.17112285357274,51.020523782380934
+Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
+Regla umbral 80/20,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
+Regla umbral 80/20,3,003,Reforma - Insurgentes,116,Londres-Roma,8,24,27,2,21,,44.17112285357274,51.020523782380934
+Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
+Regla umbral 75/25,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
+Regla umbral 75/25,3,003,Reforma - Insurgentes,116,Londres-Roma,8,24,27,2,21,,44.17112285357274,51.020523782380934
+Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,4,10,11,0,23,,5.0,15.632573344960019
+Regla umbral 70/30,2,256,Gómez Farías-Sadi Carnot,112,Av. Morelos-Abraham González,8,19,21,2,23,,26.00299499060396,35.39307803386817
+Regla umbral 70/30,3,003,Reforma - Insurgentes,116,Londres-Roma,8,24,27,2,21,,44.17112285357274,51.020523782380934
+Gemelo (voraz),1,085,Rosas Moreno - Sullivan,114,Lucerna-Abraham González,5,10,11,0,23,2.1709999442100525,5.0,15.632573344960019
+Gemelo (voraz),2,256,Gómez Farías-Sadi Carnot,086,Sullivan-Insurgentes,7,19,21,5,17,1.189999908208847,26.00299499060396,33.748685044213616
+Gemelo (voraz),3,003,Reforma - Insurgentes,112,Av. Morelos-Abraham González,9,24,27,2,23,0.9099999889731407,39.35588594888636,48.13393076859093
