@@ -1,9 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,12,14,0,22,,5.0,13.32806876022296
-Regla umbral 80/20,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,12,14,0,22,,5.0,13.32806876022296
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,12,14,0,22,,5.0,13.32806876022296
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,116,Londres-Roma,5,12,14,0,22,,5.0,13.32806876022296
-Regla umbral 70/30,2,003,Reforma - Insurgentes,115,Roma-Dinamarca,6,21,29,1,22,,20.177469689031156,26.332902290430123
-Gemelo (voraz),1,003,Reforma - Insurgentes,116,Londres-Roma,14,21,29,0,22,4.837000338360667,5.0,11.849400928808194
-Gemelo (voraz),2,012,Río Lerma - Villalongín,115,Roma-Dinamarca,7,12,14,1,22,3.0400002002716064,20.177469689031156,26.908419712413583
-Gemelo (voraz),3,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,25,54,2,25,2.4769998530391604,37.630232061152604,47.310091434868184
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,4,11,14,0,25,,5.0,13.635994015275768
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,4,11,14,0,25,,5.0,13.635994015275768
+Regla umbral 70/30,2,260,Av. Juárez-Balderas,113,General Prim-Versalles,3,12,17,0,13,,22.791955471319415,32.40168947734102
+Gemelo (voraz),1,012,Río Lerma - Villalongín,010,Reforma - Ramírez,7,11,14,0,25,4.04399961233139,5.0,13.635994015275768
+Gemelo (voraz),2,031,Hamburgo - Insurgentes,116,Londres-Roma,12,22,35,1,22,3.9410000387579203,23.242902221968997,30.82854361535636
+Gemelo (voraz),3,119,Turín-Abraham González,086,Sullivan-Insurgentes,9,17,27,1,17,2.7960001677274704,37.17956153751898,45.9693999792381
