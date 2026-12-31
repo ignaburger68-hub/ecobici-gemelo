@@ -1,15 +1,13 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,11,25,27,0,23,,5.0,13.091219284422253
-Regla umbral 85/15,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,11,25,27,0,23,,5.0,13.091219284422253
-Regla umbral 80/20,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,11,25,27,0,23,,5.0,13.091219284422253
-Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,048,Independencia - Azueta,3,9,11,0,11,,23.72379262938227,37.32688059361595
-Regla umbral 80/20,3,256,Gómez Farías-Sadi Carnot,117,Londres-Nápoles,6,17,21,3,30,,49.00541157219584,59.86039571996339
-Regla umbral 75/25,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,11,25,27,0,23,,5.0,13.091219284422253
-Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,048,Independencia - Azueta,3,9,11,0,11,,23.72379262938227,37.32688059361595
-Regla umbral 75/25,3,256,Gómez Farías-Sadi Carnot,117,Londres-Nápoles,6,17,21,3,30,,49.00541157219584,59.86039571996339
-Regla umbral 70/30,1,003,Reforma - Insurgentes,114,Lucerna-Abraham González,11,25,27,0,23,,5.0,13.091219284422253
-Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,048,Independencia - Azueta,3,9,11,0,11,,23.72379262938227,37.32688059361595
-Regla umbral 70/30,3,256,Gómez Farías-Sadi Carnot,117,Londres-Nápoles,6,17,21,3,30,,49.00541157219584,59.86039571996339
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,048,Independencia - Azueta,4,9,11,0,11,1.5970000624656677,5.0,18.603087964233673
-Gemelo (voraz),2,003,Reforma - Insurgentes,114,Lucerna-Abraham González,7,25,27,0,23,1.1829999834299088,30.19219504892811,38.283414333350365
-Gemelo (voraz),3,008,Reforma - General Prim,086,Sullivan-Insurgentes,5,9,14,4,16,0.5820000283420086,46.082209672639685,51.9930033857665
+Regla umbral 90/10,1,003,Reforma - Insurgentes,048,Independencia - Azueta,5,25,27,0,11,,5.0,16.589107084694437
+Regla umbral 85/15,1,003,Reforma - Insurgentes,048,Independencia - Azueta,5,25,27,0,11,,5.0,16.589107084694437
+Regla umbral 80/20,1,003,Reforma - Insurgentes,048,Independencia - Azueta,5,25,27,0,11,,5.0,16.589107084694437
+Regla umbral 80/20,2,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,10,28,34,1,23,,30.107256469607684,41.61109581917418
+Regla umbral 75/25,1,003,Reforma - Insurgentes,048,Independencia - Azueta,5,25,27,0,11,,5.0,16.589107084694437
+Regla umbral 75/25,2,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,10,28,34,1,23,,30.107256469607684,41.61109581917418
+Regla umbral 75/25,3,119,Turín-Abraham González,270,De la República-Ponciano Arriaga,8,22,28,3,31,,48.26264475749474,59.073791699285124
+Regla umbral 70/30,1,003,Reforma - Insurgentes,048,Independencia - Azueta,5,25,27,0,11,,5.0,16.589107084694437
+Regla umbral 70/30,2,255,José Rosas Moreno-Guillermo Prieto,114,Lucerna-Abraham González,10,28,34,1,23,,30.107256469607684,41.61109581917418
+Regla umbral 70/30,3,119,Turín-Abraham González,270,De la República-Ponciano Arriaga,8,22,28,3,31,,48.26264475749474,59.073791699285124
+Gemelo (voraz),1,003,Reforma - Insurgentes,048,Independencia - Azueta,5,25,27,0,11,1.2049999833106995,5.0,16.589107084694437
+Gemelo (voraz),2,255,José Rosas Moreno-Guillermo Prieto,270,De la República-Ponciano Arriaga,12,28,34,3,31,0.8070000072475523,30.107256469607684,39.472504206233
