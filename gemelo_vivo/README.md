@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/01/2027 10:38 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/01/2027 10:53 (hora de Ciudad de México).
 
-## Último pronóstico: 01/01 10:38 a 11:38
+## Último pronóstico: 01/01 10:53 a 11:53
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 041 Reforma - Av. de la Repúblic | 0 / 24 | 0.99 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 0 / 24 | 1.00 | 0.00 | 0-3 |
 | 085 Rosas Moreno - Sullivan | 0 / 11 | 0.99 | 0.00 | 0-2 |
 | 259 Tómas Alva Edison-Ponciano A | 0 / 26 | 0.99 | 0.00 | 0-2 |
-| 113 General Prim-Versalles | 13 / 13 | 0.00 | 0.98 | 10-13 |
-| 270 De la República-Ponciano Arr | 1 / 30 | 0.69 | 0.00 | 0-4 |
-| 026 Reforma - Versalles | 1 / 11 | 0.51 | 0.00 | 0-3 |
+| 113 General Prim-Versalles | 13 / 13 | 0.00 | 0.99 | 10-13 |
+| 270 De la República-Ponciano Arr | 1 / 30 | 0.61 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 1 / 19 | 0.56 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 1 / 11 | 0.54 | 0.00 | 0-4 |
 | 112 Av. Morelos-Abraham González | 1 / 21 | 0.50 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 1 / 19 | 0.49 | 0.00 | 0-4 |
-| 048 Independencia - Azueta | 2 / 10 | 0.40 | 0.00 | 0-4 |
-| 256 Gómez Farías-Sadi Carnot | 2 / 22 | 0.38 | 0.00 | 0-4 |
+| 256 Gómez Farías-Sadi Carnot | 2 / 22 | 0.33 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 11 / 13 | 0.00 | 0.30 | 9-13 |
 
 ### Plan recomendado del camión
 
 1. Llevar **7 bicis** de 113 (13/13) a 041 (0/24)
 2. Llevar **6 bicis** de 012 (11/13) a 085 (0/11)
-3. Llevar **8 bicis** de 086 (14/17) a 259 (0/26)
+3. Llevar **7 bicis** de 086 (13/17) a 259 (0/26)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3228 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3229 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
