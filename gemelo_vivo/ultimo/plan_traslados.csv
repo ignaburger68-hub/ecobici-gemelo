@@ -6,10 +6,10 @@ Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,5,12,13,0
 Regla umbral 80/20,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,6,15,17,0,26,,19.118969055991528,27.98371801319391
 Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,5,12,13,0,25,,5.0,11.813851355574819
 Regla umbral 75/25,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,6,15,17,0,26,,19.118969055991528,27.98371801319391
-Regla umbral 75/25,3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,6,16,20,0,25,,37.91278595283436,48.940689561489464
+Regla umbral 75/25,3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,6,16,20,0,24,,37.91278595283436,48.940689561489464
 Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,5,12,13,0,25,,5.0,11.813851355574819
 Regla umbral 70/30,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,6,15,17,0,26,,19.118969055991528,27.98371801319391
-Regla umbral 70/30,3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,6,16,20,0,25,,37.91278595283436,48.940689561489464
-Gemelo (voraz),1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,9,12,13,0,26,3.260999917984009,5.0,14.165569848492977
-Gemelo (voraz),2,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,7,15,17,0,22,2.101999908685684,23.03031880569536,30.77600885930502
-Gemelo (voraz),3,008,Reforma - General Prim,010,Reforma - Ramírez,5,8,10,0,25,1.7520000636577606,39.173209564563,46.241344984114654
+Regla umbral 70/30,3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,6,16,20,0,24,,37.91278595283436,48.940689561489464
+Gemelo (voraz),1,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,9,12,13,0,26,3.311000108718872,5.0,14.165569848492977
+Gemelo (voraz),2,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,6,8,10,0,22,2.269000142812729,23.277818127368167,31.675018832626147
+Gemelo (voraz),3,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,7,15,17,0,24,1.9889999628067017,39.42070888623581,49.579943914417285
