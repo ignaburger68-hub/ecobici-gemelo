@@ -1,9 +1,7 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,5,13,16,0,25,,5.0,12.305117700416709
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,5,13,16,0,25,,5.0,12.305117700416709
-Regla umbral 75/25,2,113,General Prim-Versalles,112,Av. Morelos-Abraham González,3,10,13,0,21,,19.118969055991528,26.156204551635035
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,5,13,16,0,25,,5.0,12.305117700416709
-Regla umbral 70/30,2,113,General Prim-Versalles,112,Av. Morelos-Abraham González,3,10,13,0,21,,19.118969055991528,26.156204551635035
-Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,13,16,0,25,3.133000001311302,5.0,12.305117700416709
-Gemelo (voraz),2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,15,31,55,2,24,1.996000051498413,21.98497707413229,31.696614684763254
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,112,Av. Morelos-Abraham González,9,15,28,0,21,1.5260000695707276,38.676468101529935,46.872366506027404
+Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,3,10,13,0,25,,5.0,11.813851355574819
+Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,3,10,13,0,25,,5.0,11.813851355574819
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,112,Av. Morelos-Abraham González,3,12,17,0,21,,19.118969055991528,28.21729843549044
+Gemelo (voraz),1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,13,33,55,0,25,3.1559998989105225,5.0,14.67985937371558
+Gemelo (voraz),2,086,Sullivan-Insurgentes,115,Roma-Dinamarca,6,12,17,1,20,1.9619999751448631,21.98497707413229,28.463380361979066
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,026,Reforma - Versalles,6,17,33,1,11,1.865000014193356,39.709750286380846,49.16245843322959

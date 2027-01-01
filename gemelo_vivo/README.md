@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/01/2027 14:14 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/01/2027 14:28 (hora de Ciudad de México).
 
-## Último pronóstico: 01/01 14:13 a 15:13
+## Último pronóstico: 01/01 14:28 a 15:28
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 010 Reforma - Ramírez | 0 / 25 | 1.00 | 0.00 | 0-2 |
+| 010 Reforma - Ramírez | 0 / 25 | 1.00 | 0.00 | 0-3 |
 | 112 Av. Morelos-Abraham González | 0 / 21 | 0.98 | 0.00 | 0-3 |
-| 041 Reforma - Av. de la Repúblic | 2 / 24 | 0.78 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 1 / 11 | 0.77 | 0.00 | 0-3 |
-| 259 Tómas Alva Edison-Ponciano A | 1 / 26 | 0.69 | 0.00 | 0-3 |
-| 115 Roma-Dinamarca | 3 / 21 | 0.40 | 0.00 | 0-5 |
-| 085 Rosas Moreno - Sullivan | 3 / 11 | 0.36 | 0.00 | 0-5 |
-| 256 Gómez Farías-Sadi Carnot | 3 / 20 | 0.29 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 3 / 10 | 0.29 | 0.00 | 0-6 |
-| 263 Sadi Carnot - Gómez Farias | 2 / 26 | 0.26 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 1 / 11 | 0.84 | 0.00 | 0-2 |
+| 115 Roma-Dinamarca | 1 / 20 | 0.81 | 0.00 | 0-3 |
+| 008 Reforma - General Prim | 1 / 11 | 0.75 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 2 / 24 | 0.73 | 0.00 | 0-4 |
+| 263 Sadi Carnot - Gómez Farias | 1 / 26 | 0.57 | 0.00 | 0-3 |
+| 118 Liverpool-Dinamarca | 2 / 19 | 0.57 | 0.00 | 0-4 |
+| 048 Independencia - Azueta | 2 / 10 | 0.45 | 0.01 | 0-5 |
+| 259 Tómas Alva Edison-Ponciano A | 2 / 26 | 0.37 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **7 bicis** de 086 (13/16) a 010 (0/25)
-2. Llevar **15 bicis** de 107-108 (31/55) a 041 (2/24)
-3. Llevar **9 bicis** de 450 (15/28) a 112 (0/21)
+1. Llevar **13 bicis** de 107-108 (33/55) a 010 (0/25)
+2. Llevar **6 bicis** de 086 (12/17) a 115 (1/20)
+3. Llevar **6 bicis** de 555 (17/33) a 026 (1/11)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3243 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3244 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
