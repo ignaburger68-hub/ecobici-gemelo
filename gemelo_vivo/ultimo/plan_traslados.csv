@@ -1,11 +1,11 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,5,12,14,0,22,,5.0,15.862330102591041
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,5,12,14,0,22,,5.0,15.862330102591041
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,5,12,14,0,22,,5.0,15.862330102591041
-Regla umbral 75/25,2,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,3,10,13,1,26,,25.32309949711853,34.3763980990215
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,256,Gómez Farías-Sadi Carnot,5,12,14,0,22,,5.0,15.862330102591041
-Regla umbral 70/30,2,113,General Prim-Versalles,263,Sadi Carnot - Gómez Farias,3,10,13,1,26,,25.32309949711853,34.3763980990215
-Regla umbral 70/30,3,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,3,12,17,1,24,,41.63056925444933,51.789804282630804
-Gemelo (voraz),1,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,8,12,14,3,33,3.408000111579895,5.0,15.378786746971485
-Gemelo (voraz),2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,5,10,13,0,22,1.8330000191926956,26.151736864052413,35.6125062585799
-Gemelo (voraz),3,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,13,33,55,1,24,1.806999921798706,48.058459865580794,57.77009747621176
+Regla umbral 85/15,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,5,12,14,0,26,,5.0,15.827921886786559
+Regla umbral 80/20,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,5,12,14,0,26,,5.0,15.827921886786559
+Regla umbral 80/20,2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,4,11,13,0,22,,24.881220488689532,34.341989883217025
+Regla umbral 75/25,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,5,12,14,0,26,,5.0,15.827921886786559
+Regla umbral 75/25,2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,4,11,13,0,22,,24.881220488689532,34.341989883217025
+Regla umbral 70/30,1,260,Av. Juárez-Balderas,263,Sadi Carnot - Gómez Farias,5,12,14,0,26,,5.0,15.827921886786559
+Regla umbral 70/30,2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,4,11,13,0,22,,24.881220488689532,34.341989883217025
+Gemelo (voraz),1,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,8,12,14,2,33,3.9049999713897705,5.0,15.378786746971485
+Gemelo (voraz),2,113,General Prim-Versalles,256,Gómez Farías-Sadi Carnot,6,11,13,0,22,1.8959999829530716,26.151736864052413,35.6125062585799
+Gemelo (voraz),3,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,4,10,17,0,26,1.0130000039935112,43.358196312189555,50.61236746761738
