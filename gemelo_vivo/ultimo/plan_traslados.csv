@@ -1,7 +1,5 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,3,10,13,0,25,,5.0,11.813851355574819
-Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,3,10,13,0,25,,5.0,11.813851355574819
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,263,Sadi Carnot - Gómez Farias,3,12,17,1,26,,19.118969055991528,26.373140211419354
-Gemelo (voraz),1,107-108,Tolsa-Balderas,010,Reforma - Ramírez,18,33,55,0,25,3.312999963760376,5.0,14.67985937371558
-Gemelo (voraz),2,086,Sullivan-Insurgentes,026,Reforma - Versalles,7,12,17,1,11,2.9799998849630356,21.98497707413229,29.301146117176977
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,10,17,28,1,20,2.266999950632453,37.939829235124236,49.2594899881135
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,3,12,17,0,25,,5.0,12.305117700416709
+Gemelo (voraz),1,086,Sullivan-Insurgentes,026,Reforma - Versalles,7,12,17,1,11,3.1099999248981476,5.0,12.31616904304469
+Gemelo (voraz),2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,33,55,0,25,2.805000066757202,21.585414754978522,31.265274128694102
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,17,27,1,19,1.599000049638562,39.508359837774,51.70874588823508
