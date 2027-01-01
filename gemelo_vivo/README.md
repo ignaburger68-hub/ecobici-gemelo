@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/01/2027 13:17 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/01/2027 13:31 (hora de Ciudad de México).
 
-## Último pronóstico: 01/01 13:17 a 14:17
+## Último pronóstico: 01/01 13:31 a 14:31
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 01/01/2027 13:17 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**21.9 °C** · sin lluvia · viento 1 km/h · día hábil
+**23.1 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-3 |
-| 259 Tómas Alva Edison-Ponciano A | 0 / 26 | 0.98 | 0.00 | 0-2 |
-| 115 Roma-Dinamarca | 1 / 21 | 0.77 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 1 / 11 | 0.69 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 16 / 17 | 0.00 | 0.61 | 12-17 |
-| 041 Reforma - Av. de la Repúblic | 2 / 23 | 0.57 | 0.00 | 0-4 |
-| 112 Av. Morelos-Abraham González | 1 / 21 | 0.56 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 2 / 19 | 0.46 | 0.00 | 0-4 |
-| 085 Rosas Moreno - Sullivan | 2 / 11 | 0.46 | 0.00 | 0-4 |
-| 113 General Prim-Versalles | 11 / 13 | 0.00 | 0.32 | 8-13 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-2 |
+| 041 Reforma - Av. de la Repúblic | 1 / 24 | 0.83 | 0.00 | 0-3 |
+| 115 Roma-Dinamarca | 1 / 21 | 0.80 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 1 / 11 | 0.72 | 0.00 | 0-3 |
+| 259 Tómas Alva Edison-Ponciano A | 1 / 26 | 0.69 | 0.00 | 0-3 |
+| 112 Av. Morelos-Abraham González | 1 / 21 | 0.61 | 0.00 | 0-4 |
+| 086 Sullivan-Insurgentes | 15 / 17 | 0.00 | 0.40 | 10-17 |
+| 029 Reforma - Bucareli | 3 / 31 | 0.36 | 0.00 | 0-6 |
+| 113 General Prim-Versalles | 11 / 13 | 0.00 | 0.31 | 7-13 |
+| 118 Liverpool-Dinamarca | 3 / 19 | 0.30 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 086 (16/17) a 010 (0/25)
-2. Llevar **5 bicis** de 113 (11/13) a 259 (0/26)
-3. Llevar **11 bicis** de 003 (21/29) a 115 (1/21)
+1. Llevar **8 bicis** de 086 (15/17) a 010 (0/25)
+2. Llevar **6 bicis** de 113 (11/13) a 041 (1/24)
+3. Llevar **11 bicis** de 450 (18/28) a 115 (1/21)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3239 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3240 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |

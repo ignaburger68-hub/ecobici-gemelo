@@ -1,13 +1,11 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 80/20,2,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,0,26,,19.118969055991528,28.284538904484506
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 75/25,2,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,0,26,,19.118969055991528,28.284538904484506
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 70/30,2,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,0,26,,19.118969055991528,28.284538904484506
-Regla umbral 70/30,3,003,Reforma - Insurgentes,115,Roma-Dinamarca,6,21,29,1,21,,37.31423118859024,43.469663789989205
-Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,16,17,0,25,2.7179999351501465,5.0,12.305117700416709
-Gemelo (voraz),2,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,5,11,13,0,26,1.5209999531507492,19.118969055991528,28.284538904484506
-Gemelo (voraz),3,003,Reforma - Insurgentes,115,Roma-Dinamarca,11,21,29,1,21,1.3009999990463257,37.31423118859024,43.469663789989205
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,25,,5.0,12.305117700416709
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,25,,5.0,12.305117700416709
+Regla umbral 80/20,2,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,1,26,,19.118969055991528,28.284538904484506
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,25,,5.0,12.305117700416709
+Regla umbral 75/25,2,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,1,26,,19.118969055991528,28.284538904484506
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,25,,5.0,12.305117700416709
+Regla umbral 70/30,2,113,General Prim-Versalles,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,1,26,,19.118969055991528,28.284538904484506
+Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,15,17,0,25,2.9419999718666077,5.0,12.305117700416709
+Gemelo (voraz),2,113,General Prim-Versalles,041,Reforma - Av. de la República,6,11,13,1,24,2.012000024318695,19.118969055991528,27.79762904299653
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,115,Roma-Dinamarca,11,18,28,1,21,1.5710000524995849,34.777482459763206,46.09714321275247
