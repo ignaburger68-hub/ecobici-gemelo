@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 31/12/2026 18:42 (hora de Ciudad de México).
+Página actualizada automáticamente el 31/12/2026 18:57 (hora de Ciudad de México).
 
-## Último pronóstico: 31/12 18:42 a 19:42
+## Último pronóstico: 31/12 18:57 a 19:57
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-4 |
-| 020 Reforma- Río Támesis | 0 / 20 | 0.99 | 0.00 | 0-5 |
-| 026 Reforma - Versalles | 0 / 12 | 0.98 | 0.00 | 0-5 |
-| 010 Reforma - Ramírez | 0 / 25 | 0.98 | 0.00 | 0-4 |
-| 029 Reforma - Bucareli | 0 / 32 | 0.92 | 0.00 | 0-8 |
-| 008 Reforma - General Prim | 11 / 12 | 0.00 | 0.61 | 7-12 |
-| 086 Sullivan-Insurgentes | 15 / 17 | 0.00 | 0.61 | 12-17 |
-| 112 Av. Morelos-Abraham González | 1 / 22 | 0.59 | 0.00 | 0-5 |
-| 048 Independencia - Azueta | 6 / 10 | 0.02 | 0.26 | 3-10 |
-| 116 Londres-Roma | 3 / 22 | 0.23 | 0.00 | 1-8 |
+| 112 Av. Morelos-Abraham González | 0 / 22 | 0.99 | 0.00 | 0-3 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-3 |
+| 020 Reforma- Río Támesis | 0 / 20 | 0.98 | 0.00 | 0-4 |
+| 026 Reforma - Versalles | 0 / 12 | 0.98 | 0.00 | 0-4 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.97 | 0.00 | 0-4 |
+| 029 Reforma - Bucareli | 1 / 32 | 0.66 | 0.00 | 0-7 |
+| 256 Gómez Farías-Sadi Carnot | 1 / 23 | 0.63 | 0.00 | 0-5 |
+| 041 Reforma - Av. de la Repúblic | 1 / 26 | 0.56 | 0.00 | 0-7 |
+| 270 De la República-Ponciano Arr | 2 / 31 | 0.53 | 0.00 | 0-6 |
+| 116 Londres-Roma | 2 / 22 | 0.52 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 086 (15/17) a 020 (0/20)
-2. Llevar **6 bicis** de 008 (11/12) a 010 (0/25)
-3. Llevar **9 bicis** de 003 (20/30) a 118 (0/19)
+1. Llevar **11 bicis** de 003 (23/29) a 020 (0/20)
+2. Llevar **6 bicis** de 086 (12/17) a 010 (0/25)
+3. Llevar **10 bicis** de 107-108 (36/54) a 112 (0/22)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3190 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3191 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
