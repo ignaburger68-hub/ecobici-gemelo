@@ -1,17 +1,17 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
 Regla umbral 90/10,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,13,0,21,,5.0,12.037235495643506
-Regla umbral 90/10,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,21.135564875142418,30.0003138323448
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,24,,21.135564875142418,31.2947999033239
 Regla umbral 85/15,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,13,0,21,,5.0,12.037235495643506
-Regla umbral 85/15,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,21.135564875142418,30.0003138323448
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,24,,21.135564875142418,31.2947999033239
 Regla umbral 80/20,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,13,0,21,,5.0,12.037235495643506
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,21.135564875142418,30.0003138323448
-Regla umbral 80/20,3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,7,17,20,0,24,,39.92938177198525,50.95728538064036
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,24,,21.135564875142418,31.2947999033239
+Regla umbral 80/20,3,020,Reforma- Río Támesis,260,Av. Juárez-Balderas,7,17,20,0,14,,42.322703511979,54.59452232709454
 Regla umbral 75/25,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,13,0,21,,5.0,12.037235495643506
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,21.135564875142418,30.0003138323448
-Regla umbral 75/25,3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,7,17,20,0,24,,39.92938177198525,50.95728538064036
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,24,,21.135564875142418,31.2947999033239
+Regla umbral 75/25,3,020,Reforma- Río Támesis,260,Av. Juárez-Balderas,7,17,20,0,14,,42.322703511979,54.59452232709454
 Regla umbral 70/30,1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,6,13,13,0,21,,5.0,12.037235495643506
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,21.135564875142418,30.0003138323448
-Regla umbral 70/30,3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,7,17,20,0,24,,39.92938177198525,50.95728538064036
-Gemelo (voraz),1,113,General Prim-Versalles,260,Av. Juárez-Balderas,7,13,13,0,14,2.7029999494552612,5.0,14.609734006021608
-Gemelo (voraz),2,086,Sullivan-Insurgentes,112,Av. Morelos-Abraham González,8,17,17,0,21,2.5740000009536743,26.070608334164817,35.16893771366373
-Gemelo (voraz),3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,8,17,20,0,24,1.244000032544136,44.95323272270102,55.981136331356126
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,24,,21.135564875142418,31.2947999033239
+Regla umbral 70/30,3,020,Reforma- Río Támesis,260,Av. Juárez-Balderas,7,17,20,0,14,,42.322703511979,54.59452232709454
+Gemelo (voraz),1,113,General Prim-Versalles,112,Av. Morelos-Abraham González,7,13,13,0,21,2.784000039100647,5.0,12.037235495643506
+Gemelo (voraz),2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,10,17,17,0,24,2.61899995803833,21.135564875142418,31.2947999033239
+Gemelo (voraz),3,012,Río Lerma - Villalongín,260,Av. Juárez-Balderas,6,11,13,0,14,1.5629999935626984,42.76372566840598,55.550733617384694
