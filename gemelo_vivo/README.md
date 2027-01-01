@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/01/2027 06:06 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/01/2027 06:21 (hora de Ciudad de México).
 
-## Último pronóstico: 01/01 06:06 a 07:06
+## Último pronóstico: 01/01 06:21 a 07:21
 
 ![Mapa](ultimo/mapa.png)
 
@@ -23,16 +23,16 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 1.00 | 0.00 | 0-2 |
 | 259 Tómas Alva Edison-Ponciano A | 0 / 26 | 1.00 | 0.00 | 0-1 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 1.00 | 0.00 | 0-2 |
 | 113 General Prim-Versalles | 13 / 13 | 0.00 | 1.00 | 11-13 |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.98 | 0.00 | 0-4 |
-| 041 Reforma - Av. de la Repúblic | 0 / 25 | 0.98 | 0.00 | 0-4 |
-| 010 Reforma - Ramírez | 0 / 25 | 0.97 | 0.00 | 1-8 |
-| 270 De la República-Ponciano Arr | 1 / 30 | 0.47 | 0.00 | 0-4 |
-| 112 Av. Morelos-Abraham González | 1 / 21 | 0.44 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 16 / 17 | 0.00 | 0.43 | 10-16 |
-| 263 Sadi Carnot - Gómez Farias | 2 / 26 | 0.26 | 0.00 | 0-3 |
+| 041 Reforma - Av. de la Repúblic | 0 / 25 | 0.99 | 0.00 | 0-3 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.99 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.98 | 0.00 | 0-6 |
+| 270 De la República-Ponciano Arr | 1 / 30 | 0.61 | 0.00 | 0-3 |
+| 112 Av. Morelos-Abraham González | 1 / 21 | 0.48 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 16 / 17 | 0.00 | 0.38 | 10-16 |
+| 263 Sadi Carnot - Gómez Farias | 2 / 26 | 0.33 | 0.00 | 0-3 |
 
 ### Plan recomendado del camión
 
