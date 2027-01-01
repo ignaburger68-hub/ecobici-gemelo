@@ -1,15 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,5.0,13.864748957202384
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,5.0,13.864748957202384
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,5.0,13.864748957202384
-Regla umbral 80/20,2,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,4,11,13,0,19,,23.778867885279492,32.29163628195833
-Regla umbral 80/20,3,008,Reforma - General Prim,041,Reforma - Av. de la República,4,10,12,1,26,,39.65376636729325,49.558188616442564
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,5.0,13.864748957202384
-Regla umbral 75/25,2,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,4,11,13,0,19,,23.778867885279492,32.29163628195833
-Regla umbral 75/25,3,008,Reforma - General Prim,041,Reforma - Av. de la República,4,10,12,1,26,,39.65376636729325,49.558188616442564
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,17,17,0,26,,5.0,13.864748957202384
-Regla umbral 70/30,2,012,Río Lerma - Villalongín,118,Liverpool-Dinamarca,4,11,13,0,19,,23.778867885279492,32.29163628195833
-Regla umbral 70/30,3,008,Reforma - General Prim,041,Reforma - Av. de la República,4,10,12,1,26,,39.65376636729325,49.558188616442564
-Gemelo (voraz),1,086,Sullivan-Insurgentes,118,Liverpool-Dinamarca,10,17,17,0,19,3.3289999961853027,5.0,13.11530992078939
-Gemelo (voraz),2,008,Reforma - General Prim,041,Reforma - Av. de la República,6,10,12,1,26,0.7110000401735306,20.477440006124308,30.381862255273617
-Gemelo (voraz),3,260,Av. Juárez-Balderas,259,Tómas Alva Edison-Ponciano Arriaga,3,10,14,0,26,0.5760000050067902,36.7635750479656,45.7430214072107
+Regla umbral 90/10,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,25,,5.0,12.305117700416709
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,25,,5.0,12.305117700416709
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,25,,5.0,12.305117700416709
+Regla umbral 80/20,2,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,0,26,,20.94111171569248,30.855230643769588
+Regla umbral 80/20,3,008,Reforma - General Prim,118,Liverpool-Dinamarca,4,10,12,0,19,,39.96747892264478,47.3296090079797
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,25,,5.0,12.305117700416709
+Regla umbral 75/25,2,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,0,26,,20.94111171569248,30.855230643769588
+Regla umbral 75/25,3,008,Reforma - General Prim,118,Liverpool-Dinamarca,4,10,12,0,19,,39.96747892264478,47.3296090079797
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,17,17,0,25,,5.0,12.305117700416709
+Regla umbral 70/30,2,012,Río Lerma - Villalongín,259,Tómas Alva Edison-Ponciano Arriaga,4,11,13,0,26,,20.94111171569248,30.855230643769588
+Regla umbral 70/30,3,008,Reforma - General Prim,118,Liverpool-Dinamarca,4,10,12,0,19,,39.96747892264478,47.3296090079797
+Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,10,17,17,0,25,3.0779999494552612,5.0,12.305117700416709
+Gemelo (voraz),2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,4,10,14,0,19,0.8840000033378601,21.461079156460354,33.798371668889985
+Gemelo (voraz),3,008,Reforma - General Prim,256,Gómez Farías-Sadi Carnot,6,10,12,0,22,0.7890000194311142,41.1605017542249,49.55770245948288
