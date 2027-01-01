@@ -1,6 +1,6 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/01/2027 03:44 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/01/2027 03:59 (hora de Ciudad de México).
 
 ## Último pronóstico: 31/12 23:00 a 00:00
 
