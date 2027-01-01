@@ -1,10 +1,8 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 80/20,1,008,Reforma - General Prim,118,Liverpool-Dinamarca,4,10,12,0,19,,5.0,12.362130085334918
-Regla umbral 80/20,2,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,5,13,16,0,23,,20.477440006124308,28.22313005973397
-Regla umbral 75/25,1,008,Reforma - General Prim,118,Liverpool-Dinamarca,4,10,12,0,19,,5.0,12.362130085334918
-Regla umbral 75/25,2,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,5,13,16,0,23,,20.477440006124308,28.22313005973397
-Regla umbral 70/30,1,008,Reforma - General Prim,118,Liverpool-Dinamarca,4,10,12,0,19,,5.0,12.362130085334918
-Regla umbral 70/30,2,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,5,13,16,0,23,,20.477440006124308,28.22313005973397
-Gemelo (voraz),1,086,Sullivan-Insurgentes,256,Gómez Farías-Sadi Carnot,8,13,16,0,23,1.8079999685287476,5.0,12.74569005360966
-Gemelo (voraz),2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,5,9,14,0,19,1.0429999977350235,23.608020156200702,35.94531266863033
-Gemelo (voraz),3,008,Reforma - General Prim,041,Reforma - Av. de la República,5,10,12,1,26,0.9369999468326569,43.30744275396525,53.21186500311456
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,5,14,17,0,26,,5.0,15.15923502818148
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,5,14,17,0,26,,5.0,15.15923502818148
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,5,14,17,0,26,,5.0,15.15923502818148
+Regla umbral 70/30,2,008,Reforma - General Prim,118,Liverpool-Dinamarca,3,9,12,0,19,,25.06365727733079,32.42578736266571
+Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,14,17,0,26,1.915999948978424,5.0,15.15923502818148
+Gemelo (voraz),2,260,Av. Juárez-Balderas,118,Liverpool-Dinamarca,4,8,14,0,19,1.0699999555945396,21.540947820873466,33.8782403333031
+Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,031,Hamburgo - Insurgentes,9,22,33,1,35,0.8719999919412658,46.494850229785804,59.123491926126434
