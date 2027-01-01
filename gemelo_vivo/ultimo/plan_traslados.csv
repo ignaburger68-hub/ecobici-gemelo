@@ -1,9 +1,5 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,26,,5.0,15.15923502818148
-Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,10,17,17,0,26,6.941999912261963,5.0,15.15923502818148
-Gemelo (voraz),2,107-108,Tolsa-Balderas,118,Liverpool-Dinamarca,14,34,54,1,19,3.7760000228881836,24.870872638812443,34.54740046734068
-Gemelo (voraz),3,003,Reforma - Insurgentes,020,Reforma- Río Támesis,10,20,30,1,20,3.049999963492155,42.13674388870167,48.17061484242113
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,020,Reforma- Río Támesis,4,12,16,0,20,,5.0,11.074455666481796
+Gemelo (voraz),1,107-108,Tolsa-Balderas,020,Reforma- Río Támesis,14,34,54,0,20,4.334000110626221,5.0,16.1997325357571
+Gemelo (voraz),2,003,Reforma - Insurgentes,118,Liverpool-Dinamarca,10,19,30,1,19,3.1020000725984573,22.233603489476558,29.82294691083755
+Gemelo (voraz),3,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,9,34,54,1,26,2.798000041395426,39.49947473936579,49.21111234999675
