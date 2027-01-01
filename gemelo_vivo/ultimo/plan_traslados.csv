@@ -1,10 +1,11 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,6,17,22,0,25,,5.0,12.699514271567278
-Regla umbral 75/25,2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,3,10,13,0,30,,19.513365627142097,28.22336038063482
-Regla umbral 75/25,3,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,4,13,17,0,26,,37.07121861918333,45.93596757638571
-Regla umbral 70/30,1,114,Lucerna-Abraham González,010,Reforma - Ramírez,6,17,22,0,25,,5.0,12.699514271567278
-Regla umbral 70/30,2,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,3,10,13,0,30,,19.513365627142097,28.22336038063482
-Regla umbral 70/30,3,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,4,13,17,0,26,,37.07121861918333,45.93596757638571
-Gemelo (voraz),1,114,Lucerna-Abraham González,010,Reforma - Ramírez,11,17,22,0,25,1.8690000353381038,5.0,12.699514271567278
-Gemelo (voraz),2,086,Sullivan-Insurgentes,085,Rosas Moreno - Sullivan,6,13,17,0,11,1.5500000230967999,20.004631971983986,26.980702591673875
-Gemelo (voraz),3,003,Reforma - Insurgentes,270,De la República-Ponciano Arriaga,9,21,29,0,30,1.3960000276565552,34.52529534797832,43.44062973527805
+Regla umbral 80/20,1,113,General Prim-Versalles,010,Reforma - Ramírez,4,11,13,0,25,,5.0,11.813851355574819
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,270,De la República-Ponciano Arriaga,5,14,17,0,30,,19.118969055991528,27.96682729454004
+Regla umbral 75/25,1,113,General Prim-Versalles,010,Reforma - Ramírez,4,11,13,0,25,,5.0,11.813851355574819
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,270,De la República-Ponciano Arriaga,5,14,17,0,30,,19.118969055991528,27.96682729454004
+Regla umbral 70/30,1,113,General Prim-Versalles,010,Reforma - Ramírez,4,11,13,0,25,,5.0,11.813851355574819
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,270,De la República-Ponciano Arriaga,5,14,17,0,30,,19.118969055991528,27.96682729454004
+Regla umbral 70/30,3,114,Lucerna-Abraham González,259,Tómas Alva Edison-Ponciano Arriaga,5,16,22,0,26,,37.464455184772056,47.45921011262588
+Gemelo (voraz),1,113,General Prim-Versalles,270,De la República-Ponciano Arriaga,6,11,13,0,30,1.772000014781952,5.0,13.709994753492722
+Gemelo (voraz),2,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,14,17,0,25,1.6409999430179596,22.557852992041234,29.862970692457942
+Gemelo (voraz),3,114,Lucerna-Abraham González,260,Av. Juárez-Balderas,6,16,22,0,14,1.1790000246837735,37.562484964025224,47.4079200757094
