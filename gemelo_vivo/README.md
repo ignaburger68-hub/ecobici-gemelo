@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/01/2027 05:52 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/01/2027 06:06 (hora de Ciudad de México).
 
-## Último pronóstico: 31/12 23:00 a 00:00
+## Último pronóstico: 01/01 06:06 a 07:06
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 01/01/2027 05:52 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**12.8 °C** · sin lluvia · viento 3 km/h · día hábil
+**8.1 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -23,22 +23,22 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 086 Sullivan-Insurgentes | 17 / 17 | 0.00 | 1.00 | 15-17 |
-| 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-1 |
-| 012 Río Lerma - Villalongín | 13 / 13 | 0.00 | 0.99 | 12-13 |
-| 041 Reforma - Av. de la Repúblic | 0 / 25 | 0.99 | 0.00 | 0-2 |
-| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 0.99 | 0.00 | 0-2 |
-| 118 Liverpool-Dinamarca | 0 / 19 | 0.98 | 0.00 | 0-2 |
-| 259 Tómas Alva Edison-Ponciano A | 0 / 26 | 0.98 | 0.00 | 0-2 |
-| 026 Reforma - Versalles | 1 / 12 | 0.48 | 0.00 | 0-2 |
-| 112 Av. Morelos-Abraham González | 1 / 21 | 0.36 | 0.00 | 0-3 |
-| 270 De la República-Ponciano Arr | 3 / 30 | 0.15 | 0.00 | 1-5 |
+| 256 Gómez Farías-Sadi Carnot | 0 / 22 | 1.00 | 0.00 | 0-2 |
+| 259 Tómas Alva Edison-Ponciano A | 0 / 26 | 1.00 | 0.00 | 0-1 |
+| 113 General Prim-Versalles | 13 / 13 | 0.00 | 1.00 | 11-13 |
+| 118 Liverpool-Dinamarca | 0 / 19 | 0.98 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 0 / 25 | 0.98 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.97 | 0.00 | 1-8 |
+| 270 De la República-Ponciano Arr | 1 / 30 | 0.47 | 0.00 | 0-4 |
+| 112 Av. Morelos-Abraham González | 1 / 21 | 0.44 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 16 / 17 | 0.00 | 0.43 | 10-16 |
+| 263 Sadi Carnot - Gómez Farias | 2 / 26 | 0.26 | 0.00 | 0-3 |
 
 ### Plan recomendado del camión
 
-1. Llevar **10 bicis** de 086 (17/17) a 041 (0/25)
-2. Llevar **5 bicis** de 012 (13/13) a 118 (0/19)
-3. Llevar **5 bicis** de 008 (10/12) a 256 (0/22)
+1. Llevar **9 bicis** de 113 (13/13) a 256 (0/22)
+2. Llevar **6 bicis** de 086 (16/17) a 259 (0/26)
+3. Llevar **5 bicis** de 008 (8/10) a 041 (0/25)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
