@@ -1,9 +1,9 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,24,,5.0,12.305117700416709
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,24,,5.0,12.305117700416709
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,24,,5.0,12.305117700416709
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,24,,5.0,12.305117700416709
-Regla umbral 70/30,2,008,Reforma - General Prim,270,De la República-Ponciano Arriaga,3,9,12,0,31,,19.37325311996836,28.32417090015624
-Gemelo (voraz),1,086,Sullivan-Insurgentes,270,De la República-Ponciano Arriaga,9,15,17,0,31,2.4609999656677246,5.0,13.84785823854851
-Gemelo (voraz),2,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,9,14,0,24,1.641999989748001,22.267484062678097,31.423445518721742
-Gemelo (voraz),3,555,Ribera de San Cosme - Insurgentes Centro,118,Liverpool-Dinamarca,7,21,33,0,19,0.9599999914644286,40.38627894068733,53.00288883717003
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,25,,5.0,12.305117700416709
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,25,,5.0,12.305117700416709
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,25,,5.0,12.305117700416709
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,6,15,17,0,25,,5.0,12.305117700416709
+Regla umbral 70/30,2,008,Reforma - General Prim,041,Reforma - Av. de la República,3,9,12,0,26,,19.37325311996836,29.277675369117674
+Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,15,17,0,26,2.380999982357025,5.0,15.15923502818148
+Gemelo (voraz),2,003,Reforma - Insurgentes,010,Reforma - Ramírez,8,16,30,0,25,1.7730000019073486,25.153310890620716,32.282073081453085
+Gemelo (voraz),3,008,Reforma - General Prim,020,Reforma- Río Támesis,5,9,12,0,20,1.0089999279007316,39.35020850100474,45.52099742079744
