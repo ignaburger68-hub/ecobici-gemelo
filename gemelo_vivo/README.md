@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/01/2027 12:48 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/01/2027 13:02 (hora de Ciudad de México).
 
-## Último pronóstico: 01/01 12:48 a 13:48
+## Último pronóstico: 01/01 13:02 a 14:02
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 01/01/2027 12:48 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**22.2 °C** · sin lluvia · viento 1 km/h · día hábil
+**21.9 °C** · sin lluvia · viento 1 km/h · día hábil
 
 El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,00 = sin efecto).
 
@@ -25,24 +25,24 @@ El clima multiplica los **retiros por 0.91** y las **devoluciones por 0.92** (1,
 | --- | --- | --- | --- | --- |
 | 259 Tómas Alva Edison-Ponciano A | 0 / 26 | 0.99 | 0.00 | 0-2 |
 | 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-3 |
-| 270 De la República-Ponciano Arr | 0 / 30 | 0.99 | 0.00 | 0-3 |
-| 085 Rosas Moreno - Sullivan | 0 / 11 | 0.98 | 0.00 | 0-3 |
-| 260 Av. Juárez-Balderas | 0 / 14 | 0.98 | 0.00 | 0-3 |
-| 026 Reforma - Versalles | 1 / 11 | 0.61 | 0.00 | 0-3 |
-| 086 Sullivan-Insurgentes | 16 / 17 | 0.00 | 0.59 | 13-17 |
-| 041 Reforma - Av. de la Repúblic | 2 / 24 | 0.53 | 0.00 | 0-4 |
-| 115 Roma-Dinamarca | 2 / 21 | 0.51 | 0.00 | 0-4 |
-| 118 Liverpool-Dinamarca | 2 / 19 | 0.40 | 0.00 | 0-4 |
+| 085 Rosas Moreno - Sullivan | 0 / 11 | 0.99 | 0.00 | 0-3 |
+| 086 Sullivan-Insurgentes | 17 / 17 | 0.00 | 0.97 | 13-17 |
+| 115 Roma-Dinamarca | 1 / 21 | 0.78 | 0.00 | 0-3 |
+| 026 Reforma - Versalles | 1 / 11 | 0.63 | 0.00 | 0-3 |
+| 112 Av. Morelos-Abraham González | 1 / 21 | 0.59 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 2 / 24 | 0.58 | 0.00 | 0-4 |
+| 270 De la República-Ponciano Arr | 2 / 30 | 0.53 | 0.00 | 0-5 |
+| 118 Liverpool-Dinamarca | 2 / 19 | 0.41 | 0.00 | 0-5 |
 
 ### Plan recomendado del camión
 
-1. Llevar **8 bicis** de 086 (16/17) a 270 (0/30)
-2. Llevar **6 bicis** de 113 (11/13) a 010 (0/25)
-3. Llevar **6 bicis** de 003 (22/29) a 260 (0/14)
+1. Llevar **9 bicis** de 086 (17/17) a 010 (0/25)
+2. Llevar **6 bicis** de 113 (11/13) a 085 (0/11)
+3. Llevar **8 bicis** de 003 (21/29) a 259 (0/26)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3237 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3238 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
