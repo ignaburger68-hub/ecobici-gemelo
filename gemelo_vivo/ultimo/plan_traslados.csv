@@ -1,5 +1,8 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,3,12,17,0,25,,5.0,12.305117700416709
-Gemelo (voraz),1,086,Sullivan-Insurgentes,026,Reforma - Versalles,7,12,17,1,11,3.1099999248981476,5.0,12.31616904304469
-Gemelo (voraz),2,107-108,Tolsa-Balderas,010,Reforma - Ramírez,12,33,55,0,25,2.805000066757202,21.585414754978522,31.265274128694102
-Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,118,Liverpool-Dinamarca,9,17,27,1,19,1.599000049638562,39.508359837774,51.70874588823508
+Regla umbral 85/15,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,15,17,0,24,,5.0,15.15923502818148
+Regla umbral 80/20,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,15,17,0,24,,5.0,15.15923502818148
+Regla umbral 75/25,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,15,17,0,24,,5.0,15.15923502818148
+Regla umbral 70/30,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,6,15,17,0,24,,5.0,15.15923502818148
+Gemelo (voraz),1,086,Sullivan-Insurgentes,026,Reforma - Versalles,8,15,17,1,11,3.6410000324249268,5.0,12.31616904304469
+Gemelo (voraz),2,107-108,Tolsa-Balderas,041,Reforma - Av. de la República,11,33,55,0,24,2.447999954223633,21.585414754978522,31.29705236560949
+Gemelo (voraz),3,107-108,Tolsa-Balderas,010,Reforma - Ramírez,10,33,55,1,25,1.534999966621399,41.008689976240454,50.688549349956034
