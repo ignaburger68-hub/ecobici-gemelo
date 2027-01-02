@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 02/01/2027 06:22 (hora de Ciudad de México).
+Página actualizada automáticamente el 02/01/2027 06:36 (hora de Ciudad de México).
 
-## Último pronóstico: 02/01 06:22 a 07:22
+## Último pronóstico: 02/01 06:36 a 07:36
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 02/01/2027 06:22 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**7.2 °C** · sin lluvia · viento 1 km/h · día fin de semana
+**7.0 °C** · sin lluvia · viento 1 km/h · día fin de semana
 
 El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,00 = sin efecto).
 
@@ -25,18 +25,19 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 | --- | --- | --- | --- | --- |
 | 085 Rosas Moreno - Sullivan | 11 / 11 | 0.00 | 1.00 | 9-11 |
 | 012 Río Lerma - Villalongín | 10 / 10 | 0.00 | 0.99 | 9-10 |
-| 107-108 Tolsa-Balderas | 0 / 23 | 0.98 | 0.00 | 0-3 |
-| 010 Reforma - Ramírez | 0 / 25 | 0.98 | 0.00 | 0-4 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.97 | 0.00 | 0-4 |
+| 107-108 Tolsa-Balderas | 0 / 23 | 0.97 | 0.00 | 0-3 |
 | 041 Reforma - Av. de la Repúblic | 1 / 24 | 0.42 | 0.00 | 0-4 |
 | 112 Av. Morelos-Abraham González | 1 / 21 | 0.33 | 0.00 | 0-3 |
-| 113 General Prim-Versalles | 11 / 13 | 0.00 | 0.17 | 10-13 |
-| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.07 | 7-9 |
-| 119 Turín-Abraham González | 3 / 26 | 0.03 | 0.00 | 2-4 |
-| 020 Reforma- Río Támesis | 15 / 18 | 0.00 | 0.02 | 13-16 |
+| 113 General Prim-Versalles | 11 / 13 | 0.00 | 0.20 | 10-13 |
+| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.12 | 7-10 |
+| 555 Ribera de San Cosme - Insurg | 4 / 33 | 0.05 | 0.00 | 2-9 |
+| 119 Turín-Abraham González | 3 / 26 | 0.05 | 0.00 | 1-4 |
 
 ### Plan recomendado del camión
 
-1. Llevar **5 bicis** de 085 (11/11) a 010 (0/25)
+1. Llevar **6 bicis** de 085 (11/11) a 010 (0/25)
+2. Llevar **5 bicis** de 012 (10/10) a 041 (1/24)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
