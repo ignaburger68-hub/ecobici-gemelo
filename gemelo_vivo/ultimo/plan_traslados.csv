@@ -1,19 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,7,14,14,1,33,,5.0,15.378786746971485
-Regla umbral 90/10,2,450,Ramos Arizpe- Av México Tenochtitlan,259,Tómas Alva Edison-Ponciano Arriaga,12,27,27,1,26,,22.78424386108606,29.185890290611237
-Regla umbral 90/10,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,2,25,,38.05063924781362,45.35575694823033
-Regla umbral 85/15,1,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,7,14,14,1,33,,5.0,15.378786746971485
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,259,Tómas Alva Edison-Ponciano Arriaga,12,27,27,1,26,,22.78424386108606,29.185890290611237
-Regla umbral 85/15,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,2,25,,38.05063924781362,45.35575694823033
-Regla umbral 80/20,1,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,7,14,14,1,33,,5.0,15.378786746971485
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,259,Tómas Alva Edison-Ponciano Arriaga,12,27,27,1,26,,22.78424386108606,29.185890290611237
-Regla umbral 80/20,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,2,25,,38.05063924781362,45.35575694823033
-Regla umbral 75/25,1,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,7,14,14,1,33,,5.0,15.378786746971485
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,259,Tómas Alva Edison-Ponciano Arriaga,12,27,27,1,26,,22.78424386108606,29.185890290611237
-Regla umbral 75/25,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,2,25,,38.05063924781362,45.35575694823033
-Regla umbral 70/30,1,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,7,14,14,1,33,,5.0,15.378786746971485
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,259,Tómas Alva Edison-Ponciano Arriaga,12,27,27,1,26,,22.78424386108606,29.185890290611237
-Regla umbral 70/30,3,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,2,25,,38.05063924781362,45.35575694823033
-Gemelo (voraz),1,260,Av. Juárez-Balderas,555,Ribera de San Cosme - Insurgentes Centro,8,14,14,1,33,2.697000026702881,5.0,15.378786746971485
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,9,27,27,2,25,2.487999975681305,22.78424386108606,31.02732957016596
-Gemelo (voraz),3,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,8,16,17,1,26,1.453000009059906,38.33244727058267,47.19719622778506
+Regla umbral 90/10,1,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,13,27,27,1,30,,5.0,11.26593566390827
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,7,16,17,1,26,,20.113793902456777,28.97854285965916
+Regla umbral 90/10,3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,12,13,1,25,,37.95798921890426,47.1139506749479
+Regla umbral 85/15,1,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,13,27,27,1,30,,5.0,11.26593566390827
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,7,16,17,1,26,,20.113793902456777,28.97854285965916
+Regla umbral 85/15,3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,12,13,1,25,,37.95798921890426,47.1139506749479
+Regla umbral 80/20,1,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,13,27,27,1,30,,5.0,11.26593566390827
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,7,16,17,1,26,,20.113793902456777,28.97854285965916
+Regla umbral 80/20,3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,12,13,1,25,,37.95798921890426,47.1139506749479
+Regla umbral 75/25,1,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,13,27,27,1,30,,5.0,11.26593566390827
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,7,16,17,1,26,,20.113793902456777,28.97854285965916
+Regla umbral 75/25,3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,12,13,1,25,,37.95798921890426,47.1139506749479
+Regla umbral 70/30,1,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,13,27,27,1,30,,5.0,11.26593566390827
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,259,Tómas Alva Edison-Ponciano Arriaga,7,16,17,1,26,,20.113793902456777,28.97854285965916
+Regla umbral 70/30,3,260,Av. Juárez-Balderas,010,Reforma - Ramírez,5,12,13,1,25,,37.95798921890426,47.1139506749479
+Gemelo (voraz),1,450,Ramos Arizpe- Av México Tenochtitlan,010,Reforma - Ramírez,10,27,27,1,25,3.0959999561309814,5.0,13.2430857090799
+Gemelo (voraz),2,086,Sullivan-Insurgentes,270,De la República-Ponciano Arriaga,9,16,17,1,30,1.9760000109672546,20.548203409496608,29.39606164804512
+Gemelo (voraz),3,260,Av. Juárez-Balderas,041,Reforma - Av. de la República,5,12,13,3,23,1.1500000059604645,37.81568747217471,44.197400264866694
