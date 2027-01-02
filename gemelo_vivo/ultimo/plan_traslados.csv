@@ -1,16 +1,18 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 85/15,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 85/15,2,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,23,26,1,30,,20.548203409496608,26.814139073404878
-Regla umbral 80/20,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 80/20,2,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,23,26,1,30,,20.548203409496608,26.814139073404878
-Regla umbral 80/20,3,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,4,10,12,2,25,,36.822179974689476,44.76297822521353
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 75/25,2,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,23,26,1,30,,20.548203409496608,26.814139073404878
-Regla umbral 75/25,3,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,4,10,12,2,25,,36.822179974689476,44.76297822521353
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,7,16,17,0,25,,5.0,12.305117700416709
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,23,26,1,30,,20.548203409496608,26.814139073404878
-Regla umbral 70/30,3,012,Río Lerma - Villalongín,263,Sadi Carnot - Gómez Farias,4,10,12,2,25,,36.822179974689476,44.76297822521353
-Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,8,16,17,0,25,2.9490000009536743,5.0,12.305117700416709
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,555,Ribera de San Cosme - Insurgentes Centro,11,23,26,3,32,1.9369999766349792,20.548203409496608,27.953660523611184
-Gemelo (voraz),3,012,Río Lerma - Villalongín,270,De la República-Ponciano Arriaga,5,10,12,1,30,0.6070000231266022,38.46844823995473,48.47648914123933
+Regla umbral 90/10,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,34,35,0,24,,5.0,14.606908206693227
+Regla umbral 90/10,2,085,Rosas Moreno - Sullivan,270,De la República-Ponciano Arriaga,4,10,11,1,30,,23.601855712999477,33.53116894890296
+Regla umbral 85/15,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,34,35,0,24,,5.0,14.606908206693227
+Regla umbral 85/15,2,085,Rosas Moreno - Sullivan,270,De la República-Ponciano Arriaga,4,10,11,1,30,,23.601855712999477,33.53116894890296
+Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,555,Ribera de San Cosme - Insurgentes Centro,10,24,27,2,33,,39.79710461281123,47.20256172692581
+Regla umbral 80/20,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,34,35,0,24,,5.0,14.606908206693227
+Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,270,De la República-Ponciano Arriaga,4,10,11,1,30,,23.601855712999477,33.53116894890296
+Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,555,Ribera de San Cosme - Insurgentes Centro,10,24,27,2,33,,39.79710461281123,47.20256172692581
+Regla umbral 75/25,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,34,35,0,24,,5.0,14.606908206693227
+Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,270,De la República-Ponciano Arriaga,4,10,11,1,30,,23.601855712999477,33.53116894890296
+Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,555,Ribera de San Cosme - Insurgentes Centro,10,24,27,2,33,,39.79710461281123,47.20256172692581
+Regla umbral 70/30,1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,34,35,0,24,,5.0,14.606908206693227
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,270,De la República-Ponciano Arriaga,4,10,11,1,30,,23.601855712999477,33.53116894890296
+Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,555,Ribera de San Cosme - Insurgentes Centro,10,24,27,2,33,,39.79710461281123,47.20256172692581
+Gemelo (voraz),1,031,Hamburgo - Insurgentes,010,Reforma - Ramírez,12,34,35,0,24,2.8679999113082886,5.0,14.606908206693227
+Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,24,27,1,30,1.5040000081062317,22.849993915773126,29.115929579681396
+Gemelo (voraz),3,086,Sullivan-Insurgentes,555,Ribera de San Cosme - Insurgentes Centro,7,13,17,2,33,1.0139999687671661,37.9637878182299,47.755380263039314
