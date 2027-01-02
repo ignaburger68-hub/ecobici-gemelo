@@ -1,15 +1,16 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,5.0,18.048053819774005
-Regla umbral 85/15,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,5.0,18.048053819774005
-Regla umbral 85/15,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,4,9,10,1,24,,30.259252583984303,41.72817834906638
-Regla umbral 85/15,3,450,Ramos Arizpe- Av México Tenochtitlan,112,Av. Morelos-Abraham González,9,23,27,1,21,,48.70803176583306,56.90393017033054
-Regla umbral 80/20,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,5.0,18.048053819774005
-Regla umbral 80/20,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,4,9,10,1,24,,30.259252583984303,41.72817834906638
-Regla umbral 80/20,3,450,Ramos Arizpe- Av México Tenochtitlan,112,Av. Morelos-Abraham González,9,23,27,1,21,,48.70803176583306,56.90393017033054
-Regla umbral 75/25,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,5.0,18.048053819774005
-Regla umbral 75/25,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,4,9,10,1,24,,30.259252583984303,41.72817834906638
-Regla umbral 75/25,3,450,Ramos Arizpe- Av México Tenochtitlan,112,Av. Morelos-Abraham González,9,23,27,1,21,,48.70803176583306,56.90393017033054
-Regla umbral 70/30,1,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,5.0,18.048053819774005
-Regla umbral 70/30,2,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,4,9,10,1,24,,30.259252583984303,41.72817834906638
-Regla umbral 70/30,3,450,Ramos Arizpe- Av México Tenochtitlan,112,Av. Morelos-Abraham González,9,23,27,1,21,,48.70803176583306,56.90393017033054
-Gemelo (voraz),1,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,6,11,11,1,24,1.054999977350235,5.0,16.6559479314179
+Regla umbral 90/10,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 90/10,2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,5,11,11,1,24,,30.259252583984306,41.915200515402205
+Regla umbral 85/15,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 85/15,2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,5,11,11,1,24,,30.259252583984306,41.915200515402205
+Regla umbral 80/20,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,5,11,11,1,24,,30.259252583984306,41.915200515402205
+Regla umbral 80/20,3,113,General Prim-Versalles,112,Av. Morelos-Abraham González,4,11,13,1,21,,50.5938605024072,57.63109599805071
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,5,11,11,1,24,,30.259252583984306,41.915200515402205
+Regla umbral 75/25,3,113,General Prim-Versalles,112,Av. Morelos-Abraham González,4,11,13,1,21,,50.5938605024072,57.63109599805071
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,5,11,11,1,24,,30.259252583984306,41.915200515402205
+Regla umbral 70/30,3,113,General Prim-Versalles,112,Av. Morelos-Abraham González,4,11,13,1,21,,50.5938605024072,57.63109599805071
+Gemelo (voraz),1,012,Río Lerma - Villalongín,041,Reforma - Av. de la República,7,10,10,1,24,1.5400000214576721,5.0,16.468925765082084
+Gemelo (voraz),2,085,Rosas Moreno - Sullivan,112,Av. Morelos-Abraham González,6,11,11,1,21,1.3730000257492065,28.124873696499982,39.00545725767654
