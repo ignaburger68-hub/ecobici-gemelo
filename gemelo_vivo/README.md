@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 01/01/2027 20:25 (hora de Ciudad de México).
+Página actualizada automáticamente el 01/01/2027 20:40 (hora de Ciudad de México).
 
-## Último pronóstico: 01/01 20:25 a 21:25
+## Último pronóstico: 01/01 20:39 a 21:39
 
 ![Mapa](ultimo/mapa.png)
 
@@ -10,7 +10,7 @@ Página actualizada automáticamente el 01/01/2027 20:25 (hora de Ciudad de Méx
 
 _La hora todavía no termina: el clima es el pronóstico meteorológico (Open-Meteo)._
 
-**18.0 °C** · sin lluvia · viento 7 km/h · día hábil
+**15.9 °C** · sin lluvia · viento 6 km/h · día hábil
 
 El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,00 = sin efecto).
 
@@ -23,26 +23,26 @@ El clima multiplica los **retiros por 0.81** y las **devoluciones por 0.84** (1,
 
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
-| 010 Reforma - Ramírez | 0 / 25 | 0.99 | 0.00 | 0-3 |
-| 450 Ramos Arizpe- Av México Teno | 27 / 27 | 0.00 | 0.99 | 24-27 |
-| 085 Rosas Moreno - Sullivan | 11 / 11 | 0.00 | 0.98 | 8-11 |
-| 086 Sullivan-Insurgentes | 14 / 16 | 0.00 | 0.71 | 12-16 |
-| 260 Av. Juárez-Balderas | 13 / 14 | 0.00 | 0.64 | 10-14 |
-| 020 Reforma- Río Támesis | 16 / 18 | 0.00 | 0.37 | 14-18 |
-| 012 Río Lerma - Villalongín | 10 / 12 | 0.00 | 0.36 | 8-12 |
-| 555 Ribera de San Cosme - Insurg | 5 / 33 | 0.31 | 0.00 | 0-8 |
-| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.28 | 5-10 |
-| 270 De la República-Ponciano Arr | 3 / 30 | 0.22 | 0.00 | 0-7 |
+| 450 Ramos Arizpe- Av México Teno | 27 / 27 | 0.00 | 0.99 | 25-27 |
+| 085 Rosas Moreno - Sullivan | 11 / 11 | 0.00 | 0.99 | 7-11 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.98 | 0.00 | 0-2 |
+| 260 Av. Juárez-Balderas | 13 / 14 | 0.00 | 0.71 | 10-14 |
+| 086 Sullivan-Insurgentes | 14 / 16 | 0.00 | 0.65 | 12-16 |
+| 048 Independencia - Azueta | 9 / 10 | 0.00 | 0.60 | 6-10 |
+| 020 Reforma- Río Támesis | 17 / 18 | 0.00 | 0.59 | 14-18 |
+| 259 Tómas Alva Edison-Ponciano A | 2 / 26 | 0.39 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 10 / 12 | 0.00 | 0.23 | 7-12 |
+| 270 De la República-Ponciano Arr | 4 / 30 | 0.19 | 0.00 | 0-7 |
 
 ### Plan recomendado del camión
 
-1. Llevar **18 bicis** de 450 (27/27) a 010 (0/25)
-2. Llevar **9 bicis** de 086 (14/16) a 555 (5/33)
-3. Llevar **6 bicis** de 260 (13/14) a 270 (3/30)
+1. Llevar **12 bicis** de 450 (27/27) a 010 (0/25)
+2. Llevar **7 bicis** de 260 (13/14) a 259 (2/26)
+3. Llevar **8 bicis** de 086 (14/16) a 270 (4/30)
 
 ## ¿Qué tan bien pronostica? (pronósticos hechos en tiempo real, ya evaluados)
 
-3269 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
+3270 pronósticos evaluados contra lo que ocurrió una hora después (sin estaciones con camión del operador). Menor es mejor; decir siempre 50 % da 0,25.
 
 | Modelo | Brier vacía | Brier llena |
 | --- | --- | --- |
