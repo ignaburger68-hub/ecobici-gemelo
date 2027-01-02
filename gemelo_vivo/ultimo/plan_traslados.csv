@@ -1,7 +1,15 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 75/25,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,4,13,17,0,22,,5.0,15.15923502818148
-Regla umbral 70/30,1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,4,13,17,0,22,,5.0,15.15923502818148
-Regla umbral 70/30,2,450,Ramos Arizpe- Av México Tenochtitlan,256,Gómez Farías-Sadi Carnot,5,19,27,0,22,,22.139088444948158,30.54992264663644
-Gemelo (voraz),1,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,7,13,17,0,22,2.167000025510788,5.0,15.15923502818148
-Gemelo (voraz),2,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,10,19,27,1,29,1.6050000227987766,22.139088444948158,28.405024108856427
-Gemelo (voraz),3,003,Reforma - Insurgentes,026,Reforma - Versalles,5,18,29,1,11,1.3009999990463257,37.32035849615616,44.33595189160549
+Regla umbral 90/10,1,026,Reforma - Versalles,010,Reforma - Ramírez,5,11,11,0,25,,5.0,10.489987189525941
+Regla umbral 90/10,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,23,,17.79510488994265,27.954339918124127
+Regla umbral 85/15,1,026,Reforma - Versalles,010,Reforma - Ramírez,5,11,11,0,25,,5.0,10.489987189525941
+Regla umbral 85/15,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,23,,17.79510488994265,27.954339918124127
+Regla umbral 80/20,1,026,Reforma - Versalles,010,Reforma - Ramírez,5,11,11,0,25,,5.0,10.489987189525941
+Regla umbral 80/20,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,23,,17.79510488994265,27.954339918124127
+Regla umbral 75/25,1,026,Reforma - Versalles,010,Reforma - Ramírez,5,11,11,0,25,,5.0,10.489987189525941
+Regla umbral 75/25,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,23,,17.79510488994265,27.954339918124127
+Regla umbral 70/30,1,026,Reforma - Versalles,010,Reforma - Ramírez,5,11,11,0,25,,5.0,10.489987189525941
+Regla umbral 70/30,2,086,Sullivan-Insurgentes,041,Reforma - Av. de la República,8,17,17,0,23,,17.79510488994265,27.954339918124127
+Regla umbral 70/30,3,012,Río Lerma - Villalongín,270,De la República-Ponciano Arriaga,3,9,12,1,29,,39.42326568320621,49.431306584490805
+Gemelo (voraz),1,086,Sullivan-Insurgentes,010,Reforma - Ramírez,10,17,17,0,25,4.192999720573425,5.0,12.305117700416709
+Gemelo (voraz),2,026,Reforma - Versalles,041,Reforma - Av. de la República,6,11,11,0,23,2.884999990463257,17.79510488994265,25.824067698559038
+Gemelo (voraz),3,450,Ramos Arizpe- Av México Tenochtitlan,270,De la República-Ponciano Arriaga,9,20,27,1,29,0.8200000450015068,32.80392111532572,39.069856779233994
