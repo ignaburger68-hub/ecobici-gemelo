@@ -1,8 +1,8 @@
 # Gemelo digital Ecobici · en vivo
 
-Página actualizada automáticamente el 02/01/2027 06:07 (hora de Ciudad de México).
+Página actualizada automáticamente el 02/01/2027 06:22 (hora de Ciudad de México).
 
-## Último pronóstico: 02/01 06:07 a 07:07
+## Último pronóstico: 02/01 06:22 a 07:22
 
 ![Mapa](ultimo/mapa.png)
 
@@ -24,15 +24,15 @@ El clima multiplica los **retiros por 0.92** y las **devoluciones por 0.94** (1,
 | Estación | Bicis / capacidad | P(vacía) | P(llena) | Bicis en 1 h (IC 80 %) |
 | --- | --- | --- | --- | --- |
 | 085 Rosas Moreno - Sullivan | 11 / 11 | 0.00 | 1.00 | 9-11 |
-| 012 Río Lerma - Villalongín | 10 / 10 | 0.00 | 1.00 | 9-10 |
-| 010 Reforma - Ramírez | 0 / 25 | 0.98 | 0.00 | 0-4 |
+| 012 Río Lerma - Villalongín | 10 / 10 | 0.00 | 0.99 | 9-10 |
 | 107-108 Tolsa-Balderas | 0 / 23 | 0.98 | 0.00 | 0-3 |
-| 041 Reforma - Av. de la Repúblic | 1 / 24 | 0.40 | 0.00 | 0-3 |
-| 113 General Prim-Versalles | 11 / 13 | 0.00 | 0.10 | 11-13 |
-| 112 Av. Morelos-Abraham González | 2 / 21 | 0.07 | 0.00 | 1-4 |
-| 555 Ribera de San Cosme - Insurg | 4 / 33 | 0.04 | 0.00 | 2-9 |
-| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.04 | 7-9 |
-| 020 Reforma- Río Támesis | 15 / 18 | 0.00 | 0.03 | 13-16 |
+| 010 Reforma - Ramírez | 0 / 25 | 0.98 | 0.00 | 0-4 |
+| 041 Reforma - Av. de la Repúblic | 1 / 24 | 0.42 | 0.00 | 0-4 |
+| 112 Av. Morelos-Abraham González | 1 / 21 | 0.33 | 0.00 | 0-3 |
+| 113 General Prim-Versalles | 11 / 13 | 0.00 | 0.17 | 10-13 |
+| 048 Independencia - Azueta | 8 / 10 | 0.00 | 0.07 | 7-9 |
+| 119 Turín-Abraham González | 3 / 26 | 0.03 | 0.00 | 2-4 |
+| 020 Reforma- Río Támesis | 15 / 18 | 0.00 | 0.02 | 13-16 |
 
 ### Plan recomendado del camión
 
