@@ -1,18 +1,19 @@
 plan,orden,origen,origen_nombre,destino,destino_nombre,bicis,B_origen,C_origen,B_destino,C_destino,mejora_esperada,min_carga,min_descarga
-Regla umbral 90/10,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,5,10,10,0,21,,5.0,15.437509051536285
-Regla umbral 90/10,2,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,26.31809261271284,39.36614643248684
-Regla umbral 85/15,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,5,10,10,0,21,,5.0,15.437509051536285
-Regla umbral 85/15,2,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,26.31809261271284,39.36614643248684
-Regla umbral 85/15,3,020,Reforma- Río Támesis,119,Turín-Abraham González,7,16,18,2,26,,50.56587896824394,58.99384593733093
-Regla umbral 80/20,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,5,10,10,0,21,,5.0,15.437509051536285
-Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,26.31809261271284,39.36614643248684
-Regla umbral 80/20,3,020,Reforma- Río Támesis,119,Turín-Abraham González,7,16,18,2,26,,50.56587896824394,58.99384593733093
-Regla umbral 75/25,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,5,10,10,0,21,,5.0,15.437509051536285
-Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,26.31809261271284,39.36614643248684
-Regla umbral 75/25,3,020,Reforma- Río Támesis,119,Turín-Abraham González,7,16,18,2,26,,50.56587896824394,58.99384593733093
-Regla umbral 70/30,1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,5,10,10,0,21,,5.0,15.437509051536285
-Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,107-108,Tolsa-Balderas,5,11,11,0,23,,26.31809261271284,39.36614643248684
-Regla umbral 70/30,3,020,Reforma- Río Támesis,119,Turín-Abraham González,7,16,18,2,26,,50.56587896824394,58.99384593733093
-Gemelo (voraz),1,012,Río Lerma - Villalongín,112,Av. Morelos-Abraham González,6,10,10,0,21,3.3549998998641968,5.0,15.437509051536285
-Gemelo (voraz),2,085,Rosas Moreno - Sullivan,041,Reforma - Av. de la República,6,11,11,3,24,1.6380000114440918,26.31809261271284,37.97404054413074
-Gemelo (voraz),3,113,General Prim-Versalles,119,Turín-Abraham González,6,11,13,2,26,0.9939999878406525,46.652700531135736,53.79029889141527
+Regla umbral 90/10,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 90/10,2,085,Rosas Moreno - Sullivan,260,Av. Juárez-Balderas,5,11,11,0,13,,30.259252583984306,43.281564609227445
+Regla umbral 90/10,3,020,Reforma- Río Támesis,112,Av. Morelos-Abraham González,8,17,18,1,21,,55.55338342434298,65.33767843338028
+Regla umbral 85/15,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 85/15,2,085,Rosas Moreno - Sullivan,260,Av. Juárez-Balderas,5,11,11,0,13,,30.259252583984306,43.281564609227445
+Regla umbral 85/15,3,020,Reforma- Río Támesis,112,Av. Morelos-Abraham González,8,17,18,1,21,,55.55338342434298,65.33767843338028
+Regla umbral 80/20,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 80/20,2,085,Rosas Moreno - Sullivan,260,Av. Juárez-Balderas,5,11,11,0,13,,30.259252583984306,43.281564609227445
+Regla umbral 80/20,3,020,Reforma- Río Támesis,112,Av. Morelos-Abraham González,8,17,18,1,21,,55.55338342434298,65.33767843338028
+Regla umbral 75/25,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 75/25,2,085,Rosas Moreno - Sullivan,260,Av. Juárez-Balderas,5,11,11,0,13,,30.259252583984306,43.281564609227445
+Regla umbral 75/25,3,020,Reforma- Río Támesis,112,Av. Morelos-Abraham González,8,17,18,1,21,,55.55338342434298,65.33767843338028
+Regla umbral 70/30,1,012,Río Lerma - Villalongín,107-108,Tolsa-Balderas,5,10,10,0,23,,5.0,17.211198764210298
+Regla umbral 70/30,2,085,Rosas Moreno - Sullivan,260,Av. Juárez-Balderas,5,11,11,0,13,,30.259252583984306,43.281564609227445
+Regla umbral 70/30,3,020,Reforma- Río Támesis,112,Av. Morelos-Abraham González,8,17,18,1,21,,55.55338342434298,65.33767843338028
+Gemelo (voraz),1,012,Río Lerma - Villalongín,260,Av. Juárez-Balderas,6,10,10,0,13,2.609999895095825,5.0,17.78700794897871
+Gemelo (voraz),2,113,General Prim-Versalles,112,Av. Morelos-Abraham González,7,12,13,1,21,1.9510000348091125,27.39674195500032,34.43397745064382
+Gemelo (voraz),3,020,Reforma- Río Támesis,041,Reforma - Av. de la República,9,17,18,3,24,1.644999921321869,44.21827245968112,55.246176068336226
